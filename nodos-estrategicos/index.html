@@ -419,6 +419,8 @@ function filterInvestmentOpportunities(records,filters){
 function investmentStageLabel(stage){
   return ({
     announced:"Anunciado",
+    approved:"Aprobado por RIGI / PEELP",
+    under_evaluation:"En evaluación",
     feasibility:"Factibilidad",
     preparation:"En preparación",
     under_construction:"En construcción",
@@ -454,7 +456,7 @@ function renderInvestmentFinder(){
     const statusClass=opportunity.opportunityStatus==="unknown"?" unknown":"";
     const verification=opportunity.verification||{};
     const verificationLabel=verification.status==="verified"?"Fuente normativa verificada":verification.status==="outdated"?"Verificación desactualizada":verification.status==="not_verified"?"Fuente no verificada":"Verificación pendiente";
-    const stage=investmentStageLabel(opportunity.stage);
+    const stage=opportunity.stageLabel||investmentStageLabel(opportunity.stage);
     const amount=opportunity.amount&&Number.isFinite(opportunity.amount.value)?new Intl.NumberFormat("es-AR",{maximumFractionDigits:2}).format(opportunity.amount.value)+" "+escapeHtml(opportunity.amount.currency||"")+(opportunity.amount.basis?" · "+escapeHtml(opportunity.amount.basis):""):"Monto no informado por la fuente";
     const validity=(opportunity.validFrom||"Inicio no informado")+" — "+(opportunity.validUntil||"Sin fecha de cierre informada");
     const source=safeUrl(opportunity.sourceUrl);
