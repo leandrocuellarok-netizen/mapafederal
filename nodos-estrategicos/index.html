@@ -97,7 +97,8 @@ body[data-page="estrategicos"] .profiles{background:#fff}
 body[data-page="estrategicos"] .news{background:#edf1eb}
 @media(max-width:850px){.premium-data-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.premium-program{grid-template-columns:1fr}.premium-program-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){body[data-page] .hero{padding:48px 0 42px}.premium-data-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.premium-data-card{min-height:128px;padding:14px}.premium-data-card strong{font-size:25px}.premium-program{padding:15px}.premium-program-list{grid-template-columns:1fr}.premium-program-list div{display:flex;align-items:center;justify-content:space-between;gap:12px}.premium-program-list strong{white-space:nowrap}.premium-program-list span{text-align:right}}
-</style></head>
+</style><style id="investment-territorial-context">.investment-territorial-note{margin:14px 0 0;padding:13px 14px;border-left:3px solid var(--premium-gold);background:#f4f6f2;border-radius:4px}.investment-territorial-note strong{display:block;color:var(--forest);font-size:10px;letter-spacing:.06em;text-transform:uppercase}.investment-territorial-note p{margin:6px 0 0;font-size:11px;line-height:1.65;color:var(--muted)}</style>
+</head>
 <body data-page="estrategicos">
 <header><div class="wrap nav"><a class="brand" href="../"><img class="brandmark" src="../assets/mapa-federal.svg" alt="" width="38" height="38" decoding="async"><span>MAPA FEDERAL</span></a><nav class="navlinks"><a href="/mapafederal/foco-escobar/">Foco Escobar</a><a href="/mapafederal/radar-norte/">Radar Norte</a><a href="/mapafederal/investment-finder/">IA Finder Bs. As.</a><a href="/mapafederal/nodos-estrategicos/">Invertí en Argentina</a></nav><a class="nav-cta" href="/mapafederal/#explorador">Explorar Argentina ↗</a><label class="language-switch" for="language-select"><span class="sr-only">Language</span><select id="language-select" aria-label="Seleccionar idioma"><option value="es">ES</option><option value="en">EN</option></select></label></div></header>
 <main>
@@ -121,7 +122,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <div class="premium-program-list">
 <div><strong>24</strong><span>Jurisdicciones en los perfiles provinciales de la plataforma</span></div>
 <div><strong>128</strong><span>Nodos estratégicos catalogados en el directorio territorial</span></div>
-<div><strong id="investment-total-count">180</strong><span>Oportunidades documentadas en el catálogo nacional</span></div>
+<div><strong id="investment-total-count">181</strong><span>Oportunidades documentadas en el catálogo nacional</span></div>
 </div>
 </div>
 <div class="premium-source">Fuente macroeconómica: OECD, Latin American Economic Outlook 2026, sección Argentina; datos RIGI referidos a septiembre de 2026. Los proyectos en evaluación no se presentan como aprobados. El directorio y el catálogo de Mapa Federal son registros documentales propios con fechas y fuentes por ficha. <a href="https://www.argentina.gob.ar/economia/rigi" target="_blank" rel="noopener noreferrer">Portal oficial RIGI</a>.</div>
@@ -406,8 +407,8 @@ document.getElementById("export-profiles").addEventListener("click",exportVisibl
 function filterInvestmentOpportunities(records,filters){
   const terms=normalizeText(filters.query||"").split(/\s+/).filter(Boolean);
   return records.filter(opportunity=>{
-    const jurisdiction=opportunity.scope==="national"?"Nacional":(opportunity.jurisdiction||"");
-    const haystack=normalizeText([opportunity.name,opportunity.sector,jurisdiction,opportunity.location,opportunity.description,opportunity.sourceName,opportunity.sourceUrl,opportunity.stage].join(" "));
+    const jurisdiction=opportunity.jurisdictionLabel||(opportunity.scope==="national"?"Nacional":(opportunity.jurisdiction||""));
+    const haystack=normalizeText([opportunity.name,opportunity.sector,jurisdiction,opportunity.location,opportunity.territorialRelevance,opportunity.description,opportunity.sourceName,opportunity.sourceUrl,opportunity.stage].join(" "));
     return (filters.scope==="all"||opportunity.scope===filters.scope)
       &&(filters.sector==="all"||opportunity.sector===filters.sector)
       &&(filters.jurisdiction==="all"||jurisdiction===filters.jurisdiction)
@@ -451,7 +452,9 @@ function renderInvestmentFinder(){
   if(!filtered.length){root.innerHTML='<div class="investment-empty">No hay registros que coincidan con los filtros.</div>';return;}
   root.innerHTML=filtered.map(opportunity=>{
     const scope=opportunity.scope==="national"?"Alcance nacional":"Alcance provincial";
-    const jurisdiction=opportunity.scope==="national"?"Nacional":(opportunity.jurisdiction||"No informada");
+    const jurisdiction=opportunity.jurisdictionLabel||(opportunity.scope==="national"?"Nacional":(opportunity.jurisdiction||"No informada"));
+    const location=opportunity.location||"No informada";
+    const territorialRelevance=opportunity.territorialRelevance?'<div class="investment-territorial-note"><strong>Lectura territorial</strong><p>'+escapeHtml(opportunity.territorialRelevance)+'</p></div>':"";
     const status=investmentStatusLabel(opportunity.opportunityStatus);
     const statusClass=opportunity.opportunityStatus==="unknown"?" unknown":"";
     const verification=opportunity.verification||{};
@@ -464,7 +467,7 @@ function renderInvestmentFinder(){
     const published=opportunity.sourcePublishedAt||"No informada";
     const checked=verification.checkedAt||"No informada";
     const period=opportunity.period||"No informado por la fuente";
-    return '<article class="investment-card"><div class="investment-badges"><span class="investment-badge">'+escapeHtml(scope)+'</span><span class="investment-badge'+statusClass+'">'+escapeHtml(status)+'</span></div><h3>'+escapeHtml(opportunity.name)+'</h3><p>'+escapeHtml(opportunity.description)+'</p><div class="investment-meta"><div><strong>Sector</strong><span>'+escapeHtml(opportunity.sector)+'</span></div><div><strong>Jurisdicción</strong><span>'+escapeHtml(jurisdiction)+'</span></div><div><strong>Etapa</strong><span>'+escapeHtml(stage)+'</span></div><div><strong>Monto publicado</strong><span>'+amount+'</span></div><div><strong>Vigencia</strong><span>'+escapeHtml(validity)+'</span></div><div><strong>Publicación de la fuente</strong><span>'+escapeHtml(published)+'</span></div></div><div class="investment-provenance"><p><strong>Fuente:</strong> '+escapeHtml(opportunity.sourceName)+'</p><p><strong>Período:</strong> '+escapeHtml(period)+'</p><p><strong>Verificación:</strong> '+escapeHtml(verificationLabel)+' · '+escapeHtml(checked)+'</p><p><strong>Alcance de la verificación:</strong> '+escapeHtml(verification.scope||"No informado")+'</p>'+sourceLink+'</div></article>';
+    return '<article class="investment-card"><div class="investment-badges"><span class="investment-badge">'+escapeHtml(scope)+'</span><span class="investment-badge'+statusClass+'">'+escapeHtml(status)+'</span></div><h3>'+escapeHtml(opportunity.name)+'</h3><p>'+escapeHtml(opportunity.description)+'</p><div class="investment-meta"><div><strong>Sector</strong><span>'+escapeHtml(opportunity.sector)+'</span></div><div><strong>Jurisdicción / corredor</strong><span>'+escapeHtml(jurisdiction)+'</span></div><div><strong>Localización</strong><span>'+escapeHtml(location)+'</span></div><div><strong>Etapa</strong><span>'+escapeHtml(stage)+'</span></div><div><strong>Monto publicado</strong><span>'+amount+'</span></div><div><strong>Vigencia</strong><span>'+escapeHtml(validity)+'</span></div><div><strong>Publicación de la fuente</strong><span>'+escapeHtml(published)+'</span></div></div>'+territorialRelevance+'<div class="investment-provenance"><p><strong>Fuente:</strong> '+escapeHtml(opportunity.sourceName)+'</p><p><strong>Período:</strong> '+escapeHtml(period)+'</p><p><strong>Verificación:</strong> '+escapeHtml(verificationLabel)+' · '+escapeHtml(checked)+'</p><p><strong>Alcance de la verificación:</strong> '+escapeHtml(verification.scope||"No informado")+'</p>'+sourceLink+'</div></article>';
   }).join("");
 }
 async function loadInvestmentFinder(){
@@ -476,7 +479,7 @@ async function loadInvestmentFinder(){
     investmentMetadata=data;
     investmentOpportunities=data.opportunities;document.getElementById("investment-total-count").textContent=investmentOpportunities.length;
     const sectors=[...new Set(investmentOpportunities.map(item=>item.sector).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
-    const jurisdictions=[...new Set(investmentOpportunities.map(item=>item.scope==="national"?"Nacional":item.jurisdiction).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
+    const jurisdictions=[...new Set(investmentOpportunities.map(item=>item.jurisdictionLabel||(item.scope==="national"?"Nacional":item.jurisdiction)).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
     const stages=[...new Set(investmentOpportunities.map(item=>item.stage).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
     document.getElementById("investment-sector").innerHTML='<option value="all">Todos los sectores</option>'+sectors.map(value=>'<option value="'+escapeHtml(value)+'">'+escapeHtml(value)+'</option>').join("");
     document.getElementById("investment-jurisdiction").innerHTML='<option value="all">Todas las jurisdicciones</option>'+jurisdictions.map(value=>'<option value="'+escapeHtml(value)+'">'+escapeHtml(value)+'</option>').join("");
