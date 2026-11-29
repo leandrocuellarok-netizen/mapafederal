@@ -46,7 +46,7 @@ assert.ok(record.relatedSources.some(source => source.url === "https://www.argen
 const filterStart = page.indexOf("function filterInvestmentOpportunities(records,filters){");
 const filterEnd = page.indexOf("\nfunction investmentStageLabel", filterStart);
 assert.ok(filterStart >= 0 && filterEnd > filterStart, "Debe existir el filtro federal de oportunidades.");
-const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es").trim();
+const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es").trim();
 const filter = vm.runInNewContext("(" + page.slice(filterStart, filterEnd) + ")", { normalizeText });
 const filters = {
   query: "",
@@ -75,8 +75,8 @@ assert.ok(stageStart >= 0 && stageEnd > stageStart, "Debe existir el mapeo de et
 const stageLabel = vm.runInNewContext("(" + page.slice(stageStart, stageEnd) + ")");
 assert.equal(stageLabel("approved"), "Aprobado por RIGI / PEELP");
 
-const inline = [...page.matchAll(/<script([^>]*)>([\\s\\S]*?)<\\/script>/gi)]
-  .filter(match => !/application\\/ld\\+json/.test(match[1]) && !/src=/.test(match[1]))
+const inline = [...page.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
+  .filter(match => !/application\/ld\+json/.test(match[1]) && !/src=/.test(match[1]))
   .map(match => match[2]);
 for (const code of inline) new Function(code);
 
