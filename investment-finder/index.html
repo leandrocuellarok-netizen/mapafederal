@@ -131,10 +131,11 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <p class="editorial-note">Explorá la provincia por sección electoral y municipio. Cada ficha incorpora intendencia y signo político cuando esos datos estén documentados y verificados. La información política se presenta como contexto institucional, sin sesgo partidario.</p><div class="premium-data" aria-label="Indicadores oficiales de la Provincia de Buenos Aires">
 <div class="premium-data-grid">
 <article class="premium-data-card"><small>Alcance territorial</small><strong>135</strong><span>Partidos bonaerenses</span></article>
-<article class="premium-data-card"><small>Base industrial</small><strong>203</strong><span>Agrupamientos industriales informados por la Provincia</span></article>
+<article class="premium-data-card"><small>Base industrial</small><strong id="pba-industrial-total">202</strong><span id="pba-industrial-label">95 con decreto y 107 con disposición previa · 111 municipios</span></article>
 <article class="premium-data-card"><small>Capital humano</small><strong>337</strong><span>Sedes universitarias en el territorio provincial</span></article>
 <article class="premium-data-card"><small>Conectividad</small><strong>9</strong><span>Puertos informados en el portal provincial</span></article>
 </div>
+<div class="premium-source" id="pba-industrial-snapshot-note"><span id="pba-industrial-snapshot-copy">La página oficial consultada el 29/11/2026 informa 202 agrupamientos: 95 con decreto y 107 con disposición previa, distribuidos en 111 municipios (60% interior y 40% AMBA). La página no fecha el corte estadístico. La comunicación oficial del 28/08/2025 informó 204 (100/104); no se infieren altas ni bajas. El catálogo abierto nominal se actualizó el 20/05/2026, pero su vista previa no estuvo disponible y no se importaron registros individuales.</span> <a id="pba-industrial-history-link" href="https://www.gba.gob.ar/node/50806" target="_blank" rel="noopener noreferrer">Antecedente oficial 2025 ↗</a> · <a id="pba-industrial-catalog-link" href="https://catalogo.datos.gba.gob.ar/dataset/parques-industriales" target="_blank" rel="noopener noreferrer">Catálogo abierto ↗</a></div>
 <div class="premium-program">
 <div><span class="micro">Incentivos · Régimen Provincial de Inversiones Estratégicas</span><h3>RPIE: previsibilidad para proyectos productivos.</h3><p>El régimen bonaerense contempla exenciones en Sellos, Inmobiliario e Ingresos Brutos, estabilidad fiscal y acompañamiento técnico. La escala depende del monto y de las condiciones del proyecto; los beneficios no son automáticos y requieren evaluación administrativa.</p><a href="https://inversiones.gba.gob.ar/rpie.php" target="_blank" rel="noopener noreferrer">Consultar requisitos y trámite oficial ↗</a></div>
 <div class="premium-program-list">
@@ -144,6 +145,11 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 </div>
 </div>
 <div class="premium-source">Fuente: Dirección Provincial de Promoción de Inversiones y Comercio Exterior. Indicadores y escala consultados el 29/11/2026; la página oficial no informa fecha de actualización estadística. Los porcentajes son topes del esquema base y están sujetos a condiciones, adicionales y máximos del régimen. <a href="https://inversiones.gba.gob.ar/" target="_blank" rel="noopener noreferrer">Portal oficial de inversiones bonaerenses</a>.</div>
+<div class="premium-program" id="arriba-parques-program" aria-label="Programa provincial Arriba Parques">
+<div><span class="micro">Infraestructura productiva · Incentivo provincial</span><h3>Arriba Parques: obras y asistencia técnica.</h3><p id="arriba-parques-summary">El programa provincial apoya la creación, el desarrollo y el fortalecimiento de agrupamientos industriales. Las solicitudes de aportes se canalizan por los municipios; no se confirma una convocatoria abierta.</p><a id="arriba-parques-program-link" href="https://www.gba.gob.ar/produccion/programa_arriba_parques" target="_blank" rel="noopener noreferrer">Consultar programa oficial ↗</a> · <a id="arriba-parques-map-link" href="https://widgets.scribblemaps.com/sm/?d=true&id=agrup-industriales-PBA&l=true&s=&z=true" target="_blank" rel="noopener noreferrer">Abrir mapa oficial ↗</a></div>
+<div class="premium-program-list" id="arriba-parques-terms"><div><strong>ARS 60 M</strong><span>Tope publicado para ANR de obras; monto no revalidado por norma posterior.</span></div><div><strong>Hasta 90%</strong><span>Financiamiento máximo de obras elegibles; contraparte municipal mínima del 10%.</span></div><div><strong>Hasta 100%</strong><span>Asistencia técnica para estudios; la solicitud se canaliza por el municipio.</span></div></div>
+</div>
+<div class="premium-source" id="arriba-parques-status" role="status" aria-live="polite">Disponibilidad no confirmada: la página oficial no informa fecha de cierre ni saldo presupuestario. El tope de ARS 60.000.000 es el publicado en la página consultada; no se verificó una actualización normativa posterior. No es un subsidio directo a empresas ni una convocatoria abierta de contratación.</div>
 <div class="premium-program" style="grid-template-columns:1fr">
 <div><span class="micro">Agenda de negocios · 1 de diciembre de 2026</span><h3>Ronda Energía y Minería · La Plata</h3><p>La Provincia anuncia una ronda de negocios para petróleo, gas, electricidad y minería, con foco en integración de valor agregado bonaerense. Verificá agenda, condiciones y acreditación en el sitio oficial antes de trasladarte.</p><a href="https://inversiones.gba.gob.ar/" target="_blank" rel="noopener noreferrer">Consultar información oficial ↗</a></div>
 </div>
@@ -647,6 +653,45 @@ document.getElementById("pba-territory-search").addEventListener("input",()=>{
 ["investment-sector","investment-scope","investment-stage","investment-status","investment-verification"].forEach(id=>document.getElementById(id).addEventListener("change",renderInvestmentFinder));
 document.getElementById("export-investment-results").addEventListener("click",exportVisibleInvestmentOpportunities);
 
+
+async function loadPbaIndustrialIntelligence(){
+ const total=document.getElementById("pba-industrial-total");
+ const label=document.getElementById("pba-industrial-label");
+ const snapshot=document.getElementById("pba-industrial-snapshot-copy");
+ const summary=document.getElementById("arriba-parques-summary");
+ const terms=document.getElementById("arriba-parques-terms");
+ const status=document.getElementById("arriba-parques-status");
+ try{
+  const response=await fetch("../data/pba-industrial-intelligence.json",{cache:"no-store"});
+  if(!response.ok)throw new Error("No se pudo cargar la inteligencia industrial bonaerense");
+  const data=await response.json();
+  const clusters=data.industrialClusters;
+  const program=data.program;
+  if(data.schemaVersion!==1||!clusters||!program||clusters.reportedTotal!==clusters.approvedByDecree+clusters.priorDisposition||!Array.isArray(data.sources))throw new Error("Contrato de inteligencia industrial inválido");
+  total.textContent=new Intl.NumberFormat("es-AR").format(clusters.reportedTotal);
+  label.textContent=clusters.approvedByDecree+" con decreto y "+clusters.priorDisposition+" con disposición previa · "+clusters.municipalityCount+" municipios";
+  const historical=data.historicalComparison;
+  const catalog=data.openDataCatalog;
+  snapshot.textContent="Página oficial consultada "+clusters.checkedAt+": "+clusters.reportedTotal+" agrupamientos ("+clusters.approvedByDecree+" con decreto y "+clusters.priorDisposition+" con disposición previa) en "+clusters.municipalityCount+" municipios; "+clusters.interiorSharePct+"% en el interior y "+clusters.ambaSharePct+"% en el AMBA. La página no fecha el corte estadístico. La comunicación del "+historical.reportedAt+" informó "+historical.reportedTotal+" ("+historical.approvedByDecree+"/"+historical.priorDisposition+"); no se infieren altas ni bajas. El catálogo nominal fue actualizado el "+catalog.lastModifiedAt+"; la vista previa no estuvo disponible y no se importaron registros individuales.";
+  summary.textContent="El programa apoya la creación, el desarrollo y el fortalecimiento de agrupamientos industriales. Para obras, pueden solicitar los agrupamientos con Decreto Provincial o Disposición Previa, pero la presentación, administración y rendición del aporte corresponden al municipio. La asistencia técnica también alcanza nuevos proyectos o ampliaciones y se canaliza mediante universidades del RUPAT.";
+  const amount=new Intl.NumberFormat("es-AR").format(program.works.maxGrantAmount);
+  const cards=[["ARS "+amount,"Tope publicado para ANR de obras; no se verificó actualización normativa posterior."],["Hasta "+program.works.maxFundingSharePct+"%","Financiamiento máximo de obras elegibles; contraparte municipal mínima "+program.works.municipalCounterpartMinPct+"%."],["Hasta "+program.technicalAssistance.maxFundingSharePct+"%","Asistencia técnica para estudios; la solicitud se canaliza por el municipio."]];
+  terms.innerHTML=cards.map(item=>"<div><strong>"+escapeHtml(item[0])+"</strong><span>"+escapeHtml(item[1])+"</span></div>").join("");
+  status.textContent="Disponibilidad no confirmada. "+program.availabilityNote+" "+program.amountNote+" "+program.scopeNote;
+  const source=id=>data.sources.find(item=>item.id===id);
+  const setLink=(id,item)=>{const node=document.getElementById(id);const url=safeUrl(item?.url);if(url!=="#")node.href=url;else node.hidden=true;};
+  setLink("arriba-parques-program-link",source(program.sourceId));
+  setLink("arriba-parques-map-link",source(program.mapSourceId));
+  setLink("pba-industrial-history-link",source(historical.sourceId));
+  setLink("pba-industrial-catalog-link",source(catalog.sourceId));
+ }catch(error){
+  total.textContent="—";
+  label.textContent="Datos industriales no disponibles";
+  snapshot.textContent="No se pudo cargar el conjunto de inteligencia industrial. Consultá directamente el programa y el catálogo oficial antes de usar cifras.";
+  status.textContent="No se pudo validar la disponibilidad del programa Arriba Parques; no se presenta como convocatoria abierta.";
+ }
+}
+
 async function loadModules(){
   const root=document.getElementById("ai-module-grid");
   const note=document.getElementById("ai-roadmap-note");
@@ -670,6 +715,7 @@ loadPoints();
 loadNews();
 loadProfiles();
 loadInvestmentFinder();
+loadPbaIndustrialIntelligence();
 loadModules();
 </script>
 </body></html>
