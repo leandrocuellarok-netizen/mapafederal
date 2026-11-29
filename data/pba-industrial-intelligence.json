@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-29",
+  "jurisdiction": "Provincia de Buenos Aires",
+  "industrialClusters": {
+    "reportedTotal": 202,
+    "approvedByDecree": 95,
+    "priorDisposition": 107,
+    "municipalityCount": 111,
+    "interiorSharePct": 60,
+    "ambaSharePct": 40,
+    "sourceId": "arriba-parques-programa",
+    "checkedAt": "2026-11-29",
+    "publishedAt": null,
+    "scope": "La página oficial del Programa Arriba Parques informa estos valores, pero no fecha el corte estadístico ni ofrece en esa sección un padrón nominal por municipio. Se muestran como cifras publicadas por la Provincia, no como conteo independiente."
+  },
+  "historicalComparison": {
+    "reportedAt": "2025-08-28",
+    "reportedTotal": 204,
+    "approvedByDecree": 100,
+    "priorDisposition": 104,
+    "sourceId": "comunicacion-industrial-2025",
+    "note": "La comunicación provincial del 28/08/2025 informó 204 agrupamientos, 100 con decreto y 104 con disposición previa. La página del programa consultada el 29/11/2026 informa 202, 95 y 107. No se infieren altas, bajas ni cambios de habilitación a partir de la diferencia entre publicaciones."
+  },
+  "openDataCatalog": {
+    "name": "Agrupamientos Industriales",
+    "lastModifiedAt": "2026-05-20",
+    "frequency": "Anual",
+    "format": "CSV",
+    "license": "Creative Commons Attribution 4.0",
+    "scope": "Agrupamientos industriales aprobados por decreto de la Provincia de Buenos Aires",
+    "sourceId": "catalogo-agrupamientos-industriales",
+    "resourceSourceId": "csv-agrupamientos-industriales",
+    "previewStatus": "unavailable",
+    "note": "El catálogo declara actualización al 20/05/2026. La vista previa del CSV no estuvo disponible en la consulta del 29/11/2026; no se importaron registros individuales ni se asignaron agrupamientos a municipios a partir de ese recurso."
+  },
+  "program": {
+    "id": "arriba-parques",
+    "name": "Arriba Parques",
+    "scope": "provincial",
+    "availabilityStatus": "unknown",
+    "publishedAt": null,
+    "checkedAt": "2026-11-29",
+    "sourceId": "arriba-parques-programa",
+    "mapSourceId": "mapa-agrupamientos-pba",
+    "validFrom": null,
+    "validUntil": null,
+    "works": {
+      "maxGrantAmount": 60000000,
+      "currency": "ARS",
+      "maxFundingSharePct": 90,
+      "municipalCounterpartMinPct": 10,
+      "eligibleUses": [
+        "Cerco perimetral",
+        "Iluminación",
+        "Obras hidráulicas",
+        "Obras civiles de uso común",
+        "Accesos y calles",
+        "Cordón cuneta y pavimentación",
+        "Plantas de tratamiento de efluentes"
+      ],
+      "excludedUses": [
+        "Compra de maquinaria",
+        "Gastos corrientes u operativos"
+      ],
+      "eligibleActors": "Agrupamientos industriales con Decreto Provincial o Disposición Previa. La solicitud se canaliza a través del municipio."
+    },
+    "technicalAssistance": {
+      "maxFundingSharePct": 100,
+      "eligibleActors": "Agrupamientos con Decreto o Disposición Previa, nuevos proyectos y ampliaciones; la solicitud se canaliza por los municipios.",
+      "eligibleStudies": [
+        "Prefactibilidad de nuevos agrupamientos",
+        "Prefactibilidad de adecuación o ampliación",
+        "Aptitud hidráulica",
+        "Aptitud ambiental",
+        "Planos de subdivisión",
+        "Reglamentos de administración"
+      ],
+      "universityRegister": "Registro de Universidades para la Provisión de Asistencia Técnica (RUPAT)"
+    },
+    "applicationRoute": [
+      "El agrupamiento presenta al municipio un pedido fundado de obras o estudios.",
+      "El municipio solicita el aporte, administra los recursos, realiza desembolsos y rinde los fondos.",
+      "Para asistencia técnica, el municipio selecciona universidades del RUPAT."
+    ],
+    "availabilityNote": "La página oficial no informa fecha de cierre, saldo presupuestario ni ventanilla de postulación. No se confirma convocatoria abierta ni fondos disponibles.",
+    "amountNote": "El tope de ARS 60.000.000 es el publicado en la página consultada; no se verificó una resolución posterior que actualice ese valor.",
+    "scopeNote": "El ANR de obras se canaliza por municipios. No se presenta como subsidio directo a empresas ni como convocatoria abierta de contratación para proveedores."
+  },
+  "sources": [
+    {
+      "id": "arriba-parques-programa",
+      "name": "Ministerio de Producción PBA — Programa Arriba Parques",
+      "url": "https://www.gba.gob.ar/produccion/programa_arriba_parques",
+      "publishedAt": null,
+      "checkedAt": "2026-11-29",
+      "note": "La página consultada no informa fecha de actualización estadística ni fecha de publicación del programa."
+    },
+    {
+      "id": "catalogo-agrupamientos-industriales",
+      "name": "Datos Abiertos PBA — Agrupamientos Industriales",
+      "url": "https://catalogo.datos.gba.gob.ar/dataset/parques-industriales",
+      "lastModifiedAt": "2026-05-20",
+      "checkedAt": "2026-11-29",
+      "note": "Dataset de agrupamientos industriales aprobados por decreto; frecuencia anual y licencia CC BY 4.0."
+    },
+    {
+      "id": "csv-agrupamientos-industriales",
+      "name": "Datos Abiertos PBA — Recurso CSV de agrupamientos aprobados por decreto",
+      "url": "https://catalogo.datos.gba.gob.ar/dataset/348dddc1-9578-4fad-9349-6b8bb72630dc/resource/0945236f-6aea-4ff3-8899-41c347c2b0f9/download/agrupamientos-industriales-aprobados-por-decreto-2026.csv",
+      "lastModifiedAt": "2026-05-20",
+      "checkedAt": "2026-11-29",
+      "previewStatus": "unavailable",
+      "note": "La descarga y la vista previa no pudieron inspeccionarse en esta consulta; no se importan registros individuales."
+    },
+    {
+      "id": "comunicacion-industrial-2025",
+      "name": "Provincia de Buenos Aires — 100 agrupamientos aprobados mediante decreto",
+      "url": "https://www.gba.gob.ar/node/50806",
+      "publishedAt": "2025-08-28",
+      "checkedAt": "2026-11-29",
+      "note": "Comunicación institucional que informó 204 agrupamientos: 100 con decreto y 104 con disposición previa."
+    },
+    {
+      "id": "mapa-agrupamientos-pba",
+      "name": "Provincia de Buenos Aires — Mapa de Agrupamientos Industriales",
+      "url": "https://widgets.scribblemaps.com/sm/?d=true&id=agrup-industriales-PBA&l=true&s=&z=true",
+      "publishedAt": null,
+      "checkedAt": "2026-11-29",
+      "note": "Mapa enlazado desde la página oficial del Programa Arriba Parques; no se descargaron ni validaron sus geometrías."
+    }
+  ]
+}
