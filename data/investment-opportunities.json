@@ -4715,6 +4715,43 @@
       }
     },
     {
+      "id": "midstream-gas-del-sur-polyduto-tratayen-bahia-blanca-rigi-2026",
+      "name": "Midstream de Gas del Sur — poliducto Tratayén–Bahía Blanca y planta de fraccionamiento",
+      "recordType": "investment_project",
+      "scope": "national",
+      "stage": "approved",
+      "stageLabel": "Aprobado por RIGI",
+      "jurisdiction": null,
+      "jurisdictionLabel": "Neuquén · Buenos Aires",
+      "location": "Desde la Planta Tratayén, Provincia del Neuquén, hasta General Daniel Cerri, Bahía Blanca, Provincia de Buenos Aires; incluye infraestructura de almacenamiento, despacho y vinculación en el Puerto de Bahía Blanca.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 1849581183.36,
+        "currency": "USD",
+        "basis": "Inversión total en activos computables declarada por Midstream de Gas del Sur S.A. en el plan aprobado por la Resolución 1976/2026; no equivale a desembolsos ejecutados."
+      },
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la República Argentina — Resolución 1976/2026 (Primera Sección, edición 36.032)",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350287/20261113",
+      "sourcePublishedAt": "2026-11-13",
+      "sector": "Petróleo y gas / midstream / líquidos de gas natural / infraestructura de exportación",
+      "period": "Adhesión al RIGI: 14/10/2026; resolución sancionada el 12/11/2026 y publicada el 13/11/2026. El plan aprobado prevé inversiones iniciales en activos computables de USD 499.351.994 durante el primer año y USD 606.974.509 durante el segundo año, contados desde la notificación. Fecha límite para cumplir el monto mínimo de inversión: 31/07/2027. La resolución no informa fecha de inicio de obra ni de puesta en marcha.",
+      "description": "La Resolución 1976/2026 del Ministerio de Economía aprobó la adhesión al RIGI de Midstream de Gas del Sur S.A. para el “Proyecto de Transporte, Fraccionamiento, Almacenamiento y Comercialización”. El proyecto contempla un poliducto de 577 km y 20 pulgadas entre la Planta Tratayén (Neuquén) y General Daniel Cerri (Bahía Blanca, Buenos Aires); una planta de fraccionamiento con capacidad para 90.000 barriles diarios de mezcla de líquidos del gas natural; tres ductos de transferencia de 16 km; una planta de almacenamiento y despacho y líneas de vinculación en el Puerto de Bahía Blanca. La resolución destina la infraestructura a la obtención y comercialización de propano, butano y gasolina natural, predominantemente para exportación. El plan declara USD 1.849.581.183,36 en activos computables. La resolución también contempla la eventual prestación complementaria de servicios de transporte a terceros mediante la infraestructura del proyecto, sin publicar condiciones de acceso ni capacidad disponible.",
+      "territorialRelevance": "Corredor interprovincial de energía y exportación que vincula el procesamiento en Tratayén (Neuquén) con fraccionamiento, almacenamiento y despacho en el nodo portuario de Bahía Blanca (Buenos Aires). La cadena puede demandar ingeniería, tuberías, equipos, construcción, logística, servicios industriales y portuarios; no se verificaron contratos, adjudicaciones ni convocatorias abiertas para proveedores.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "Se revisó el texto íntegro de la Resolución 1976/2026 en el Boletín Oficial (edición 36.032, publicada el 13/11/2026). Se verificaron aprobación RIGI, titular, sector y subsector, fecha de adhesión 14/10/2026, poliducto de 577 km y 20 pulgadas, capacidad de fraccionamiento de 90.000 bpd, tres ductos de transferencia de 16 km, planta de almacenamiento/despacho, vinculación con el Puerto de Bahía Blanca, productos destinados predominantemente a exportación, monto total declarado de USD 1.849.581.183,36, inversiones iniciales de los dos primeros años y fecha límite del 31/07/2027. No se verificaron FID, desembolsos, inicio ni avance físico de obra, contratos, adjudicaciones a proveedores, condiciones de acceso de terceros ni capacidad de transporte disponible."
+      },
+      "relatedSources": [
+        {
+          "label": "Argentina.gob.ar — Resolución 1976/2026 (resumen oficial)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432183"
+        }
+      ]
+    },
+    {
       "id": "mapei-expansion-industrial-escobar-2026",
       "name": "Mapei — ampliación industrial anunciada en Escobar",
       "recordType": "investment_project",
