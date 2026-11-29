@@ -5,7 +5,7 @@ const catalog = JSON.parse(fs.readFileSync("data/events.json", "utf8"));
 const event = catalog.events.find(item => item.id === "colonia-verano-escobar-2027");
 
 assert.ok(event, "Falta la Colonia de Verano 2027 de Escobar");
-assert.equal(catalog.updatedAt, "2026-11-25");
+assert.equal(catalog.updatedAt, "2026-11-29");
 assert.equal(catalog.events.length, 7);
 assert.equal(new Set(catalog.events.map(item => item.id)).size, 7);
 assert.equal(event.name, "Colonia de Verano 2027 — Partido de Escobar");
