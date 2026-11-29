@@ -3,7 +3,7 @@
   "updatedAt": "2026-11-29",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 101,
+  "opportunityCount": 128,
   "opportunities": [
     {
       "recordType": "tender",
@@ -138,8 +138,8 @@
       "validFrom": "2026-11-25",
       "validUntil": "2026-12-01",
       "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Dirección de Vialidad",
-      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14528/ver",
-      "sourcePublishedAt": "2026-11-25",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
       "id": "buenos-aires-direccion-vialidad-lpi-1-2026-bid-autovia-ruta-11-mar-de-ajo-pinamar",
       "name": "Provincia de Buenos Aires — LPI 1/2026 BID: Autovía Ruta Provincial 11, tramo Mar de Ajó–Pinamar",
       "sector": "Infraestructura vial / obra pública / transporte / seguridad vial",
@@ -148,12 +148,12 @@
       "opportunityStatus": "open",
       "amount": null,
       "period": "Prórroga: presentación física de ofertas hasta el 01/12/2026 a las 10:00; apertura a las 10:30 en Av. 122 N.º 825, La Plata. La publicación no informa presupuesto.",
-      "description": "Licitación Pública Internacional 1/2026 BID para construir la Autovía Ruta Provincial 11 entre Mar de Ajó y Pinamar, en dos lotes de 24,75 km y 22,46 km. La edición 25/11 confirma la prórroga de recepción y apertura al 01/12/2026; no publica presupuesto en este aviso.",
+      "description": "Licitación Pública Internacional 1/2026 BID para construir la Autovía Ruta Provincial 11 entre Mar de Ajó y Pinamar, en dos lotes de 24,75 km y 22,46 km. La edición 30370 del 27/11/2026 vuelve a publicar la prórroga y confirma la recepción física de ofertas hasta el 01/12/2026 a las 10:00 y la apertura a las 10:30. No publica presupuesto.",
       "territorialRelevance": "Proyecto vial de alcance provincial, relevante para constructoras, ingeniería, seguridad vial, movimiento de suelos y proveedores de infraestructura. Afecta el corredor atlántico; no corresponde a Escobar.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "BOPBA edición 30368, sección oficial, página 37. Se verificaron tramo, lotes, jurisdicciones, Préstamo BID 5418/OC-AR y nueva fecha/hora de recepción y apertura. No se revisó el pliego completo ni se verificaron presupuesto, oferentes, adjudicación o ejecución."
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, página 106. La publicación del 27/11 confirma la prórroga: recepción física hasta 01/12/2026 10:00 y apertura 10:30 en Av. 122 N.º 825, La Plata; tramo, lotes y jurisdicciones coinciden con el aviso anterior. No se revisó el pliego completo ni se verificaron presupuesto, oferentes, adjudicación o ejecución."
       },
       "territorialClassification": {
         "province": "Buenos Aires",
@@ -170,7 +170,15 @@
         "sectionNumbers": [
           5
         ]
-      }
+      },
+      "relatedSources": [
+        {
+          "label": "Publicación anterior de la prórroga — BOPBA edición 30368, 25/11/2026",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14528/ver",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "sourcePublishedAt": "2026-11-25"
+        }
+      ]
     },
     {
       "recordType": "tender",
@@ -4293,6 +4301,1105 @@
         "sections": [],
         "municipalities": [],
         "sectionNumbers": []
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Avellaneda, Secretaría de Planificación",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "avellaneda-licitacion-124-2026-conducto-pluvial-25-de-mayo",
+      "sector": "Infraestructura hídrica / desagües pluviales / obra pública",
+      "jurisdiction": "Partido de Avellaneda, Provincia de Buenos Aires",
+      "location": "Conducto pluvial de 25 de Mayo entre Hiroshima y Nicolás Avellaneda, Partido de Avellaneda, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 1725194653,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 28/12/2026 a las 10:00. Consulta y adquisición en Jefatura de Compras y Suministros, Güemes 835, 2.º piso, Avellaneda, de 08:00 a 15:30. El aviso no fija fecha límite de adquisición ni recepción de ofertas. Valor del pliego: ARS 862.597,33.",
+      "description": "Licitación Pública 124/2026 para ejecutar el conducto pluvial 25 de Mayo entre Hiroshima y Nicolás Avellaneda, etapa I del Plan Hídrico municipal. Presupuesto oficial ARS 1.725.194.653. La publicación no acredita inicio de obra ni adjudicación.",
+      "territorialRelevance": "Oportunidad para constructoras, empresas de obras hidráulicas, hormigón, excavación, cañerías y servicios de ingeniería. La disponibilidad se mantiene sin confirmar porque el aviso no expresa un cierre de ofertas ni de adquisición del pliego.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 108. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Avellaneda"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Avellaneda, Secretaría de Hacienda y Administración",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "avellaneda-licitacion-126-2026-alquiler-impresoras",
+      "sector": "Tecnología / impresión / servicios administrados",
+      "jurisdiction": "Partido de Avellaneda, Provincia de Buenos Aires",
+      "location": "Jefatura de Compras y Suministros, Güemes 835, 2.º piso, Avellaneda, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 247968000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 28/12/2026 a las 12:00. Valor del pliego ARS 123.984. Consulta y adquisición en Jefatura de Compras y Suministros, Güemes 835, 2.º piso, Avellaneda, de 08:00 a 15:30. El aviso no informa fecha límite de adquisición ni de recepción de ofertas.",
+      "description": "Licitación Pública 126/2026 para alquiler de impresoras destinadas a impresión, copiado y escaneo de la Secretaría de Hacienda y Administración. Presupuesto oficial ARS 247.968.000.",
+      "territorialRelevance": "Puede interesar a proveedores de impresión administrada, alquiler de equipos multifunción, mantenimiento y consumibles. No se verificaron pliego técnico, cantidades, adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 108. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Avellaneda"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-16",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Berazategui",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "berazategui-licitacion-80-2026-hipoclorito-cloradores",
+      "sector": "Agua y saneamiento / químicos / mantenimiento industrial",
+      "jurisdiction": "Partido de Berazategui, Provincia de Buenos Aires",
+      "location": "Pozos de extracción de agua del partido de Berazategui, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 216000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Venta e inspección de pliegos del 27/11 al 11/12/2026, de 08:00 a 14:00. Consultas hasta el 14/12; aclaraciones hasta el 15/12. Recepción de ofertas hasta el 16/12/2026 a las 11:30 y apertura a las 12:00. Valor del pliego ARS 216.000.",
+      "description": "Licitación Pública 80/2026 para distribuir hipoclorito de sodio y mantener/calibrar cloradores en pozos de extracción de agua del partido. Presupuesto oficial ARS 216.000.000.",
+      "territorialRelevance": "Oportunidad para proveedores de insumos químicos para potabilización, mantenimiento electromecánico, calibración y servicios de agua. La fecha límite de ofertas está publicada; no se verificaron adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 108. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Berazategui"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-17",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Berazategui",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "berazategui-licitacion-81-2026-mantenimiento-planta-efluentes",
+      "sector": "Saneamiento / tratamiento de efluentes / mantenimiento industrial",
+      "jurisdiction": "Partido de Berazategui, Provincia de Buenos Aires",
+      "location": "Planta de tratamiento de efluentes cloacales, Partido de Berazategui, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 180000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Venta e inspección de pliegos del 27/11 al 11/12/2026, de 08:00 a 14:00. Consultas hasta el 14/12; aclaraciones hasta el 15/12. Recepción de ofertas hasta el 17/12/2026 a las 10:30 y apertura a las 11:00. Valor del pliego ARS 180.000.",
+      "description": "Licitación Pública 81/2026 para contratar mantenimiento de la planta de tratamiento de efluentes cloacales. Presupuesto oficial ARS 180.000.000.",
+      "territorialRelevance": "Puede interesar a empresas de operación y mantenimiento de plantas, saneamiento, electromecánica, bombas, instrumentación y tratamiento de efluentes. No se verificaron adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 109. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Berazategui"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-17",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Berazategui",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "berazategui-licitacion-82-2026-reparacion-caneria-agua",
+      "sector": "Infraestructura de agua / redes domiciliarias / mantenimiento",
+      "jurisdiction": "Partido de Berazategui, Provincia de Buenos Aires",
+      "location": "Red domiciliaria de agua, Partido de Berazategui, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 396000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Venta e inspección de pliegos del 27/11 al 11/12/2026, de 08:00 a 14:00. Consultas hasta el 14/12; aclaraciones hasta el 15/12. Recepción de ofertas hasta el 17/12/2026 a las 11:30 y apertura a las 12:00. Valor del pliego ARS 396.000.",
+      "description": "Licitación Pública 82/2026 para contratar mano de obra para reparar cañerías de agua de la red domiciliaria ante la alta demanda de reclamos. Presupuesto oficial ARS 396.000.000.",
+      "territorialRelevance": "Oportunidad para contratistas de redes de agua, reparación de cañerías, excavación, pavimentos y mantenimiento urbano. No se verificaron adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 109. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Berazategui"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de General San Martín, Secretaría de Mujeres, Géneros e Infancias",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "general-san-martin-licitacion-39-2026-transporte-colonia-verano",
+      "sector": "Transporte / servicios sociales / movilidad",
+      "jurisdiction": "Partido de General San Martín, Provincia de Buenos Aires",
+      "location": "Dirección de Compras y Contrataciones, Belgrano 3747, General San Martín, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 300000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Servicio de transporte para la Colonia Municipal de Verano 2027. Apertura 15/12/2026 a las 10:00. Venta de pliegos hasta el 03/12/2026 en Dirección de Compras y Contrataciones, Belgrano 3747, 2.º piso. Valor del pliego ARS 300.000. El aviso no detalla un horario límite separado para presentar ofertas.",
+      "description": "Licitación Pública 39/2026 para el transporte de infancias, juventudes, personas con discapacidad y personas mayores durante la Colonia Municipal de Verano 2027. Presupuesto oficial ARS 300.000.000.",
+      "territorialRelevance": "Puede interesar a operadores de transporte de pasajeros y prestadores de movilidad accesible. El llamado identifica población destinataria y fecha de apertura, pero no se infieren recorridos, vehículos ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 109. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "General San Martín"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de La Matanza, Secretarías de Economía y Hacienda y de Salud Pública",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "la-matanza-licitacion-65-2026-emergencias-medicas",
+      "sector": "Salud / emergencias médicas / servicios sanitarios",
+      "jurisdiction": "Partido de La Matanza, Provincia de Buenos Aires",
+      "location": "Dirección de Compras, Almafuerte 3050, 2.º piso, San Justo, Partido de La Matanza, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 1700895905.28,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Contratación del servicio de emergencias médicas. Apertura 15/12/2026 a las 11:00. Valor del pliego ARS 1.700.100. Adquisición en Dirección de Compras, Almafuerte 3050, 2.º piso, San Justo, de 08:00 a 14:00. El aviso no fija fecha límite de adquisición ni recepción de ofertas.",
+      "description": "Licitación Pública 65/2026 para contratar el servicio de emergencias médicas del municipio. Presupuesto publicado ARS 1.700.895.905,28.",
+      "territorialRelevance": "Oportunidad para prestadores de emergencias, atención prehospitalaria, ambulancias y servicios sanitarios. No se verificaron alcance técnico, cantidad de móviles, cobertura, adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 110. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "La Matanza"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de La Matanza, Secretaría de Protección Ciudadana",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "la-matanza-licitacion-149-2026-modulos-oficinas-portatiles",
+      "sector": "Infraestructura modular / alquiler / servicios",
+      "jurisdiction": "Partido de La Matanza, Provincia de Buenos Aires",
+      "location": "Dirección de Compras, Almafuerte 3050, 2.º piso, San Justo, Partido de La Matanza, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 239758272,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Alquiler de módulos de oficinas portátiles. Apertura 11/12/2026 a las 11:30. Valor del pliego ARS 240.000. El aviso indica solicitud del pliego por correo electrónico y consulta en el portal municipal, pero no consigna fecha límite de adquisición ni recepción de ofertas.",
+      "description": "Licitación Pública 149/2026 para alquiler de módulos de oficinas portátiles, dependiente de la Secretaría de Protección Ciudadana. Presupuesto publicado ARS 239.758.272.",
+      "territorialRelevance": "Puede interesar a empresas de construcción modular, alquiler de oficinas móviles, instalaciones y mantenimiento. No se infieren cantidades, destinos ni condiciones técnicas no publicadas en el aviso.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 110. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "La Matanza"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de La Matanza, Secretaría de Desarrollo Social",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "la-matanza-licitacion-154-2026-carne-vacuna-pollo-cerdo",
+      "sector": "Alimentos / abastecimiento público / cadena frigorífica",
+      "jurisdiction": "Partido de La Matanza, Provincia de Buenos Aires",
+      "location": "Dirección de Compras, Almafuerte 3050, 2.º piso, San Justo, Partido de La Matanza, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 4477400000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Provisión de carne vacuna, pollos y carne de cerdo. Apertura 14/12/2026 a las 10:00. Presupuesto oficial ARS 4.477.400.000; valor del pliego ARS 4.480.000. El pliego puede retirarse hasta un día hábil anterior a la apertura; el aviso no fija una fecha inicial de disponibilidad.",
+      "description": "Licitación Pública 154/2026 para provisión de carnes destinadas a la Secretaría de Desarrollo Social. Presupuesto oficial ARS 4.477.400.000.",
+      "territorialRelevance": "Puede interesar a frigoríficos, distribuidores de alimentos, operadores de cadena de frío y proveedores de abastecimiento institucional. No se infieren volúmenes, renglones ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 110. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "La Matanza"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": "2026-12-17",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de La Plata, Secretaría de Planeamiento, Obras y Servicios Públicos",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "la-plata-licitacion-38-2026-limpieza-paseo-bosque-circunvalacion",
+      "sector": "Servicios urbanos / limpieza / gestión de residuos",
+      "jurisdiction": "Partido de La Plata, Provincia de Buenos Aires",
+      "location": "Paseo del Bosque y Circunvalación, Partido de La Plata, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": null,
+      "period": "Servicio entre el perfeccionamiento de la orden de compra y el 31/12/2027. Apertura 17/12/2026 a las 12:00; recepción de ofertas hasta las 11:30. Retiro de pliego hasta el 09/12/2026, de 08:00 a 14:00. Valor del pliego ARS 250.000; garantía de oferta 5 %. Cotización en formulario municipal RAFAM.",
+      "description": "Licitación Pública 38/2026 para asistencia y apoyo municipal en limpieza y recolección de residuos en el Paseo del Bosque y Circunvalación. La publicación no informa presupuesto oficial.",
+      "territorialRelevance": "Oportunidad para prestadores de limpieza urbana, recolección, logística y servicios ambientales. La recepción de ofertas tiene fecha y hora explícitas; no se verificaron adjudicación ni prestación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 110. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Octava / Capital"
+        ],
+        "municipalities": [
+          "La Plata"
+        ],
+        "sectionNumbers": [
+          8
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Lomas de Zamora, Secretaría de Seguridad y Justicia",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "lomas-zamora-licitacion-113-2026-ambulancia-traslado",
+      "sector": "Salud / equipamiento móvil / emergencias",
+      "jurisdiction": "Partido de Lomas de Zamora, Provincia de Buenos Aires",
+      "location": "Dirección Municipal de Compras, Manuel Castro 280, 2.º piso, Lomas de Zamora, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 172000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Adquisición de una unidad 0 km tipo furgón, transformada y equipada como ambulancia de traslado. Apertura 17/12/2026 a las 11:30. Venta de pliegos los días 09 y 10/12; valor ARS 130.000. Las firmas no inscriptas en el Registro Único y Permanente de Proveedores municipal deben completar el trámite antes de la apertura.",
+      "description": "Licitación Pública 113/2026 para adquirir una ambulancia de traslado destinada a la Agencia de Sistema de Emergencia de la Comunidad Lomas. Presupuesto oficial ARS 172.000.000.",
+      "territorialRelevance": "Puede interesar a concesionarios y carroceros habilitados, integradores de equipamiento sanitario y proveedores de vehículos especiales. No se verificaron requisitos técnicos completos ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 111. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Lomas de Zamora"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Lomas de Zamora, Secretaría de Seguridad y Justicia",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "lomas-zamora-licitacion-115-2026-mantenimiento-alarmas-comunitarias",
+      "sector": "Seguridad ciudadana / alarmas / mantenimiento",
+      "jurisdiction": "Partido de Lomas de Zamora, Provincia de Buenos Aires",
+      "location": "Dirección Municipal de Compras, Manuel Castro 280, 2.º piso, Lomas de Zamora, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 374897328,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Servicio integral llave en mano de mantenimiento del Sistema de Alarmas Comunitarias, período enero-junio de 2027. Apertura 14/12/2026 a las 11:30. Venta de pliegos los días 09 y 10/12; valor ARS 282.000. Se exige inscripción en el Registro Único y Permanente de Proveedores municipal antes de la apertura.",
+      "description": "Licitación Pública 115/2026 para mantener el sistema municipal de alarmas comunitarias durante el primer semestre de 2027. Presupuesto oficial ARS 374.897.328.",
+      "territorialRelevance": "Oportunidad para integradores de alarmas, telecomunicaciones, monitoreo, mantenimiento electrónico y soporte técnico. La publicación no permite confirmar la cantidad de dispositivos ni la cobertura territorial detallada.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 111. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Lomas de Zamora"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Lomas de Zamora, Secretaría de Seguridad y Justicia",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "lomas-zamora-licitacion-117-2026-vigilancia-hospitales",
+      "sector": "Seguridad física / vigilancia / servicios hospitalarios",
+      "jurisdiction": "Partido de Lomas de Zamora, Provincia de Buenos Aires",
+      "location": "Hospitales Municipales Materno Infantil Dr. Oscar Alende y Dr. Norberto Raúl Piacentini-Llavallol, Partido de Lomas de Zamora, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 373800000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Servicio de vigilancia física 24 horas para el período enero-junio de 2027. Apertura 15/12/2026 a las 11:30. Venta de pliegos los días 09 y 10/12; valor ARS 280.000. Se exige inscripción en el Registro Único y Permanente de Proveedores municipal antes de la apertura.",
+      "description": "Licitación Pública 117/2026 para vigilancia de dos hospitales municipales. Presupuesto oficial ARS 373.800.000.",
+      "territorialRelevance": "Puede interesar a prestadores habilitados de seguridad física y vigilancia institucional. No se infieren dotaciones, turnos ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 111. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Lomas de Zamora"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-26",
+      "validUntil": "2026-12-21",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Morón",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "moron-licitacion-nacional-5-2026-repuestos-electronica-led",
+      "sector": "Iluminación pública / electrónica / repuestos",
+      "jurisdiction": "Partido de Morón, Provincia de Buenos Aires",
+      "location": "Dirección de Compras y Contrataciones, Alte. Brown 946, 1.º piso, Morón, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 348375000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Adquisición de 5.000 unidades de repuestos para electrónica LED de luminarias Philco 60W. Pliego sin costo; consulta y retiro del 26/11 al 18/12/2026. Recepción de ofertas hasta el 21/12/2026 a las 10:00 y apertura a las 10:00 en Alte. Brown 946, Morón.",
+      "description": "Licitación Pública Nacional 5/2026 para repuestos de electrónica LED de luminarias. Presupuesto oficial ARS 348.375.000.",
+      "territorialRelevance": "Oportunidad para fabricantes y distribuidores de módulos LED, repuestos electrónicos y mantenimiento de alumbrado público. La publicación no acredita adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 111. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "Morón"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": "2026-12-11",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Olavarría, Consejo Administrativo de Salud",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "olavarria-licitacion-33-2026-autoanalizador-quimica-clinica",
+      "sector": "Salud / laboratorio clínico / equipamiento médico",
+      "jurisdiction": "Partido de Olavarría, Provincia de Buenos Aires",
+      "location": "Hospital Municipal Dr. Héctor Cura, Rufino Fal y Vicente López, Olavarría, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 288000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Locación por 12 meses de un equipo autoanalizador de química clínica para el Hospital Municipal Dr. Héctor Cura. Entrega de pliego hasta el 09/12/2026 a las 13:00. Recepción de sobres y apertura el 11/12/2026 a las 10:00 en el hospital. Valor del pliego ARS 425.403.",
+      "description": "Licitación Pública 33/2026 para alquilar un autoanalizador de química clínica por 12 meses. Presupuesto oficial ARS 288.000.000.",
+      "territorialRelevance": "Puede interesar a proveedores de equipamiento de laboratorio, diagnóstico clínico, reactivos y mantenimiento de analizadores. No se verificaron marca, modelo, especificaciones completas ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 112. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Séptima"
+        ],
+        "municipalities": [
+          "Olavarría"
+        ],
+        "sectionNumbers": [
+          7
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad del Pilar, Secretaría de Educación",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "pilar-licitacion-59-2026-servicio-alimentario-escolar-enero-2027",
+      "sector": "Educación / alimentación escolar / logística alimentaria",
+      "jurisdiction": "Partido del Pilar, Provincia de Buenos Aires",
+      "location": "Dirección de Compras, Rivadavia 660, Pilar, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 923580000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Servicio de desayuno-merienda, comedor y comedor listo consumo en el marco del Servicio Alimentario Escolar para enero de 2027. Apertura 23/12/2026 a las 11:00 en Dirección de Compras, Rivadavia 660, Pilar. Valor del pliego ARS 923.580. El aviso no informa fecha límite de adquisición ni recepción de ofertas.",
+      "description": "Licitación Pública 59/2026 para el servicio alimentario escolar del período enero de 2027. Presupuesto oficial ARS 923.580.000.",
+      "territorialRelevance": "Puede interesar a empresas de catering institucional, logística alimentaria, distribución y servicios de comedor escolar. No se infieren raciones, establecimientos alcanzados ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 112. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "Pilar"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de San Isidro",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "san-isidro-licitacion-48-2026-unidades-sangre-hemocomponentes",
+      "sector": "Salud / hemoterapia / insumos hospitalarios",
+      "jurisdiction": "Partido de San Isidro, Provincia de Buenos Aires",
+      "location": "Dirección General de Compras, Av. Centenario 77, 1.º piso, San Isidro, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 1674880000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Contratación del servicio de provisión de unidades de sangre y/o hemocomponentes. Apertura 05/01/2027 a las 10:00 en Av. Centenario 77. Pliego gratuito en el sitio municipal y sin inscripción previa; el aviso no informa fecha límite de recepción de ofertas.",
+      "description": "Licitación Pública 48/2026 para provisión de unidades de sangre y/o hemocomponentes. Presupuesto oficial ARS 1.674.880.000.",
+      "territorialRelevance": "Puede interesar a proveedores habilitados de hemoterapia, bancos de sangre y logística sanitaria. No se infieren volúmenes, centros receptores ni requisitos técnicos no publicados en el extracto.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 112. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "San Isidro"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-15",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de San Vicente, Secretaría de Obras Públicas y Servicios Públicos",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "san-vicente-licitacion-18-2026-viviendas-prefabricadas",
+      "sector": "Vivienda / construcción industrializada / obra pública",
+      "jurisdiction": "Partido de San Vicente, Provincia de Buenos Aires",
+      "location": "Municipalidad de San Vicente, Sarmiento 39, San Vicente, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 711915055.04,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Ejecución de 10 viviendas prefabricadas. Consulta y adquisición de pliegos del 03/12 al 11/12/2026; recepción de ofertas hasta el 15/12 a las 10:00 y apertura a las 11:00. Valor del pliego ARS 2.000.000; garantía de oferta del 5 %.",
+      "description": "Licitación Pública 18/2026 para ejecutar diez viviendas prefabricadas en San Vicente. Presupuesto oficial ARS 711.915.055,04.",
+      "territorialRelevance": "Oportunidad para constructoras, fabricantes de viviendas industrializadas, montaje, instalaciones y proveedores de materiales. La ventana de consulta y adquisición comienza el 03/12; no se afirma disponibilidad previa.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 112. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "San Vicente"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Tigre",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "tigre-licitacion-31-2026-servicio-odontologia-hospital-odontologico",
+      "sector": "Salud / odontología / servicios clínicos",
+      "jurisdiction": "Partido de Tigre, Provincia de Buenos Aires",
+      "location": "Hospital Odontológico Dr. Ricardo Guardo, General Pacheco, Partido de Tigre, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 1920000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Servicio de odontología en tres niveles de atención para el Hospital Odontológico Dr. Ricardo Guardo, General Pacheco. Apertura 22/12/2026 a las 11:00. Consulta y venta de pliegos hasta el 14/12/2026 en Av. Cazón 1514, Tigre, de lunes a viernes de 08:00 a 14:00. Valor del pliego ARS 1.920.000.",
+      "description": "Licitación Pública 31/2026 para prestar servicios odontológicos en el Hospital Odontológico municipal. Presupuesto oficial ARS 1.920.000.000.",
+      "territorialRelevance": "Puede interesar a prestadores odontológicos, clínicas, redes de profesionales y proveedores de servicios de salud. No se infieren cantidad de prestaciones, profesionales requeridos ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 113. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "Tigre"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-30",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ministerio de Infraestructura y Servicios Públicos, Dirección Provincial de Hidráulica",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "pba-minfra-licitacion-1003-0024-lpu26-presa-regulacion-arroyo-pergamino",
+      "sector": "Infraestructura hídrica / regulación de crecidas / obra pública",
+      "jurisdiction": "Buenos Aires",
+      "location": "Obra Presa de Regulación de Arroyo Pergamino, Partido de Pergamino, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 71320633076.39,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Licitación Pública 1003-0024-LPU26. Presentación de ofertas hasta el 30/12/2026 a las 16:00; apertura el 04/01/2027 a las 14:00 por PBACONTRATACIONES. Consultas hasta el 18/12/2026 a las 16:00. Presupuesto oficial ARS 71.320.633.076,39; plazo de obra 1.095 días corridos; anticipo financiero previsto del 5 %.",
+      "description": "Llamado a licitación para la Presa de Regulación del Arroyo Pergamino. El presupuesto oficial publicado es ARS 71.320.633.076,39 y el plazo previsto de ejecución es de 1.095 días corridos. La publicación no acredita adjudicación ni inicio de obra.",
+      "territorialRelevance": "Proyecto de obra hidráulica relevante para constructoras, ingeniería, movimiento de suelos, hormigón, equipos y proveedores de infraestructura. La obra se localiza en Pergamino; no se infiere adjudicación ni avance físico.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 113. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Segunda"
+        ],
+        "municipalities": [
+          "Pergamino"
+        ],
+        "sectionNumbers": [
+          2
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-30",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ministerio de Infraestructura y Servicios Públicos, Dirección Provincial de Hidráulica",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "pba-minfra-licitacion-1003-0018-lpu26-canal-llambias-trenque-lauquen",
+      "sector": "Infraestructura hídrica / canales / obra pública",
+      "jurisdiction": "Buenos Aires",
+      "location": "Obra de adecuación del Canal Llambías, Partido de Trenque Lauquen, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 1662633216.79,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Licitación Pública 1003-0018-LPU26, prórroga. Presentación de ofertas hasta el 30/12/2026 a las 16:00; apertura el 04/01/2027 a las 12:00 por PBACONTRATACIONES. Consultas hasta el 18/12/2026. Presupuesto oficial ARS 1.662.633.216,79; plazo 240 días corridos; anticipo financiero previsto del 5 %.",
+      "description": "Prórroga del llamado para la adecuación del Canal Llambías en Trenque Lauquen. La publicación confirma el nuevo cronograma y el presupuesto oficial, sin acreditar adjudicación ni inicio de obra.",
+      "territorialRelevance": "Oportunidad para empresas de obras hidráulicas, movimiento de suelos, canalización, hormigón y maquinaria. La fecha de presentación y apertura fue prorrogada; no se verificaron oferentes ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 113. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Cuarta"
+        ],
+        "municipalities": [
+          "Trenque Lauquen"
+        ],
+        "sectionNumbers": [
+          4
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-03",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ministerio de Infraestructura y Servicios Públicos, Programa BID AR-L1272",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "pba-minfra-lpn-6-2026-bid-renovacion-infraestructura-red-wifi",
+      "sector": "Tecnología / conectividad / redes / infraestructura digital",
+      "jurisdiction": "Buenos Aires",
+      "location": "Ministerio de Infraestructura y Servicios Públicos, Av. 7 N.º 1267, La Plata, Provincia de Buenos Aires",
+      "opportunityStatus": "open",
+      "amount": null,
+      "period": "Licitación Pública Nacional 6/2026 BID, préstamo 4435/OC-AR. Ofertas físicas hasta el 03/12/2026 a las 11:30; apertura a las 12:00. Lote único: 2 controladoras WLAN, 2 switches de agregación, 14 switches PoE, 170 puntos de acceso WiFi 7 indoor, 8 exteriores, cableado y servicios de instalación, configuración, integración, pruebas y capacitación. Garantía de mantenimiento ARS 15.146.000. No se publica presupuesto oficial.",
+      "description": "Solicitud de ofertas para renovar la infraestructura de red WiFi del Ministerio de Infraestructura bonaerense. El pliego exige cotizar el lote completo y prevé hasta 90 días para provisión y 90 días adicionales para instalación, integración, pruebas y capacitación. No se publica presupuesto oficial.",
+      "territorialRelevance": "Oportunidad para integradores de redes, distribuidores de equipamiento WiFi 7, infraestructura de telecomunicaciones, cableado y servicios de integración. El plazo de presentación vence el 03/12/2026; no se verificaron oferentes ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 114. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Octava / Capital"
+        ],
+        "municipalities": [
+          "La Plata"
+        ],
+        "sectionNumbers": [
+          8
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Suprema Corte de Justicia, Secretaría de Administración",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "campana-scj-licitacion-57-2026-adecuacion-edificio-avenida-varela",
+      "sector": "Infraestructura judicial / obras civiles / mantenimiento edilicio",
+      "jurisdiction": "Buenos Aires",
+      "location": "Edificio de Av. Varela 1181, Campana, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 531026327,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Licitación Pública 57/2026, Proceso PBAC 1-1307-LPU26, para trabajos de adecuación en el edificio de Av. Varela 1181, Campana. Pliegos sin cargo; apertura 09/12/2026 a las 09:00. Presupuesto estimado ARS 531.026.327. Consulta y descarga en SCBA y PBAC; el aviso no detalla un límite separado de presentación de ofertas.",
+      "description": "Contratación provincial para adecuar un edificio judicial en Campana. El presupuesto estimado publicado es ARS 531.026.327.",
+      "territorialRelevance": "Puede interesar a constructoras, mantenimiento edilicio, instalaciones y proveedores de obras para edificios públicos. La sede está en Campana, pero el organismo contratante es provincial; no se verificaron adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 108. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "Campana"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ministerio de Salud, HZGA Dr. Carlos Bocalandro",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "pba-salud-hzga-bocalandro-licitacion-privada-22-2027-servicio-limpieza",
+      "sector": "Salud / limpieza hospitalaria / servicios generales",
+      "jurisdiction": "Buenos Aires",
+      "location": "Hospital Zonal General de Agudos Dr. Carlos Bocalandro, Ruta 8 km 20,5 N.º 9100, Loma Hermosa, Partido de Tres de Febrero, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 342533328,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Licitación Privada 22/2027 para servicio de limpieza de enero a junio de 2027. Visita técnica 02/12/2026 a las 10:00; apertura 09/12/2026 a las 10:00. Presupuesto estimado ARS 342.533.328. Pliegos en el sitio del Ministerio de Salud o en la Oficina de Compras del hospital, de lunes a viernes de 09:00 a 13:00; no se informa fecha límite de acceso.",
+      "description": "Llamado hospitalario para contratar limpieza durante el primer semestre de 2027. El presupuesto estimado publicado es ARS 342.533.328.",
+      "territorialRelevance": "Puede interesar a prestadores de limpieza institucional, higiene hospitalaria, mantenimiento y servicios generales. La visita técnica tiene fecha publicada; no se verificaron adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 107. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "Tres de Febrero"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ministerio de Salud, HIAE Sor María Ludovica",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "pba-salud-hiae-sor-maria-ludovica-licitacion-privada-9-2027-alimentacion-parenteral",
+      "sector": "Salud / farmacia hospitalaria / nutrición parenteral",
+      "jurisdiction": "Buenos Aires",
+      "location": "HIAE Superiora Sor María Ludovica, calle 14 N.º 1631, La Plata, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 375638985,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Licitación Privada 9/2027, segundo llamado, para alimentación parenteral del período enero-junio de 2027. Apertura 04/12/2026 a las 10:00. Presupuesto estimado ARS 375.638.985. Pliegos disponibles en el Ministerio de Salud o en la Oficina de Compras del hospital, de lunes a viernes de 08:00 a 12:00; no se informa fecha límite de acceso.",
+      "description": "Segundo llamado para adquirir alimentación parenteral para el HIAE Superiora Sor María Ludovica. El presupuesto estimado publicado es ARS 375.638.985.",
+      "territorialRelevance": "Puede interesar a proveedores habilitados de nutrición clínica, fórmulas parenterales, farmacia hospitalaria y logística sanitaria. No se verificaron adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 115. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Octava / Capital"
+        ],
+        "municipalities": [
+          "La Plata"
+        ],
+        "sectionNumbers": [
+          8
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ministerio de Salud, HIGA San Roque",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "pba-salud-higa-san-roque-licitacion-privada-8-2027-antibioticos",
+      "sector": "Salud / farmacia hospitalaria / antibióticos",
+      "jurisdiction": "Buenos Aires",
+      "location": "Hospital Interzonal General de Agudos San Roque, localidad de Manuel B. Gonnet, Partido de La Plata, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 207261362,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Licitación Privada 8/2027 para adquirir antibióticos para enero-junio de 2027. Apertura 03/12/2026 a las 10:00. Presupuesto estimado ARS 207.261.362. Pliegos en el Ministerio de Salud o en la Oficina de Compras del hospital, de lunes a viernes de 08:00 a 14:00; no se informa fecha límite de acceso.",
+      "description": "Llamado hospitalario para adquisición de antibióticos del primer semestre de 2027. El presupuesto estimado publicado es ARS 207.261.362.",
+      "territorialRelevance": "Puede interesar a laboratorios, distribuidores farmacéuticos y operadores de logística sanitaria habilitados. No se verificaron adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 116. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Octava / Capital"
+        ],
+        "municipalities": [
+          "La Plata"
+        ],
+        "sectionNumbers": [
+          8
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ministerio de Salud, HZGA Dr. Eduardo Wilde",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "pba-salud-hzga-eduardo-wilde-licitacion-privada-1-2027-insumos-laboratorio",
+      "sector": "Salud / laboratorio clínico / hematología",
+      "jurisdiction": "Buenos Aires",
+      "location": "Hospital Zonal General de Agudos Dr. Eduardo Wilde, Baradero 5808, localidad de Wilde, Partido de Avellaneda, Provincia de Buenos Aires",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 68818755,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Licitación Privada 1/2027 para insumos de laboratorio (Hematología II), período enero-diciembre de 2027. Apertura 03/12/2026 a las 10:00. Presupuesto estimado ARS 68.818.755. Pliegos en el Ministerio de Salud o en la Oficina de Compras del hospital, de lunes a viernes de 08:00 a 14:00; no se informa fecha límite de acceso.",
+      "description": "Llamado hospitalario para adquirir insumos de laboratorio destinados al HZGA Dr. Eduardo Wilde. El presupuesto estimado publicado es ARS 68.818.755.",
+      "territorialRelevance": "Puede interesar a proveedores de reactivos, insumos hematológicos, equipamiento y logística de laboratorio clínico. No se verificaron adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, 116. Se verificaron objeto, jurisdicción, cronograma y presupuesto cuando fue publicado. No se verificaron adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Avellaneda"
+        ],
+        "sectionNumbers": [
+          3
+        ]
       }
     }
   ]
