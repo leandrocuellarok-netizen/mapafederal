@@ -1,10 +1,136 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-29",
   "sourceCatalog": "data/investment-opportunities.json",
-  "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente.",
-  "opportunityCount": 98,
+  "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
+  "opportunityCount": 101,
   "opportunities": [
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-14",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Organismo Provincial de Integración Social y Urbana",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "opisu-licitacion-publica-1-2027-espacio-polideportivo-salliquelo",
+      "name": "Provincia de Buenos Aires — OPISU: Licitación Pública 1/2027 para construir un espacio polideportivo en Salliqueló",
+      "sector": "Infraestructura social / equipamiento deportivo / obra pública",
+      "jurisdiction": "Buenos Aires",
+      "location": "Partido de Salliqueló, Provincia de Buenos Aires — obra de construcción de un espacio polideportivo.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 802914181.03,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado, con mes base julio de 2026; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Presentación de ofertas hasta el 14/12/2026 a las 14:00; apertura el 14/12/2026 a las 15:00 en calle 47 N.º 529, La Plata. Plazo de obra: 150 días corridos desde el acta de inicio. Anticipo financiero previsto del 10 %, sujeto a garantía.",
+      "description": "Licitación Pública OPISU N.º 1/2027 para construir un espacio polideportivo en el partido de Salliqueló. El presupuesto oficial publicado asciende a ARS 802.914.181,03, con mes base julio de 2026, y el plazo previsto de ejecución es de 150 días corridos. El llamado y el pliego se publican en el portal oficial del OPISU.",
+      "territorialRelevance": "Oportunidad de obra pública para constructoras, estructuras metálicas, cerramientos, instalaciones, equipamiento deportivo y proveedores de infraestructura social. La localización del proyecto es Salliqueló; el organismo contratante es provincial. El llamado no acredita adjudicación ni inicio de obra.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, páginas 65 y 119. Se verificaron organismo, obra, partido, presupuesto oficial, mes base, plazo de ejecución, anticipo, fecha y hora límite de presentación y apertura, domicilio y expediente EX-2026-39549037-GDEBA-DEOPISU. No se verificaron el pliego completo, oferentes, adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Sexta"
+        ],
+        "municipalities": [
+          "Salliqueló"
+        ],
+        "sectionNumbers": [
+          6
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Escobar, Secretaría de Planificación e Infraestructura",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "escobar-licitacion-70-2026-materiales-mantenimiento-alumbrado",
+      "name": "Escobar — LP 70/2026: adquisición de materiales para mantenimiento de alumbrado",
+      "sector": "Infraestructura urbana / alumbrado público / materiales eléctricos",
+      "jurisdiction": "Partido de Escobar, Provincia de Buenos Aires",
+      "location": "Belén de Escobar, Partido de Escobar, Provincia de Buenos Aires — Secretaría de Planificación e Infraestructura, H. Yrigoyen 743.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 976664912.36,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado con IVA incluido; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura el 16/12/2026 a las 09:00 en H. Yrigoyen 743, Belén de Escobar. Venta de pliegos: 10 y 11/12/2026, de 09:00 a 12:00. Consultas: 04 y 09/12/2026, de 09:00 a 12:00. Valor del pliego: ARS 3.000.000. El aviso no informa por separado el plazo límite de presentación de ofertas; la disponibilidad se mantiene como no confirmada.",
+      "description": "Licitación Pública municipal N.º 70/2026 para adquirir materiales destinados al mantenimiento del alumbrado. El presupuesto oficial publicado es ARS 976.664.912,36, IVA incluido. El aviso identifica las fechas de consulta, venta de pliegos y apertura, pero no expresa por separado un cierre de presentación de ofertas.",
+      "territorialRelevance": "Oportunidad para fabricantes, distribuidores y proveedores de materiales eléctricos, componentes de alumbrado, mantenimiento de infraestructura urbana e integradores. La contratación corresponde al partido de Escobar. No se confirma la elegibilidad de proveedores ni el plazo de ofertas, por lo que el estado de disponibilidad queda sin confirmar.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, página 120. Se verificaron objeto, jurisdicción, presupuesto oficial con IVA incluido, valor y fechas de venta de pliegos, fechas de consulta, lugar y hora de apertura y expediente 284.447/26. El aviso no informa por separado el cierre de ofertas; no se revisó el pliego técnico ni se verificaron requisitos de elegibilidad, adjudicación o ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "Escobar"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Almirante Brown",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
+      "id": "almirante-brown-licitacion-59-2026-mantenimiento-cctv-red-comunicaciones",
+      "name": "Almirante Brown — LP 59/2026: mantenimiento del sistema de CCTV y red de comunicaciones híbrida",
+      "sector": "Tecnología / seguridad pública / videovigilancia / redes de comunicaciones",
+      "jurisdiction": "Partido de Almirante Brown, Provincia de Buenos Aires",
+      "location": "Adrogué, Partido de Almirante Brown, Provincia de Buenos Aires — Dirección General de Compras y Contrataciones, Rosales 1312.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 1161000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado como monto máximo; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Retiro de pliegos hasta el 14/12/2026 a las 13:30; apertura el 17/12/2026 a las 12:00 en Rosales 1312, Adrogué. Valor del pliego: ARS 1.161.000. El aviso no detalla por separado el plazo límite de presentación de ofertas; la disponibilidad se mantiene como no confirmada.",
+      "description": "Licitación Pública municipal N.º 59/2026 para contratar el mantenimiento preventivo y correctivo del sistema de CCTV y de la red de comunicaciones híbrida del municipio. El presupuesto oficial se publica hasta ARS 1.161.000.000. El aviso informa el retiro de pliegos y la apertura, pero no expresa por separado el plazo de presentación de ofertas.",
+      "territorialRelevance": "Oportunidad para empresas de mantenimiento de videovigilancia, CCTV, redes, telecomunicaciones e integración de sistemas. La prestación se localiza en Almirante Brown. No se infieren especificaciones técnicas, elegibilidad ni una fecha de cierre de ofertas que el aviso no publica.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "BOPBA edición 30370, sección oficial, página 120. Se verificaron objeto, jurisdicción, presupuesto máximo publicado, domicilio, fecha límite de retiro del pliego, valor del pliego y apertura. El aviso no informa por separado el plazo de presentación de ofertas; no se revisaron especificaciones técnicas, elegibilidad, adjudicación ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Almirante Brown"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
     {
       "recordType": "tender",
       "scope": "provincial",
