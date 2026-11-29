@@ -2971,41 +2971,38 @@
     },
     {
       "id": "argentina-lng-ypf-eni-xrg-rigi-2026",
-      "name": "Argentina LNG — proyecto integrado de YPF, Eni y XRG",
+      "name": "Argentina LNG - proyecto integrado de YPF, Eni y XRG",
       "recordType": "investment_project",
       "scope": "national",
       "sector": "Energía / gas natural / GNL / infraestructura de exportación",
       "jurisdiction": null,
-      "location": "Vaca Muerta (Neuquén); gasoductos y procesamiento asociados; dos unidades FLNG previstas offshore de Río Negro",
-      "stage": "announced",
+      "location": "Vaca Muerta y Complejo Industrial Neuquén (Neuquén); gasoducto y poliducto dedicados de 524 km cada uno; Complejo Industrial Río Negro y dos unidades FLNG en el Golfo San Matías (Río Negro).",
+      "stage": "approved",
       "opportunityStatus": "unknown",
       "amount": {
         "value": 50750000000,
         "currency": "USD",
-        "basis": "Inversión total esperada anunciada hasta 2050; se informaron USD 25.000 millones para 2027–2030. No equivale a gasto ejecutado ni a capital abierto a terceros."
+        "basis": "Monto total en activos computables declarado por los VPU y consignado en la Resolución 2027/2026; no equivale a desembolsos ejecutados ni a capital abierto a terceros."
       },
-      "validFrom": "2026-11-20",
+      "validFrom": "2026-11-26",
       "validUntil": null,
-      "sourceName": "Reuters (20/11/2026), contrastado con Eni y YPF",
-      "sourceUrl": "https://www.reuters.com/business/energy/argentina-approves-incentive-scheme-508-billion-lng-project-2026-11-20/",
+      "sourceName": "Boletín Oficial de la República Argentina - Resolución 2027/2026 (Primera Sección, edición 36.040)",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350818/20261126",
       "relatedSources": [
         {
-          "label": "Eni — solicitud de adhesión al RIGI y alcance técnico del proyecto (14/08/2026)",
+          "label": "Eni - Argentina LNG submits application for RIGI approval (14/08/2026)",
           "url": "https://www.eni.com/en-IT/media/press-release/2026/08/argentina-lng-submits-application-for-rigi-approval.html"
-        },
-        {
-          "label": "YPF — sitio oficial del proyecto Argentina LNG",
-          "url": "https://argentina-lng.ypf.com/"
         }
       ],
-      "sourcePublishedAt": "2026-11-20",
-      "period": "El 20/11/2026 Reuters informó que el ministro de Economía anunció la inclusión del proyecto en el RIGI y comunicó USD 25.000 millones previstos para 2027–2030 y USD 50.750 millones hasta 2050. Eni había informado el 14/08/2026 que la solicitud al RIGI estaba presentada y que la FID se esperaba para fines de 2026. Al 25/11 no se verificó una resolución formal publicada ni una FID; no se presenta el proyecto como obra ejecutada.",
-      "description": "Proyecto integrado promovido por YPF, Eni y XRG para desarrollar producción de gas en Vaca Muerta, transporte, procesamiento y exportación de GNL. Reuters informó el 20/11/2026 que el ministro de Economía anunció la aprobación de ingreso al RIGI y una inversión total esperada de USD 50.750 millones hasta 2050, con USD 25.000 millones previstos entre 2027 y 2030. La comunicación oficial de Eni del 14/08/2026 describe dos unidades flotantes FLNG con capacidad conjunta de 12 millones de toneladas anuales, previstas offshore de Río Negro, y una solicitud al RIGI orientada a alcanzar la decisión final de inversión. Al 24/11 la FID todavía no se había verificado; no registrar como obra ejecutada, desembolso realizado ni oportunidad de capital abierta a terceros.",
+      "sourcePublishedAt": "2026-11-26",
+      "period": "Resolución 2027/2026: adhesión al RIGI el 19/11/2026 y publicación el 26/11/2026. Etapa 1: desarrollo julio de 2024-2030, inversión proyectada USD 26.377 millones y puesta en marcha comercial estimada para el 30/06/2030. Etapa 2: 2031-2050, inversión proyectada USD 24.372 millones y puesta en marcha comercial estimada para el 30/06/2031. Fecha límite declarada para alcanzar la inversión mínima PEELP: 31/12/2028. Son hitos del plan aprobado, no certificaciones de avance físico.",
+      "description": "La Resolución 2027/2026 del Ministerio de Economía, publicada en el Boletín Oficial el 26/11/2026, aprobó la adhesión al RIGI como Proyecto de Exportación Estratégica de Largo Plazo (PEELP) de MIDCO ARLNG I SA y UPCO ARLNG I SA, titulares del proyecto Argentina LNG. El plan declara USD 50.750 millones en activos computables. Comprende aproximadamente 1.416 pozos horizontales en Vaca Muerta (Neuquén), el Complejo Industrial Neuquén, un gasoducto dedicado y un poliducto de 524 km cada uno, el Complejo Industrial Río Negro cerca del Golfo San Matías y dos unidades flotantes de licuefacción de 6 MTPA cada una. El cronograma aprobado estima la puesta en marcha comercial de la primera unidad para el 30/06/2030 y de la segunda para el 30/06/2031. El plan de desarrollo de proveedores presentado estima que alrededor del 45% de los bienes y obras será provisto localmente. La resolución también consigna proyecciones de exportaciones cercanas a USD 9.000 millones anuales desde 2033 y empleo estimado de 20.000 puestos anuales directos e indirectos durante la construcción y 8.000 durante la operación, con máximos de hasta 40.000 en ciertos años. Son declaraciones y proyecciones del plan, no resultados ejecutados. La aprobación del RIGI no acredita por sí sola una decisión final de inversión (FID), desembolsos, avance físico, adjudicaciones a proveedores ni capital abierto a terceros.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Revisión del 25/11/2026: Reuters (20/11) informa el anuncio del ministro de Economía sobre la inclusión del proyecto en el RIGI y las cifras de inversión esperada; Eni (14/08) confirma los promotores, la cadena integrada, 12 MTPA y dos unidades FLNG offshore de Río Negro, además de que la solicitud al RIGI estaba presentada y la FID se esperaba para fines de 2026. El sitio oficial de Argentina LNG/YPF consultado mantiene la publicación de solicitud de agosto. No se localizó en esta consulta una resolución formal de adhesión ni se verificó FID, desembolso, obra o disponibilidad de capital para terceros. Los montos son expectativas anunciadas, no inversión ejecutada."
-      }
+        "checkedAt": "2026-11-29",
+        "scope": "Se verificó el aviso original del Boletín Oficial, edición 36.040, Primera Sección, Resolución 2027/2026 publicada el 26/11/2026. El acto aprueba la adhesión RIGI como PEELP y consigna los VPU, la inversión total declarada de USD 50.750 millones, alcance territorial e infraestructura, dos etapas con hitos estimados, plan de proveedores con 45% local declarado y proyecciones de exportación y empleo. Las cifras de empleo, exportación y contenido local son declaraciones/proyecciones del plan, no resultados ejecutados. Eni (14/08/2026) identifica a YPF, Eni y XRG como promotores y había fijado la FID como objetivo para fines de 2026. No se verificaron FID, desembolsos, avance físico, contratos o adjudicaciones de proveedores ni disponibilidad de capital para terceros."
+      },
+      "stageLabel": "Aprobado por RIGI (PEELP)"
     },
     {
       "id": "hospital-cuenca-alta-licitacion-088-2026-transductores-clearvue-550",
