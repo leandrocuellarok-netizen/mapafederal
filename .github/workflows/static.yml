@@ -1707,6 +1707,9 @@ jobs:
           console.log("PBA Finder: 135 municipios, ocho secciones, catálogo bonaerense y filtros territoriales validados.");
           JS
 
+      - name: Test IA Finder industrial intelligence and Arriba Parques
+        run: node tests/pba-industrial-intelligence.test.js
+
       - name: Validate IA Finder module manifest
         run: |
           python - <<'PY'
