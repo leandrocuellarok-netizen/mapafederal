@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-29",
   "note": "Los estados describen capacidades disponibles en el repositorio, no promesas de desarrollo ni integraciones externas.",
   "modules": [
     {
@@ -28,14 +28,15 @@
       "description": "Inteligencia territorial, política y económica de la Provincia de Buenos Aires.",
       "status": "planned",
       "statusLabel": "Estructura territorial creada · datos políticos pendientes",
-      "currentCapability": "La interfaz organiza los 135 municipios bonaerenses en ocho secciones electorales y permite consultar oportunidades documentadas con alcance provincial o municipal. Los campos de intendente y signo político permanecen pendientes hasta contar con fuente vigente por municipio; no se infieren ni se completan por aproximación. El catálogo excluye registros nacionales sin localización bonaerense y oportunidades de otras provincias.",
+      "currentCapability": "La interfaz organiza los 135 municipios bonaerenses en ocho secciones electorales y permite consultar oportunidades documentadas con alcance provincial o municipal. Los campos de intendente y signo político permanecen pendientes hasta contar con fuente vigente por municipio; no se infieren ni se completan por aproximación. El catálogo excluye registros nacionales sin localización bonaerense y oportunidades de otras provincias. Se incorpora una ficha trazable de agrupamientos industriales bonaerenses y del programa Arriba Parques; las cifras estadísticas sin fecha de corte y la disponibilidad de aportes se etiquetan como no confirmadas.",
       "dependencies": [
         "data/pba-territories.json",
         "data/pba-investment-opportunities.json",
+        "data/pba-industrial-intelligence.json",
         "Fuentes oficiales municipales, provinciales y electorales",
         "Verificación periódica de autoridades y signos políticos"
       ],
-      "nextStep": "Verificar y completar para cada municipio el nombre del intendente, partido o alianza gobernante, período de mandato y fuente oficial; ampliar perfiles productivos, presupuestos, ordenanzas, compras, obras, parques industriales y actores empresariales.",
+      "nextStep": "Importar y validar el padrón nominal del catálogo oficial de agrupamientos industriales cuando la descarga sea inspeccionable; resolver la diferencia entre los cortes estadísticos publicados y ampliar perfiles productivos municipales sin asignaciones no documentadas.",
       "acceptanceCriteria": [
         "135 municipios distribuidos en las ocho secciones electorales",
         "Cada ficha municipal distingue intendencia, partido o alianza y fecha/fuente de verificación",
