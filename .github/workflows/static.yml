@@ -1451,7 +1451,7 @@ jobs:
               "Partido de Vicente López, Provincia de Buenos Aires",
               "Partido del Pilar, Provincia de Buenos Aires"
           }
-          opportunity_stages = {"announced", "feasibility", "preparation", "under_construction", "operational", "completed", "cancelled", "unknown"}
+          opportunity_stages = {"announced", "approved", "under_evaluation", "feasibility", "preparation", "under_construction", "operational", "completed", "cancelled", "unknown"}
           opportunity_statuses = {"open", "closed", "suspended", "unknown"}
           verification_statuses = {"verified", "not_verified", "outdated"}
 
@@ -1948,6 +1948,9 @@ jobs:
 
       - name: Test opportunities from Argentina Official Gazette edition 36039
         run: node tests/boletin-36039-procurement.test.js
+
+      - name: Test Argentina LNG RIGI approval record
+        run: node tests/argentina-lng-rigi-approval.test.js
 
   deploy:
     needs: validate
