@@ -1535,6 +1535,19 @@ jobs:
           assert addnice is not None and addnice["recordType"] == "investment_project", "Falta el proyecto industrial anunciado para Garín"
           assert addnice["scope"] == "municipal" and addnice["jurisdiction"] == "Partido de Escobar, Provincia de Buenos Aires", "El proyecto de Garín debe conservar su alcance municipal"
           assert addnice["stage"] == "preparation" and addnice["opportunityStatus"] == "unknown" and addnice["amount"] is None, "El proyecto anunciado no debe presentarse como ejecutado ni con monto confirmado"
+          pgs = next((item for item in opportunities if item["id"] == "neuquen-pgs-procesamiento-rigi-2026"), None)
+          assert pgs is not None and pgs["recordType"] == "investment_project", "Falta el proyecto PGS aprobado bajo RIGI"
+          assert pgs["scope"] == "provincial" and pgs["jurisdiction"] == "Neuquén", "El proyecto PGS debe conservar alcance provincial en Neuquén"
+          assert pgs["stage"] == "under_construction" and pgs["opportunityStatus"] == "unknown", "La obra no debe confundirse con una oportunidad abierta para terceros"
+          assert pgs["amount"]["value"] == 1394701392.84 and pgs["amount"]["currency"] == "USD", "El monto de activos computables de PGS debe coincidir con la resolución"
+          assert pgs["sourcePublishedAt"] == "2026-11-13" and pgs["verification"]["checkedAt"] == "2026-11-29", "Fechas de publicación y verificación de PGS inconsistentes"
+          assert pgs["validFrom"] is None and pgs["validUntil"] is None, "El proyecto PGS no debe inventar una ventana de convocatoria"
+          assert "mayo de 2026" in pgs["period"] and "01/02/2030" in pgs["period"], "El cronograma de PGS debe conservar las fechas publicadas"
+          assert "20%" in pgs["verification"]["scope"] and "No se verificaron" in pgs["verification"]["scope"], "La verificación debe distinguir compromiso declarado de compras ejecutadas"
+          with open("nodos-estrategicos/index.html", encoding="utf-8") as f:
+              federal_page = f.read()
+          assert 'id="investment-total-count">180</strong>' in federal_page, "El tablero federal debe reflejar las 180 oportunidades"
+          assert 'document.getElementById("investment-total-count").textContent=investmentOpportunities.length' in federal_page, "El conteo de oportunidades debe actualizarse desde el catálogo cargado"
           presidente_peron_tender = next((item for item in opportunities if item["id"] == "presidente-peron-licitacion-14-2026-recoleccion-residuos"), None)
           assert presidente_peron_tender is not None and presidente_peron_tender["validUntil"] == "2026-11-26" and presidente_peron_tender["opportunityStatus"] == "unknown" and presidente_peron_tender["verification"]["status"] == "outdated", "La licitación vencida de Presidente Perón no debe seguir marcada como oportunidad abierta"
 

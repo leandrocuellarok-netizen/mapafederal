@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-25",
-  "note": "Catálogo documental. Los estados de disponibilidad se mantienen desconocidos cuando la fuente no confirma apertura o ejecución. No constituye una recomendación de inversión. El estado open se reserva para llamados cuyo cronograma oficial de consulta/venta y apertura todavía no venció; unknown indica dudas de elegibilidad o vigencia; closed indica que pasó la fecha de apertura. Los presupuestos oficiales no equivalen a adjudicaciones ni a gasto ejecutado.",
+  "updatedAt": "2026-11-29",
+  "note": "Catálogo documental. Los estados de disponibilidad se mantienen desconocidos cuando la fuente no confirma apertura o ejecución. No constituye una recomendación de inversión. El estado open se reserva para llamados cuyo cronograma oficial de consulta/venta y apertura todavía no venció; unknown indica dudas de elegibilidad o vigencia; closed indica que pasó la fecha de apertura. Los presupuestos oficiales no equivalen a adjudicaciones ni a gasto ejecutado. Los proyectos adheridos al RIGI se describen con su etapa material y estado normativo; la aprobación no implica desembolso, capital abierto a terceros ni contratación garantizada.",
   "opportunities": [
     {
       "id": "argentina-casa-moneda-licitacion-1016-licencias-seguridad-informatica",
@@ -4686,6 +4686,35 @@
         "status": "verified",
         "checkedAt": "2026-11-25",
         "scope": "Se revisó el resumen oficial de la Resolución 1808/2026 en Argentina.gob.ar: sancionada el 15/10 y publicada el 19/10/2026, aprueba la adhesión al RIGI como PEELP, identifica a la unión transitoria GyP–Pluspetrol, el sector petróleo y gas y el alcance de exploración, producción, tratamiento, transporte y exportación, incluidas cuatro plantas EPF y ductos. La Bitácora de Presidencia identifica el proyecto en Neuquén y publica el plan de USD 12.240 millones, exportaciones aproximadas de USD 2.300 millones anuales y más de 2.300 empleos. Pluspetrol confirma la presencia del activo en Vaca Muerta. No se interpreta la cifra como gasto ejecutado; no se verificó avance de obra, cronograma de desembolsos ni oportunidad abierta a terceros."
+      }
+    },
+    {
+      "id": "neuquen-pgs-procesamiento-rigi-2026",
+      "name": "Neuquén — PGS: Proyecto de Procesamiento, gasoductos de captación y planta de separación de líquidos de gas natural",
+      "recordType": "investment_project",
+      "scope": "provincial",
+      "stage": "under_construction",
+      "opportunityStatus": "unknown",
+      "sector": "Petróleo y gas / procesamiento de gas natural / infraestructura de midstream",
+      "jurisdiction": "Neuquén",
+      "location": "Cuenca Neuquina: ramal Norte desde Sierra Chata y ramal Sur desde Fortín de Piedra, con llegada a la planta de procesamiento de Tratayén, Provincia del Neuquén.",
+      "amount": {
+        "value": 1394701392.84,
+        "currency": "USD",
+        "basis": "Inversión total en activos computables declarada por PGS S.A. en el plan aprobado por la Resolución 1977/2026; no equivale a desembolsos ejecutados."
+      },
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la República Argentina — Ministerio de Economía",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350288/20261113",
+      "sourcePublishedAt": "2026-11-13",
+      "period": "La Resolución 1977/2026 se publicó el 13/11/2026. El cronograma presentado por PGS indica inicio de construcción en mayo de 2026 y fecha estimada de inicio de operación el 01/02/2030. Fecha límite declarada para alcanzar la inversión mínima: 30/09/2027.",
+      "description": "La Resolución 1977/2026 aprobó la adhesión de Procesadora de Gas del Sur S.A. al RIGI para construir un sistema de gasoductos de captación y una planta de separación de líquidos de gas natural en Tratayén. El plan contempla reconvertir los módulos criogénicos Propak P1 y P2 y sumar P3 y P4, con capacidad total declarada de 1.200 MMSCFD. La inversión en activos computables declarada asciende a USD 1.394.701.392,84. La resolución recoge un compromiso de proveedores locales equivalente al 20% del monto de inversión; esto no demuestra contratos ni compras efectivas.",
+      "territorialRelevance": "El proyecto articula Sierra Chata, Fortín de Piedra y Tratayén dentro de la Cuenca Neuquina. La resolución contempla gasoductos y procesamiento; el plan presentado por PGS prevé contratar proveedores locales para bienes y obras por un 20% del monto de inversión. No es una convocatoria ni acredita elegibilidad, adjudicación o contratación de un proveedor específico.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "Se revisó el texto íntegro de la Resolución 1977/2026 del Boletín Oficial (13/11/2026): aprobación RIGI; objeto y trazado general; capacidad total de 1.200 MMSCFD; monto de USD 1.394.701.392,84 en activos computables; cronograma de obra iniciado en mayo de 2026 y operación estimada el 01/02/2030; compromiso declarado de proveedores locales del 20%. No se verificaron avance físico independiente, desembolsos, contratos, compras efectivas a proveedores ni disponibilidad de participación accionaria o capital para terceros."
       }
     },
     {
