@@ -56,9 +56,9 @@ const sourceById = new Map(data.sources.map(item => [item.id, item]));
 for (const source of data.sources) {
   assert.ok(source.name && source.name.trim());
   assert.equal(new URL(source.url).protocol, "https:");
-  assert.match(source.checkedAt, /^\\d{4}-\\d{2}-\\d{2}$/);
+  assert.match(source.checkedAt, /^\d{4}-\d{2}-\d{2}$/);
   assert.ok(source.checkedAt <= data.updatedAt);
-  if (source.publishedAt) assert.match(source.publishedAt, /^\\d{4}-\\d{2}-\\d{2}$/);
+  if (source.publishedAt) assert.match(source.publishedAt, /^\d{4}-\d{2}-\d{2}$/);
 }
 for (const id of data.program.sourceIds) assert.ok(sourceById.has(id), "Fuente del programa sin correspondencia: " + id);
 for (const id of data.supplierDevelopment.sourceIds) assert.ok(sourceById.has(id), "Fuente de proveedores sin correspondencia: " + id);
@@ -102,8 +102,8 @@ assert.equal(classify(200000000, data).tier.id, "tier-50-200");
 assert.equal(classify(200000001, data).tier.id, "tier-over-200");
 assert.equal(classify(200000001, data).extendedStabilityRequestYears, 30);
 
-const inline = [...html.matchAll(/<script([^>]*)>([\\s\\S]*?)<\\/script>/gi)]
-  .filter(match => !/application\\/ld\\+json/.test(match[1]) && !/src=/.test(match[1]))
+const inline = [...html.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
+  .filter(match => !/application\/ld\+json/.test(match[1]) && !/src=/.test(match[1]))
   .map(match => match[2]);
 for (const code of inline) new Function(code);
 
