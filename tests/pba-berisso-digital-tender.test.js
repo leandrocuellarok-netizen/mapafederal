@@ -62,11 +62,11 @@ assert.ok(start >= 0 && end > start, "Falta el filtro reutilizable de IA Finder.
 const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es").trim();
 const filter = vm.runInNewContext("(" + html.slice(start, end) + ")", { normalizeText });
 const base = { query: "", sector: "all", scope: "all", section: "all", municipality: "all", locality: "all", stage: "all", status: "all", verification: "all" };
-assert.deepEqual(filter([record], { ...base, municipality: "Berisso" }).map(item => item.id), [id]);
-assert.deepEqual(filter([record], { ...base, section: "Tercera" }).map(item => item.id), [id]);
-assert.deepEqual(filter([record], { ...base, scope: "provincial" }).map(item => item.id), [id]);
-assert.deepEqual(filter([record], { ...base, status: "open" }).map(item => item.id), [id]);
-assert.deepEqual(filter([record], { ...base, query: "1003-0017-LPU26" }).map(item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, municipality: "Berisso" }), item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, section: "Tercera" }), item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, scope: "provincial" }), item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, status: "open" }), item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, query: "1003-0017-LPU26" }), item => item.id), [id]);
 assert.equal(filter([record], { ...base, section: "Primera" }).length, 0);
 
 const { toExportTable } = require("./assets/investment-export.js");
