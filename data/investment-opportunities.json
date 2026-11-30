@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "note": "Catálogo documental. Los estados de disponibilidad se mantienen desconocidos cuando la fuente no confirma apertura o ejecución. No constituye una recomendación de inversión. El estado open se reserva para llamados cuyo cronograma oficial de consulta/venta y apertura todavía no venció; unknown indica dudas de elegibilidad o vigencia; closed indica que pasó la fecha de apertura. Los presupuestos oficiales no equivalen a adjudicaciones ni a gasto ejecutado. Los proyectos adheridos al RIGI se describen con su etapa material y estado normativo; la aprobación no implica desembolso, capital abierto a terceros ni contratación garantizada.",
   "opportunities": [
     {
@@ -4651,7 +4651,7 @@
       "name": "Neuquén — Bajo del Choique-La Invernada: proyecto de Pluspetrol y GyP aprobado bajo RIGI",
       "recordType": "investment_project",
       "scope": "provincial",
-      "stage": "announced",
+      "stage": "approved",
       "sector": "Energía / petróleo y gas / hidrocarburos no convencionales / infraestructura de procesamiento y transporte",
       "jurisdiction": "Neuquén",
       "location": "Área Bajo del Choique-La Invernada, Vaca Muerta, provincia del Neuquén, Argentina",
@@ -4676,13 +4676,44 @@
         }
       ],
       "sourcePublishedAt": "2026-10-19",
-      "period": "La Resolución 1808/2026 fue sancionada el 15/10/2026 y publicada el 19/10/2026; aprobó la adhesión al RIGI como Proyecto de Exportación Estratégica de Largo Plazo. Presidencia informa un plan de inversión de USD 12.240 millones, exportaciones anuales aproximadas de USD 2.300 millones y más de 2.300 empleos; son cifras de proyecto, no resultados. Al 25/11/2026 no se verificaron desembolsos totales ni avance físico integral.",
+      "period": "La Resolución 1808/2026 fue sancionada el 15/10/2026 y publicada el 19/10/2026; aprobó la adhesión al RIGI como Proyecto de Exportación Estratégica de Largo Plazo. Presidencia informa un plan de inversión de USD 12.240 millones, exportaciones anuales aproximadas de USD 2.300 millones y más de 2.300 empleos; son cifras de proyecto, no resultados. Al 30/11/2026 no se verificaron desembolsos totales ni avance físico integral.",
       "description": "Proyecto único de exploración, producción, tratamiento y transporte de hidrocarburos en el área Bajo del Choique-La Invernada, Vaca Muerta, Neuquén, a cargo de una unión transitoria de Gas y Petróleo del Neuquén SA y Pluspetrol Cuenca Neuquina SRL. La Resolución 1808/2026 aprobó su adhesión al RIGI como PEELP e incluye nuevos pozos horizontales, cuatro instalaciones de tratamiento, ductos de evacuación y actividades de almacenamiento, transporte y comercialización/exportación de petróleo y gas. Presidencia informa un plan de inversión de USD 12.240 millones. La aprobación del régimen no acredita desembolsos, avance físico ni capital disponible para terceros.",
       "territorialRelevance": "Proyecto estratégico de Neuquén y Vaca Muerta, con demanda potencial para proveedores de perforación, plantas de tratamiento, ductos, logística, mantenimiento y servicios industriales. La ficha aporta contexto nacional de energía e infraestructura; no se identificó un vínculo operativo directo con Escobar ni una convocatoria abierta de proveedores en las fuentes revisadas.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Se revisó el resumen oficial de la Resolución 1808/2026 en Argentina.gob.ar: sancionada el 15/10 y publicada el 19/10/2026, aprueba la adhesión al RIGI como PEELP, identifica a la unión transitoria GyP–Pluspetrol, el sector petróleo y gas y el alcance de exploración, producción, tratamiento, transporte y exportación, incluidas cuatro plantas EPF y ductos. La Bitácora de Presidencia identifica el proyecto en Neuquén y publica el plan de USD 12.240 millones, exportaciones aproximadas de USD 2.300 millones anuales y más de 2.300 empleos. Pluspetrol confirma la presencia del activo en Vaca Muerta. No se interpreta la cifra como gasto ejecutado; no se verificó avance de obra, cronograma de desembolsos ni oportunidad abierta a terceros."
+        "checkedAt": "2026-11-30",
+        "scope": "Se volvió a revisar el resumen oficial de la Resolución 1808/2026 en Argentina.gob.ar: sancionada el 15/10 y publicada el 19/10/2026, aprueba la adhesión al RIGI como PEELP e identifica a la unión transitoria GyP–Pluspetrol, el sector petróleo y gas y el alcance de exploración, producción, tratamiento, transporte y exportación, incluidas cuatro plantas EPF y ductos. La etapa normativa se clasifica como aprobada por RIGI; no se confunde con construcción ni operación. La Bitácora de Presidencia publica el plan de USD 12.240 millones, exportaciones aproximadas de USD 2.300 millones anuales y más de 2.300 empleos. No se interpreta la cifra como gasto ejecutado; no se verificaron desembolsos, avance físico, cronograma de desembolsos ni oportunidades abiertas a terceros."
+      },
+      "stageLabel": "Aprobado por RIGI (PEELP)"
+    },
+    {
+      "id": "catamarca-agua-rica-minera-agua-rica-rigi-2026",
+      "name": "Catamarca — Agua Rica: yacimiento de cobre, oro, plata y molibdeno aprobado bajo RIGI",
+      "recordType": "investment_project",
+      "scope": "provincial",
+      "stage": "approved",
+      "stageLabel": "Aprobado por RIGI · construcción prevista desde 2027",
+      "sector": "Minería / cobre / oro / plata / molibdeno",
+      "jurisdiction": "Catamarca",
+      "location": "Yacimiento Agua Rica, provincia de Catamarca, NOA, a aproximadamente 3.300 metros sobre el nivel del mar.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 3310574165,
+        "currency": "USD",
+        "basis": "Inversión total en activos computables declarada en la Resolución 1854/2026. La misma resolución informa una inversión total declarada de USD 6.393.631.995. Ninguna cifra equivale a desembolsos ejecutados ni a capital abierto a terceros."
+      },
+      "validFrom": "2026-10-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la República Argentina — Ministerio de Economía, Resolución 1854/2026 (Primera Sección)",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349616/20261027",
+      "sourcePublishedAt": "2026-10-27",
+      "period": "Resolución 1854/2026: sancionada el 25/10/2026 y publicada el 27/10/2026; adhesión al RIGI el 30/09/2026. Construcción estimada desde el 01/11/2027 y operación estimada desde el 01/10/2031. Fecha límite declarada para alcanzar la inversión mínima en activos computables: 31/12/2028. El plan prevé una vida útil de 23 años y una producción media anual aproximada de 160.000 toneladas de concentrado de cobre. Son hitos y proyecciones del plan, no ejecución comprobada.",
+      "description": "La Resolución 1854/2026 aprobó la adhesión al RIGI de Minera Agua Rica LLC, Sucursal Argentina, para desarrollar y explotar a gran escala el yacimiento Agua Rica, en Catamarca, con cobre, oro, plata y molibdeno. El plan declara USD 3.310.574.165 en activos computables y USD 6.393.631.995 de inversión total. Prevé iniciar la construcción el 01/11/2027 y la operación el 01/10/2031, con una vida útil estimada de 23 años y una producción media anual aproximada de 160.000 toneladas de concentrado de cobre. El plan de desarrollo de proveedores declara que el 54% del monto destinado a pagos a proveedores, bienes y obras de infraestructura correspondería a proveedores locales; es una previsión presentada por la empresa, no una contratación ejecutada. La aprobación RIGI no acredita FID, desembolsos, avance físico ni adjudicaciones.",
+      "territorialRelevance": "Proyecto minero de gran escala en Catamarca, dentro del NOA. La cadena potencial comprende ingeniería, construcción, equipos mineros, energía, agua, transporte, logística y servicios industriales. La resolución registra un 54% de participación local prevista en pagos a proveedores, bienes y obras; no publica una convocatoria abierta ni identifica adjudicatarios. La ficha sirve para mapear demanda potencial, no para afirmar contratos disponibles.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se revisó el texto íntegro de la Resolución 1854/2026 del Boletín Oficial, publicada el 27/10/2026. Se verificaron titular, proyecto, localización en Catamarca, sector minero, aprobación de adhesión RIGI, fecha de adhesión 30/09/2026, inversión en activos computables de USD 3.310.574.165, inversión total declarada de USD 6.393.631.995, cronograma estimado de construcción y operación, vida útil, producción media anual proyectada y plan de proveedores con 54% local declarado. El porcentaje de proveedores corresponde a una previsión del plan, no a compras efectivas. No se verificaron decisión final de inversión, desembolsos, avance de obra, producción, contratos ni adjudicaciones."
       }
     },
     {
