@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "title": "Ecosistema proveedor RIGI",
+  "updatedAt": "2026-11-30",
+  "publisher": "Mapa Federal — curaduría documental",
+  "note": "Indicadores oficiales de la primera Ronda de Negocios RIGI y de su anuncio previo. Las cifras describen el encuentro y el contexto informado por el Gobierno; no constituyen contratos disponibles, adjudicaciones ni demanda garantizada.",
+  "sections": [
+    {
+      "id": "rigi-business-round-rosario-2026",
+      "title": "Primera Ronda de Negocios RIGI",
+      "date": "2026-10-29",
+      "location": "Rosario, Santa Fe, Argentina",
+      "description": "Encuentro realizado por el Ministerio de Economía de la Nación para vincular proyectos de minería, energía e infraestructura con PyMEs y proveedores de bienes y servicios.",
+      "metricIds": [
+        "projects-represented",
+        "participants-estimated",
+        "smes-registered",
+        "meetings-organized",
+        "business-rounds",
+        "projects-submitted",
+        "jurisdictions-with-suppliers"
+      ],
+      "sourceIds": [
+        "round-outcome-2026-10-29",
+        "minister-statement-2026-10-29"
+      ]
+    },
+    {
+      "id": "rigi-supplier-base-pre-round-2026",
+      "title": "Base de proveedores informada antes del encuentro",
+      "date": "2026-09-18",
+      "location": "Argentina",
+      "description": "Cifras difundidas en el anuncio oficial previo a la ronda. Se mantienen separadas de los resultados del encuentro del 29/10/2026.",
+      "metricIds": [
+        "suppliers-approved-projects",
+        "national-investment-share"
+      ],
+      "sourceIds": [
+        "pre-round-announcement-2026-09-18"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "projects-represented",
+      "label": "Proyectos representados",
+      "value": 43,
+      "unit": "proyectos",
+      "qualifier": "exact",
+      "note": "Representantes de proyectos estratégicos de minería, energía e infraestructura; no equivale al total de proyectos aprobados.",
+      "sourceId": "round-outcome-2026-10-29"
+    },
+    {
+      "id": "participants-estimated",
+      "label": "PyMEs y proveedores presentes",
+      "value": 2000,
+      "unit": "participantes",
+      "qualifier": "approximately",
+      "note": "La fuente informa una cantidad aproximada de participantes.",
+      "sourceId": "round-outcome-2026-10-29"
+    },
+    {
+      "id": "smes-registered",
+      "label": "PyMEs inscriptas",
+      "value": 2500,
+      "unit": "inscripciones",
+      "qualifier": "more_than",
+      "note": "Las inscripciones no equivalen a asistentes efectivos.",
+      "sourceId": "minister-statement-2026-10-29"
+    },
+    {
+      "id": "meetings-organized",
+      "label": "Reuniones organizadas",
+      "value": 2100,
+      "unit": "reuniones",
+      "qualifier": "reported",
+      "note": "Cifra declarada por el ministro de Economía durante el encuentro.",
+      "sourceId": "minister-statement-2026-10-29"
+    },
+    {
+      "id": "business-rounds",
+      "label": "Rondas de negocios",
+      "value": 50,
+      "unit": "rondas",
+      "qualifier": "reported",
+      "note": "Cifra declarada por el ministro de Economía durante el encuentro.",
+      "sourceId": "minister-statement-2026-10-29"
+    },
+    {
+      "id": "projects-submitted",
+      "label": "Proyectos presentados al RIGI",
+      "value": 48,
+      "unit": "proyectos",
+      "qualifier": "reported",
+      "note": "Proyectos presentados no significa proyectos aprobados.",
+      "sourceId": "minister-statement-2026-10-29"
+    },
+    {
+      "id": "jurisdictions-with-suppliers",
+      "label": "Jurisdicciones con proveedores",
+      "value": 20,
+      "unit": "jurisdicciones",
+      "qualifier": "reported",
+      "note": "La fuente no publica la nómina de jurisdicciones.",
+      "sourceId": "minister-statement-2026-10-29"
+    },
+    {
+      "id": "suppliers-approved-projects",
+      "label": "Proveedores de proyectos aprobados",
+      "value": 1200,
+      "unit": "proveedores",
+      "qualifier": "more_than",
+      "note": "Más de 1.200 proveedores ofrecían bienes y servicios a proyectos aprobados al 18/09/2026.",
+      "sourceId": "pre-round-announcement-2026-09-18"
+    },
+    {
+      "id": "national-investment-share",
+      "label": "Inversión destinada a empresas nacionales",
+      "value": 86,
+      "unit": "%",
+      "qualifier": "reported",
+      "note": "Porcentaje comunicado por el Gobierno; la nota no detalla denominador ni metodología.",
+      "sourceId": "pre-round-announcement-2026-09-18"
+    }
+  ],
+  "sources": [
+    {
+      "id": "round-outcome-2026-10-29",
+      "sourceName": "Argentina.gob.ar — Primera Ronda de Negocios RIGI: balance del encuentro",
+      "sourceUrl": "https://www.argentina.gob.ar/noticias/la-secretaria-general-de-la-presidencia-participo-de-la-primera-ronda-de-negocios-rigi",
+      "publishedAt": "2026-10-29",
+      "checkedAt": "2026-11-30",
+      "scope": "La nota oficial informa 43 proyectos estratégicos representados y alrededor de 2.000 PyMEs y proveedores de todo el país. No publica nómina completa de participantes, proyectos, reuniones individuales ni contratos resultantes."
+    },
+    {
+      "id": "minister-statement-2026-10-29",
+      "sourceName": "Argentina.gob.ar — Declaraciones del ministro de Economía en la Ronda RIGI",
+      "sourceUrl": "https://www.argentina.gob.ar/node/519484",
+      "publishedAt": "2026-10-29",
+      "checkedAt": "2026-11-30",
+      "scope": "La nota reproduce declaraciones ministeriales: más de 2.500 PyMEs inscriptas, 2.100 reuniones organizadas, 50 rondas, 48 proyectos presentados y 20 jurisdicciones con proveedores. Las cifras se atribuyen al funcionario y no se convierten en proyectos aprobados ni en una distribución provincial."
+    },
+    {
+      "id": "pre-round-announcement-2026-09-18",
+      "sourceName": "Argentina.gob.ar — Anuncio de la primera Ronda de Negocios RIGI",
+      "sourceUrl": "https://www.argentina.gob.ar/noticias/la-primera-ronda-de-negocios-rigi-reunira-28-grandes-inversores-con-proveedores-de-todo-el-pais",
+      "publishedAt": "2026-09-18",
+      "checkedAt": "2026-11-30",
+      "scope": "La nota previa informa que más de 1.200 proveedores ofrecían bienes y servicios a proyectos aprobados y que el 86% de lo invertido se destinaba a empresas nacionales. La publicación no detalla metodología, denominador del porcentaje ni nómina de proveedores; se conserva como declaración institucional."
+    }
+  ]
+}
