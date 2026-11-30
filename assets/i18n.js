@@ -367,7 +367,28 @@ const translations={en:{
 "Empresas compradoras anunciadas":"Buying companies announced",
 "Proveedores convocados":"Suppliers invited",
 "El anuncio informa 60 empresas compradoras para el encuentro; no confirma asistencia efectiva ni publica la nómina individual.":"The announcement lists 60 buying companies for the event; attendance is not confirmed and the individual names are not published.",
-"La fuente anunció más de 2.000 proveedoras de todo el país; no es un registro de inscripciones ni de asistentes confirmados.":"The source announced more than 2,000 suppliers from across the country; this is not a registration or confirmed-attendance count."
+"La fuente anunció más de 2.000 proveedoras de todo el país; no es un registro de inscripciones ni de asistentes confirmados.":"The source announced more than 2,000 suppliers from across the country; this is not a registration or confirmed-attendance count.",
+"Agenda y sede oficial":"Official agenda and venue",
+"Acreditaciones":"Accreditation",
+"Jornada general":"Main event",
+"Ver agenda oficial ↗":"View official agenda ↗",
+"Fuente oficial · fecha de publicación no informada · consultada":"Official source · publication date not disclosed · checked",
+"Argentina.gob.ar — Agenda oficial de la Ronda de Negocios RIGI, San Isidro":"Argentina.gob.ar — Official agenda for the RIGI Business Round, San Isidro",
+"Hipódromo de San Isidro, Provincia de Buenos Aires, Argentina":"San Isidro Racecourse, Buenos Aires Province, Argentina",
+"La convocatoria oficial prevé 60 empresas compradoras y más de 2.000 proveedoras. La agenda oficial consultada el 30/11/2026 confirma sede en el Hipódromo de San Isidro, acreditaciones de 08:00 a 09:30 y jornada de 08:00 a 18:00; las reuniones B2B están programadas de 10:00 a 18:00. El anuncio del 11/11/2026 informó 14 proyectos RIGI aprobados y otros 13 en evaluación para Oil & Gas y energía; esos conteos corresponden a la fecha del anuncio, no a un padrón actualizado al 30/11.":"The official call anticipates 60 purchasing companies and more than 2,000 suppliers. The official agenda checked on 30 Nov 2026 confirms the venue at San Isidro Racecourse, accreditation from 08:00 to 09:30 and event hours from 08:00 to 18:00; B2B meetings are scheduled from 10:00 to 18:00. The 11 Nov 2026 announcement reported 14 approved RIGI projects and another 13 under evaluation in Oil & Gas and energy; these counts reflect the announcement date, not an updated register as of 30 Nov.",
+"El portal oficial consultado el 30/11/2026 confirma que la inscripción de proveedores y compradores está cerrada; la categoría participante permite inscripción hasta el 30/11 inclusive. La fuente no informa hora de cierre.":"The official portal checked on 30 Nov 2026 confirms that supplier and buyer registration is closed; participant registration is available through 30 Nov inclusive. The source does not state a closing time.",
+"Proyectos RIGI aprobados en Oil & Gas y energía":"RIGI projects approved in Oil & Gas and energy",
+"Inversión aprobada en Oil & Gas (millones de USD)":"Approved Oil & Gas investment (USD millions)",
+"Inversión aprobada en energía (millones de USD)":"Approved energy investment (USD millions)",
+"Proyectos RIGI en evaluación en Oil & Gas y energía":"RIGI projects under evaluation in Oil & Gas and energy",
+"Inversión en evaluación en Oil & Gas (millones de USD)":"Oil & Gas investment under evaluation (USD millions)",
+"Inversión en evaluación en energía (millones de USD)":"Energy investment under evaluation (USD millions)",
+"Corte comunicado el 11/11/2026: 11 proyectos de Oil & Gas y 3 de energía. No es una actualización al 30/11 ni acredita obras o desembolsos.":"Snapshot reported on 11 Nov 2026: 11 Oil & Gas projects and 3 energy projects. It is not an update as of 30 Nov and does not confirm works or disbursements.",
+"Monto de inversión comunicado el 11/11/2026 para los 11 proyectos aprobados de Oil & Gas; no equivale a desembolsos ni ejecución material.":"Investment amount reported on 11 Nov 2026 for the 11 approved Oil & Gas projects; it does not represent disbursements or physical execution.",
+"Monto comunicado el 11/11/2026 para tres proyectos de energía aprobados; no acredita desembolsos ni obras iniciadas.":"Amount reported on 11 Nov 2026 for three approved energy projects; it does not confirm disbursements or works started.",
+"Corte comunicado el 11/11/2026: 11 proyectos de Oil & Gas y 2 de energía. En evaluación no significa aprobados.":"Snapshot reported on 11 Nov 2026: 11 Oil & Gas projects and 2 energy projects. Under evaluation does not mean approved.",
+"Monto informado el 11/11/2026 para 11 proyectos en evaluación; no es inversión aprobada ni desembolsada.":"Amount reported on 11 Nov 2026 for 11 projects under evaluation; it is not approved or disbursed investment.",
+"Monto informado el 11/11/2026 para dos proyectos en evaluación; no es inversión aprobada ni desembolsada.":"Amount reported on 11 Nov 2026 for two projects under evaluation; it is not approved or disbursed investment."
 
 }};
 const storageKey="mapa-federal-language", originalText=new WeakMap(), originalAttrs=new WeakMap();
