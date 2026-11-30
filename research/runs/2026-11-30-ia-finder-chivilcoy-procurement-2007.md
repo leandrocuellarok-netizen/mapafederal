@@ -8,7 +8,7 @@
   - `chivilcoy-licitacion-7-2026-plataforma-seguridad`: plataforma de seguridad, capacitación y mantenimiento; presupuesto oficial ARS 241.200.000; recepción y apertura 03/12/2026 10:00.
   - `chivilcoy-licitacion-8-2026-residuos-patogenicos`: recolección de residuos patogénicos para establecimientos de salud; presupuesto oficial ARS 174.000.000; recepción y apertura 11/12/2026 10:00.
 - Fuentes primarias:
-  - Boletín Oficial PBA, edición 30359, 10/11/2026, página 89 (LP 7/2026): https://boletinoficial.gba.gob.ar/secciones/14500/ver#page=89
+  - Boletín Oficial PBA, edición 30359, 10/11/2026, página 90 (LP 7/2026): https://boletinoficial.gba.gob.ar/secciones/14500/descargar#page=90
   - Boletín Oficial PBA, edición 30364, 18/11/2026, página 79 (LP 8/2026): https://boletinoficial.gba.gob.ar/secciones/14517/descargar#page=79
   - Portal oficial de licitaciones de Chivilcoy, consultado el 30/11/2026: https://chivilcoy.gov.ar/licitaciones-publicas/
   - Pliegos municipales enlazados desde el portal oficial: cláusulas LP 7/2026 y LP 8/2026, y sus pliegos técnicos.

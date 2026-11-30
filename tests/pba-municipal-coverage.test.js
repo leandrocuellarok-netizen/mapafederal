@@ -62,7 +62,7 @@ assert.equal(chivilcoyRecords.find(item => item.id === "chivilcoy-licitacion-8-2
 const chivilcoyLp7 = chivilcoyRecords.find(item => item.id === "chivilcoy-licitacion-7-2026-plataforma-seguridad");
 const chivilcoyLp8 = chivilcoyRecords.find(item => item.id === "chivilcoy-licitacion-8-2026-residuos-patogenicos");
 assert.equal(chivilcoyLp7.sourcePublishedAt, "2026-11-10");
-assert.equal(chivilcoyLp7.sourceUrl, "https://boletinoficial.gba.gob.ar/secciones/14500/ver#page=89");
+assert.equal(chivilcoyLp7.sourceUrl, "https://boletinoficial.gba.gob.ar/secciones/14500/descargar#page=90");
 assert.equal(chivilcoyLp8.sourcePublishedAt, "2026-11-18");
 assert.equal(chivilcoyLp8.sourceUrl, "https://boletinoficial.gba.gob.ar/secciones/14517/descargar#page=79");
 assert.ok(chivilcoyLp7.relatedSources.some(source => source.url.endsWith("Pliego-Clausulas-Generales-y-Particulares-N7.pdf")));
