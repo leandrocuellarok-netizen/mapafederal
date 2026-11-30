@@ -366,7 +366,7 @@ const translations={en:{
 "Consultar portal oficial ↗":"Check the official portal ↗",
 "Empresas compradoras anunciadas":"Buying companies announced",
 "Proveedores convocados":"Suppliers invited",
-"El anuncio informa 60 empresas compradoras para el encuentro; no publica la nómina individual ni confirma asistencia efectiva.":"The announcement lists 60 buying companies for the event; it does not publish their names or confirm attendance.",
+"El anuncio informa 60 empresas compradoras para el encuentro; no confirma asistencia efectiva ni publica la nómina individual.":"The announcement lists 60 buying companies for the event; attendance is not confirmed and the individual names are not published.",
 "La fuente anunció más de 2.000 proveedoras de todo el país; no es un registro de inscripciones ni de asistentes confirmados.":"The source announced more than 2,000 suppliers from across the country; this is not a registration or confirmed-attendance count."
 
 }};
