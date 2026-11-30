@@ -93,4 +93,4 @@ assert.ok(page.includes('../assets/rigi-supplier-ecosystem.js'));
 assert.ok(page.includes('id="rigi-supplier-ecosystem-style"'));
 assert.ok(page.includes("La escala del mercado proveedor y las próximas rondas"));
 assert.ok(page.includes("Las cifras de la segunda ronda son anuncios previos"));
-console.log("RIGI supplier ecosystem: tres secciones, 11 métricas, 4 fuentes, fechas de inscripción, URLs HTTPS, render accesible, traducciones y cautelas verificados.");
+console.log("RIGI supplier ecosystem: tres secciones, 17 métricas, 5 fuentes, fechas de inscripción, URLs HTTPS, render accesible, traducciones y cautelas verificados.");
