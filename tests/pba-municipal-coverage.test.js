@@ -33,7 +33,7 @@ assert.deepEqual(
     ["Octava / Capital", 1, 1]
   ]
 );
-assert.equal(result.sections.reduce((sum, item) => sum + item.covered, 0), 36);
+assert.equal(result.sections.reduce((sum, item) => sum + item.covered, 0), 37);
 assert.equal(result.sections.reduce((sum, item) => sum + item.total, 0), 135);
 
 for (const id of ["pba-coverage", "pba-coverage-title", "pba-coverage-cut", "pba-coverage-kpis", "pba-coverage-grid", "pba-coverage-note"]) {
@@ -72,7 +72,7 @@ for (const item of chivilcoyRecords) {
 const filterStart = html.indexOf("function filterInvestmentOpportunities(records,filters){");
 const filterEnd = html.indexOf("\nfunction investmentStageLabel", filterStart);
 assert.ok(filterStart >= 0 && filterEnd > filterStart);
-const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es").trim();
+const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es").trim();
 const filter = vm.runInNewContext("(" + html.slice(filterStart, filterEnd) + ")", { normalizeText });
 const baseFilters = { query: "", sector: "all", scope: "all", section: "all", municipality: "all", locality: "all", stage: "all", status: "all", verification: "all" };
 assert.deepEqual(Array.from(filter(chivilcoyRecords, { ...baseFilters, municipality: "Chivilcoy" }), item => item.id).sort(), chivilcoyRecords.map(item => item.id).sort());
