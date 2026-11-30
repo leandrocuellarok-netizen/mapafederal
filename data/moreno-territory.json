@@ -175,5 +175,31 @@
   "verification": {
     "checkedAt": "2026-11-30",
     "scope": "Verificación web de páginas institucionales y documentos públicos. No se realizó verificación presencial. Los listados no acreditan operación, capacidad ni disponibilidad."
-  }
+  },
+  "localityProfiles": [
+    {
+      "name": "Moreno",
+      "note": "Ciudad cabecera. El Municipio utiliza sectores Centro, Norte y Sur en programas y servicios."
+    },
+    {
+      "name": "Paso del Rey",
+      "note": "Localidad conectada con el corredor ferroviario Sarmiento y la red vial metropolitana."
+    },
+    {
+      "name": "La Reja",
+      "note": "Localidad del oeste del partido, con áreas industriales y equipamientos sanitarios municipales."
+    },
+    {
+      "name": "Francisco Álvarez",
+      "note": "Localidad del oeste de Moreno, con agrupamientos industriales y unidades sanitarias."
+    },
+    {
+      "name": "Cuartel V",
+      "note": "Localidad con agrupamientos industriales sobre los corredores de las rutas 24 y 25."
+    },
+    {
+      "name": "Trujui",
+      "note": "Localidad del norte del partido, con parques industriales y subdivisiones operativas Norte y Sur en programas municipales."
+    }
+  ]
 }
