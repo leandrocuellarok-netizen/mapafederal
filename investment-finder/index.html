@@ -806,7 +806,8 @@ function filterInvestmentOpportunities(records,filters){
  const terms=normalizeText(filters.query||"").split(/\s+/).filter(Boolean);
  return records.filter(opportunity=>{
   const territory=opportunity.territorialClassification||{};
-  const haystack=normalizeText([opportunity.name,opportunity.sector,opportunity.jurisdiction,opportunity.location,opportunity.description,opportunity.sourceName,opportunity.sourceUrl,opportunity.stage,opportunity.stageLabel,(territory.municipalities||[]).join(" "),(territory.sections||[]).join(" ")].join(" "));
+  const relatedSearch=(opportunity.relatedSources||[]).map(source=>[source.label,source.sourceName,source.url].filter(Boolean).join(" ")).join(" ");
+  const haystack=normalizeText([opportunity.name,opportunity.sector,opportunity.jurisdiction,opportunity.location,opportunity.description,opportunity.territorialRelevance,opportunity.period,opportunity.validFrom,opportunity.validUntil,opportunity.sourceName,opportunity.sourceUrl,relatedSearch,opportunity.stage,opportunity.stageLabel,(territory.municipalities||[]).join(" "),(territory.sections||[]).join(" ")].join(" "));
   return (filters.scope==="all"||opportunity.scope===filters.scope)
    &&(filters.sector==="all"||opportunity.sector===filters.sector)
    &&(filters.section==="all"||(territory.sections||[]).includes(filters.section)||territory.level==="province")
