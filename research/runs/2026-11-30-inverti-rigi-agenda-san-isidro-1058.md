@@ -6,7 +6,7 @@
 - HEAD de `main` inspeccionado antes de escribir: `0379dfbbbdbc450189f56d715384f4430f65faee`.
 - Rama de trabajo: `automation/inverti-rigi-agenda-2026-11-30`.
 - SHA funcional de la rama: `93ea13e1f35ac29a31a773b0a4292d2e6dfc47ec` (último cambio de código antes de esta actualización de bitácora).
-- PR #76: https://github.com/leandrocuellarok-netizen/mapafederal/pull/76 (abierta; integración pendiente).
+- PR #76: https://github.com/leandrocuellarok-netizen/mapafederal/pull/76 (integrada mediante squash).
 
 ## Cobertura y registros
 
@@ -67,8 +67,11 @@ Workflow inspeccionado: `.github/workflows/static.yml`.
 - Trigger: push a `main` y `workflow_dispatch`; no se dispara en la rama de trabajo.
 - Job `validate`: incluye el paso `Test RIGI supplier ecosystem and event provenance`, que ejecuta `node --check assets/rigi-supplier-ecosystem.js` y `node tests/rigi-supplier-ecosystem.test.js`.
 - Job `deploy`: depende de `validate`; ejecuta `Setup Pages`, `Upload artifact` y `Deploy to GitHub Pages`.
-- Estado del workflow y Pages: pendiente de integrar la PR y comprobar los jobs posteriores al push a `main`.
-- Comprobación HTTP independiente de la página pública: no disponible desde este entorno; no se afirmará renderizado CDN sin una respuesta verificable.
+- Commit integrado en `main`: `ff10a13560d5f4a989abc63f16d4a306df2252b1`.
+- Workflow #967 / run ID `46435755125`: `validate` completado con `success`; `Test RIGI supplier ecosystem and event provenance` completado con `success`; `deploy` completado con `success`.
+- Pages: `Setup Pages`, `Upload artifact` y `Deploy to GitHub Pages` completados con `success`. Artefacto `github-pages`, ID `15385843776`, 2.092.527 bytes, no expirado.
+- Estado del workflow: completado correctamente. La comprobación HTTP independiente de la URL pública no estuvo disponible desde este entorno; por eso se confirma el despliegue de GitHub Actions, pero no el renderizado servido por CDN.
+- Comprobación HTTP independiente de la página pública: no disponible desde este entorno; no se afirma renderizado CDN sin una respuesta verificable.
 
 ## Brechas y siguiente paso
 
