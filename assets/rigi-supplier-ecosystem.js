@@ -7,7 +7,7 @@
   "use strict";
   const allowedQualifiers=new Set(["exact","approximately","more_than","reported"]);
   const isoDate=value=>{
-    if(typeof value!=="string"||!/^\\d{4}-\\d{2}-\\d{2}$/.test(value))return false;
+    if(typeof value!=="string"||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(value))return false;
     const date=new Date(value+"T00:00:00Z");
     return Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===value;
   };
@@ -85,8 +85,10 @@
         const link=element("a","",source.sourceName+" ↗");
         link.href=source.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";
         links.append(link);
-        const published=element("span","", "Fuente oficial · publicada "+source.publishedAt.split("-").reverse().join("/"));
-        links.append(published);
+        const published=element("span","", "Fuente oficial · publicada");
+        const publishedDate=element("time","",source.publishedAt.split("-").reverse().join("/"));
+        publishedDate.dateTime=source.publishedAt;
+        links.append(published,publishedDate);
       });
       article.append(links);
       root.append(article);
