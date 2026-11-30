@@ -128,6 +128,87 @@
       "publishedAt": null,
       "checkedAt": "2026-11-29",
       "note": "Mapa enlazado desde la página oficial del Programa Arriba Parques; no se descargaron ni validaron sus geometrías."
+    },
+    {
+      "id": "resolucion-general-belgrano-arriba-parques-361-2026",
+      "name": "Sistema de Información Normativa y Documental de la Provincia de Buenos Aires — Resolución 361/2026",
+      "url": "https://normas.gba.gob.ar/ar-b/resolucion/2026/361/620310",
+      "publishedAt": "2026-09-18",
+      "checkedAt": "2026-11-29",
+      "note": "Resumen oficial: da por cumplidos los objetivos del Programa ArriBA Parques y el compromiso suscripto con el Municipio de General Belgrano."
+    },
+    {
+      "id": "resolucion-general-belgrano-arriba-parques-361-2026-pdf",
+      "name": "Provincia de Buenos Aires — Resolución 361/2026, texto original (PDF)",
+      "url": "https://normas.gba.gob.ar/documentos/VmJ9Natd.pdf",
+      "publishedAt": "2026-09-18",
+      "checkedAt": "2026-11-29",
+      "note": "Texto original: aporte no reintegrable de ARS 30.000.000 aprobado en 2022; adenda de 2024; acta de inspección del 14/07/2026; obra de badén de hormigón y alumbrado público finalizada; objetivos del programa dados por cumplidos."
+    }
+  ],
+  "documentedCases": [
+    {
+      "id": "arriba-parques-general-belgrano-completed-2026",
+      "programId": "arriba-parques",
+      "name": "Sector Industrial Planificado de General Belgrano",
+      "municipality": "General Belgrano",
+      "province": "Buenos Aires",
+      "scope": "municipal",
+      "status": "completed",
+      "statusLabel": "Obra inspeccionada y objetivos del programa cumplidos",
+      "approvedGrant": {
+        "value": 30000000,
+        "currency": "ARS",
+        "nominalYear": 2022,
+        "label": "Aporte no reintegrable aprobado en 2022",
+        "note": "Importe nominal histórico. No está actualizado por inflación y no representa el costo final total de la obra."
+      },
+      "initialScope": [
+        "Cordón cuneta",
+        "Nivelado de calles",
+        "Tendido de alumbrado público"
+      ],
+      "amendedScope": "La adenda aprobada en 2024 reemplazó el cordón cuneta por un badén de hormigón para encauzar desagües pluviales y mejorar el acceso y la circulación de vehículos de gran porte.",
+      "finalVerifiedWorks": [
+        "Construcción de un badén de hormigón",
+        "Tendido de alumbrado público en el agrupamiento industrial"
+      ],
+      "milestones": [
+        {
+          "date": "2022",
+          "label": "Aporte aprobado",
+          "detail": "Resolución 711/2022 aprobó un ANR de ARS 30.000.000 para obras en el agrupamiento industrial."
+        },
+        {
+          "date": "2024",
+          "label": "Adecuación del proyecto",
+          "detail": "La adenda aprobada por Resolución 123/2024 reemplazó el cordón cuneta por un badén de hormigón."
+        },
+        {
+          "date": "2026-07-14",
+          "label": "Inspección de obra",
+          "detail": "El acta provincial-municipal constató la finalización del badén de hormigón y del tendido de alumbrado público."
+        },
+        {
+          "date": "2026-09-18",
+          "label": "Cierre administrativo publicado",
+          "detail": "La Resolución 361/2026 dio por cumplidos los objetivos del programa y el compromiso asumido con el Municipio."
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "scope": "La Resolución 361/2026 y el acta de inspección que cita verifican el cierre administrativo del compromiso y la realización de las obras indicadas. No acreditan la operación integral del agrupamiento, el costo final de la obra ni la disponibilidad actual del programa."
+      },
+      "cautions": [
+        "Los ARS 30.000.000 son el monto nominal del ANR aprobado en 2022; no se actualizan por inflación y no deben compararse directamente con topes actuales.",
+        "La resolución establece que el municipio asumiría las diferencias entre el aporte aprobado y el costo efectivo de las obras.",
+        "El cierre de este caso municipal no acredita una convocatoria vigente ni fondos disponibles para otros agrupamientos."
+      ],
+      "sourceIds": [
+        "resolucion-general-belgrano-arriba-parques-361-2026",
+        "resolucion-general-belgrano-arriba-parques-361-2026-pdf"
+      ]
     }
   ]
 }

@@ -64,4 +64,40 @@ for (const id of ["pba-industrial-total","pba-industrial-label","pba-industrial-
 assert.ok(html.includes('fetch("../data/pba-industrial-intelligence.json"'));
 assert.ok(html.includes("loadPbaIndustrialIntelligence();"));
 assert.ok(!html.includes('<small>Base industrial</small><strong>203</strong>'));
+
+const documentedCases = data.documentedCases;
+assert.ok(Array.isArray(documentedCases), "Falta el catálogo de casos documentados.");
+assert.equal(documentedCases.length, 1, "No se debe duplicar el caso municipal.");
+const generalBelgrano = documentedCases.find(item => item.id === "arriba-parques-general-belgrano-completed-2026");
+assert.ok(generalBelgrano, "Falta el caso de General Belgrano.");
+assert.equal(generalBelgrano.programId, "arriba-parques");
+assert.equal(generalBelgrano.municipality, "General Belgrano");
+assert.equal(generalBelgrano.province, "Buenos Aires");
+assert.equal(generalBelgrano.scope, "municipal");
+assert.equal(generalBelgrano.status, "completed");
+assert.equal(generalBelgrano.approvedGrant.value, 30000000);
+assert.equal(generalBelgrano.approvedGrant.currency, "ARS");
+assert.equal(generalBelgrano.approvedGrant.nominalYear, 2022);
+assert.match(generalBelgrano.approvedGrant.note, /no está actualizado por inflación/i);
+assert.ok(generalBelgrano.finalVerifiedWorks.includes("Construcción de un badén de hormigón"));
+assert.ok(generalBelgrano.finalVerifiedWorks.includes("Tendido de alumbrado público en el agrupamiento industrial"));
+assert.ok(generalBelgrano.milestones.some(item => item.date === "2026-07-14"));
+assert.ok(generalBelgrano.milestones.some(item => item.date === "2026-09-18"));
+assert.equal(generalBelgrano.verification.status, "verified");
+assert.equal(generalBelgrano.verification.checkedAt, "2026-11-29");
+assert.equal(generalBelgrano.sourceIds.length, 2);
+for (const sourceId of generalBelgrano.sourceIds) {
+  assert.ok(data.sources.some(item => item.id === sourceId), "Fuente del caso sin correspondencia: " + sourceId);
+}
+assert.equal(data.sources.find(item => item.id === "resolucion-general-belgrano-arriba-parques-361-2026").url, "https://normas.gba.gob.ar/ar-b/resolucion/2026/361/620310");
+assert.equal(data.sources.find(item => item.id === "resolucion-general-belgrano-arriba-parques-361-2026-pdf").url, "https://normas.gba.gob.ar/documentos/VmJ9Natd.pdf");
+assert.ok(data.sources.every(item => new URL(item.url).protocol === "https:"));
+assert.equal(new Set(data.sources.map(item => item.id)).size, data.sources.length);
+assert.equal(new Set(data.sources.map(item => item.url)).size, data.sources.length);
+assert.ok(html.includes('id="arriba-parques-case"'), "Falta el contenedor del caso documentado.");
+for (const token of ["documentedCases", "finalVerifiedWorks", "caseRoot.hidden=false", "industrial-case-facts", "industrial-case-body", "escapeHtml(item.detail)", "safeUrl(item.url)"]) {
+  assert.ok(html.includes(token), "Falta el renderizado trazable del caso: " + token);
+}
+assert.ok(html.includes("@media(max-width:620px){.industrial-case"));
+
 console.log("IA Finder industrial: cifras trazables, discrepancia histórica, Arriba Parques, vigencia desconocida y fuentes validadas.");
