@@ -15,8 +15,12 @@
 - Fuentes institucionales de contexto: https://www.gba.gob.ar/produccion/programa_arriba_parques y https://catalogo.datos.gba.gob.ar/dataset/parques-industriales
 - Archivos previstos: `investment-finder/index.html`, `tests/pba-municipal-coverage.test.js`, `.github/workflows/static.yml`, este informe.
 - Pruebas previstas: conteo de municipios y secciones; IDs únicos; cálculo de cobertura por sección; diferenciación entre alcance municipal y provincial; sintaxis de scripts inline.
-- SHA funcional: pendiente de integración.
-- Workflow / job de Pages: pendiente de ejecución posterior a la integración.
-- Estado de GitHub Pages: pendiente de verificación.
+- PR: https://github.com/leandrocuellarok-netizen/mapafederal/pull/57 (integrado por squash).
+- SHA funcional integrado en main: `9b351efceed6404eba6f75bc4a58a621b60899a0`.
+- Workflow: `Deploy static content to Pages`, ejecución #931, ID `46339760312`.
+- Job `validate`: SUCCESS; el paso `Test IA Finder municipal opportunity coverage` terminó SUCCESS junto con el resto de las validaciones.
+- Job `deploy`: SUCCESS; `Upload artifact` y `Deploy to GitHub Pages` completados.
+- Pages: `actions/deploy-pages@v5` devolvió `Reported success!`; deployment ID `9b351efceed6404eba6f75bc4a58a621b60899a0`; entorno informado por GitHub: https://leandrocuellarok-netizen.github.io/mapafederal/.
+- Verificación HTTP independiente de la URL de IA Finder: no disponible desde esta consulta; la confirmación de publicación corresponde al estado y log oficial del job de Pages.
 - Automatización nacional pausada: sin cambios.
 - Restricción de alcance: no se modificaron módulos ajenos ni se contactó a personas, envió mensajes, completó formularios o compraron datos.
