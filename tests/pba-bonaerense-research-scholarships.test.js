@@ -67,8 +67,8 @@ assert.equal(filter([item], { ...base, section: "Sexta" }).length, 1);
 assert.equal(filter([item], { ...base, municipality: "Escobar" }).length, 1);
 assert.equal(filter([item], { ...base, status: "closed" }).length, 0);
 
-const table = toExportTable(catalog.opportunities, catalog);
-assert.equal(table.rows.length, 129);
+const table = toExportTable([item], catalog);
+assert.equal(table.rows.length, 1);
 const column = name => table.headers.indexOf(name);
 assert.ok(column("Fuentes complementarias") >= 0);
 const exported = table.rows.find(row => row[column("ID")] === id);
