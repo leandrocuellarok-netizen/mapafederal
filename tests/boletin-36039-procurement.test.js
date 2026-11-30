@@ -69,4 +69,46 @@ assert.ok(news.some(x=>x.url==="https://news.ballotpedia.org/2026/11/06/voters-f
 const ballot=news.find(x=>x.url==="https://news.ballotpedia.org/2026/11/06/voters-favored-limiting-data-center-development-in-40-of-41-local-ballot-measures-on-nov-3/");
 assert.match(ballot.jurisdictionScope,/California, Florida, Ohio, Kansas, Maine, Illinois, Wisconsin, New Jersey, Nevada y Dakota del Norte/);
 
-console.log("BORA 36.039: fichas, circulares, Laguna Paiva, Cuenca Alta 088 y estados de licitación comprobados.");
+
+const nov30ClosedTenders = [
+  {
+    id: "malvinas-argentinas-licitacion-50-2026-porticos-metalicos",
+    sourceUrl: "https://boletinoficial.gba.gob.ar/secciones/14523/descargar",
+    deadline: "11:00",
+    sourcePublishedAt: "2026-11-20"
+  },
+  {
+    id: "argentina-fuerza-aerea-licitacion-0140-2026-cloud-pbx",
+    sourceUrl: "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2420760/20261118",
+    deadline: "11:00",
+    sourcePublishedAt: "2026-11-18"
+  },
+  {
+    id: "armada-licitacion-0541-2026-impermeabilizacion-terraza-hospital-naval",
+    sourceUrl: "https://www.boletinoficial.gov.ar/detalleAviso/tercera/2420816/20261119",
+    deadline: "10:00",
+    sourcePublishedAt: "2026-11-19"
+  }
+];
+for (const expectedTender of nov30ClosedTenders) {
+  const tender = catalog.opportunities.find(item => item.id === expectedTender.id);
+  assert.ok(tender, "Falta licitación con vencimiento 30/11: " + expectedTender.id);
+  assert.equal(tender.recordType, "tender");
+  assert.equal(tender.validUntil, "2026-11-30");
+  assert.equal(tender.opportunityStatus, "closed", "El plazo de ofertas venció y no debe figurar abierto.");
+  assert.equal(tender.stage, "announced", "El vencimiento no acredita evaluación ni adjudicación.");
+  assert.equal(tender.sourceUrl, expectedTender.sourceUrl);
+  assert.equal(tender.sourcePublishedAt, expectedTender.sourcePublishedAt);
+  assert.ok(tender.period.includes(expectedTender.deadline), "Falta la hora oficial de cierre: " + expectedTender.id);
+  assert.equal(tender.verification.status, "verified");
+  assert.equal(tender.verification.checkedAt, "2026-11-30");
+  assert.match(tender.period, /Control de vigencia al 30\/11\/2026 19:00 ART/i);
+  assert.match(tender.period, /plazo.*venci[oó]/i);
+  assert.match(tender.period, /no se obtuvo el acta/i);
+  assert.match(tender.verification.scope, /estado closed se refiere exclusivamente a la presentación de ofertas/i);
+  assert.match(tender.verification.scope, /no se obtuvo el acta electrónica|no se obtuvo el acta de apertura/i);
+  assert.match(tender.verification.scope, /no se verificaron ofertas|no se verificaron oferentes/i);
+}
+assert.equal(new Set(catalog.opportunities.map(x => x.id)).size, catalog.opportunities.length);
+
+console.log("BORA 36.039 y cierres del 30/11: fuentes, vencimientos y límites de verificación comprobados.");

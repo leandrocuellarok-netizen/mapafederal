@@ -1987,7 +1987,7 @@ jobs:
       - name: Test Buenos Aires Official Gazette edition 30370 opportunities
         run: node tests/pba-boletin-14533-procurement.test.js
 
-      - name: Test opportunities from Argentina Official Gazette edition 36039
+      - name: Test Argentina Official Gazette opportunities and November 30 tender closures
         run: node tests/boletin-36039-procurement.test.js
 
       - name: Test Argentina LNG RIGI approval record
