@@ -69,7 +69,7 @@ assert.deepEqual(Array.from(filter([record], { ...base, status: "open" }), item 
 assert.deepEqual(Array.from(filter([record], { ...base, query: "1003-0017-LPU26" }), item => item.id), [id]);
 assert.equal(filter([record], { ...base, section: "Primera" }).length, 0);
 
-const { toExportTable } = require("./assets/investment-export.js");
+const { toExportTable } = require("../assets/investment-export.js");
 const table = toExportTable([record], catalog);
 const column = name => table.headers.indexOf(name);
 assert.equal(table.rows.length, 1);
