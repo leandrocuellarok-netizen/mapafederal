@@ -1,0 +1,22 @@
+# IA Finder Bs. As. — cobertura documental municipal
+
+- Fecha y hora ART: 2026-11-29 23:10.
+- Repositorio: `leandrocuellarok-netizen/mapafederal`.
+- HEAD inspeccionado antes de cambios: `daac1cabaf2cf300a55d4ae04bbbf059a0795ec5`.
+- Sección principal: `investment-finder/`.
+- Dependencias modificadas: `data/pba-territories.json` y `data/pba-investment-opportunities.json` solo se leyeron; se añadió un test y un paso al workflow global para validar la herramienta.
+- Alcance: panel derivado de cobertura documental para 135 municipios y ocho secciones electorales.
+- Corte de datos: `2026-11-29`, tomado de `data/pba-investment-opportunities.json`.
+- Resultado derivado: 100 registros únicos de alcance municipal; 36 municipios con al menos un registro; 99 sin registro municipal en el catálogo al corte. No se interpreta la ausencia de registro como ausencia de actividad u oportunidad.
+- Cobertura por sección: Primera 13/24; Segunda 3/15; Tercera 9/19; Cuarta 1/19; Quinta 4/27; Sexta 3/22; Séptima 2/8; Octava / Capital 1/1.
+- Fuente territorial: `data/pba-territories.json`, ocho secciones y 135 municipios.
+- Fuente de oportunidades: `data/pba-investment-opportunities.json`, 128 registros totales; solo se contaron registros con `scope: municipal`.
+- Brecha industrial: la Provincia informa 202 agrupamientos en 111 municipios, pero el CSV nominal oficial actualizado al 20/05/2026 no tuvo vista previa utilizable en la consulta del 29/11/2026. No se importaron ni asignaron parques a municipios. Fuente: https://catalogo.datos.gba.gob.ar/dataset/parques-industriales
+- Fuentes institucionales de contexto: https://www.gba.gob.ar/produccion/programa_arriba_parques y https://catalogo.datos.gba.gob.ar/dataset/parques-industriales
+- Archivos previstos: `investment-finder/index.html`, `tests/pba-municipal-coverage.test.js`, `.github/workflows/static.yml`, este informe.
+- Pruebas previstas: conteo de municipios y secciones; IDs únicos; cálculo de cobertura por sección; diferenciación entre alcance municipal y provincial; sintaxis de scripts inline.
+- SHA funcional: pendiente de integración.
+- Workflow / job de Pages: pendiente de ejecución posterior a la integración.
+- Estado de GitHub Pages: pendiente de verificación.
+- Automatización nacional pausada: sin cambios.
+- Restricción de alcance: no se modificaron módulos ajenos ni se contactó a personas, envió mensajes, completó formularios o compraron datos.
