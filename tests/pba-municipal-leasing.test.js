@@ -3,6 +3,7 @@ const fs = require("node:fs");
 const data = JSON.parse(fs.readFileSync("data/pba-municipal-leasing-2026.json", "utf8"));
 const territories = JSON.parse(fs.readFileSync("data/pba-territories.json", "utf8"));
 const html = fs.readFileSync("investment-finder/index.html", "utf8");
+const script = fs.readFileSync("assets/pba-municipal-leasing.js", "utf8");
 const opportunities = JSON.parse(fs.readFileSync("data/pba-investment-opportunities.json", "utf8"));
 const manifest = JSON.parse(fs.readFileSync("data/ai-modules.json", "utf8"));
 const api = require("../assets/pba-municipal-leasing.js");
@@ -110,8 +111,8 @@ for (const id of [
   "pba-leasing-status"
 ]) assert.ok(html.includes('id="' + id + '"'), "Falta el componente: " + id);
 assert.ok(html.includes("../assets/pba-municipal-leasing.js"));
-assert.ok(html.includes("pba-municipal-leasing-2026.json"));
-assert.ok(html.includes("Los importes por municipio y la entrega de bienes no están publicados"));
+assert.ok(script.includes("../data/pba-municipal-leasing-2026.json"));
+assert.ok(html.includes("No publica importes por distrito ni el detalle de bienes."));
 assert.ok(!opportunities.opportunities.some(item => item.id.startsWith("leasing-2026-")));
 assert.ok(manifest.modules.find(item => item.id === "investment-finder").currentCapability.includes("Línea Municipios 2026 de Provincia Leasing"));
 
