@@ -126,6 +126,8 @@
     container.querySelector("#pba-leasing-total").textContent=fmt.format(data.records.length);
     container.querySelector("#pba-leasing-sections").textContent=fmt.format(data.coverage.representedElectoralSections.length);
     container.querySelector("#pba-leasing-amount").textContent=data.program.aggregateAmount.displayLabel;
+    const cut=container.querySelector("#pba-leasing-cut");
+    if(cut)cut.textContent="Corte "+data.checkedAt;
     const sectionOptions=[...new Map(data.records.map(record=>[record.electoralSection.number,record.electoralSection.name])).entries()].sort((a,b)=>a[0]-b[0]);
     for(const [number,name] of sectionOptions){
       const option=document.createElement("option");
