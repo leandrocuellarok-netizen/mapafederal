@@ -7,7 +7,7 @@
   "use strict";
   const allowedRegions=new Set(["Pampeana","Patagonia","NOA","Cuyo","NEA"]);
   const isoDate=value=>{
-    if(typeof value!=="string"||!/^\\d{4}-\\d{2}-\\d{2}$/.test(value))return false;
+    if(typeof value!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;
     const date=new Date(value+"T00:00:00Z");
     return Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===value;
   };
@@ -66,7 +66,7 @@
   }
   function csvCell(value){
     const text=String(value??"");
-    const safe=typeof value==="string"&&/^[\\u0000-\\u0020]*[=+\\-@]/.test(text)?"'"+text:text;
+    const safe=typeof value==="string"&&/^[\u0000-\u0020]*[=+\-@]/.test(text)?"'"+text:text;
     return '"'+safe.replace(/"/g,'""')+'"';
   }
   function toCsv(data,rows){
@@ -138,8 +138,8 @@
     root.append(note);
     let visible=[];
     function filteredRows(){
-      const q=search.value.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase("es").trim();
-      return data.jurisdictions.filter(item=>(region.value==="Todas"||item.region===region.value)&&(!q||[item.province,item.officialLabel,item.region].join(" ").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase("es").includes(q)));
+      const q=search.value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("es").trim();
+      return data.jurisdictions.filter(item=>(region.value==="Todas"||item.region===region.value)&&(!q||[item.province,item.officialLabel,item.region].join(" ").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("es").includes(q)));
     }
     function draw(){
       visible=filteredRows();
