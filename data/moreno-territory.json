@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-30",
+  "jurisdiction": "Partido de Moreno",
+  "province": "Buenos Aires",
+  "country": "Argentina",
+  "administrativeLocalities": [
+    "Moreno",
+    "Paso del Rey",
+    "La Reja",
+    "Francisco Álvarez",
+    "Cuartel V",
+    "Trujui"
+  ],
+  "territorialNote": "Moreno Centro/Norte/Sur y Trujui Norte/Sur son subdivisiones operativas usadas en programas municipales; no se contabilizan como localidades administrativas separadas.",
+  "industrialAreas": [
+    {
+      "name": "Parque Industrial La Reja",
+      "locality": "La Reja",
+      "address": "Belisario Roldán 2227",
+      "referenceUrl": null,
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Franco del Oeste",
+      "locality": "Trujui",
+      "address": "2 de Abril 2779",
+      "referenceUrl": "https://instagram.com/parque_ind_franco_del_oeste",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial del Oeste",
+      "locality": "Cuartel V",
+      "address": "Darwin Passaponti 6002",
+      "referenceUrl": "https://ecoparque.com.ar/",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Moreno 1",
+      "locality": "Moreno",
+      "address": "Ruta 24 entre Araucanos y Moliere",
+      "referenceUrl": "https://www.pimoreno.com.ar/",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Moreno 2",
+      "locality": "Moreno",
+      "address": "Ruta 24 entre Moliere y Conscripto Bernardi",
+      "referenceUrl": "https://www.pimoreno.com.ar/",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Desarrollo Productivo",
+      "locality": "Cuartel V",
+      "address": "Ruta 24 5801",
+      "referenceUrl": "https://www.parqueproductivo.com.ar/",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Buen Ayre 1",
+      "locality": "Trujui",
+      "address": "Gral. Martín de Gainza 801",
+      "referenceUrl": "http://www.parqueindustrialbuenayre.com.ar/",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Buen Ayre 2",
+      "locality": "Trujui",
+      "address": "Gral. Martín de Gainza 1802",
+      "referenceUrl": "http://www.parqueindustrialbuenayre.com.ar/",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial PIR25",
+      "locality": "Moreno / Ruta 25",
+      "address": "Ruta 25 y Moctezuma",
+      "referenceUrl": "https://instagram.com/parqueindruta25",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Polo 24",
+      "locality": "Francisco Álvarez",
+      "address": "Gral. Hornos 6102",
+      "referenceUrl": "https://instagram.com/starkdesarrollos",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Ecoparque",
+      "locality": "Cuartel V / Ruta 24",
+      "address": "Ruta 24 e Irlanda",
+      "referenceUrl": "https://www.ecoparque.com.ar/",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial COMA",
+      "locality": "Cuartel V",
+      "address": "Darwin Passaponti 4351 (Ruta 25)",
+      "referenceUrl": "https://instagram.com/r25_parqueindustrial",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Polo 25",
+      "locality": "Cuartel V",
+      "address": "Ruta 25 y Fructuoso Rivera",
+      "referenceUrl": "https://www.polo25.com",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial Reconquista",
+      "locality": "Trujui",
+      "address": "Martín de Gainza al 2.000",
+      "referenceUrl": "https://instagram.com/grupoposadas",
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    },
+    {
+      "name": "Parque Industrial PROMOR",
+      "locality": "Moreno / Ruta 25",
+      "address": "Ruta Provincial 25 Km 7",
+      "referenceUrl": null,
+      "sourceUrl": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "status": "Listado institucional; operación, ocupación y disponibilidad no verificadas"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Municipalidad de Moreno - Parques industriales",
+      "url": "https://www.moreno.gob.ar/industrias-parques-web.php",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "name": "Primer Censo Industrial Municipal 2026",
+      "url": "https://censoindustrial.moreno.gob.ar/",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "name": "Municipalidad de Moreno - Unidades sanitarias",
+      "url": "https://moreno.gob.ar/salud-unidades-sanitarias.php",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "name": "Municipalidad de Moreno - Documentos oficiales",
+      "url": "https://www.moreno.gob.ar/documentos-oficiales.php",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "name": "SIBOM - Municipio de Moreno",
+      "url": "https://sibom.slyt.gba.gob.ar/cities/86",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "name": "Observatorio Metropolitano - Partido de Moreno",
+      "url": "https://observatorioamba.org/planes-y-proyectos/partidos-rmba/moreno",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "name": "Provincia de Buenos Aires - Evaluación ambiental / Vialidad",
+      "url": "https://www.ambiente.gba.gob.ar/sites/default/files/PCAbstract/PC_IF-2021-01190729-GDEBA-SGEYPDV%20%281%29.pdf",
+      "checkedAt": "2026-11-30"
+    }
+  ],
+  "verification": {
+    "checkedAt": "2026-11-30",
+    "scope": "Verificación web de páginas institucionales y documentos públicos. No se realizó verificación presencial. Los listados no acreditan operación, capacidad ni disponibilidad."
+  }
+}
