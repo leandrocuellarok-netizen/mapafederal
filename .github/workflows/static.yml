@@ -219,6 +219,8 @@ jobs:
       - name: Test RIGI regulatory intelligence panel
         run: |
           node tests/rigi-regulatory-updates.test.js
+      - name: Test national October 2026 trade pulse
+        run: node tests/ica-national-pulse-2026.test.js
 
       - name: Test scalable strategic node directory
         run: |

@@ -136,6 +136,42 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 @media(max-width:850px){.rigi-regulatory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rigi-regulatory-head{display:block}.rigi-regulatory-head>a{display:inline-block;margin-top:10px}}
 @media(max-width:560px){.rigi-regulatory{padding:13px}.rigi-regulatory-grid{grid-template-columns:1fr}.rigi-regulatory-card{padding:13px}}
 </style>
+<style id="ica-national-pulse">
+.ica-pulse{background:#F4F6F2;border:1px solid var(--line);border-radius:7px;padding:18px;margin:0 0 18px}
+.ica-pulse-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:14px}
+.ica-pulse-head h3{font:22px Georgia,serif;color:var(--forest);margin:7px 0}
+.ica-pulse-head p{font-size:11px;line-height:1.65;color:var(--muted);margin:0;max-width:760px}
+.ica-pulse-head>a{flex:0 0 auto;color:#82652f;font-size:10px;text-decoration:underline;text-underline-offset:3px}
+.ica-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-bottom:12px}
+.ica-kpi{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:5px;padding:13px;min-width:0}
+.ica-kpi span{display:block;color:#738078;font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.ica-kpi strong{display:block;color:var(--forest);font:23px Georgia,serif;font-variant-numeric:tabular-nums;margin:7px 0 3px}
+.ica-kpi small{display:block;color:var(--muted);font-size:10px}
+.ica-breakdown{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.ica-subpanel{background:#fff;border:1px solid var(--line);border-radius:5px;padding:15px;min-width:0}
+.ica-subpanel h4{font:18px Georgia,serif;color:var(--forest);margin:0 0 12px}
+.ica-rubro{margin:0 0 12px}.ica-rubro:last-child{margin-bottom:0}
+.ica-rubro-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;font-size:10px;line-height:1.5;color:#53645a}
+.ica-rubro-head strong{color:var(--forest);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ica-rubro-track{height:7px;background:#edf1eb;border-radius:20px;overflow:hidden;margin:6px 0 4px}
+.ica-rubro-track span{display:block;height:100%;background:var(--gold);border-radius:20px}
+.ica-rubro small{color:var(--muted);font-size:9px}
+.ica-table-wrap{overflow-x:auto}.ica-table{width:100%;border-collapse:collapse;min-width:390px}
+.ica-table th,.ica-table td{text-align:right;padding:9px 7px;border-bottom:1px solid var(--line);font-size:10px;font-variant-numeric:tabular-nums}
+.ica-table th:first-child,.ica-table td:first-child{text-align:left}
+.ica-table th{color:#738078;background:#f6f7f3;font-size:9px;text-transform:uppercase;letter-spacing:.06em}
+.ica-table td:first-child{font-weight:650;color:var(--forest)}.ica-table tr:last-child td{border-bottom:0}
+.ica-balance-negative{color:#9b5146}.ica-balance-positive{color:#287454}
+.ica-table-unit{margin:0 0 6px;color:var(--muted);font-size:9px}
+.ica-import-uses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ica-import-use{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f6f7f3;border:1px solid var(--line);border-radius:4px;padding:10px}
+.ica-import-use strong{display:block;color:var(--forest);font-size:10px;line-height:1.45}
+.ica-import-use small{display:block;color:var(--muted);font-size:9px;margin-top:3px}
+.ica-import-use b{color:var(--forest);font:16px Georgia,serif;white-space:nowrap}
+.ica-pulse-note{margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.65}
+@media(max-width:850px){.ica-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ica-breakdown{grid-template-columns:1fr}.ica-pulse-head{display:block}.ica-pulse-head>a{display:inline-block;margin-top:10px}}
+@media(max-width:560px){.ica-pulse{padding:13px}.ica-kpi{padding:11px}.ica-kpi strong{font-size:21px}.ica-import-uses{grid-template-columns:1fr}.ica-import-use{align-items:flex-start}.ica-import-use b{font-size:15px}}
+</style>
 </head>
 <body data-page="estrategicos">
 <header><div class="wrap nav"><a class="brand" href="../"><img class="brandmark" src="../assets/mapa-federal.svg" alt="" width="38" height="38" decoding="async"><span>MAPA FEDERAL</span></a><nav class="navlinks"><a href="/mapafederal/foco-escobar/">Foco Escobar</a><a href="/mapafederal/radar-norte/">Radar Norte</a><a href="/mapafederal/investment-finder/">IA Finder Bs. As.</a><a href="/mapafederal/nodos-estrategicos/">Invertí en Argentina</a></nav><a class="nav-cta" href="/mapafederal/#explorador">Explorar Argentina ↗</a><label class="language-switch" for="language-select"><span class="sr-only">Language</span><select id="language-select" aria-label="Seleccionar idioma"><option value="es">ES</option><option value="en">EN</option></select></label></div></header>
@@ -171,6 +207,19 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
   </div>
   <div class="rigi-regulatory-grid" id="rigi-regulatory-grid" aria-live="polite"><div class="empty">Cargando actualizaciones normativas…</div></div>
   <p class="rigi-regulatory-note" id="rigi-regulatory-note">La lectura empresarial es orientativa. La elegibilidad, los requisitos y los efectos de cada norma requieren análisis individual de la documentación y del texto vigente.</p>
+</div>
+<div class="ica-pulse" id="ica-pulse" aria-label="Pulso nacional del comercio exterior" aria-busy="true">
+  <div class="ica-pulse-head">
+    <div><span class="micro">INDEC · Último corte mensual disponible · Cifras estimadas y provisorias</span><h3>Pulso del comercio exterior · octubre de 2026</h3><p>Comercio de bienes a escala nacional, con comparación interanual y acumulado enero-octubre. Este corte complementa los perfiles OPEX: no asigna exportaciones a provincias.</p></div>
+    <a id="ica-source" href="https://www.indec.gob.ar/uploads/informesdeprensa/ica_11_262BEEC7410A.pdf" target="_blank" rel="noopener noreferrer">Informe técnico oficial ↗</a>
+  </div>
+  <div class="ica-kpis" id="ica-kpis" aria-live="polite"><div class="empty">Cargando indicadores nacionales…</div></div>
+  <div class="ica-breakdown">
+    <section class="ica-subpanel" aria-label="Exportaciones por grandes rubros"><h4>Exportaciones por grandes rubros</h4><div id="ica-rubros" aria-live="polite"><div class="empty">Cargando composición exportadora…</div></div></section>
+    <section class="ica-subpanel" aria-label="Principales socios comerciales"><h4>Principales socios comerciales</h4><p class="ica-table-unit">Millones de USD</p><div class="ica-table-wrap"><table class="ica-table"><thead><tr><th>Socio</th><th>Export.</th><th>Import.</th><th>Saldo</th></tr></thead><tbody id="ica-partners"><tr><td colspan="4">Cargando socios…</td></tr></tbody></table></div></section>
+  </div>
+  <section class="ica-subpanel" aria-label="Importaciones por uso económico"><h4>Importaciones por uso económico</h4><div class="ica-import-uses" id="ica-import-uses" aria-live="polite"><div class="empty">Cargando usos económicos…</div></div></section>
+  <p class="ica-pulse-note" id="ica-pulse-note">Cargando fuente, período, verificación y límites estadísticos.</p>
 </div>
 <div class="poi-tools"><p id="poi-count">Puntos seleccionados</p><input id="poi-search" placeholder="Filtrar por nombre o provincia" aria-label="Buscar en el directorio"><select id="poi-province" aria-label="Filtrar directorio por provincia"><option value="Todas">Todas las provincias</option></select><select id="poi-type" aria-label="Filtrar directorio por categoría"><option value="Todos">Todas las categorías</option></select><button type="button" id="export-nodes" class="export-btn">Exportar nodos CSV</button><span id="nodes-export-status" class="micro" role="status" aria-live="polite"></span></div><div class="province-card" id="province-card" aria-live="polite">Elegí una provincia para consultar la cobertura de nodos registrada en el catálogo. Esta ficha no reemplaza un informe territorial integral.</div><div style="overflow-x:auto"><table class="poi-table"><thead><tr><th>Ubicación</th><th>Provincia</th><th>Tipo</th><th>Referencia</th></tr></thead><tbody id="poi-body"></tbody></table></div><nav class="poi-pagination" aria-label="Paginación del directorio de nodos"><button type="button" id="poi-prev" disabled>← Anterior</button><span class="poi-page-status" id="poi-page-status" role="status" aria-live="polite">Página 1</span><button type="button" id="poi-next" disabled>Siguiente →</button></nav></div></section>
 <section class="profiles" id="perfiles"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / Perfil económico provincial</div><h2>24 jurisdicciones. Datos comparables.</h2></div><p>Exportaciones de bienes por provincia, con cifras oficiales del INDEC para 2025. Cada perfil enlaza además a la ficha provincial 2025 del Ministerio de Economía.</p></div><div class="profiles-tools"><input id="profile-search" type="search" placeholder="Buscar provincia" aria-label="Buscar provincia"><select id="profile-region" aria-label="Filtrar perfiles por región"><option value="Todas">Todas las regiones</option></select><select id="profile-sector" aria-label="Filtrar por rubro exportador predominante"><option value="Todas">Todos los rubros predominantes</option><option value="PP">Productos primarios (PP)</option><option value="MOA">Manufacturas agropecuarias (MOA)</option><option value="MOI">Manufacturas industriales (MOI)</option><option value="CyE">Combustibles y energía (CyE)</option></select><span id="profile-count" class="micro">24 jurisdicciones</span><button type="button" id="export-profiles" class="export-btn">Exportar perfiles CSV</button><span id="profiles-export-status" class="micro" role="status" aria-live="polite"></span></div><div class="brief-builder" aria-label="Generador de ficha de prospección territorial">
@@ -319,6 +368,72 @@ async function loadRigiRegulatoryUpdates(){
   }catch(error){
     grid.innerHTML='<div class="empty">No se pudo cargar el radar normativo. Consultá los textos oficiales del RIGI y del BCRA.</div>';
     note.textContent="No se pudo validar el catálogo normativo.";
+    root.setAttribute("aria-busy","false");
+  }
+}
+async function loadIcaNationalPulse(){
+  const root=document.getElementById("ica-pulse");
+  const kpis=document.getElementById("ica-kpis");
+  const rubros=document.getElementById("ica-rubros");
+  const partners=document.getElementById("ica-partners");
+  const imports=document.getElementById("ica-import-uses");
+  const note=document.getElementById("ica-pulse-note");
+  const source=document.getElementById("ica-source");
+  try{
+    const response=await fetch("../data/ica-national-pulse-2026.json",{cache:"no-store"});
+    if(!response.ok)throw new Error("No se pudo cargar el pulso nacional del ICA");
+    const data=await response.json();
+    const validDate=value=>typeof value==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&new Date(value+"T00:00:00Z").toISOString().slice(0,10)===value;
+    if(data.schemaVersion!==1||data.scope!=="national"||data.dataStatus!=="estimated"||data.publisher!=="INDEC")throw new Error("Contrato del ICA inválido");
+    if(!validDate(data.published)||!validDate(data.updatedAt)||data.verification?.status!=="verified"||data.verification.checkedAt!==data.updatedAt)throw new Error("Fechas o verificación del ICA inválidas");
+    if(!Array.isArray(data.exportRubros)||data.exportRubros.length!==4||!Array.isArray(data.importUses)||data.importUses.length!==7||!Array.isArray(data.partners)||data.partners.length!==5)throw new Error("Cobertura del ICA incompleta");
+    const sourceUrl=safeUrl(data.sourceUrl),interactiveUrl=safeUrl(data.interactiveUrl);
+    if(sourceUrl==="#"||interactiveUrl==="#")throw new Error("Las fuentes del ICA deben usar HTTPS");
+    const seen=new Set();
+    for(const item of [...data.exportRubros,...data.importUses,...data.partners]){
+      if(!item||typeof item.id!=="string"||seen.has(item.id)||!item.label)throw new Error("ID ausente o duplicado en el ICA");
+      seen.add(item.id);
+    }
+    for(const item of [...data.exportRubros,...data.importUses]){
+      if(!Number.isFinite(item.valueUsdMillions)||item.valueUsdMillions<0||!Number.isFinite(item.sharePct)||item.sharePct<0||item.sharePct>100||!Number.isFinite(item.yearOnYearPct))throw new Error("Valor de rubro inválido");
+    }
+    for(const item of data.partners)for(const key of ["exportsUsdMillions","importsUsdMillions","balanceUsdMillions"])if(!Number.isFinite(item[key]))throw new Error("Valor de socio inválido");
+    for(const group of [data.monthly,data.yearToDate])for(const key of ["exportsUsdMillions","importsUsdMillions","tradeBalanceUsdMillions","tradeVolumeUsdMillions","exportsYearOnYearPct","importsYearOnYearPct"])if(!Number.isFinite(group[key]))throw new Error("Indicador agregado inválido");
+    const sum=(items,key)=>items.reduce((total,item)=>total+item[key],0);
+    if(Math.abs(sum(data.exportRubros,"valueUsdMillions")-data.monthly.exportsUsdMillions)>1||Math.abs(sum(data.importUses,"valueUsdMillions")-data.monthly.importsUsdMillions)>1)throw new Error("Los rubros no concilian con el total mensual");
+    if(Math.abs(sum(data.exportRubros,"sharePct")-100)>.2||!data.verification.scope.includes("no atribuye exportaciones a provincias"))throw new Error("Participación o alcance territorial inválido");
+    const integer=value=>new Intl.NumberFormat("es-AR",{maximumFractionDigits:0}).format(value);
+    const decimal=value=>new Intl.NumberFormat("es-AR",{minimumFractionDigits:1,maximumFractionDigits:1}).format(Math.abs(value));
+    const money=value=>"US$ "+integer(value)+" M";
+    const signed=value=>(value>0?"+":value<0?"−":"")+decimal(value);
+    const pct=value=>signed(value)+"%";
+    const metric=(label,value,change)=>'<article class="ica-kpi"><span>'+escapeHtml(label)+'</span><strong>'+money(value)+'</strong><small>'+pct(change)+' · <span>variación interanual</span></small></article>';
+    kpis.innerHTML=
+      metric("Exportaciones · octubre",data.monthly.exportsUsdMillions,data.monthly.exportsYearOnYearPct)+
+      metric("Importaciones · octubre",data.monthly.importsUsdMillions,data.monthly.importsYearOnYearPct)+
+      '<article class="ica-kpi"><span>Saldo comercial · octubre</span><strong>'+money(data.monthly.tradeBalanceUsdMillions)+'</strong><small>Superávit mensual</small></article>'+
+      metric("Exportaciones · enero-octubre",data.yearToDate.exportsUsdMillions,data.yearToDate.exportsYearOnYearPct)+
+      metric("Importaciones · enero-octubre",data.yearToDate.importsUsdMillions,data.yearToDate.importsYearOnYearPct)+
+      '<article class="ica-kpi"><span>Saldo comercial · enero-octubre</span><strong>'+money(data.yearToDate.tradeBalanceUsdMillions)+'</strong><small>Superávit acumulado</small></article>';
+    rubros.innerHTML=data.exportRubros.map(item=>{
+      const width=Math.max(0,Math.min(100,item.sharePct));
+      return '<div class="ica-rubro"><div class="ica-rubro-head"><span>'+escapeHtml(item.label)+'</span><strong>'+money(item.valueUsdMillions)+' · '+decimal(item.sharePct)+'%</strong></div><div class="ica-rubro-track" aria-hidden="true"><span style="width:'+width.toFixed(1)+'%"></span></div><small>'+pct(item.yearOnYearPct)+' · <span>interanual</span></small></div>';
+    }).join("");
+    partners.innerHTML=data.partners.map(item=>{
+      const balanceClass=item.balanceUsdMillions<0?"ica-balance-negative":"ica-balance-positive";
+      const balancePrefix=item.balanceUsdMillions<0?"−":item.balanceUsdMillions>0?"+":"";
+      return '<tr><td>'+escapeHtml(item.label)+'</td><td>'+integer(item.exportsUsdMillions)+'</td><td>'+integer(item.importsUsdMillions)+'</td><td class="'+balanceClass+'">'+balancePrefix+integer(Math.abs(item.balanceUsdMillions))+'</td></tr>';
+    }).join("");
+    imports.innerHTML=data.importUses.map(item=>'<article class="ica-import-use"><div><strong>'+escapeHtml(item.label)+'</strong><small>'+decimal(item.sharePct)+'% · '+pct(item.yearOnYearPct)+' · <span>interanual</span></small></div><b>'+money(item.valueUsdMillions)+'</b></article>').join("");
+    source.href=sourceUrl;
+    note.innerHTML='<span>'+escapeHtml(data.publisher)+'</span> · <span>Publicado:</span> '+escapeHtml(data.published)+' · <span>Verificado:</span> '+escapeHtml(data.verification.checkedAt)+'. '+escapeHtml(data.verification.scope)+' <a href="'+escapeHtml(interactiveUrl)+'" target="_blank" rel="noopener noreferrer">Serie interactiva ↗</a>';
+    root.setAttribute("aria-busy","false");
+  }catch(error){
+    kpis.innerHTML='<div class="empty">El corte nacional del ICA no está disponible.</div>';
+    rubros.innerHTML='<div class="empty">No se pudo validar la composición exportadora.</div>';
+    partners.innerHTML='<tr><td colspan="4">No se pudieron validar los socios comerciales.</td></tr>';
+    imports.innerHTML='<div class="empty">No se pudieron validar los usos económicos.</div>';
+    note.textContent="No se pudo validar el corte nacional del ICA.";
     root.setAttribute("aria-busy","false");
   }
 }
@@ -648,6 +763,7 @@ loadNews();
 loadProfiles();
 loadRegionalOpex();
 loadRigiRegulatoryUpdates();
+loadIcaNationalPulse();
 loadInvestmentFinder();
 loadModules();
 </script>

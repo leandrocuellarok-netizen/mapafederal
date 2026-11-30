@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "title": "Pulso del comercio exterior argentino",
+  "period": "Octubre de 2026",
+  "published": "2026-11-19",
+  "updatedAt": "2026-11-30",
+  "publisher": "INDEC",
+  "scope": "national",
+  "dataStatus": "estimated",
+  "unit": "millones de USD",
+  "sourceName": "INDEC — Dirección Nacional de Estadísticas del Sector Externo y Cuentas Internacionales",
+  "sourceUrl": "https://www.indec.gob.ar/uploads/informesdeprensa/ica_11_262BEEC7410A.pdf",
+  "interactiveUrl": "https://www.indec.gob.ar/ftp/ica_digital/ica_d_11_262BEEC7410A/",
+  "sourcePages": [
+    3,
+    4
+  ],
+  "methodology": "Cifras estimadas de comercio exterior de bienes. Los valores se expresan en millones de USD corrientes; las variaciones son interanuales. El acumulado compara enero-octubre de 2026 con igual período de 2025.",
+  "monthly": {
+    "period": "Octubre de 2026",
+    "exportsUsdMillions": 10061,
+    "exportsYearOnYearPct": 26.4,
+    "importsUsdMillions": 6668,
+    "importsYearOnYearPct": -6.7,
+    "tradeBalanceUsdMillions": 3394,
+    "tradeVolumeUsdMillions": 16729
+  },
+  "yearToDate": {
+    "period": "Enero-octubre de 2026",
+    "exportsUsdMillions": 87328,
+    "exportsYearOnYearPct": 22.1,
+    "importsUsdMillions": 62760,
+    "importsYearOnYearPct": -2.9,
+    "tradeBalanceUsdMillions": 24568,
+    "tradeVolumeUsdMillions": 150088
+  },
+  "exportRubros": [
+    {
+      "id": "moa",
+      "label": "Manufacturas de origen agropecuario",
+      "valueUsdMillions": 3314,
+      "sharePct": 32.9,
+      "yearOnYearPct": 18.8
+    },
+    {
+      "id": "pp",
+      "label": "Productos primarios",
+      "valueUsdMillions": 2328,
+      "sharePct": 23.1,
+      "yearOnYearPct": 22.3
+    },
+    {
+      "id": "moi",
+      "label": "Manufacturas de origen industrial",
+      "valueUsdMillions": 2685,
+      "sharePct": 26.7,
+      "yearOnYearPct": 13.1
+    },
+    {
+      "id": "cye",
+      "label": "Combustibles y energía",
+      "valueUsdMillions": 1734,
+      "sharePct": 17.2,
+      "yearOnYearPct": 93.9
+    }
+  ],
+  "importUses": [
+    {
+      "id": "capital",
+      "label": "Bienes de capital",
+      "valueUsdMillions": 1378,
+      "sharePct": 20.7,
+      "yearOnYearPct": 2.9
+    },
+    {
+      "id": "intermediate",
+      "label": "Bienes intermedios",
+      "valueUsdMillions": 2416,
+      "sharePct": 36.2,
+      "yearOnYearPct": 1.9
+    },
+    {
+      "id": "fuels",
+      "label": "Combustibles y lubricantes",
+      "valueUsdMillions": 134,
+      "sharePct": 2,
+      "yearOnYearPct": -33.2
+    },
+    {
+      "id": "parts",
+      "label": "Piezas y accesorios para bienes de capital",
+      "valueUsdMillions": 1158,
+      "sharePct": 17.4,
+      "yearOnYearPct": -17.3
+    },
+    {
+      "id": "consumer",
+      "label": "Bienes de consumo",
+      "valueUsdMillions": 1059,
+      "sharePct": 15.9,
+      "yearOnYearPct": -11.3
+    },
+    {
+      "id": "vehicles",
+      "label": "Vehículos automotores de pasajeros",
+      "valueUsdMillions": 413,
+      "sharePct": 6.2,
+      "yearOnYearPct": -24.2
+    },
+    {
+      "id": "other",
+      "label": "Resto de importaciones (1)",
+      "valueUsdMillions": 109,
+      "sharePct": 1.6,
+      "yearOnYearPct": 11.4
+    }
+  ],
+  "partners": [
+    {
+      "id": "china",
+      "label": "China",
+      "exportsUsdMillions": 1326,
+      "importsUsdMillions": 1726,
+      "balanceUsdMillions": -400
+    },
+    {
+      "id": "brazil",
+      "label": "Brasil",
+      "exportsUsdMillions": 1269,
+      "importsUsdMillions": 1425,
+      "balanceUsdMillions": -156
+    },
+    {
+      "id": "european-union",
+      "label": "Unión Europea",
+      "exportsUsdMillions": 1142,
+      "importsUsdMillions": 864,
+      "balanceUsdMillions": 277
+    },
+    {
+      "id": "united-states",
+      "label": "Estados Unidos",
+      "exportsUsdMillions": 820,
+      "importsUsdMillions": 570,
+      "balanceUsdMillions": 250
+    },
+    {
+      "id": "chile",
+      "label": "Chile",
+      "exportsUsdMillions": 626,
+      "importsUsdMillions": 92,
+      "balanceUsdMillions": 534
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "checkedAt": "2026-11-30",
+    "scope": "Se cotejaron el resumen ejecutivo y los cuadros del informe técnico de octubre de 2026 del INDEC: exportaciones, importaciones, saldo, acumulados enero-octubre, grandes rubros, usos económicos y cinco socios principales. El informe presenta cifras estimadas y provisorias. Este corte nacional no atribuye exportaciones a provincias ni reemplaza el OPEX semestral o anual. Los totales pueden diferir por redondeo."
+  },
+  "notes": [
+    "Los datos de 2026 están identificados como provisorios en el informe.",
+    "Los totales de rubros y usos económicos pueden diferir en una unidad por redondeo.",
+    "El ICA es nacional; no se deben imputar estos valores a provincias. Para origen provincial corresponde consultar OPEX."
+  ]
+}
