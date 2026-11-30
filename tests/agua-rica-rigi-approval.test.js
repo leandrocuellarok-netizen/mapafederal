@@ -60,7 +60,7 @@ assert.equal(stageLabel("approved"), "Aprobado por RIGI / PEELP");
 const filterStart = page.indexOf("function filterInvestmentOpportunities(records,filters){");
 const filterEnd = page.indexOf("\nfunction investmentStageLabel", filterStart);
 assert.ok(filterStart >= 0 && filterEnd > filterStart, "Debe existir el filtro federal de oportunidades.");
-const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es").trim();
+const normalizeText = value => String(value ?? "").toLocaleLowerCase("es").trim();
 const filter = vm.runInNewContext("(" + page.slice(filterStart, filterEnd) + ")", { normalizeText });
 const approved = filter(catalog.opportunities, { query: "Agua Rica", scope: "all", sector: "all", jurisdiction: "all", stage: "approved", status: "all" });
 assert.deepEqual(Array.from(approved).map(item => item.id), [agua.id]);
