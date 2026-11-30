@@ -23,7 +23,7 @@
       let parsed;try{parsed=new URL(source.sourceUrl);}catch(_){throw new Error("URL de fuente inválida");}
       if(parsed.protocol!=="https:")throw new Error("Las fuentes deben usar HTTPS");
       if(urls.has(source.sourceUrl))throw new Error("URL de fuente duplicada");urls.add(source.sourceUrl);
-      if(!isoDate(source.publishedAt)||!isoDate(source.checkedAt)||source.checkedAt<source.publishedAt||source.checkedAt>data.updatedAt)throw new Error("Fechas de fuente inválidas");
+      const publicationDateAvailable=isoDate(source.publishedAt);const publicationDateUndisclosed=source.publishedAt===null&&source.publicationDateStatus==="not_disclosed";if((!publicationDateAvailable&&!publicationDateUndisclosed)||!isoDate(source.checkedAt)||(publicationDateAvailable&&source.checkedAt<source.publishedAt)||source.checkedAt>data.updatedAt)throw new Error("Fechas de fuente inválidas");
       if(typeof source.sourceName!=="string"||!source.sourceName.trim()||typeof source.scope!=="string"||!source.scope.trim())throw new Error("Falta el nombre o alcance de la fuente");
     }
     const usedMetrics=new Set(),metricSectionSources=new Map();
@@ -46,6 +46,12 @@
         let registrationUrl;try{registrationUrl=new URL(section.registrationUrl);}catch(_){throw new Error("URL de inscripción inválida");}
         if(registrationUrl.protocol!=="https:")throw new Error("La URL de inscripción debe usar HTTPS");
         if(urls.has(section.registrationUrl))throw new Error("URL de inscripción duplicada");urls.add(section.registrationUrl);
+      }
+      if(section.agenda){
+        const agenda=section.agenda,time=/^(?:[01]\d|2[0-3]):[0-5]\d$/;
+        if(!upcoming||![agenda.startTime,agenda.endTime,agenda.accreditationStart,agenda.accreditationEnd,agenda.b2bStart,agenda.b2bEnd].every(value=>typeof value==="string"&&time.test(value)))throw new Error("Horario de agenda inválido");
+        if(!(agenda.startTime<=agenda.accreditationStart&&agenda.accreditationStart<agenda.accreditationEnd&&agenda.accreditationEnd<=agenda.b2bStart&&agenda.b2bStart<agenda.b2bEnd&&agenda.b2bEnd<=agenda.endTime))throw new Error("Secuencia de agenda inválida");
+        if(!isoDate(agenda.checkedAt)||agenda.checkedAt>data.updatedAt||!sources.has(agenda.sourceId)||!section.sourceIds.includes(agenda.sourceId))throw new Error("Fuente o fecha de agenda inválida");
       }
     }
     if(usedMetrics.size!==data.metrics.length)throw new Error("Hay métricas sin sección");
@@ -73,8 +79,14 @@
     return node;
   }
   function dateLabel(value){return value.split("-").reverse().join("/");}
-  function render(root,data){
+  function argentinaDate(value){
+    const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(value);
+    const date=Object.fromEntries(parts.map(part=>[part.type,part.value]));
+    return date.year+"-"+date.month+"-"+date.day;
+  }
+  function render(root,data,now){
     validate(data);
+    const today=argentinaDate(now||new Date());
     const sourceMap=new Map(data.sources.map(source=>[source.id,source]));
     const metricMap=new Map(data.metrics.map(metric=>[metric.id,metric]));
     root.replaceChildren();
@@ -83,11 +95,24 @@
       article.append(element("h4","",section.title));
       const meta=element("p","rigi-supplier-section-meta");
       if(section.eventStatus==="upcoming"){
-        meta.append(element("span","rigi-supplier-event-status",section.date>=data.updatedAt?"Próximo encuentro":"Fecha programada transcurrida; resultado no verificado"));
+        meta.append(element("span","rigi-supplier-event-status",section.date>=today?"Próximo encuentro":"Fecha programada transcurrida; resultado no verificado"));
         const eventDate=element("time","",dateLabel(section.date));eventDate.dateTime=section.date;
         meta.append(eventDate,element("span","",section.location));
       }else meta.textContent=dateLabel(section.date)+" · "+section.location;
       article.append(meta,element("p","rigi-supplier-section-description",section.description));
+      if(section.agenda){
+        const agenda=section.agenda,box=element("div","rigi-supplier-agenda");
+        box.append(element("h5","","Agenda y sede oficial"));
+        const gridAgenda=element("div","rigi-supplier-agenda-grid");
+        const addAgendaRow=(label,value)=>{const row=element("div","rigi-supplier-agenda-row");row.append(element("strong","",label),element("span","",value));gridAgenda.append(row);};
+        addAgendaRow("Acreditaciones",agenda.accreditationStart+"–"+agenda.accreditationEnd);
+        addAgendaRow("Jornada general",agenda.startTime+"–"+agenda.endTime);
+        addAgendaRow("Reuniones B2B",agenda.b2bStart+"–"+agenda.b2bEnd);
+        box.append(gridAgenda);
+        const agendaSource=sourceMap.get(agenda.sourceId),agendaLink=element("a","rigi-supplier-agenda-link","Ver agenda oficial ↗");
+        agendaLink.href=agendaSource.sourceUrl;agendaLink.target="_blank";agendaLink.rel="noopener noreferrer";box.append(agendaLink);
+        article.append(box);
+      }
       const grid=element("div","rigi-supplier-metrics");
       section.metricIds.forEach(id=>{
         const metric=metricMap.get(id),card=element("div","rigi-supplier-metric");
@@ -103,8 +128,9 @@
           row.append(element("strong","",label),element("span","",status));
           const date=element("time","",dateLabel(deadline));date.dateTime=deadline;row.append(date);box.append(row);
         };
-        const b2bStatus=registration.checkedAt>registration.businessRoundsDeadline?"Inscripción cerrada":registration.checkedAt===registration.businessRoundsDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
-        const participantStatus=registration.checkedAt>registration.participantDeadline?"Plazo finalizado":registration.checkedAt===registration.participantDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
+        const statusDate=today<registration.checkedAt?registration.checkedAt:today;
+        const b2bStatus=statusDate>registration.businessRoundsDeadline?"Inscripción cerrada":statusDate===registration.businessRoundsDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
+        const participantStatus=statusDate>registration.participantDeadline?"Plazo finalizado":statusDate===registration.participantDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
         addRow("Reuniones B2B",registration.businessRoundsDeadline,b2bStatus);
         addRow("Asistencia como participante",registration.participantDeadline,participantStatus);
         box.append(element("p","rigi-supplier-registration-note",registration.participantScope));
@@ -118,8 +144,13 @@
       section.sourceIds.forEach(id=>{
         const source=sourceMap.get(id),link=element("a","",source.sourceName+" ↗");
         link.href=source.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";links.append(link);
-        const published=element("span","","Fuente oficial · publicada"),publishedDate=element("time","",dateLabel(source.publishedAt));
-        publishedDate.dateTime=source.publishedAt;links.append(published,publishedDate);
+        if(source.publishedAt){
+          const published=element("span","","Fuente oficial · publicada"),publishedDate=element("time","",dateLabel(source.publishedAt));
+          publishedDate.dateTime=source.publishedAt;links.append(published,publishedDate);
+        }else{
+          const checked=element("span","","Fuente oficial · fecha de publicación no informada · consultada"),checkedDate=element("time","",dateLabel(source.checkedAt));
+          checkedDate.dateTime=source.checkedAt;links.append(checked,checkedDate);
+        }
       });
       article.append(links);root.append(article);
     });
