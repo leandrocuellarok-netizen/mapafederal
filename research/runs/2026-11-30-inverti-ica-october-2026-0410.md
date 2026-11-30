@@ -5,7 +5,8 @@
 - HEAD previo de `main`: `236a478a66155a32536a2928373b512c17172ae5`
 - Rama de trabajo: `automation/inverti-ica-october-2026`
 - HEAD de la rama antes de esta bitácora: `618050e95f16ceecea8c04ed36ce3292569983f2`
-- PR: pendiente de creación e integración
+- PR: [#63 abierto](https://github.com/leandrocuellarok-netizen/mapafederal/pull/63), pendiente de integración
+- HEAD actualizado de la rama tras correcciones: `092698ee1f776d3ff8f5f6bc6df7cd10174f6373`
 - Workflow/Pages de esta mejora: pendientes de ejecución en `main`
 
 ## Mejora incorporada
@@ -44,8 +45,8 @@ Las cifras 2026 están identificadas como estimadas/provisorias. Los rubros de i
 - IDs únicos en rubros, usos y socios.
 - Exportaciones por rubro concilian con el total mensual; importaciones presentan diferencia de redondeo de USD 1 millón.
 - Prueba dedicada ejecutada sobre los contenidos reales de la rama en prevalidación: aserciones aprobadas.
-- JavaScript inline de la página parseado sin errores.
-- Comparación de rama contra base: seis commits por delante, cero por detrás; cinco archivos cambiados, todos dentro del alcance permitido.
+- JavaScript inline de la página y `assets/i18n.js` parseados sin errores.
+- Comparación de rama contra base: nueve commits por delante, cero por detrás; cinco archivos cambiados, todos dentro del alcance permitido.
 - GitHub Actions y GitHub Pages para esta mejora: pendientes hasta integrar a `main`.
 
 ## Límites y brechas
