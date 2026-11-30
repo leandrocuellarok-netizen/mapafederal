@@ -32,7 +32,7 @@
     "sourceId": "catalogo-agrupamientos-industriales",
     "resourceSourceId": "csv-agrupamientos-industriales",
     "previewStatus": "unavailable",
-    "note": "El catálogo declara actualización al 20/05/2026. La vista previa del CSV no estuvo disponible en la consulta del 29/11/2026; no se importaron registros individuales ni se asignaron agrupamientos a municipios a partir de ese recurso.",
+    "note": "El catálogo declara actualización al 20/05/2026. La vista previa del CSV no estuvo disponible en la consulta del 30/11/2026; no se importaron registros individuales ni se asignaron agrupamientos a municipios a partir de ese recurso.",
     "checkedAt": "2026-11-30"
   },
   "program": {
@@ -112,7 +112,7 @@
       "lastModifiedAt": "2026-05-20",
       "checkedAt": "2026-11-30",
       "previewStatus": "unavailable",
-      "note": "La descarga y la vista previa no pudieron inspeccionarse en esta consulta; no se importan registros individuales."
+      "note": "La vista previa del CSV continúa no disponible; la descarga directa no pudo recuperarse para inspeccionar el contenido en la consulta del 30/11/2026. No se importaron registros individuales."
     },
     {
       "id": "comunicacion-industrial-2025",
