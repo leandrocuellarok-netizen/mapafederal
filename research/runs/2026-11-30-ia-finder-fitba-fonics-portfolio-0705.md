@@ -42,10 +42,20 @@
 
 ## Integración y publicación
 
-- Commit funcional: pendiente de creación.
-- PR: pendiente.
-- Workflow de validación: pendiente.
-- Job de Pages y artefacto: pendiente.
-- Verificación HTTP independiente de la página publicada: pendiente.
+- PR [#68 integrado por squash](https://github.com/leandrocuellarok-netizen/mapafederal/pull/68).
+- Commit funcional integrado: `7d4c07bc4481e53ce8d671abb71e8a2a419032fd`.
+- Commit de corrección previo al merge: `04782a8b5f61a579af89169e23e3b625648f7190` (validador de fechas ISO estricto y advertencia territorial explícita).
+- Workflow [#46398513367](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46398513367): completado con `success`.
+- Job `validate`: success; el test específico FITBA/FONICS fue exitoso.
+- Job `deploy`: success; `Setup Pages`, `Upload artifact` y `Deploy to GitHub Pages` completados.
+- GitHub Actions confirmó la publicación del artefacto en Pages.
+- Verificación HTTP independiente de la URL pública: intentada, pero la página no fue accesible desde el verificador web; no se certifica el renderizado servido por CDN.
+- HEAD de `main` al cierre funcional: `7d4c07bc4481e53ce8d671abb71e8a2a419032fd`.
 
-La sección `nodos-estrategicos/` no se modifica en esta ejecución. La automatización anterior del mapa nacional permanece pausada e intacta.
+## Fuentes primarias
+
+- Anuncio conjunto FITBA + FONICS, 16/11/2026: https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_anunci%C3%B3_una_inversi%C3%B3n_de_3800_millones_para_financiar
+- Quinta convocatoria FITBA, 06/08/2026: https://gba.gob.ar/produccion/noticias/fitba_mantuvo_su_nivel_de_convocatoria_y_financiar%C3%A1_proyectos_por_3500_millones
+- Adjudicación FONICS, 21/10/2026: https://gba.gob.ar/produccion/noticias/la_provincia_adjudic%C3%B3_32_proyectos_en_la_primera_convocatoria_del_fonics
+
+La sección `nodos-estrategicos/` no se modifica en esta ejecución. La próxima prioridad de rotación es Invertí en Argentina. La automatización anterior del mapa nacional permanece pausada e intacta.
