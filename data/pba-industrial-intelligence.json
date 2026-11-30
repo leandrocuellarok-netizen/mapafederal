@@ -169,6 +169,22 @@
       "publishedAt": "2025-03-10",
       "checkedAt": "2026-11-30",
       "note": "El texto original detalla el ANR de ARS 26.903.812,05 aprobado en 2022, desembolsos en dos etapas, adenda de 2024, acta de inspección del 15/10/2024, obras terminadas y cierre administrativo."
+    },
+    {
+      "id": "resolucion-general-alvarado-arriba-parques-343-2024",
+      "name": "SINDMA PBA — Resolución 343/2024: segundo pago al Sector Industrial Planificado Miramar",
+      "url": "https://normas.gba.gob.ar/ar-b/resolucion/2024/343/457638",
+      "publishedAt": "2024-09-13",
+      "checkedAt": "2026-11-30",
+      "note": "El resumen oficial indica que se autorizó el segundo pago del aporte no reintegrable a favor de la Municipalidad de General Alvarado para obras en el Sector Industrial Planificado Miramar."
+    },
+    {
+      "id": "resolucion-general-alvarado-arriba-parques-343-2024-pdf",
+      "name": "Provincia de Buenos Aires — Resolución 343/2024, texto original del segundo pago a General Alvarado",
+      "url": "https://normas.gba.gob.ar/documentos/BlWeevhY.pdf",
+      "publishedAt": "2024-09-13",
+      "checkedAt": "2026-11-30",
+      "note": "El texto original identifica el convenio firmado el 03/11/2022, el ANR de hasta ARS 20.860.000, la rendición del primer desembolso de ARS 14.602.000 y la autorización para efectuar el segundo pago de ARS 6.258.000. No acredita la transferencia efectiva de la segunda etapa ni el cierre de obra."
     }
   ],
   "documentedCases": [
@@ -299,6 +315,74 @@
         "arriba-parques-ayacucho-closure-72-2025",
         "arriba-parques-ayacucho-closure-72-2025-pdf"
       ]
+    },
+    {
+      "id": "arriba-parques-miramar-second-installment-authorized-2024",
+      "programId": "arriba-parques",
+      "name": "Sector Industrial Planificado Miramar",
+      "municipality": "General Alvarado",
+      "province": "Buenos Aires",
+      "scope": "municipal",
+      "status": "second-installment-authorized",
+      "statusLabel": "Segunda etapa del ANR autorizada; transferencia efectiva y terminación de obra no verificadas",
+      "approvedGrant": {
+        "value": 20860000,
+        "currency": "ARS",
+        "nominalYear": 2022,
+        "label": "Aporte no reintegrable provincial aprobado en 2022",
+        "note": "El convenio citado por la Resolución 343/2024 previó asistencia provincial de hasta ARS 20.860.000. La adenda de 2024 ajustó la contrapartida municipal. Importe nominal histórico: no equivale al costo final actualizado ni acredita el pago total."
+      },
+      "financialStages": [
+        {
+          "id": "first-installment-70",
+          "label": "Primera etapa (70%) · rendición presentada",
+          "value": 14602000,
+          "currency": "ARS",
+          "status": "rendition-submitted",
+          "note": "El considerando de la Resolución 343/2024 registra que el municipio presentó la rendición del primer desembolso por ARS 14.602.000. La ficha no interpreta esa referencia como una auditoría independiente de cada gasto."
+        },
+        {
+          "id": "second-installment-30",
+          "label": "Segunda etapa (30%) · pago autorizado",
+          "value": 6258000,
+          "currency": "ARS",
+          "status": "payment-authorized",
+          "note": "El artículo 1 autoriza a efectuar el pago de ARS 6.258.000. La autorización administrativa no prueba que la transferencia bancaria se haya concretado."
+        }
+      ],
+      "plannedWorks": [
+        "Cerco perimetral",
+        "Cordón perimetral",
+        "Portón de acceso"
+      ],
+      "finalVerifiedWorks": [],
+      "milestones": [
+        {
+          "date": "2022-11-03",
+          "label": "Convenio suscripto",
+          "detail": "El texto original de la Resolución 343/2024 indica que el convenio entre el Ministerio y la Municipalidad de General Alvarado fue firmado el 03/11/2022 para obras de cerco, cordón perimetral y portón de acceso, con asistencia provincial de hasta ARS 20.860.000."
+        },
+        {
+          "date": "2024-09-04",
+          "label": "Segunda etapa autorizada",
+          "detail": "La Resolución 343/2024 autorizó a efectuar el pago de ARS 6.258.000 (30%). El considerando cita la rendición del primer desembolso de ARS 14.602.000 (70%) presentada por el municipio."
+        }
+      ],
+      "cautions": [
+        "No se verificó el acreditamiento bancario del segundo desembolso autorizado.",
+        "No se localizó acta de inspección ni acto de cierre del convenio en las fuentes consultadas.",
+        "El monto de ARS 20.860.000 es nominal y corresponde al convenio de 2022; no representa el costo final actualizado de la obra.",
+        "No se incorporan empresas radicadas, lotes disponibles, empleo ni capacidad operativa porque no fueron acreditados por estas fuentes."
+      ],
+      "sourceIds": [
+        "resolucion-general-alvarado-arriba-parques-343-2024",
+        "resolucion-general-alvarado-arriba-parques-343-2024-pdf"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "La ficha verifica el convenio de 2022, su objeto, el monto provincial previsto, la presentación de la rendición del primer desembolso y la autorización administrativa del segundo pago, según la Resolución 343/2024 y su texto original. No verifica la transferencia efectiva del segundo tramo, la inspección, la terminación de las obras, el cierre administrativo, el estado actual de conservación u operación, empresas radicadas, lotes disponibles ni empleo generado."
+      }
     }
   ]
 }
