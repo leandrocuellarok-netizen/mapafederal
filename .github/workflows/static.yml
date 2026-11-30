@@ -216,6 +216,10 @@ jobs:
           assert.ok(translations.includes('"Exportar resultados CSV":"Export filtered results CSV"'));
           console.log("Investment Finder: exportación del conjunto filtrado, estados unknown, fuentes, fechas, períodos y rechazos de datos inválidos comprobados.");
           NODE
+      - name: Test RIGI regulatory intelligence panel
+        run: |
+          node tests/rigi-regulatory-updates.test.js
+
       - name: Test scalable strategic node directory
         run: |
           python - <<'PY'
