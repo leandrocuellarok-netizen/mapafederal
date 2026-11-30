@@ -287,6 +287,8 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
       <p id="rpie-supplier-summary"></p>
       <ul id="rpie-supplier-stages"></ul>
       <a id="rpie-registry-link" href="https://www.gba.gob.ar/produccion/registro_proveedores_RPIE" target="_blank" rel="noopener noreferrer">Consultar el Registro de Proveedores ↗</a>
+      <p class="rpie-inline-note" id="rpie-registry-note"></p>
+      <ul id="rpie-registry-benefits"></ul>
       <h5>Documentación informada para PyMEs</h5>
       <ul id="rpie-supplier-docs"></ul>
     </article>
@@ -979,7 +981,7 @@ async function loadPbaRpieIntelligence(){
   const metrics=[
    ["USD "+fmt(program.minimumInvestmentUsd),"Inversión mínima publicada"],
    [program.projectStartLimitMonthsBeforeApplication+" meses","Antigüedad máxima del proyecto al solicitar"],
-   ["40%","Inversión comprometida a ejecutar en el plazo inicial"],
+   ["40%","Mínimo de inversión comprometida a ejecutar según tramo"],
    [program.submissionDeadline.label,"Plazo de presentación informado"]
   ];
   document.getElementById("rpie-kpis").innerHTML=metrics.map(item=>'<div class="rpie-kpi"><strong>'+escapeHtml(item[0])+'</strong><span>'+escapeHtml(item[1])+'</span></div>').join("");
@@ -992,10 +994,12 @@ async function loadPbaRpieIntelligence(){
   document.getElementById("rpie-supplier-summary").textContent="Para proyectos superiores a USD "+fmt(supplier.requiredForInvestmentAboveUsd)+", el programa de desarrollo debe destinar al menos "+supplier.minimumShareOfSupplierPaymentsPct+"% del monto total previsto para pagos a proveedores a empresas radicadas en la Provincia de Buenos Aires. "+supplier.denominatorNote;
   document.getElementById("rpie-supplier-stages").innerHTML=supplier.stages.map(item=>"<li><strong>"+escapeHtml(item.label)+":</strong> "+item.sharePct+"% dentro de "+Math.round(item.deadlineMonths/12)+" años desde el "+escapeHtml(item.startPoint)+".</li>").join("");
   document.getElementById("rpie-supplier-docs").innerHTML=supplier.registryRequiredDocuments.map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+  document.getElementById("rpie-registry-note").textContent="Destinatarios: "+supplier.registryAudience+". "+supplier.registryNote;
+  document.getElementById("rpie-registry-benefits").innerHTML=supplier.registryBenefits.map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
   const registry=source("registro-proveedores-rpie");
   const registryLink=document.getElementById("rpie-registry-link");
   if(registryLink){const url=safeUrl(registry?.url);if(url!=="#")registryLink.href=url;else registryLink.hidden=true;}
-  document.getElementById("rpie-additional").innerHTML=data.additionalBenefits.map(group=>'<div class="rpie-additional-group"><strong>'+escapeHtml(group.label)+'</strong><span>+'+group.exemptionIncrementPct+' puntos porcentuales · +'+group.termIncrementYears+' años por condición reconocida</span><ul>'+group.criteria.map(item=>"<li>"+escapeHtml(item)+"</li>").join("")+"</ul></div>").join("");
+  document.getElementById("rpie-additional").innerHTML=data.additionalBenefits.map(group=>'<div class="rpie-additional-group"><strong>'+escapeHtml(group.label)+'</strong><span>+'+group.exemptionIncrementPct+'% de exención adicional · +'+group.termIncrementYears+' años por condición reconocida</span><ul>'+group.criteria.map(item=>"<li>"+escapeHtml(item)+"</li>").join("")+"</ul></div>").join("");
   document.getElementById("rpie-process").innerHTML=data.applicationProcess.map(item=>"<li><strong>"+escapeHtml(item.title)+":</strong> "+escapeHtml(item.detail)+"</li>").join("");
   document.getElementById("rpie-monitoring").textContent="Control: informes "+data.monitoring.reportingFrequency.toLowerCase()+", dentro de "+data.monitoring.submissionDeadlineBusinessDays+" días hábiles desde el cierre de cada período. La obligación de informar continúa hasta "+data.monitoring.informationPeriodAfterOperationsStartYears+" años después del inicio de operaciones.";
   document.getElementById("rpie-sources").innerHTML=program.sourceIds.map(id=>source(id)).filter(Boolean).map(item=>{const url=safeUrl(item.url);const date=item.publishedAt?"Publicado "+item.publishedAt:item.documentVersion?"Versión "+item.documentVersion:"Fecha de publicación no visible";return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(item.name)+' · '+escapeHtml(date)+' ↗</a>':"";}).filter(Boolean).join("");
