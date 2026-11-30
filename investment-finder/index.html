@@ -261,7 +261,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 @media(max-width:850px){.premium-data-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.premium-program{grid-template-columns:1fr}.premium-program-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){body[data-page] .hero{padding:48px 0 42px}.premium-data-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.premium-data-card{min-height:128px;padding:14px}.premium-data-card strong{font-size:25px}.premium-program{padding:15px}.premium-program-list{grid-template-columns:1fr}.premium-program-list div{display:flex;align-items:center;justify-content:space-between;gap:12px}.premium-program-list strong{white-space:nowrap}.premium-program-list span{text-align:right}}
 </style>
-<style id="pba-innovation-funds">
+<style id="pba-innovation-funds-styles">
 .pba-innovation-panel{margin:16px 0 30px;padding:21px;background:linear-gradient(145deg,#fbfcf9,#f1f5ef);border:1px solid #d9e3d9;border-left:4px solid var(--gold);border-radius:8px;box-shadow:0 12px 32px #082d200c}
 .pba-innovation-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
 .pba-innovation-head h3{margin:7px 0;color:var(--forest);font:clamp(23px,3vw,30px)/1.2 Georgia,serif}
@@ -296,6 +296,36 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 .pba-innovation-status{display:block;min-height:1em;margin-top:8px;color:#748178;font-size:9px}
 @media(max-width:760px){.pba-innovation-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pba-innovation-funds,.pba-innovation-evidence{grid-template-columns:1fr}}
 @media(max-width:560px){.pba-innovation-panel{padding:15px}.pba-innovation-head{display:block}.pba-innovation-cut{display:inline-block;margin-top:10px}.pba-innovation-kpis{grid-template-columns:1fr 1fr}.pba-innovation-fund-head{display:block}.pba-innovation-stage{margin-top:8px}}
+</style>
+
+
+<style id="pba-municipal-leasing-styles">
+.pba-leasing-panel{margin:16px 0 30px;padding:21px;background:linear-gradient(145deg,#fbfcf9,#f1f5ef);border:1px solid #d9e3d9;border-left:4px solid var(--gold);border-radius:8px;box-shadow:0 12px 32px #082d200c}
+.pba-leasing-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.pba-leasing-head h3{margin:7px 0;color:var(--forest);font:clamp(23px,3vw,30px)/1.2 Georgia,serif}
+.pba-leasing-head p{max-width:790px;margin:0;color:var(--muted);font-size:11px;line-height:1.7}
+.pba-leasing-cut{flex:0 0 auto;padding:7px 10px;border:1px solid #d7e0d6;border-radius:30px;background:#fff;color:#65756a;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.pba-leasing-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:17px 0}
+.pba-leasing-kpi{min-width:0;padding:14px;background:#fff;border:1px solid #dce4dc;border-radius:6px}
+.pba-leasing-kpi strong{display:block;color:var(--forest);font:clamp(20px,2.5vw,28px) Georgia,serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.pba-leasing-kpi span{display:block;margin-top:5px;color:var(--muted);font-size:10px;line-height:1.5}
+.pba-leasing-controls{display:grid;grid-template-columns:minmax(180px,1fr) minmax(170px,.6fr) auto;align-items:end;gap:10px;margin:16px 0 11px}
+.pba-leasing-controls label{display:grid;gap:5px;color:#66756b;font-size:10px}
+.pba-leasing-controls input,.pba-leasing-controls select{width:100%;min-height:40px;padding:9px 11px;border:1px solid #d5ded5;border-radius:5px;background:#fff;color:#25382d;font:inherit}
+.pba-leasing-export{min-height:40px;padding:9px 14px;border:1px solid var(--forest);border-radius:5px;background:var(--forest);color:#fff;font-size:10px;font-weight:700;cursor:pointer}
+.pba-leasing-export:disabled{opacity:.45;cursor:not-allowed}
+.pba-leasing-table-wrap{overflow-x:auto;border:1px solid #dce4dc;border-radius:6px;background:#fff}
+.pba-leasing-table{width:100%;min-width:720px;border-collapse:collapse;font-size:10px}
+.pba-leasing-table th{padding:11px 12px;background:#e9f0e8;color:#405649;text-align:left;font-size:9px;letter-spacing:.04em}
+.pba-leasing-table td{padding:11px 12px;border-top:1px solid #edf1ec;color:#405047;vertical-align:top;line-height:1.5}
+.pba-leasing-table tbody tr:hover{background:#f8faf7}
+.pba-leasing-count,.pba-leasing-status{display:block;margin:9px 0;color:#718076;font-size:9px;line-height:1.6}
+.pba-leasing-note{margin:13px 0 0;padding:12px 14px;border-left:3px solid #c7a35b;background:#fff;color:#68776e;font-size:10px;line-height:1.65}
+.pba-leasing-sources{display:flex;flex-wrap:wrap;gap:8px 15px;margin-top:12px}
+.pba-leasing-sources a{color:var(--forest);font-size:9px;text-decoration:underline;text-underline-offset:3px}
+#pba-leasing-export-status{display:inline-block;margin-left:9px}
+@media(max-width:760px){.pba-leasing-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pba-leasing-controls{grid-template-columns:1fr 1fr}.pba-leasing-export{grid-column:1/-1}}
+@media(max-width:560px){.pba-leasing-panel{padding:15px}.pba-leasing-head{display:block}.pba-leasing-cut{display:inline-block;margin-top:10px}.pba-leasing-kpis{grid-template-columns:1fr 1fr;gap:7px}.pba-leasing-kpi{padding:11px}.pba-leasing-kpi strong{font-size:21px}.pba-leasing-controls{grid-template-columns:1fr}}
 </style>
 
 </head>
@@ -451,6 +481,35 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
  <span id="pba-school-allocation-export-status" class="school-allocation-count" role="status" aria-live="polite"></span>
 </div>
 
+
+<div class="pba-leasing-panel" id="pba-municipal-leasing" aria-labelledby="pba-leasing-title" aria-busy="true">
+ <div class="pba-leasing-head">
+  <div><span class="micro">Financiamiento público local · bienes de capital</span><h3 id="pba-leasing-title">Línea Municipios 2026 · Provincia Leasing</h3><p>Registro territorial de los convenios de leasing mencionados por la Provincia el 28/09/2026. Se separa el monto agregado anunciado de los importes individuales, que no fueron publicados.</p></div>
+  <span class="pba-leasing-cut" id="pba-leasing-cut">Verificación pendiente</span>
+ </div>
+ <div class="pba-leasing-kpis" id="pba-leasing-kpis" aria-live="polite">
+  <div class="pba-leasing-kpi"><strong id="pba-leasing-total">—</strong><span>Municipios nombrados en la comunicación</span></div>
+  <div class="pba-leasing-kpi"><strong id="pba-leasing-sections">—</strong><span>Secciones electorales representadas</span></div>
+  <div class="pba-leasing-kpi"><strong id="pba-leasing-amount">—</strong><span>Monto agregado anunciado · no distribuido por municipio</span></div>
+ </div>
+ <div class="pba-leasing-controls">
+  <label><span>Buscar municipio</span><input id="pba-leasing-search" type="search" placeholder="Ej. Pergamino, Villarino"></label>
+  <label><span>Sección electoral</span><select id="pba-leasing-section"><option value="all">Todas las secciones</option></select></label>
+  <button type="button" class="pba-leasing-export" id="pba-leasing-export" disabled>Exportar CSV</button>
+ </div>
+ <div class="pba-leasing-table-wrap">
+  <table class="pba-leasing-table" id="pba-leasing-table" aria-label="Municipios nombrados en los convenios de Provincia Leasing 2026">
+   <thead><tr><th scope="col">Municipio</th><th scope="col">Sección electoral</th><th scope="col">Convenio</th><th scope="col">Ejecución</th><th scope="col">Importe individual</th></tr></thead>
+   <tbody id="pba-leasing-rows"><tr><td colspan="5">Cargando municipios y secciones electorales…</td></tr></tbody>
+  </table>
+ </div>
+ <p class="pba-leasing-count" id="pba-leasing-count" role="status" aria-live="polite">Cargando catálogo…</p>
+ <p class="pba-leasing-note">Alcance: la fuente anuncia ARS 7.855 millones de forma agregada para convenios de leasing y nombra 13 municipios. No publica importes por distrito ni el detalle de bienes. La firma no acredita pagos, entrega o recepción de equipos. La misma comunicación menciona microcréditos en ocho municipios, pero no identifica a todos; ese componente no se incorpora.</p>
+ <div class="pba-leasing-sources" id="pba-leasing-sources"></div>
+ <span class="pba-leasing-status" id="pba-leasing-status" role="status" aria-live="polite">La ficha está verificando fuentes y correspondencia electoral.</span>
+ <span class="pba-leasing-status" id="pba-leasing-export-status" role="status" aria-live="polite"></span>
+</div>
+
 <div class="pba-innovation-panel" id="pba-innovation-funds" aria-labelledby="pba-innovation-title" aria-busy="true">
  <div class="pba-innovation-head">
   <div><span class="micro">Ciencia aplicada · innovación productiva y territorial</span><h3 id="pba-innovation-title">FITBA + FONICS: cartera de innovación bonaerense</h3><p>Lectura consolidada de las convocatorias 2026. Distingue proyectos anunciados para financiamiento, adjudicaciones publicadas y montos de convocatoria; no convierte los agregados en oportunidades municipales individuales.</p></div>
@@ -483,6 +542,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <script src="../assets/profile-comparison.js"></script>
 <script src="../assets/investment-export.js"></script>
 <script src="../assets/pba-school-allocations.js"></script>
+<script src="../assets/pba-municipal-leasing.js"></script>
 <script src="../assets/pba-innovation-funds.js"></script>
 <script src="../assets/pba-energy-mining-round.js"></script>
 <script>
