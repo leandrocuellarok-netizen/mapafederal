@@ -12,8 +12,8 @@
     return Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===value;
   };
   function validate(data){
-    if(!data||data.schemaVersion!==1||!isoDate(data.updatedAt))throw new Error("Contrato del ecosistema RIGI inválido");
-    if(!Array.isArray(data.sections)||!data.sections.length||!Array.isArray(data.metrics)||!Array.isArray(data.sources))throw new Error("Faltan secciones, métricas o fuentes");
+    if(!data||data.schemaVersion!==1||!isoDate(data.updatedAt)||typeof data.title!=="string"||!data.title.trim())throw new Error("Contrato del ecosistema RIGI inválido");
+    if(!Array.isArray(data.sections)||!data.sections.length||!Array.isArray(data.metrics)||!data.metrics.length||!Array.isArray(data.sources)||!data.sources.length)throw new Error("Faltan secciones, métricas o fuentes");
     const unique=(items,label)=>{const ids=items.map(item=>item.id);if(ids.some(id=>typeof id!=="string"||!id.trim())||new Set(ids).size!==ids.length)throw new Error(label+" duplicados o vacíos");};
     unique(data.sections,"IDs de sección");unique(data.metrics,"IDs de métrica");unique(data.sources,"IDs de fuente");
     const sources=new Map(data.sources.map(source=>[source.id,source]));
@@ -25,20 +25,23 @@
       if(parsed.protocol!=="https:")throw new Error("Las fuentes deben usar HTTPS");
       if(urls.has(source.sourceUrl))throw new Error("URL de fuente duplicada");
       urls.add(source.sourceUrl);
-      if(!isoDate(source.publishedAt)||!isoDate(source.checkedAt)||source.checkedAt<source.publishedAt)throw new Error("Fechas de fuente inválidas");
-      if(typeof source.scope!=="string"||!source.scope.trim())throw new Error("Falta el alcance de verificación");
+      if(!isoDate(source.publishedAt)||!isoDate(source.checkedAt)||source.checkedAt<source.publishedAt||source.checkedAt>data.updatedAt)throw new Error("Fechas de fuente inválidas");
+      if(typeof source.sourceName!=="string"||!source.sourceName.trim()||typeof source.scope!=="string"||!source.scope.trim())throw new Error("Falta el nombre o alcance de la fuente");
     }
-    const usedMetrics=new Set();
+    const usedMetrics=new Set(),metricSectionSources=new Map();
     for(const section of data.sections){
       if(!isoDate(section.date)||section.date>data.updatedAt)throw new Error("Fecha de sección inválida");
+      if(typeof section.title!=="string"||!section.title.trim()||typeof section.description!=="string"||!section.description.trim()||typeof section.location!=="string"||!section.location.trim())throw new Error("Sección sin título, descripción o ubicación");
       if(!Array.isArray(section.metricIds)||!section.metricIds.length||!Array.isArray(section.sourceIds)||!section.sourceIds.length)throw new Error("Sección sin métricas o fuentes");
-      for(const id of section.metricIds){if(!metrics.has(id)||usedMetrics.has(id))throw new Error("Métrica ausente o asignada más de una vez");usedMetrics.add(id);}
+      if(new Set(section.metricIds).size!==section.metricIds.length||new Set(section.sourceIds).size!==section.sourceIds.length)throw new Error("Referencias duplicadas dentro de una sección");
+      for(const id of section.metricIds){if(!metrics.has(id)||usedMetrics.has(id))throw new Error("Métrica ausente o asignada más de una vez");usedMetrics.add(id);metricSectionSources.set(id,new Set(section.sourceIds));}
       for(const id of section.sourceIds)if(!sources.has(id))throw new Error("Fuente de sección inexistente");
     }
     if(usedMetrics.size!==data.metrics.length)throw new Error("Hay métricas sin sección");
     for(const metric of data.metrics){
       if(!Number.isFinite(metric.value)||metric.value<0||!allowedQualifiers.has(metric.qualifier))throw new Error("Valor o calificador de métrica inválido");
       if(!sources.has(metric.sourceId))throw new Error("La métrica no tiene fuente");
+      if(!metricSectionSources.get(metric.id)?.has(metric.sourceId))throw new Error("La fuente de la métrica no está vinculada a su sección");
       if(typeof metric.label!=="string"||!metric.label.trim()||typeof metric.note!=="string"||!metric.note.trim())throw new Error("Métrica sin etiqueta o cautela");
       if(typeof metric.unit!=="string"||!metric.unit.trim())throw new Error("Métrica sin unidad");
     }
