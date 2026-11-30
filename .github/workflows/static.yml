@@ -1990,6 +1990,24 @@ jobs:
       - name: Test OPEX regional first semester 2026
         run: node tests/opex-regional-2026.test.js
 
+      - name: Test OPEX provincial first semester 2026
+        run: |
+          node --check assets/opex-provincial-2026.js
+          node tests/opex-provincial-2026-h1.test.js
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("data/opex-provincial-2026-h1.json").read_text(encoding="utf-8"))
+          html = Path("nodos-estrategicos/index.html").read_text(encoding="utf-8")
+          assert len(data["jurisdictions"]) == 24
+          assert len({item["id"] for item in data["jurisdictions"]}) == 24
+          assert 'id="provincial-opex-content"' in html
+          assert '../assets/opex-provincial-2026.js' in html
+          assert 'https://biblioteca.indec.gob.ar/bases/minde/opex_09_26.pdf' in html
+          assert "la tabla provincial siguiente incorpora los 24 totales jurisdiccionales" in html
+          print("OPEX provincial: JSON, 24 IDs, integración en Invertí y enlace oficial comprobados.")
+          PY
+
       - name: Test Midstream de Gas del Sur RIGI cross-provincial project
         run: node tests/midstream-gas-del-sur-rigi-approval.test.js
 
