@@ -4,7 +4,7 @@
 - Foco principal: `nodos-estrategicos/`
 - HEAD previo de `main`: `67305c09ce15d58b3d54757f1a24be3d030c2838`
 - Rama de trabajo: `automation/inverti-agua-rica-rigi-20261130-0605`
-- PR, merge, workflow y Pages: pendientes de la integración y validación de esta ejecución.
+- PR [#65](https://github.com/leandrocuellarok-netizen/mapafederal/pull/65) integrado; correcciones de CI en PR [#66](https://github.com/leandrocuellarok-netizen/mapafederal/pull/66) y alineación del contador en PR [#67](https://github.com/leandrocuellarok-netizen/mapafederal/pull/67).
 
 ## Mejora incorporada
 
@@ -37,18 +37,23 @@ La Resolución 1808/2026 fue sancionada el 15/10/2026 y publicada el 19/10/2026.
 ## Archivos
 
 - `data/investment-opportunities.json`: catálogo actualizado de 181 a 182 registros; sin IDs duplicados.
+- `nodos-estrategicos/index.html`: contador visible actualizado a 182.
 - `tests/agua-rica-rigi-approval.test.js`: prueba de aprobación, montos declarados, cronograma, proveedores, clasificación, filtro y exportación.
-- `.github/workflows/static.yml`: incorporación de la prueba dedicada de Agua Rica.
+- `tests/midstream-gas-del-sur-rigi-approval.test.js`: conteo alineado a 182.
+- `.github/workflows/static.yml`: prueba dedicada de Agua Rica y aserción del contador actualizada.
 - `research/runs/2026-11-30-inverti-agua-rica-rigi-approved-0605.md`: esta bitácora.
 
 ## Validaciones y publicación
 
 - JSON parseado; contrato `schemaVersion: 2` conservado.
-- 182 oportunidades y 182 IDs únicos.
+- 182 oportunidades y 182 IDs únicos; 128 nodos y 24 perfiles provinciales sin cambios.
 - Fuente oficial HTTPS, fechas ISO y jurisdicción Catamarca comprobadas.
 - Etapa RIGI `approved` separada de disponibilidad `unknown`.
-- La prueba dedicada y el workflow quedan pendientes de ejecución tras la integración.
-- Pages y respuesta HTTP independiente quedan pendientes; no se afirma despliegue hasta revisar el job exacto.
+- PR #65: commit de integración `b9e008ea699f6363d4394c7643688fde44dfd46d`.
+- PR #66: corrección de normalizador de búsqueda, commit `1aa9fa0978c4f34a411758fe063156e218d3de0d`.
+- PR #67: contador y pruebas alineados a 182, commit final `b8bd626a19b26e4620349c535e83265090816e24`.
+- Workflow final [#46388863716](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46388863716): job `validate` SUCCESS; job `deploy` SUCCESS; paso exacto `Deploy to GitHub Pages` SUCCESS.
+- GitHub Actions confirmó la publicación del artefacto Pages. La comprobación HTTP independiente de la URL pública no estuvo disponible desde este entorno.
 
 ## Brechas
 
