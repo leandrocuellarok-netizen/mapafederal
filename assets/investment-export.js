@@ -22,6 +22,18 @@
     not_verified:"No verificada",
     outdated:"Desactualizada"
   };
+  function relatedSourcesText(item){
+    if(item.relatedSources===undefined||item.relatedSources===null)return "";
+    if(!Array.isArray(item.relatedSources))throw new TypeError("Las fuentes complementarias deben ser una lista: "+item.id);
+    return item.relatedSources.map((source,index)=>{
+      if(!source||typeof source!=="object"||typeof source.url!=="string"||!source.url.trim())throw new TypeError("Fuente complementaria inválida en "+item.id+" ("+index+").");
+      let url;
+      try{url=new URL(source.url);}catch(_){throw new TypeError("URL complementaria inválida en "+item.id+" ("+index+").");}
+      if(url.protocol!=="https:"||!url.hostname||url.username||url.password)throw new TypeError("La fuente complementaria debe usar HTTPS y no incluir credenciales: "+item.id);
+      const label=typeof source.label==="string"&&source.label.trim()?source.label.trim():typeof source.sourceName==="string"&&source.sourceName.trim()?source.sourceName.trim():"Fuente complementaria";
+      return label+" — "+url.toString();
+    }).join(" | ");
+  }
   function toExportTable(records,catalog){
     if(!Array.isArray(records))throw new TypeError("Los registros filtrados deben ser una lista.");
     if(!catalog||!isIsoDate(catalog.updatedAt)||catalog.updatedAt>today())throw new TypeError("La fecha de actualización del catálogo no es válida.");
@@ -31,7 +43,7 @@
       "Monto publicado","Moneda","Base del monto","Vigencia desde","Vigencia hasta",
       "Fuente","Fecha de publicación de la fuente","URL de la fuente","Período",
       "Estado de verificación (código)","Estado de verificación","Fecha de verificación",
-      "Alcance de verificación","Descripción","Fecha de actualización del catálogo"
+      "Alcance de verificación","Descripción","Fecha de actualización del catálogo","Fuentes complementarias"
     ];
     const rows=records.map((item,index)=>{
       if(!item||typeof item!=="object")throw new TypeError("Registro inválido en la posición "+index+".");
@@ -67,7 +79,7 @@
         amount?amount.value:"",amount?amount.currency:"",amount?amount.basis:"",
         item.validFrom||"",item.validUntil||"",item.sourceName,item.sourcePublishedAt,
         source.toString(),item.period,verification.status,verificationLabels[verification.status],
-        verification.checkedAt||"",verification.scope,item.description,catalog.updatedAt
+        verification.checkedAt||"",verification.scope,item.description,catalog.updatedAt,relatedSourcesText(item)
       ];
     });
     return {headers,rows};
