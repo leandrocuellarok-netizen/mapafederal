@@ -107,7 +107,7 @@ for (const expectedTender of nov30ClosedTenders) {
   assert.match(tender.period, /no se obtuvo el acta/i);
   assert.match(tender.verification.scope, /estado closed se refiere exclusivamente a la presentación de ofertas/i);
   assert.match(tender.verification.scope, /no se obtuvo el acta electrónica|no se obtuvo el acta de apertura/i);
-  assert.match(tender.verification.scope, /no se verificaron ofertas|no se verificaron oferentes/i);
+  assert.match(tender.verification.scope, /(?:no|ni) se verificaron (?:ofertas|oferentes)/i);
 }
 assert.equal(new Set(catalog.opportunities.map(x => x.id)).size, catalog.opportunities.length);
 
