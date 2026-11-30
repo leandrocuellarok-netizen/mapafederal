@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-30",
+  "jurisdiction": "Provincia de Buenos Aires",
+  "program": {
+    "id": "rpie",
+    "name": "Régimen Provincial de Inversiones Estratégicas",
+    "status": "submission-window-reported",
+    "minimumInvestmentUsd": 5000000,
+    "submissionDeadline": {
+      "value": "2027-11",
+      "precision": "month",
+      "label": "Hasta noviembre de 2027",
+      "sourceId": "rpie-brochure-2026-06-01"
+    },
+    "projectStartLimitMonthsBeforeApplication": 6,
+    "municipalityAdhesionNote": "La Ley 15.510 invita a los municipios a adherir. No se presume adhesión municipal ni se atribuyen beneficios tributarios locales adicionales sin una norma u ordenanza local verificable.",
+    "verification": {
+      "checkedAt": "2026-11-30",
+      "scope": "Se contrastó el portal oficial del RPIE y el brochure oficial identificado como versión 2026-06-01 con la Ley 15.510, el Decreto 2731/2025, la Resolución 36/2026, la Resolución 1/2026 sobre el Registro de Desarrollo de Proveedores Bonaerenses y la Resolución Normativa ARBA 9/2026. El plazo de presentación se expresa por mes porque la fuente no indica un día exacto."
+    },
+    "sourceIds": [
+      "rpie-portal",
+      "rpie-brochure-2026-06-01",
+      "ley-15510",
+      "decreto-2731-2025",
+      "resolucion-36-2026",
+      "resolucion-1-2026-proveedores",
+      "arba-rn-9-2026",
+      "registro-proveedores-rpie",
+      "rpie-instructivo"
+    ]
+  },
+  "eligibleApplicants": [
+    "Personas jurídicas",
+    "Uniones transitorias",
+    "Agrupaciones de colaboración",
+    "Consorcios de cooperación"
+  ],
+  "eligibleSectors": [
+    "Industria manufacturera",
+    "Servicios, incluidos turismo y logística",
+    "Industrias culturales",
+    "Salud",
+    "Actividades intensivas en recursos naturales: minería, energía, petróleo y gas",
+    "Otros proyectos que sean declarados de interés estratégico por el Poder Ejecutivo provincial"
+  ],
+  "projectTypes": [
+    {
+      "id": "new-plant",
+      "title": "Planta o inversión nueva",
+      "condition": "Nueva instalación o inversión productiva encuadrada en los sectores alcanzados."
+    },
+    {
+      "id": "expansion",
+      "title": "Ampliación de planta o instalaciones existentes",
+      "condition": "Debe implicar un incremento mínimo del 30% de la capacidad teórica de producción y no reducir el empleo."
+    },
+    {
+      "id": "new-process",
+      "title": "Nuevo proceso productivo",
+      "condition": "La nueva inversión debe superar el 30% del valor del activo fijo y no reducir el empleo."
+    }
+  ],
+  "investmentExecutionRules": [
+    {
+      "id": "usd-5m-50m",
+      "rangeLabel": "USD 5M–50M",
+      "minimumUsd": 5000000,
+      "maximumUsd": 50000000,
+      "maximumInclusive": true,
+      "committedInvestmentMinimumPct": 40,
+      "deadlineYearsFromAdhesion": 3,
+      "note": "El brochure ubica el tramo de USD 5M a USD 50M en un plazo de tres años."
+    },
+    {
+      "id": "above-usd-50m",
+      "rangeLabel": "Más de USD 50M",
+      "minimumUsd": 50000000,
+      "minimumExclusive": true,
+      "maximumUsd": null,
+      "committedInvestmentMinimumPct": 40,
+      "deadlineYearsFromAdhesion": 2,
+      "note": "Para proyectos superiores a USD 50M, el brochure establece dos años desde la adhesión."
+    }
+  ],
+  "baseBenefitTiers": [
+    {
+      "id": "tier-5-50",
+      "rangeLabel": "USD 5M–50M",
+      "minimumUsd": 5000000,
+      "maximumUsd": 50000000,
+      "maximumInclusive": true,
+      "baseExemptionPct": 30,
+      "baseTermYears": 5,
+      "maximumApplicableExemptionPct": 65,
+      "maximumApplicableTermYears": 15
+    },
+    {
+      "id": "tier-50-200",
+      "rangeLabel": "USD 50M–200M",
+      "minimumUsd": 50000000,
+      "minimumInclusive": true,
+      "maximumUsd": 200000000,
+      "maximumInclusive": true,
+      "baseExemptionPct": 25,
+      "baseTermYears": 4,
+      "maximumApplicableExemptionPct": 60,
+      "maximumApplicableTermYears": 14
+    },
+    {
+      "id": "tier-over-200",
+      "rangeLabel": "Más de USD 200M",
+      "minimumUsd": 200000000,
+      "minimumExclusive": true,
+      "maximumUsd": null,
+      "baseExemptionPct": 20,
+      "baseTermYears": 3,
+      "maximumApplicableExemptionPct": 55,
+      "maximumApplicableTermYears": 13,
+      "extendedFiscalStabilityRequestYears": 30
+    }
+  ],
+  "boundaryWarnings": [
+    {
+      "valueUsd": 50000000,
+      "message": "El material oficial utiliza USD 50M como límite del primer tramo y como inicio del segundo. El simulador no asigna automáticamente ese monto a un tramo: requiere confirmación formal."
+    }
+  ],
+  "additionalBenefits": [
+    {
+      "id": "additional-10",
+      "label": "Condiciones de desarrollo productivo",
+      "exemptionIncrementPct": 10,
+      "termIncrementYears": 2,
+      "criteria": [
+        "Incremento del empleo",
+        "Sustitución de importaciones",
+        "Innovación tecnológica",
+        "Localización en zonas de bajos ingresos o parques industriales"
+      ]
+    },
+    {
+      "id": "additional-5",
+      "label": "Condiciones de desarrollo sostenible y exportador",
+      "exemptionIncrementPct": 5,
+      "termIncrementYears": 1,
+      "criteria": [
+        "Aumento de exportaciones",
+        "Adopción de políticas de género",
+        "Sostenibilidad ambiental"
+      ]
+    }
+  ],
+  "supplierDevelopment": {
+    "requiredForInvestmentAboveUsd": 50000000,
+    "thresholdIsExclusive": true,
+    "minimumShareOfSupplierPaymentsPct": 50,
+    "denominatorNote": "El 50% se calcula sobre el monto total destinado al pago de proveedores, no sobre el monto total de inversión del proyecto.",
+    "stages": [
+      {
+        "sharePct": 30,
+        "deadlineMonths": 24,
+        "startPoint": "inicio efectivo del proyecto",
+        "label": "Primera etapa"
+      },
+      {
+        "sharePct": 20,
+        "deadlineMonths": 36,
+        "startPoint": "inicio de operaciones, concluida la etapa de inversión",
+        "label": "Segunda etapa"
+      }
+    ],
+    "registryName": "Registro de Desarrollo de Proveedores Bonaerenses",
+    "registryAudience": "PyMEs radicadas en la Provincia de Buenos Aires",
+    "registryBenefits": [
+      "Visibilidad en la base consultada por áreas de compras de proyectos admitidos en el RPIE",
+      "Posibilidad de vinculación con proyectos de inversión y cadenas de valor"
+    ],
+    "registryRequiredDocuments": [
+      "Constancia de inscripción en ARCA",
+      "Constancia de inscripción en Ingresos Brutos o Convenio Multilateral",
+      "Declaración jurada del domicilio de desarrollo o sede de la actividad productiva",
+      "Si corresponde Convenio Multilateral: declaraciones juradas anuales de los últimos dos ejercicios",
+      "Poder legal del representante, cuando corresponda",
+      "Habilitaciones municipales o sectoriales, según la actividad"
+    ],
+    "registryNote": "La inscripción en el registro no garantiza adjudicación, contratación ni volumen de ventas.",
+    "sourceIds": [
+      "rpie-brochure-2026-06-01",
+      "resolucion-1-2026-proveedores",
+      "registro-proveedores-rpie"
+    ]
+  },
+  "monitoring": {
+    "reportingFrequency": "Semestral o según lo establecido en el acto de adhesión",
+    "submissionDeadlineBusinessDays": 30,
+    "informationPeriodAfterOperationsStartYears": 3,
+    "minimumReportContents": [
+      "Ejecución física con registro fotográfico",
+      "Avance financiero y destino de fondos",
+      "Cumplimiento de condiciones adicionales",
+      "Justificación de desvíos respecto del plan original"
+    ],
+    "sourceId": "rpie-brochure-2026-06-01"
+  },
+  "applicationProcess": [
+    {
+      "step": 1,
+      "title": "Habilitar a la persona jurídica",
+      "detail": "Acceder al Portal PBA y configurar la representación mediante Delegación Digital."
+    },
+    {
+      "step": 2,
+      "title": "Preparar formularios y respaldos",
+      "detail": "Descargar los modelos oficiales. Los importes se consignan en USD; cuando se convierten valores desde ARS, se debe indicar fecha y tipo de cambio utilizado."
+    },
+    {
+      "step": 3,
+      "title": "Presentar en Mesa de Entradas Digital",
+      "detail": "Seleccionar la repartición “Mesa de Entradas del Régimen Provincial de Inversiones Estratégicas” y cargar la documentación requerida."
+    },
+    {
+      "step": 4,
+      "title": "Seguir el expediente",
+      "detail": "La presentación recibe un número de expediente. La autoridad evalúa la solicitud y puede requerir información adicional; la adhesión no es automática."
+    }
+  ],
+  "cautions": [
+    "El simulador identifica únicamente el tramo de referencia según el monto ingresado. No calcula una exención efectiva ni determina elegibilidad.",
+    "Los porcentajes y plazos máximos están sujetos a evaluación, condiciones del proyecto, documentación y acto administrativo de adhesión.",
+    "Los montos de USD 50M aparecen en dos rangos de la tabla oficial de beneficios; confirmar el encuadre con la autoridad antes de tomar decisiones.",
+    "La Ley 15.510 invita a los municipios a adherir. No asumir que los 135 municipios bonaerenses adhirieron ni que existen beneficios tributarios municipales en todos ellos.",
+    "La información pública consultada no permite afirmar cuántos proyectos están aprobados, en evaluación o ejecutándose."
+  ],
+  "sources": [
+    {
+      "id": "rpie-portal",
+      "name": "Portal oficial del Régimen Provincial de Inversiones Estratégicas",
+      "type": "official-program-page",
+      "publishedAt": null,
+      "documentVersion": null,
+      "checkedAt": "2026-11-30",
+      "url": "https://inversiones.gba.gob.ar/rpie.php",
+      "note": "Detalla sujetos, sectores, beneficios, escala, adicionales, pasos de solicitud y proveedores bonaerenses. La página no muestra fecha de última actualización."
+    },
+    {
+      "id": "rpie-brochure-2026-06-01",
+      "name": "Brochure oficial RPIE (español)",
+      "type": "official-program-brochure",
+      "publishedAt": null,
+      "documentVersion": "2026-06-01",
+      "checkedAt": "2026-11-30",
+      "url": "https://inversiones.gba.gob.ar/assets/downloads/info_estrategica/RPIE%20(espa%C3%B1ol).pdf",
+      "note": "La versión 2026-06-01 se identifica por el nombre del archivo publicado; el PDF no consigna una fecha de publicación explícita. Contiene condiciones de proyectos, plazos, proveedores, control y fiscalización."
+    },
+    {
+      "id": "ley-15510",
+      "name": "Ley provincial 15.510",
+      "type": "law",
+      "publishedAt": "2024-11-27",
+      "promulgatedAt": "2024-11-26",
+      "bulletinNumber": "29884",
+      "checkedAt": "2026-11-30",
+      "url": "https://normas.gba.gob.ar/ar-b/ley/2024/15510/473023",
+      "note": "Crea el régimen provincial, define sujetos, proyectos, beneficios, sanciones e invita a los municipios a adherir."
+    },
+    {
+      "id": "decreto-2731-2025",
+      "name": "Decreto provincial 2731/2025",
+      "type": "regulation",
+      "publishedAt": "2025-11-03",
+      "promulgatedAt": "2025-10-30",
+      "bulletinNumber": "30112",
+      "checkedAt": "2026-11-30",
+      "url": "https://normas.gba.gob.ar/ar-b/decreto/2025/2731/546712",
+      "note": "Aprueba la reglamentación de la Ley 15.510 y crea el Registro de Desarrollo de Proveedores Bonaerenses."
+    },
+    {
+      "id": "resolucion-36-2026",
+      "name": "Resolución 36/2026 del Ministerio de Producción",
+      "type": "operational-regulation",
+      "publishedAt": "2026-02-13",
+      "promulgatedAt": "2026-02-06",
+      "bulletinNumber": "30181",
+      "checkedAt": "2026-11-30",
+      "url": "https://normas.gba.gob.ar/ar-b/resolucion/2026/36/568350",
+      "note": "Aprueba el Reglamento Operativo del RPIE y sus anexos de formularios."
+    },
+    {
+      "id": "resolucion-1-2026-proveedores",
+      "name": "Resolución 1/2026 de la Subsecretaría de Industria y PyMEs",
+      "type": "supplier-registry-regulation",
+      "publishedAt": "2026-03-31",
+      "promulgatedAt": "2026-03-18",
+      "bulletinNumber": "30209",
+      "checkedAt": "2026-11-30",
+      "url": "https://normas.gba.gob.ar/ar-b/resolucion/2026/1/576600",
+      "note": "Aprueba el reglamento para la inscripción en el Registro de Desarrollo de Proveedores Bonaerenses."
+    },
+    {
+      "id": "arba-rn-9-2026",
+      "name": "Resolución Normativa ARBA 9/2026",
+      "type": "tax-benefit-registration",
+      "publishedAt": "2026-02-19",
+      "promulgatedAt": "2026-02-13",
+      "bulletinNumber": "30183",
+      "checkedAt": "2026-11-30",
+      "url": "https://normas.gba.gob.ar/ar-b/resolucion/2026/9/569059",
+      "note": "Dispone el registro en bases de ARBA de beneficios impositivos del régimen, sus modificaciones y ceses, según la información suministrada."
+    },
+    {
+      "id": "registro-proveedores-rpie",
+      "name": "Registro de Desarrollo de Proveedores Bonaerenses",
+      "type": "official-supplier-registry",
+      "publishedAt": null,
+      "documentVersion": null,
+      "checkedAt": "2026-11-30",
+      "url": "https://www.gba.gob.ar/produccion/registro_proveedores_RPIE",
+      "note": "Página oficial consultada para destinatarios, documentación requerida, evaluación e inscripción. La inscripción no garantiza contratos."
+    },
+    {
+      "id": "rpie-instructivo",
+      "name": "Instructivo oficial para solicitar adhesión al RPIE",
+      "type": "application-guide",
+      "publishedAt": null,
+      "documentVersion": "2025-09-26",
+      "checkedAt": "2026-11-30",
+      "url": "https://inversiones.gba.gob.ar/assets/downloads/RPIE_Instructivo%20completo%20para%20la%20web.pdf",
+      "note": "Describe Delegación Digital, Mesa de Entradas Digital, carga documental y expresión de importes en USD."
+    }
+  ]
+}

@@ -136,6 +136,52 @@ body[data-page] .investment,body[data-page] .poi{padding-top:48px;padding-bottom
 .premium-program-list span{display:block;margin-top:5px;color:#68776e;font-size:10px;line-height:1.5}
 .premium-source{margin-top:10px;color:#7b887f;font-size:10px;line-height:1.55}
 .premium-source a{color:#80622e;text-decoration:underline}
+
+.rpie-dossier{margin:17px 0 22px;padding:22px;background:#f3f6f1;border:1px solid #d8e2d8;border-left:4px solid var(--premium-gold);border-radius:9px;box-shadow:0 12px 32px #082d200c}
+.rpie-dossier-head{display:flex;justify-content:space-between;align-items:flex-start;gap:22px}
+.rpie-dossier-head h3{margin:7px 0;color:var(--premium-ink);font:clamp(24px,3vw,32px) Georgia,serif}
+.rpie-dossier-head p{max-width:720px;margin:0;color:#68776e;font-size:12px;line-height:1.7}
+.rpie-deadline{min-width:190px;padding:14px;background:#0b3928;color:#fff;border-radius:7px}
+.rpie-deadline span,.rpie-deadline small{display:block;color:#d4dfd7;font-size:9px;line-height:1.5}
+.rpie-deadline strong{display:block;margin:7px 0;color:#f0d99f;font:20px Georgia,serif}
+.rpie-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:17px 0}
+.rpie-kpi{padding:13px;background:#fff;border:1px solid #dce4dc;border-radius:6px;min-width:0}
+.rpie-kpi strong{display:block;color:#123b2b;font:22px Georgia,serif}
+.rpie-kpi span{display:block;margin-top:5px;color:#68776e;font-size:10px;line-height:1.5}
+.rpie-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:11px}
+.rpie-box{min-width:0;padding:16px;background:#fff;border:1px solid #dce4dc;border-radius:7px}
+.rpie-box h4{margin:0 0 10px;color:#123b2b;font:19px Georgia,serif}
+.rpie-box h4:not(:first-child){margin-top:17px}
+.rpie-box h5{margin:15px 0 6px;color:#52675b;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.rpie-box ul,.rpie-box ol,.rpie-caveat ul{margin:0;padding-left:18px;color:#52645a;font-size:10px;line-height:1.7}
+.rpie-box li+li,.rpie-caveat li+li{margin-top:5px}
+.rpie-box li strong{color:#173c2c}
+.rpie-tags{display:flex;flex-wrap:wrap;gap:6px}
+.rpie-tags span{padding:6px 8px;background:#f2f5ef;border:1px solid #dce4dc;border-radius:20px;color:#56685d;font-size:9px;line-height:1.35}
+.rpie-inline-note{margin:12px 0 0;padding:10px 11px;background:#f5f6f2;border-left:3px solid #c7a35b;color:#66756b;font-size:10px;line-height:1.6}
+.rpie-simulator{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.6fr);gap:14px;align-items:center;margin-top:12px;padding:17px;background:#0b3928;border-radius:8px;color:#fff}
+.rpie-sim-intro h4{margin:6px 0;color:#f0d99f;font:21px Georgia,serif}
+.rpie-sim-intro p{margin:0;color:#d2ddd5;font-size:10px;line-height:1.6}
+.rpie-sim-controls label{display:block;margin-bottom:6px;color:#e0e8e2;font-size:10px}
+.rpie-sim-controls input{width:100%;min-width:0;padding:10px 11px;border:1px solid #cbd8ce;border-radius:4px;background:#fff;color:#14231d;font-size:12px}
+.rpie-sim-controls button{margin-top:8px;padding:10px 13px;border:1px solid #e2c783;border-radius:4px;background:#c7a35b;color:#14231d;font-size:10px;font-weight:700;cursor:pointer}
+.rpie-sim-controls button:focus-visible,.rpie-sim-controls input:focus-visible{outline:3px solid #f0d99f;outline-offset:3px}
+.rpie-result{grid-column:1/-1;min-height:38px;padding:10px 12px;background:#ffffff12;border:1px solid #ffffff30;border-radius:5px;color:#f3f5f1;font-size:10px;line-height:1.6}
+.rpie-result strong{display:block;color:#f0d99f;font:16px Georgia,serif}
+.rpie-result span{display:block;margin-top:3px}
+.rpie-box a,.rpie-sources a{color:#82652f;font-size:10px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.rpie-additional-group{padding:10px 0;border-bottom:1px solid #e5eae4}
+.rpie-additional-group:last-child{border-bottom:0}
+.rpie-additional-group strong{display:block;color:#173c2c;font:15px Georgia,serif}
+.rpie-additional-group span{display:block;margin:4px 0;color:#82652f;font-size:10px;font-weight:700}
+.rpie-sources{display:flex;flex-wrap:wrap;gap:8px 15px;margin-top:13px;padding-top:12px;border-top:1px solid #dce4dc}
+.rpie-sources a{font-weight:500;line-height:1.5}
+.rpie-caveat{margin-top:12px;padding:12px 14px;background:#fff;border:1px solid #e4e8e1;border-radius:6px}
+.rpie-caveat>strong{display:block;margin-bottom:7px;color:#173c2c;font:16px Georgia,serif}
+.rpie-caveat ul{font-size:9px}
+@media(max-width:850px){.rpie-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.rpie-dossier-head{display:block}.rpie-deadline{margin-top:13px}.rpie-simulator{grid-template-columns:1fr}.rpie-result{grid-column:auto}}
+@media(max-width:560px){.rpie-dossier{padding:14px}.rpie-grid{grid-template-columns:1fr}.rpie-kpis{gap:7px}.rpie-kpi{padding:10px}.rpie-kpi strong{font-size:19px}}
+
 body[data-page="estrategicos"] main>section:not(#estrategicos):not(#investment):not(#perfiles):not(#actualidad){display:none!important}
 body[data-page="investment"] main>section:not(#investment){display:none!important}
 body[data-page="investment"] .premium-data-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -189,7 +235,82 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <div><strong>Hasta 20%</strong><span>Proyectos superiores a USD 200 millones · plazo base máximo de 3 años</span></div>
 </div>
 </div>
-<div class="premium-source">Fuente: Dirección Provincial de Promoción de Inversiones y Comercio Exterior. Indicadores y escala consultados el 29/11/2026; la página oficial no informa fecha de actualización estadística. Los porcentajes son topes del esquema base y están sujetos a condiciones, adicionales y máximos del régimen. <a href="https://inversiones.gba.gob.ar/" target="_blank" rel="noopener noreferrer">Portal oficial de inversiones bonaerenses</a>.</div>
+<div class="premium-source">Fuente: Dirección Provincial de Promoción de Inversiones y Comercio Exterior. Portal y brochure oficial del RPIE revisados el 30/11/2026; el portal no informa fecha de última actualización. La escala publicada es orientativa y está sujeta a evaluación y acto administrativo. <a href="https://inversiones.gba.gob.ar/rpie.php" target="_blank" rel="noopener noreferrer">RPIE oficial</a> · <a href="https://inversiones.gba.gob.ar/assets/downloads/info_estrategica/RPIE%20(espa%C3%B1ol).pdf" target="_blank" rel="noopener noreferrer">Brochure técnico ↗</a>.</div>
+<div class="rpie-dossier" id="rpie-dossier" aria-labelledby="rpie-dossier-title">
+  <div class="rpie-dossier-head">
+    <div>
+      <span class="micro">RPIE · ficha operativa y normativa</span>
+      <h3 id="rpie-dossier-title">De la inversión a la solicitud</h3>
+      <p>Condiciones de acceso, ejecución del proyecto, desarrollo de proveedores y ruta administrativa, consolidadas desde documentos oficiales provinciales.</p>
+    </div>
+    <div class="rpie-deadline">
+      <span>Plazo de presentación publicado</span>
+      <strong id="rpie-deadline">Hasta noviembre de 2027</strong>
+      <small id="rpie-checked">Fuentes revisadas el 30/11/2026</small>
+    </div>
+  </div>
+  <div class="rpie-kpis" id="rpie-kpis" aria-label="Indicadores clave del régimen"></div>
+  <div class="rpie-grid">
+    <article class="rpie-box">
+      <h4>Quiénes pueden acceder</h4>
+      <ul id="rpie-applicants"></ul>
+      <h4>Sectores alcanzados</h4>
+      <div class="rpie-tags" id="rpie-sectors"></div>
+    </article>
+    <article class="rpie-box">
+      <h4>Tipos de proyecto</h4>
+      <ul id="rpie-project-types"></ul>
+      <p class="rpie-inline-note" id="rpie-start-limit"></p>
+    </article>
+  </div>
+  <div class="rpie-simulator">
+    <div class="rpie-sim-intro">
+      <span class="micro">Simulador orientativo · tramo base</span>
+      <h4>¿En qué escala de inversión se ubica el proyecto?</h4>
+      <p>Ingresá el monto total en dólares. La herramienta identifica el tramo publicado, no calcula una exención efectiva ni determina la aprobación.</p>
+    </div>
+    <div class="rpie-sim-controls">
+      <label for="rpie-amount">Inversión prevista (USD)</label>
+      <input id="rpie-amount" type="number" min="0" step="1000000" inputmode="decimal" placeholder="Ej. 75000000">
+      <button type="button" id="rpie-evaluate">Consultar tramo</button>
+    </div>
+    <div id="rpie-result" class="rpie-result" role="status" aria-live="polite">Ingresá el monto de inversión para ver la escala de referencia.</div>
+  </div>
+  <div class="rpie-grid">
+    <article class="rpie-box">
+      <h4>Compromiso de inversión</h4>
+      <ul id="rpie-execution-rules"></ul>
+      <p class="rpie-inline-note">El proyecto no puede tener más de seis meses de iniciado al momento de solicitar la adhesión.</p>
+    </article>
+    <article class="rpie-box">
+      <h4>Desarrollo de proveedores bonaerenses</h4>
+      <p id="rpie-supplier-summary"></p>
+      <ul id="rpie-supplier-stages"></ul>
+      <a id="rpie-registry-link" href="https://www.gba.gob.ar/produccion/registro_proveedores_RPIE" target="_blank" rel="noopener noreferrer">Consultar el Registro de Proveedores ↗</a>
+      <p class="rpie-inline-note" id="rpie-registry-note"></p>
+      <ul id="rpie-registry-benefits"></ul>
+      <h5>Documentación informada para PyMEs</h5>
+      <ul id="rpie-supplier-docs"></ul>
+    </article>
+  </div>
+  <div class="rpie-grid">
+    <article class="rpie-box">
+      <h4>Condiciones para beneficios adicionales</h4>
+      <div id="rpie-additional"></div>
+      <p class="rpie-inline-note">Los adicionales no se suman automáticamente en este simulador. Su reconocimiento requiere respaldo y evaluación conforme al régimen.</p>
+    </article>
+    <article class="rpie-box">
+      <h4>Solicitud y fiscalización</h4>
+      <ol id="rpie-process"></ol>
+      <p class="rpie-inline-note" id="rpie-monitoring"></p>
+    </article>
+  </div>
+  <div class="rpie-sources" id="rpie-sources"></div>
+  <div class="rpie-caveat">
+    <strong>Alcance y cautelas</strong>
+    <ul id="rpie-caveats"></ul>
+  </div>
+</div>
 <div class="premium-program" id="arriba-parques-program" aria-label="Programa provincial Arriba Parques">
 <div><span class="micro">Infraestructura productiva · Incentivo provincial</span><h3>Arriba Parques: obras y asistencia técnica.</h3><p id="arriba-parques-summary">El programa provincial apoya la creación, el desarrollo y el fortalecimiento de agrupamientos industriales. Las solicitudes de aportes se canalizan por los municipios; no se confirma una convocatoria abierta.</p><a id="arriba-parques-program-link" href="https://www.gba.gob.ar/produccion/programa_arriba_parques" target="_blank" rel="noopener noreferrer">Consultar programa oficial ↗</a> · <a id="arriba-parques-map-link" href="https://widgets.scribblemaps.com/sm/?d=true&id=agrup-industriales-PBA&l=true&s=&z=true" target="_blank" rel="noopener noreferrer">Abrir mapa oficial ↗</a></div>
 <div class="premium-program-list" id="arriba-parques-terms"><div><strong>ARS 60 M</strong><span>Tope publicado para ANR de obras; monto no revalidado por norma posterior.</span></div><div><strong>Hasta 90%</strong><span>Financiamiento máximo de obras elegibles; contraparte municipal mínima del 10%.</span></div><div><strong>Hasta 100%</strong><span>Asistencia técnica para estudios; la solicitud se canaliza por el municipio.</span></div></div>
@@ -840,11 +961,93 @@ async function loadModules(){
   }
 }
 
+
+function classifyPbaRpieInvestment(amount,data){
+ if(!Number.isFinite(amount)||amount<=0)return {status:"invalid"};
+ if(amount<data.program.minimumInvestmentUsd)return {status:"below-minimum",minimumUsd:data.program.minimumInvestmentUsd};
+ const boundary=(data.boundaryWarnings||[]).find(item=>Math.abs(amount-item.valueUsd)<0.01);
+ if(boundary)return {status:"boundary",message:boundary.message,valueUsd:boundary.valueUsd};
+ const tier=(data.baseBenefitTiers||[]).find(item=>{
+  const aboveMinimum=item.minimumExclusive?amount>item.minimumUsd:amount>=item.minimumUsd;
+  const belowMaximum=item.maximumUsd===null||item.maximumUsd===undefined?(true):(item.maximumInclusive===false?amount<item.maximumUsd:amount<=item.maximumUsd);
+  return aboveMinimum&&belowMaximum;
+ });
+ if(!tier)return {status:"unresolved"};
+ return {status:"tier",tier,extendedStabilityRequestYears:amount>200000000?(tier.extendedFiscalStabilityRequestYears||null):null};
+}
+
+async function loadPbaRpieIntelligence(){
+ const root=document.getElementById("rpie-dossier");
+ if(!root)return;
+ const result=document.getElementById("rpie-result");
+ try{
+  const response=await fetch("../data/pba-rpie-intelligence.json",{cache:"no-store"});
+  if(!response.ok)throw new Error("No se pudo cargar la ficha operativa del RPIE");
+  const data=await response.json();
+  const program=data.program;
+  if(data.schemaVersion!==1||!program||program.id!=="rpie"||!Array.isArray(data.sources)||!Array.isArray(data.baseBenefitTiers)||!Array.isArray(data.eligibleApplicants)||!Array.isArray(data.projectTypes))throw new Error("Contrato de inteligencia RPIE inválido");
+  const fmt=n=>new Intl.NumberFormat("es-AR",{maximumFractionDigits:0}).format(n);
+  const source=id=>data.sources.find(item=>item.id===id);
+  const deadline=document.getElementById("rpie-deadline");
+  const checked=document.getElementById("rpie-checked");
+  if(deadline)deadline.textContent=program.submissionDeadline.label;
+  if(checked)checked.textContent="Fuentes revisadas el "+program.verification.checkedAt;
+  const metrics=[
+   ["USD "+fmt(program.minimumInvestmentUsd),"Inversión mínima publicada"],
+   [program.projectStartLimitMonthsBeforeApplication+" meses","Antigüedad máxima del proyecto al solicitar"],
+   ["40%","Mínimo de inversión comprometida a ejecutar según tramo"],
+   [program.submissionDeadline.label,"Plazo de presentación informado"]
+  ];
+  document.getElementById("rpie-kpis").innerHTML=metrics.map(item=>'<div class="rpie-kpi"><strong>'+escapeHtml(item[0])+'</strong><span>'+escapeHtml(item[1])+'</span></div>').join("");
+  document.getElementById("rpie-applicants").innerHTML=data.eligibleApplicants.map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+  document.getElementById("rpie-sectors").innerHTML=data.eligibleSectors.map(item=>"<span>"+escapeHtml(item)+"</span>").join("");
+  document.getElementById("rpie-project-types").innerHTML=data.projectTypes.map(item=>"<li><strong>"+escapeHtml(item.title)+":</strong> "+escapeHtml(item.condition)+"</li>").join("");
+  document.getElementById("rpie-start-limit").textContent="Condición temporal: el proyecto no puede tener más de "+program.projectStartLimitMonthsBeforeApplication+" meses de iniciado a la fecha de solicitud.";
+  document.getElementById("rpie-execution-rules").innerHTML=data.investmentExecutionRules.map(item=>"<li><strong>"+escapeHtml(item.rangeLabel)+":</strong> ejecutar al menos "+item.committedInvestmentMinimumPct+"% de la inversión comprometida dentro de "+item.deadlineYearsFromAdhesion+" años desde la adhesión. "+escapeHtml(item.note)+"</li>").join("");
+  const supplier=data.supplierDevelopment;
+  document.getElementById("rpie-supplier-summary").textContent="Para proyectos superiores a USD "+fmt(supplier.requiredForInvestmentAboveUsd)+", el programa de desarrollo debe destinar al menos "+supplier.minimumShareOfSupplierPaymentsPct+"% del monto total previsto para pagos a proveedores a empresas radicadas en la Provincia de Buenos Aires. "+supplier.denominatorNote;
+  document.getElementById("rpie-supplier-stages").innerHTML=supplier.stages.map(item=>"<li><strong>"+escapeHtml(item.label)+":</strong> "+item.sharePct+"% dentro de "+Math.round(item.deadlineMonths/12)+" años desde el "+escapeHtml(item.startPoint)+".</li>").join("");
+  document.getElementById("rpie-supplier-docs").innerHTML=supplier.registryRequiredDocuments.map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+  document.getElementById("rpie-registry-note").textContent="Destinatarios: "+supplier.registryAudience+". "+supplier.registryNote;
+  document.getElementById("rpie-registry-benefits").innerHTML=supplier.registryBenefits.map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+  const registry=source("registro-proveedores-rpie");
+  const registryLink=document.getElementById("rpie-registry-link");
+  if(registryLink){const url=safeUrl(registry?.url);if(url!=="#")registryLink.href=url;else registryLink.hidden=true;}
+  document.getElementById("rpie-additional").innerHTML=data.additionalBenefits.map(group=>'<div class="rpie-additional-group"><strong>'+escapeHtml(group.label)+'</strong><span>+'+group.exemptionIncrementPct+'% de exención adicional · +'+group.termIncrementYears+' años por condición reconocida</span><ul>'+group.criteria.map(item=>"<li>"+escapeHtml(item)+"</li>").join("")+"</ul></div>").join("");
+  document.getElementById("rpie-process").innerHTML=data.applicationProcess.map(item=>"<li><strong>"+escapeHtml(item.title)+":</strong> "+escapeHtml(item.detail)+"</li>").join("");
+  document.getElementById("rpie-monitoring").textContent="Control: informes "+data.monitoring.reportingFrequency.toLowerCase()+", dentro de "+data.monitoring.submissionDeadlineBusinessDays+" días hábiles desde el cierre de cada período. La obligación de informar continúa hasta "+data.monitoring.informationPeriodAfterOperationsStartYears+" años después del inicio de operaciones.";
+  document.getElementById("rpie-sources").innerHTML=program.sourceIds.map(id=>source(id)).filter(Boolean).map(item=>{const url=safeUrl(item.url);const date=item.publishedAt?"Publicado "+item.publishedAt:item.documentVersion?"Versión "+item.documentVersion:"Fecha de publicación no visible";return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(item.name)+' · '+escapeHtml(date)+' ↗</a>':"";}).filter(Boolean).join("");
+  const cautions=[program.municipalityAdhesionNote,...data.cautions];
+  document.getElementById("rpie-caveats").innerHTML=cautions.map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+  const amountInput=document.getElementById("rpie-amount");
+  const evaluate=document.getElementById("rpie-evaluate");
+  const boundary=data.boundaryWarnings.find(item=>item.valueUsd===50000000);
+  const classify=()=>{
+   const amount=Number(amountInput.value);
+   const classification=classifyPbaRpieInvestment(amount,data);
+   if(classification.status==="invalid"){result.textContent="Ingresá un monto válido en dólares.";return;}
+   if(classification.status==="below-minimum"){result.textContent="El monto está por debajo del mínimo publicado de USD "+fmt(classification.minimumUsd)+". Esto no sustituye una consulta sobre proyectos declarados de interés estratégico.";return;}
+   if(classification.status==="boundary"){result.innerHTML="<strong>Encuadre a confirmar: USD "+fmt(classification.valueUsd)+"</strong><span>"+escapeHtml(classification.message)+"</span>";return;}
+   if(classification.status!=="tier"){result.textContent="No se pudo determinar un tramo con la tabla oficial.";return;}
+   const tier=classification.tier;
+   const extra=classification.extendedStabilityRequestYears?" Para proyectos superiores a USD 200M puede solicitarse estabilidad fiscal extendida de hasta "+classification.extendedStabilityRequestYears+" años, sujeta a evaluación.":"";
+   result.innerHTML="<strong>Tramo de referencia: "+escapeHtml(tier.rangeLabel)+"</strong><span>Beneficio base publicado: hasta "+tier.baseExemptionPct+"% durante un plazo máximo de "+tier.baseTermYears+" años.</span><span>Máximos aplicables publicados: "+tier.maximumApplicableExemptionPct+"% y "+tier.maximumApplicableTermYears+" años. No son automáticos ni garantizados.</span><span>"+escapeHtml(extra.trim())+"</span>";
+  };
+  evaluate.addEventListener("click",classify);
+  amountInput.addEventListener("keydown",event=>{if(event.key==="Enter")classify();});
+  root.dataset.loaded="true";
+ }catch(error){
+  if(result)result.textContent="La ficha operativa no pudo cargarse o validarse. Consultá los documentos oficiales enlazados en el bloque de incentivos.";
+  root.dataset.loaded="false";
+ }
+}
+
 loadPoints();
 loadNews();
 loadProfiles();
 loadInvestmentFinder();
 loadPbaIndustrialIntelligence();
+loadPbaRpieIntelligence();
 loadModules();
 </script>
 </body></html>

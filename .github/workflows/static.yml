@@ -1717,6 +1717,9 @@ jobs:
       - name: Test IA Finder industrial intelligence and Arriba Parques
         run: node tests/pba-industrial-intelligence.test.js
 
+      - name: Test IA Finder RPIE operational intelligence
+        run: node tests/pba-rpie-intelligence.test.js
+
       - name: Validate IA Finder module manifest
         run: |
           python - <<'PY'
