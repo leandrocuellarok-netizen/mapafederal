@@ -70,6 +70,38 @@ footer{background:#061b14;color:#d9e2db;padding:30px 0}.foot{display:flex;justif
 .pba-coverage-section progress{display:block;width:100%;height:8px;margin:10px 0 6px;accent-color:var(--forest)}
 .pba-coverage-section small{color:var(--muted);font-size:9px}
 .pba-coverage-note{margin:13px 0 0;color:#6d7a71;font-size:10px;line-height:1.65}
+
+.school-allocation-panel{margin:16px 0 30px;padding:20px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:7px;box-shadow:0 12px 35px #092d2010}
+.school-allocation-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.school-allocation-head h3{margin:7px 0 7px;color:var(--forest);font:24px/1.2 Georgia,serif}
+.school-allocation-head p{max-width:760px;margin:0;color:var(--muted);font-size:11px;line-height:1.65}
+.school-allocation-cut{flex:0 0 auto;padding:7px 10px;border:1px solid #d8e0d7;border-radius:30px;color:#627167;background:#f8faf7;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.school-allocation-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:17px 0}
+.school-allocation-kpi{min-width:0;padding:14px;background:#f5f7f3;border:1px solid var(--line);border-radius:5px}
+.school-allocation-kpi strong{display:block;color:var(--forest);font:clamp(19px,2.4vw,27px) Georgia,serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.school-allocation-kpi span{display:block;margin-top:5px;color:var(--muted);font-size:10px;line-height:1.5}
+.school-allocation-controls{display:grid;grid-template-columns:minmax(180px,1.5fr) minmax(150px,1fr) minmax(150px,1fr) auto;gap:9px;align-items:end;margin:17px 0 12px}
+.school-allocation-controls label{display:block;min-width:0;color:var(--muted);font-size:10px}
+.school-allocation-controls label span{display:block;margin-bottom:5px}
+.school-allocation-controls input,.school-allocation-controls select{width:100%;min-width:0;padding:10px 11px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink);font-size:11px}
+.school-allocation-export{min-height:37px;padding:9px 12px;border:1px solid var(--gold);border-radius:4px;background:#f5f0e4;color:#5b4824;font-size:10px;font-weight:700;cursor:pointer}
+.school-allocation-export:disabled{opacity:.45;cursor:not-allowed}
+.school-allocation-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:5px;-webkit-overflow-scrolling:touch}
+.school-allocation-table{width:100%;min-width:650px;border-collapse:collapse;background:#fff;font-size:11px}
+.school-allocation-table th,.school-allocation-table td{padding:11px 12px;border-bottom:1px solid #e8ece7;text-align:left;vertical-align:middle}
+.school-allocation-table thead th{background:#f2f5f0;color:#526158;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.school-allocation-table tbody tr:last-child th,.school-allocation-table tbody tr:last-child td{border-bottom:0}
+.school-allocation-table tbody th{color:var(--forest);font-weight:650}
+.school-allocation-table .school-allocation-amount{color:var(--forest);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.school-allocation-status{display:inline-block;padding:4px 7px;border:1px solid #d8e3d9;border-radius:20px;background:#f2f7f2;color:#42624b;font-size:9px;white-space:nowrap}
+.school-allocation-table small{display:block;margin-top:4px;color:var(--muted);font-size:9px}
+.school-allocation-count{min-height:1.4em;margin:10px 0;color:var(--muted);font-size:10px}
+.school-allocation-note{margin:12px 0 0;padding:12px 14px;background:#f8f7f2;border:1px solid #e8e1d0;border-radius:5px;color:#68756d;font-size:10px;line-height:1.7}
+.school-allocation-sources{display:flex;flex-wrap:wrap;gap:8px 15px;margin-top:12px}
+.school-allocation-sources a{color:#82652f;font-size:10px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.school-allocation-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.school-allocation-export{width:100%}}
+@media(max-width:560px){.school-allocation-panel{padding:15px}.school-allocation-head{display:block}.school-allocation-cut{display:inline-block;margin-top:10px}.school-allocation-kpis{grid-template-columns:1fr}.school-allocation-controls{grid-template-columns:1fr}}
+
 .pba-coverage-note a{color:#82652f;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.pba-coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.pba-coverage{padding:15px}.pba-coverage-head{display:block}.pba-coverage-cut{display:inline-block;margin-top:10px}.pba-coverage-kpis,.pba-coverage-grid{grid-template-columns:1fr}}
@@ -329,6 +361,21 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <div class="pba-coverage-grid" id="pba-coverage-grid"></div>
 <p class="pba-coverage-note" id="pba-coverage-note"></p>
 </div>
+<div class="school-allocation-panel" id="pba-school-allocations" aria-labelledby="pba-school-allocations-title" aria-busy="true">
+ <div class="school-allocation-head"><div><span class="micro">Gasto público territorial · educación</span><h3 id="pba-school-allocations-title">Asignaciones para mantenimiento escolar · 2026</h3><p>Detalle por distrito de la RESOC-2026-4774-GDEBA-DGCYE. Los importes corresponden a asignaciones autorizadas a Consejos Escolares, no a obras o contratos individualizados.</p></div><span class="school-allocation-cut" id="pba-school-allocation-cut">Verificación pendiente</span></div>
+ <div class="school-allocation-kpis" id="pba-school-allocation-kpis" aria-live="polite"><div class="school-allocation-kpi"><strong>—</strong><span>Total asignado</span></div><div class="school-allocation-kpi"><strong>—</strong><span>Distritos con importe en el anexo</span></div><div class="school-allocation-kpi"><strong>—</strong><span>Mayor asignación del anexo</span></div></div>
+ <div class="school-allocation-controls">
+  <label><span>Buscar distrito</span><input id="pba-school-allocation-search" type="search" placeholder="Ej. La Matanza, Rosales"></label>
+  <label><span>Sección electoral</span><select id="pba-school-allocation-section"><option value="all">Todas las secciones</option></select></label>
+  <label><span>Ordenar resultados</span><select id="pba-school-allocation-sort"><option value="amount-desc">Mayor asignación</option><option value="amount-asc">Menor asignación</option><option value="name-asc">Municipio A-Z</option></select></label>
+  <button type="button" class="school-allocation-export" id="pba-school-allocation-export" disabled>Exportar CSV</button>
+ </div>
+ <div class="school-allocation-table-wrap"><table class="school-allocation-table" id="pba-school-allocation-table" aria-label="Asignaciones autorizadas por distrito para mantenimiento escolar"><thead><tr><th scope="col">Municipio</th><th scope="col">Sección electoral</th><th scope="col">Asignación autorizada</th><th scope="col">Estado documental</th></tr></thead><tbody id="pba-school-allocation-rows"><tr><td colspan="4">Cargando asignaciones verificadas…</td></tr></tbody></table></div>
+ <p class="school-allocation-count" id="pba-school-allocation-count" role="status" aria-live="polite">Cargando catálogo…</p>
+ <p class="school-allocation-note" id="pba-school-allocation-note">Alcance: los importes no acreditan transferencias efectivizadas, gastos rendidos ni licitaciones abiertas. El artículo 2 supedita las órdenes de pago al cumplimiento del artículo 12 de la RESOC-2020-2508-GDEBA-DGCYE. El artículo 4 admite, por única vez, facturas anteriores solo por contrataciones ya ejecutadas, documentadas y no abonadas. Los distritos no incluidos en el anexo no deben interpretarse como asignación cero.</p>
+ <div class="school-allocation-sources" id="pba-school-allocation-sources"></div>
+ <span id="pba-school-allocation-export-status" class="school-allocation-count" role="status" aria-live="polite"></span>
+</div>
 <div class="section-head pba-opportunities-head"><div><div class="eyebrow">Oportunidades e inteligencia local</div><h2>Registros económicos y empresariales.</h2></div><p>Contrataciones, obras, proyectos productivos, programas y oportunidades con fuente identificable, jurisdicción, vigencia y estado documental.</p></div>
 <div class="investment-tools"><input id="investment-search" type="search" placeholder="Buscar por nombre, sector o fuente" aria-label="Buscar oportunidades"><select id="investment-sector" aria-label="Filtrar por sector"><option value="all">Todos los sectores</option></select><select id="investment-scope" aria-label="Filtrar por alcance"><option value="all">Todos los alcances</option><option value="provincial">Provincial</option><option value="municipal">Municipal</option></select><select id="investment-stage" aria-label="Filtrar por etapa"><option value="all">Todas las etapas</option></select><select id="investment-status" aria-label="Filtrar por disponibilidad"><option value="all">Todos los estados</option><option value="open">Abierta según fuente</option><option value="unknown">Disponibilidad no confirmada</option><option value="closed">Cerrada</option><option value="expired">Vencida</option></select><select id="investment-verification" aria-label="Filtrar por verificación de fuente"><option value="all">Todas las verificaciones</option><option value="verified">Fuente verificada</option><option value="not_verified">No verificada</option><option value="outdated">Desactualizada</option></select></div>
 <div class="investment-summary"><p class="investment-count"><span id="investment-count" aria-live="polite">0 / 0</span> <span>registros bonaerenses documentados</span></p><button type="button" id="export-investment-results" class="export-btn" disabled>Exportar resultados CSV</button><span id="investment-export-status" role="status" aria-live="polite"></span></div>
@@ -342,6 +389,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <script src="../assets/i18n.js" defer></script>
 <script src="../assets/profile-comparison.js"></script>
 <script src="../assets/investment-export.js"></script>
+<script src="../assets/pba-school-allocations.js"></script>
 <script>
 let points=[];
 const colors={"Ciudad":"#C7A35B","Puerto":"#337D68","Aeropuerto":"#547FA5","Paso fronterizo":"#547FA5","Logística":"#337D68","Industria":"#9D7040","Turismo":"#9D7040"};
@@ -884,6 +932,71 @@ document.getElementById("pba-territory-search").addEventListener("input",()=>{
 document.getElementById("export-investment-results").addEventListener("click",exportVisibleInvestmentOpportunities);
 
 
+async function loadPbaSchoolAllocations(){
+ const root=document.getElementById("pba-school-allocations");
+ if(!root)return;
+ const search=document.getElementById("pba-school-allocation-search");
+ const sectionSelect=document.getElementById("pba-school-allocation-section");
+ const sortSelect=document.getElementById("pba-school-allocation-sort");
+ const rowsNode=document.getElementById("pba-school-allocation-rows");
+ const countNode=document.getElementById("pba-school-allocation-count");
+ const exportButton=document.getElementById("pba-school-allocation-export");
+ const statusNode=document.getElementById("pba-school-allocation-export-status");
+ try{
+  const [allocationResponse,territoryResponse]=await Promise.all([
+   fetch("../data/pba-school-maintenance-allocations-2026.json",{cache:"no-store"}),
+   fetch("../data/pba-territories.json",{cache:"no-store"})
+  ]);
+  if(!allocationResponse.ok||!territoryResponse.ok)throw new Error("No se pudo recuperar el catálogo o la base territorial.");
+  const [data,territories]=await Promise.all([allocationResponse.json(),territoryResponse.json()]);
+  const api=window.MapaFederalPbaSchoolAllocations;
+  if(!api)throw new Error("No está disponible el validador de asignaciones.");
+  const summary=api.validateDataset(data,territories);
+  const number=new Intl.NumberFormat("es-AR",{maximumFractionDigits:0});
+  const formatMoney=value=>"ARS "+number.format(value);
+  const sorted=[...data.records].sort((a,b)=>b.allocationArs-a.allocationArs);
+  const top=sorted[0];
+  document.getElementById("pba-school-allocation-kpis").innerHTML=[
+   '<div class="school-allocation-kpi"><strong>'+escapeHtml(formatMoney(summary.allocationTotalArs))+'</strong><span>Total autorizado por la resolución para los 64 Consejos Escolares enumerados.</span></div>',
+   '<div class="school-allocation-kpi"><strong>'+summary.recordCount+' / '+data.coverage.municipalityCount+'</strong><span>Distritos con importe explícito en el anexo · '+String(data.coverage.coveragePct).replace(".",",")+'% del universo municipal.</span></div>',
+   '<div class="school-allocation-kpi"><strong>'+escapeHtml(top.municipality)+'</strong><span>Mayor asignación: '+escapeHtml(formatMoney(top.allocationArs))+'.</span></div>'
+  ].join("");
+  const sections=[...new Map(data.records.map(record=>[record.electoralSection.number,record.electoralSection])).values()].sort((a,b)=>a.number-b.number);
+  sectionSelect.innerHTML='<option value="all">Todas las secciones</option>'+sections.map(item=>'<option value="'+item.number+'">'+escapeHtml(item.name)+'</option>').join("");
+  const render=()=>{
+   const visible=api.filterAllocations(data.records,{query:search.value,section:sectionSelect.value,sort:sortSelect.value});
+   rowsNode.innerHTML=visible.length?visible.map(record=>'<tr><th scope="row">'+escapeHtml(record.municipality)+'</th><td>'+escapeHtml(record.electoralSection.name)+'</td><td class="school-allocation-amount">'+escapeHtml(formatMoney(record.allocationArs))+'</td><td><span class="school-allocation-status">Asignación autorizada</span><small>Transferencia no confirmada</small></td></tr>').join(""):'<tr><td colspan="4">No hay distritos que coincidan con los filtros.</td></tr>';
+   countNode.textContent=visible.length+" de "+data.recordCount+" distritos con asignación registrada en este anexo.";
+   exportButton.disabled=visible.length===0;
+   exportButton.dataset.visibleCount=String(visible.length);
+  };
+  search.addEventListener("input",render);
+  sectionSelect.addEventListener("change",render);
+  sortSelect.addEventListener("change",render);
+  exportButton.addEventListener("click",()=>{
+   const visible=api.filterAllocations(data.records,{query:search.value,section:sectionSelect.value,sort:sortSelect.value});
+   const table=api.toExportTable(visible,data);
+   downloadCsv("pba-asignaciones-mantenimiento-escolar-2026.csv",table.headers,table.rows,"pba-school-allocation-export-status");
+  });
+  const date=value=>value.split("-").reverse().join("/");
+  document.getElementById("pba-school-allocation-cut").textContent="Verificado "+date(data.checkedAt);
+  const sources=data.sources.map(item=>{
+   const url=safeUrl(item.url);
+   return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(item.name)+' ↗</a>':"";
+  }).filter(Boolean);
+  document.getElementById("pba-school-allocation-sources").innerHTML=sources.join("");
+  render();
+  root.dataset.loaded="true";
+  root.setAttribute("aria-busy","false");
+ }catch(error){
+  rowsNode.innerHTML='<tr><td colspan="4">No se pudieron validar las asignaciones. Consultá la resolución y el anexo oficial.</td></tr>';
+  countNode.textContent="Catálogo no disponible.";
+  exportButton.disabled=true;
+  root.dataset.loaded="false";
+  root.setAttribute("aria-busy","false");
+ }
+}
+
 async function loadPbaIndustrialIntelligence(){
  const total=document.getElementById("pba-industrial-total");
  const label=document.getElementById("pba-industrial-label");
@@ -1047,6 +1160,7 @@ loadNews();
 loadProfiles();
 loadInvestmentFinder();
 loadPbaIndustrialIntelligence();
+loadPbaSchoolAllocations();
 loadPbaRpieIntelligence();
 loadModules();
 </script>
