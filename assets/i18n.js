@@ -388,7 +388,8 @@ const translations={en:{
 "Monto comunicado el 11/11/2026 para tres proyectos de energía aprobados; no acredita desembolsos ni obras iniciadas.":"Amount reported on 11 Nov 2026 for three approved energy projects; it does not confirm disbursements or works started.",
 "Corte comunicado el 11/11/2026: 11 proyectos de Oil & Gas y 2 de energía. En evaluación no significa aprobados.":"Snapshot reported on 11 Nov 2026: 11 Oil & Gas projects and 2 energy projects. Under evaluation does not mean approved.",
 "Monto informado el 11/11/2026 para 11 proyectos en evaluación; no es inversión aprobada ni desembolsada.":"Amount reported on 11 Nov 2026 for 11 projects under evaluation; it is not approved or disbursed investment.",
-"Monto informado el 11/11/2026 para dos proyectos en evaluación; no es inversión aprobada ni desembolsada.":"Amount reported on 11 Nov 2026 for two projects under evaluation; it is not approved or disbursed investment."
+"Monto informado el 11/11/2026 para dos proyectos en evaluación; no es inversión aprobada ni desembolsada.":"Amount reported on 11 Nov 2026 for two projects under evaluation; it is not approved or disbursed investment.",
+"Fecha programada transcurrida; resultado no verificado":"Scheduled date has passed; outcome not verified"
 
 }};
 const storageKey="mapa-federal-language", originalText=new WeakMap(), originalAttrs=new WeakMap();
