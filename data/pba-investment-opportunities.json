@@ -5612,8 +5612,8 @@
       "stage": "announced",
       "validFrom": "2026-11-17",
       "validUntil": "2026-12-03",
-      "sourceName": "Municipalidad de Chivilcoy — Pliego de cláusulas generales y particulares, Licitación Pública 7/2026",
-      "sourceUrl": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliego-Clausulas-Generales-y-Particulares-N7.pdf",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Chivilcoy, LP 7/2026",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14500/ver#page=89",
       "sourcePublishedAt": "2026-11-10",
       "id": "chivilcoy-licitacion-7-2026-plataforma-seguridad",
       "name": "Chivilcoy — LP 7/2026: plataforma de seguridad, capacitación y mantenimiento",
@@ -5632,27 +5632,37 @@
       "verification": {
         "status": "verified",
         "checkedAt": "2026-11-30",
-        "scope": "Se contrastó el aviso del Boletín Oficial bonaerense, edición 30359 del 10/11/2026, página 89, con el pliego de cláusulas y el pliego técnico publicados por la Municipalidad de Chivilcoy. Se verificaron número, expediente, objeto, jurisdicción, presupuesto, ventana de vista/venta de pliegos, valor, recepción y apertura de ofertas, plazo contractual y garantía mínima. No se verificaron oferentes, acta de apertura, adjudicación, contrato ni ejecución."
+        "scope": "Se contrastó el aviso del Boletín Oficial bonaerense, edición 30359 del 10/11/2026, página 89, con la ficha municipal y los pliegos oficiales de cláusulas y técnicos. Se verificaron número, expediente, objeto, jurisdicción, presupuesto, ventana de vista/venta de pliegos, valor, recepción y apertura de ofertas, plazo contractual y garantía mínima. No se verificaron oferentes, acta de apertura, adjudicación, contrato ni ejecución."
       },
       "relatedSources": [
         {
-          "label": "Boletín Oficial PBA — aviso municipal, edición 30359, página 89",
-          "url": "https://boletinoficial.gba.gob.ar/secciones/14500/ver#page=89",
-          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
-          "sourcePublicationNote": "Edición 30359 · 10/11/2026 · página 89",
+          "label": "Municipalidad de Chivilcoy — ficha oficial de licitaciones",
+          "url": "https://chivilcoy.gov.ar/licitaciones-publicas/",
+          "sourceName": "Municipalidad de Chivilcoy",
+          "status": "Publicado en portal oficial",
           "verification": {
             "checkedAt": "2026-11-30",
-            "scope": "El aviso oficial identifica a la Municipalidad de Chivilcoy, Licitación Pública 7/2026, objeto, apertura del 03/12/2026, plazo de vista y venta de pliegos, valor y presupuesto oficial."
+            "scope": "La ficha municipal identifica la LP 7/2026, objeto, apertura, plazos de vista y venta de pliegos y enlaces a sus documentos."
           }
         },
         {
-          "label": "Municipalidad de Chivilcoy — pliego técnico de la Licitación Pública 7/2026",
+          "label": "Pliego de cláusulas generales y particulares — LP 7/2026",
+          "url": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliego-Clausulas-Generales-y-Particulares-N7.pdf",
+          "sourceName": "Municipalidad de Chivilcoy",
+          "status": "Pliego publicado",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "Documento oficial que especifica requisitos, garantía mínima, presupuesto oficial y plazo contractual."
+          }
+        },
+        {
+          "label": "Pliego técnico — LP 7/2026",
           "url": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliego-tecnico-N7.pdf",
           "sourceName": "Municipalidad de Chivilcoy",
           "status": "Pliego técnico publicado",
           "verification": {
             "checkedAt": "2026-11-30",
-            "scope": "Documento técnico enlazado desde el portal oficial de licitaciones; se verificó su disponibilidad y correspondencia con el aviso de la LP 7/2026."
+            "scope": "Documento técnico enlazado desde el portal municipal; se comprobó su asociación con la LP 7/2026."
           }
         }
       ],
@@ -5676,9 +5686,9 @@
       "stage": "announced",
       "validFrom": "2026-11-25",
       "validUntil": "2026-12-11",
-      "sourceName": "Municipalidad de Chivilcoy — Pliego de cláusulas generales y particulares, Licitación Pública 8/2026",
-      "sourceUrl": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliegos-Clausulas-Generales-y-Particulares.pdf",
-      "sourcePublishedAt": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Chivilcoy, LP 8/2026",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14517/descargar#page=79",
+      "sourcePublishedAt": "2026-11-18",
       "id": "chivilcoy-licitacion-8-2026-residuos-patogenicos",
       "name": "Chivilcoy — LP 8/2026: recolección de residuos patogénicos para establecimientos de salud",
       "sector": "Salud / gestión ambiental / residuos patogénicos / logística sanitaria",
@@ -5696,7 +5706,7 @@
       "verification": {
         "status": "verified",
         "checkedAt": "2026-11-30",
-        "scope": "Se verificó la ficha oficial de licitaciones de la Municipalidad de Chivilcoy y el pliego de cláusulas generales y particulares. Se comprobaron número, expediente, objeto, establecimientos alcanzados, jurisdicción, presupuesto, período de vista/venta de pliegos, valor, recepción y apertura de ofertas y plazo contractual. La ficha municipal no muestra una fecha de publicación explícita, por lo que sourcePublishedAt se mantiene nulo. No se verificaron oferentes, acta de apertura, adjudicación, contrato ni ejecución."
+        "scope": "Se verificó el aviso del Boletín Oficial bonaerense, edición 30364 del 18/11/2026, página 79, la ficha oficial de la Municipalidad de Chivilcoy y los pliegos municipales. Se comprobaron número, expediente, objeto, establecimientos alcanzados, jurisdicción, presupuesto, período de vista/venta de pliegos, valor, recepción y apertura de ofertas y plazo contractual. No se verificaron oferentes, acta de apertura, adjudicación, contrato ni ejecución."
       },
       "relatedSources": [
         {
@@ -5706,17 +5716,27 @@
           "status": "Publicado en portal oficial",
           "verification": {
             "checkedAt": "2026-11-30",
-            "scope": "La ficha municipal identifica la LP 8/2026, su objeto, establecimientos alcanzados, apertura del 11/12/2026, período de vista/venta de pliegos, valor y presupuesto oficial."
+            "scope": "La ficha municipal identifica la LP 8/2026, objeto, establecimientos alcanzados, apertura, plazos de vista/venta de pliegos y presupuesto oficial."
           }
         },
         {
-          "label": "Municipalidad de Chivilcoy — pliego técnico de la Licitación Pública 8/2026",
+          "label": "Pliego de cláusulas generales y particulares — LP 8/2026",
+          "url": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliegos-Clausulas-Generales-y-Particulares.pdf",
+          "sourceName": "Municipalidad de Chivilcoy",
+          "status": "Pliego publicado",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "Documento oficial que especifica requisitos, presupuesto, garantía y plazo contractual."
+          }
+        },
+        {
+          "label": "Pliego técnico — LP 8/2026",
           "url": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliego-tecnico.pdf",
           "sourceName": "Municipalidad de Chivilcoy",
           "status": "Pliego técnico enlazado",
           "verification": {
             "checkedAt": "2026-11-30",
-            "scope": "Documento técnico enlazado desde la ficha oficial de licitaciones; se verificó su disponibilidad y asociación con la LP 8/2026."
+            "scope": "Documento técnico enlazado desde la ficha municipal; se comprobó su asociación con la LP 8/2026."
           }
         }
       ],
