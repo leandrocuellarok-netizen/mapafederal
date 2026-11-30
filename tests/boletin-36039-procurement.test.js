@@ -99,6 +99,7 @@ for (const expectedTender of nov30ClosedTenders) {
   assert.equal(tender.stage, "announced", "El vencimiento no acredita evaluación ni adjudicación.");
   assert.equal(tender.sourceUrl, expectedTender.sourceUrl);
   assert.equal(tender.sourcePublishedAt, expectedTender.sourcePublishedAt);
+  assert.ok(tender.period.includes(expectedTender.deadline), "Falta la hora oficial de cierre: " + expectedTender.id);
   assert.equal(tender.verification.status, "verified");
   assert.equal(tender.verification.checkedAt, "2026-11-30");
   assert.match(tender.period, /Control de vigencia al 30\/11\/2026 19:00 ART/i);
