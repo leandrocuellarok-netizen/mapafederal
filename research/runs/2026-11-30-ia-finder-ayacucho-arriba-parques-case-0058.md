@@ -17,6 +17,12 @@
   - `investment-finder/index.html`
   - `tests/pba-industrial-intelligence.test.js`
 - Validaciones previas al PR: JSON parseado; IDs y URLs de fuentes únicos; referencias de fuente resueltas; fechas ISO; estado `completed`; sintaxis de todos los scripts inline compilada; prueba actualizada para ambos casos.
-- SHA funcional integrado en `main`: pendiente de integración.
-- Workflow y jobs `validate` / `deploy`: pendientes de integración.
-- GitHub Pages y verificación HTTP independiente: pendientes de integración.
+- PR #59 integrado por squash.
+- SHA funcional integrado en `main`: `7c967602789d8ab1a7257d8942e1622759507933`.
+- HEAD de `main` tras la corrección del test: `cf27351ab523bb05e76681ac5f2b021688d28fc9`.
+- Workflow #935 (run `46350905076`): `validate` falló en una aserción textual del test que esperaba espacios inexistentes en `documentedCases.map(documentedCase=>` y `deploy` quedó omitido. No fue un fallo de los datos ni del renderizado.
+- Corrección acotada: commit `cf27351ab523bb05e76681ac5f2b021688d28fc9`, que ajustó la aserción al código real.
+- Workflow #936 (run `46350976177`): `validate` SUCCESS y `deploy` SUCCESS; todos los tests, incluido `pba-industrial-intelligence.test.js`, finalizaron correctamente.
+- GitHub Actions confirmó el job `Deploy to GitHub Pages` como SUCCESS. La consulta HTTP independiente de la URL pública no estuvo disponible; no se afirma una verificación externa del renderizado.
+
+- Bitácora completada: 30/11/2026, 01:06 ART.
