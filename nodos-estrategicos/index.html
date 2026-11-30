@@ -98,6 +98,21 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 @media(max-width:850px){.premium-data-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.premium-program{grid-template-columns:1fr}.premium-program-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){body[data-page] .hero{padding:48px 0 42px}.premium-data-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.premium-data-card{min-height:128px;padding:14px}.premium-data-card strong{font-size:25px}.premium-program{padding:15px}.premium-program-list{grid-template-columns:1fr}.premium-program-list div{display:flex;align-items:center;justify-content:space-between;gap:12px}.premium-program-list strong{white-space:nowrap}.premium-program-list span{text-align:right}}
 </style><style id="investment-territorial-context">.investment-territorial-note{margin:14px 0 0;padding:13px 14px;border-left:3px solid var(--premium-gold);background:#f4f6f2;border-radius:4px}.investment-territorial-note strong{display:block;color:var(--forest);font-size:10px;letter-spacing:.06em;text-transform:uppercase}.investment-territorial-note p{margin:6px 0 0;font-size:11px;line-height:1.65;color:var(--muted)}</style>
+<style id="regional-opex">
+.regional-opex{background:#F4F6F2;border:1px solid var(--line);border-radius:7px;padding:18px;margin:0 0 18px}
+.regional-opex-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:14px}
+.regional-opex-head h3{font:22px Georgia,serif;color:var(--forest);margin:7px 0}
+.regional-opex-head p{font-size:11px;line-height:1.65;color:var(--muted);margin:0;max-width:720px}
+.regional-opex-head a{flex:0 0 auto;color:#82652f;font-size:10px;text-decoration:underline;text-underline-offset:3px}
+.regional-opex-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.regional-opex-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:5px;padding:13px;min-width:0}
+.regional-opex-card span{display:block;color:#738078;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.regional-opex-card strong{display:block;color:var(--forest);font:25px Georgia,serif;font-variant-numeric:tabular-nums;margin:7px 0 3px}
+.regional-opex-card small{display:block;color:var(--muted);font-size:10px}
+.regional-opex-note{margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.65}
+@media(max-width:850px){.regional-opex-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.regional-opex-head{display:block}.regional-opex-head a{display:inline-block;margin-top:10px}}
+@media(max-width:560px){.regional-opex{padding:13px}.regional-opex-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.regional-opex-card{padding:11px}.regional-opex-card strong{font-size:22px}}
+</style>
 </head>
 <body data-page="estrategicos">
 <header><div class="wrap nav"><a class="brand" href="../"><img class="brandmark" src="../assets/mapa-federal.svg" alt="" width="38" height="38" decoding="async"><span>MAPA FEDERAL</span></a><nav class="navlinks"><a href="/mapafederal/foco-escobar/">Foco Escobar</a><a href="/mapafederal/radar-norte/">Radar Norte</a><a href="/mapafederal/investment-finder/">IA Finder Bs. As.</a><a href="/mapafederal/nodos-estrategicos/">Invertí en Argentina</a></nav><a class="nav-cta" href="/mapafederal/#explorador">Explorar Argentina ↗</a><label class="language-switch" for="language-select"><span class="sr-only">Language</span><select id="language-select" aria-label="Seleccionar idioma"><option value="es">ES</option><option value="en">EN</option></select></label></div></header>
@@ -131,7 +146,14 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
   <div class="brief-copy"><span class="micro">Herramienta funcional</span><strong>Ficha de prospección territorial</strong><p>Descargá un informe por jurisdicción con exportaciones oficiales, nodos de infraestructura registrados y enlaces de origen. No es una recomendación de inversión.</p></div>
   <div class="brief-control"><label for="brief-province">Jurisdicción</label><select id="brief-province" aria-label="Elegir jurisdicción para la ficha"><option value="">Cargando jurisdicciones…</option></select></div>
   <div class="brief-action"><button type="button" id="export-province-brief" class="export-btn" disabled>Descargar ficha .md</button><span id="brief-export-status" class="micro" role="status" aria-live="polite"></span></div>
-</div><div class="profile-insights" id="profile-insights" aria-label="Señales descriptivas de exportaciones provinciales" aria-live="polite"><div class="insight-card"><span>Mayor volumen exportador</span><strong>Cargando…</strong><small>INDEC · OPEX 2025</small></div><div class="insight-card"><span>Mayor crecimiento interanual</span><strong>Cargando…</strong><small>Variación frente a 2024</small></div><div class="insight-card"><span>Región con mayor exportación</span><strong>Cargando…</strong><small>Suma de exportaciones provinciales</small></div></div><div class="profile-comparison" aria-label="Comparador de jurisdicciones">
+</div><div class="profile-insights" id="profile-insights" aria-label="Señales descriptivas de exportaciones provinciales" aria-live="polite"><div class="insight-card"><span>Mayor volumen exportador</span><strong>Cargando…</strong><small>INDEC · OPEX 2025</small></div><div class="insight-card"><span>Mayor crecimiento interanual</span><strong>Cargando…</strong><small>Variación frente a 2024</small></div><div class="insight-card"><span>Región con mayor exportación</span><strong>Cargando…</strong><small>Suma de exportaciones provinciales</small></div></div><div class="regional-opex" id="regional-opex" aria-label="Variación regional de exportaciones de bienes, primer semestre de 2026" aria-busy="true">
+  <div class="regional-opex-head">
+    <div><span class="micro">Último corte regional disponible · INDEC</span><h3>Exportaciones de bienes · Primer semestre 2026</h3><p>Variación interanual de las cinco regiones económicas. No reemplaza los 24 perfiles provinciales: el desempeño individual continúa documentado con el último corte homogéneo verificado, año 2025.</p></div>
+    <a id="regional-opex-source" href="https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-2-79" target="_blank" rel="noopener noreferrer">Informe oficial ↗</a>
+  </div>
+  <div class="regional-opex-grid" id="regional-opex-grid" aria-live="polite"><div class="empty">Cargando el último corte regional…</div></div>
+  <p class="regional-opex-note" id="regional-opex-note">Cargando fecha, fuente y alcance de verificación.</p>
+</div><div class="profile-comparison" aria-label="Comparador de jurisdicciones">
   <div class="profile-comparison-head"><span class="micro">Federal Reports · Comparación homogénea</span><strong>Compará dos jurisdicciones</strong><p>Compará exportaciones, variación interanual y participación nacional usando el mismo conjunto estadístico OPEX. La comparación es descriptiva y no constituye una recomendación de inversión.</p></div>
   <div class="profile-comparison-controls">
     <label for="comparison-province-a">Primera jurisdicción<select id="comparison-province-a"><option value="">Seleccioná una jurisdicción</option></select></label>
@@ -200,6 +222,36 @@ function renderProfileInsights(){
     '<article class="insight-card"><span>Mayor volumen exportador</span><strong>'+escapeHtml(leader.province)+'</strong><small>US$ '+integer(leader.exportsUsdMillions)+' millones FOB · '+number(leader.nationalSharePct)+'% del total nacional</small></article>'+
     '<article class="insight-card"><span>Mayor crecimiento interanual</span><strong>'+escapeHtml(growth.province)+' · +'+number(growth.yearOnYearPct)+'%</strong><small>Variación de exportaciones frente a 2024</small></article>'+
     '<article class="insight-card"><span>Región con mayor exportación</span><strong>'+escapeHtml(region[0])+'</strong><small>US$ '+integer(region[1])+' millones FOB sumados en sus jurisdicciones</small></article>';
+}
+async function loadRegionalOpex(){
+  const root=document.getElementById("regional-opex");
+  const grid=document.getElementById("regional-opex-grid");
+  const note=document.getElementById("regional-opex-note");
+  const source=document.getElementById("regional-opex-source");
+  try{
+    const response=await fetch("../data/opex-regional-2026.json",{cache:"no-store"});
+    if(!response.ok)throw new Error("No se pudo cargar el último corte regional");
+    const data=await response.json();
+    const expected=["Pampeana","Patagonia","NOA","Cuyo","NEA"];
+    if(!data||!Array.isArray(data.regions)||data.regions.length!==5)throw new Error("El catálogo regional no contiene cinco regiones");
+    const seen=new Set();
+    for(const item of data.regions){
+      if(!expected.includes(item.region)||seen.has(item.region)||typeof item.yearOnYearPct!=="number"||!Number.isFinite(item.yearOnYearPct))throw new Error("Registro regional inválido");
+      seen.add(item.region);
+    }
+    if(seen.size!==5||data.verification?.status!=="verified")throw new Error("Falta cobertura o verificación regional");
+    const sourceUrl=safeUrl(data.sourceUrl);
+    if(sourceUrl==="#")throw new Error("La fuente OPEX no usa HTTPS");
+    const number=value=>new Intl.NumberFormat("es-AR",{minimumFractionDigits:1,maximumFractionDigits:1}).format(value);
+    grid.innerHTML=data.regions.map(item=>'<article class="regional-opex-card"><span>'+escapeHtml(item.region)+'</span><strong>'+(item.yearOnYearPct>=0?"+":"")+number(item.yearOnYearPct)+'%</strong><small>Variación interanual</small></article>').join("");
+    source.href=sourceUrl;
+    note.textContent=data.publisher+" · Publicado: "+data.published+" · Verificado: "+data.verification.checkedAt+". "+data.verification.scope;
+    root.setAttribute("aria-busy","false");
+  }catch(error){
+    grid.innerHTML='<div class="empty">El corte regional no está disponible. Los perfiles provinciales mantienen su período de referencia documentado.</div>';
+    note.textContent="No se pudo validar la carga del dataset OPEX regional.";
+    root.setAttribute("aria-busy","false");
+  }
 }
 async function loadProfiles(){try{const response=await fetch("../data/provincial-profiles.json",{cache:"no-store"});if(!response.ok)throw new Error("No se pudo cargar el dataset provincial");const data=await response.json();if(!data||!Array.isArray(data.profiles))throw new Error("Formato provincial inválido");profilesMetadata=data;provincialProfiles=data.profiles;profilesLoadError=false;const regions=[...new Set(provincialProfiles.map(p=>p.region))].sort((a,b)=>a.localeCompare(b,"es"));document.getElementById("profile-region").innerHTML='<option value="Todas">Todas las regiones</option>'+regions.map(r=>'<option value="'+escapeHtml(r)+'">'+escapeHtml(r)+'</option>').join("");const briefProvince=document.getElementById("brief-province");briefProvince.innerHTML='<option value="">Seleccioná una jurisdicción</option>'+[...provincialProfiles].sort((a,b)=>a.province.localeCompare(b.province,"es")).map(p=>'<option value="'+escapeHtml(p.province)+'">'+escapeHtml(p.province)+'</option>').join("");}catch(error){profilesLoadError=true;}populateProfileComparisonOptions();renderProfiles();renderProvinceCard();renderProfileInsights();updateProvinceBriefAvailability();}
 function updateProvinceBriefAvailability(){const select=document.getElementById("brief-province");const button=document.getElementById("export-province-brief");button.disabled=profilesLoadError||!select.value||!provincialProfiles.some(p=>p.province===select.value)||!points.length;}
@@ -513,6 +565,7 @@ async function loadModules(){
 loadPoints();
 loadNews();
 loadProfiles();
+loadRegionalOpex();
 loadInvestmentFinder();
 loadModules();
 </script>
