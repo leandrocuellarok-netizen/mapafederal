@@ -55,7 +55,7 @@ for (const source of item.relatedSources) {
 const start = html.indexOf("function filterInvestmentOpportunities(records,filters){");
 const end = html.indexOf("\nfunction investmentStageLabel", start);
 assert.ok(start >= 0 && end > start, "No se encontró el filtro real de IA Finder.");
-const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es").trim();
+const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es").trim();
 const filter = vm.runInNewContext("(" + html.slice(start, end) + ")", { normalizeText });
 const base = { query: "", sector: "all", scope: "all", section: "all", municipality: "all", locality: "all", stage: "all", status: "all", verification: "all" };
 assert.equal(filter([item], { ...base, status: "open" }).length, 1);
