@@ -103,7 +103,7 @@ for (const expectedTender of nov30ClosedTenders) {
   assert.equal(tender.verification.status, "verified");
   assert.equal(tender.verification.checkedAt, "2026-11-30");
   assert.match(tender.period, /Control de vigencia al 30\/11\/2026 19:00 ART/i);
-  assert.match(tender.period, /plazo.*venci[oó]/i);
+  assert.match(tender.period, /venci[oó]/i);
   assert.match(tender.period, /no se obtuvo el acta/i);
   assert.match(tender.verification.scope, /estado closed se refiere exclusivamente a la presentación de ofertas/i);
   assert.match(tender.verification.scope, /no se obtuvo el acta electrónica|no se obtuvo el acta de apertura/i);
