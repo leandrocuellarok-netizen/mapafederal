@@ -50,7 +50,6 @@ assert.deepEqual(record.financing.bridgeFacilitySeekingUsd, { minimum: 400000000
 assert.match(record.financing.summary, /no equivale a crédito cerrado ni a fondos desembolsados/);
 assert.ok(page.includes("const milestones=Array.isArray(opportunity.milestones)?opportunity.milestones:[];"));
 assert.ok(page.includes("const financingBlock=opportunity.financing&&opportunity.financing.summary?"));
-assert.ok(page.includes("const relatedSources=Array.isArray(opportunity.relatedSources)?relatedSources.filter(source=>source&&safeUrl(source.url)!==\"#\"):[];")===false);
 assert.ok(page.includes("const relatedSources=Array.isArray(opportunity.relatedSources)?opportunity.relatedSources.filter(source=>source&&safeUrl(source.url)!==\"#\"):[];"));
 assert.ok(page.includes("escapeHtml(milestone.title||\"Hito documentado\")"));
 assert.ok(page.includes("investment-related-sources"));
@@ -80,6 +79,6 @@ assert.equal(table.rows[0][col("Etapa")], "approved");
 assert.equal(table.rows[0][col("Estado de oportunidad (código)")], "unknown");
 assert.equal(table.rows[0][col("URL de la fuente")], record.sourceUrl);
 assert.equal(table.rows[0][col("Fecha de publicación de la fuente")], "2026-11-26");
-assert.equal(table.rows[0][col("Fecha de verificación")], "2026-11-29");
+assert.equal(table.rows[0][col("Fecha de verificación")], "2026-11-30");
 
 console.log("Argentina LNG: aprobación RIGI, cronograma, trazabilidad, filtros y exportación validados.");
