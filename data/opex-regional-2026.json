@@ -1,0 +1,41 @@
+{
+  "title": "Pulso regional de exportaciones de bienes",
+  "period": "Primer semestre de 2026",
+  "unit": "variación interanual porcentual",
+  "published": "2026-09-02",
+  "publisher": "INDEC",
+  "sourceUrl": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-2-79",
+  "sourceTitle": "Origen provincial de las exportaciones. Bienes. Primer semestre de 2026",
+  "regions": [
+    {
+      "id": "pampeana",
+      "region": "Pampeana",
+      "yearOnYearPct": 15.2
+    },
+    {
+      "id": "patagonia",
+      "region": "Patagonia",
+      "yearOnYearPct": 51.7
+    },
+    {
+      "id": "noa",
+      "region": "NOA",
+      "yearOnYearPct": 68.2
+    },
+    {
+      "id": "cuyo",
+      "region": "Cuyo",
+      "yearOnYearPct": 14.1
+    },
+    {
+      "id": "nea",
+      "region": "NEA",
+      "yearOnYearPct": 14.6
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "checkedAt": "2026-11-29",
+    "scope": "Las cinco variaciones regionales interanuales del OPEX del primer semestre de 2026 fueron cotejadas con el resumen oficial del INDEC. Este registro no incorpora valores absolutos por provincia, complejos exportadores ni destinos; los 24 perfiles jurisdiccionales continúan mostrando el corte anual 2025 hasta verificar el cuadro provincial completo de 2026."
+  }
+}
