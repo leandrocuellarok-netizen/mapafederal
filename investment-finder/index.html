@@ -222,7 +222,45 @@ body[data-page="estrategicos"] .profiles{background:#fff}
 body[data-page="estrategicos"] .news{background:#edf1eb}
 @media(max-width:850px){.premium-data-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.premium-program{grid-template-columns:1fr}.premium-program-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){body[data-page] .hero{padding:48px 0 42px}.premium-data-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.premium-data-card{min-height:128px;padding:14px}.premium-data-card strong{font-size:25px}.premium-program{padding:15px}.premium-program-list{grid-template-columns:1fr}.premium-program-list div{display:flex;align-items:center;justify-content:space-between;gap:12px}.premium-program-list strong{white-space:nowrap}.premium-program-list span{text-align:right}}
-</style></head>
+</style>
+<style id="pba-innovation-funds">
+.pba-innovation-panel{margin:16px 0 30px;padding:21px;background:linear-gradient(145deg,#fbfcf9,#f1f5ef);border:1px solid #d9e3d9;border-left:4px solid var(--gold);border-radius:8px;box-shadow:0 12px 32px #082d200c}
+.pba-innovation-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.pba-innovation-head h3{margin:7px 0;color:var(--forest);font:clamp(23px,3vw,30px)/1.2 Georgia,serif}
+.pba-innovation-head p{max-width:790px;margin:0;color:var(--muted);font-size:11px;line-height:1.7}
+.pba-innovation-cut{flex:0 0 auto;padding:7px 10px;border:1px solid #d7e0d6;border-radius:30px;background:#fff;color:#65756a;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.pba-innovation-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:17px 0}
+.pba-innovation-kpi{min-width:0;padding:14px;background:#fff;border:1px solid #dce4dc;border-radius:6px}
+.pba-innovation-kpi strong{display:block;color:var(--forest);font:clamp(20px,2.5vw,28px) Georgia,serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.pba-innovation-kpi span{display:block;margin-top:5px;color:var(--muted);font-size:10px;line-height:1.5}
+.pba-innovation-funds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.pba-innovation-fund{min-width:0;padding:17px;background:#fff;border:1px solid #dce4dc;border-radius:7px}
+.pba-innovation-fund-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.pba-innovation-fund h4{margin:0;color:var(--forest);font:21px Georgia,serif}
+.pba-innovation-fund .fund-edition{display:block;margin-top:4px;color:#7a887e;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.pba-innovation-stage{display:inline-block;flex:0 0 auto;padding:5px 8px;border:1px solid #d8e1d8;border-radius:30px;background:#f4f7f2;color:#5d6e62;font-size:9px;line-height:1.35}
+.pba-innovation-fund-kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}
+.pba-innovation-fund-kpis div{padding:10px;background:#f3f6f1;border-radius:5px}
+.pba-innovation-fund-kpis strong{display:block;color:#123b2b;font:19px Georgia,serif}
+.pba-innovation-fund-kpis span{display:block;margin-top:4px;color:#68776e;font-size:9px;line-height:1.45}
+.pba-innovation-fund p{margin:9px 0;color:#68776e;font-size:10px;line-height:1.65}
+.pba-innovation-fund ul{margin:8px 0 0;padding-left:17px;color:#68776e;font-size:10px;line-height:1.65}
+.pba-innovation-fund-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:13px;padding-top:10px;border-top:1px solid #e4e9e2}
+.pba-innovation-fund-links a,.pba-innovation-sources a{color:#82652f;font-size:9px;text-decoration:underline;text-underline-offset:3px}
+.pba-innovation-evidence{display:grid;grid-template-columns:1.1fr .9fr;gap:11px;margin-top:12px}
+.pba-innovation-evidence>div{padding:13px;background:#fff;border:1px solid #dce4dc;border-radius:6px}
+.pba-innovation-evidence strong{display:block;margin-bottom:5px;color:var(--forest);font:16px Georgia,serif}
+.pba-innovation-evidence p,.pba-innovation-evidence li{color:#68776e;font-size:10px;line-height:1.6}
+.pba-innovation-evidence p{margin:0}
+.pba-innovation-evidence ul{margin:6px 0 0;padding-left:16px}
+.pba-innovation-note{margin:13px 0 0;padding:12px 14px;border-left:3px solid #c7a35b;background:#fff;color:#68776e;font-size:10px;line-height:1.65}
+.pba-innovation-sources{display:flex;flex-wrap:wrap;gap:8px 15px;margin-top:12px}
+.pba-innovation-status{display:block;min-height:1em;margin-top:8px;color:#748178;font-size:9px}
+@media(max-width:760px){.pba-innovation-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pba-innovation-funds,.pba-innovation-evidence{grid-template-columns:1fr}}
+@media(max-width:560px){.pba-innovation-panel{padding:15px}.pba-innovation-head{display:block}.pba-innovation-cut{display:inline-block;margin-top:10px}.pba-innovation-kpis{grid-template-columns:1fr 1fr}.pba-innovation-fund-head{display:block}.pba-innovation-stage{margin-top:8px}}
+</style>
+
+</head>
 <body data-page="investment">
 <header><div class="wrap nav"><a class="brand" href="../"><img class="brandmark" src="../assets/mapa-federal.svg" alt="" width="38" height="38" decoding="async"><span>MAPA FEDERAL</span></a><nav class="navlinks"><a href="/mapafederal/foco-escobar/">Foco Escobar</a><a href="/mapafederal/radar-norte/">Radar Norte</a><a href="/mapafederal/investment-finder/">IA Finder Bs. As.</a><a href="/mapafederal/nodos-estrategicos/">Invertí en Argentina</a></nav><a class="nav-cta" href="/mapafederal/#explorador">Explorar Argentina ↗</a><label class="language-switch" for="language-select"><span class="sr-only">Language</span><select id="language-select" aria-label="Seleccionar idioma"><option value="es">ES</option><option value="en">EN</option></select></label></div></header>
 <main>
@@ -376,6 +414,25 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
  <div class="school-allocation-sources" id="pba-school-allocation-sources"></div>
  <span id="pba-school-allocation-export-status" class="school-allocation-count" role="status" aria-live="polite"></span>
 </div>
+
+<div class="pba-innovation-panel" id="pba-innovation-funds" aria-labelledby="pba-innovation-title" aria-busy="true">
+ <div class="pba-innovation-head">
+  <div><span class="micro">Ciencia aplicada · innovación productiva y territorial</span><h3 id="pba-innovation-title">FITBA + FONICS: cartera de innovación bonaerense</h3><p>Lectura consolidada de las convocatorias 2026. Distingue proyectos anunciados para financiamiento, adjudicaciones publicadas y montos de convocatoria; no convierte los agregados en oportunidades municipales individuales.</p></div>
+  <span class="pba-innovation-cut" id="pba-innovation-cut">Verificación pendiente</span>
+ </div>
+ <div class="pba-innovation-kpis" id="pba-innovation-kpis" aria-live="polite">
+  <div class="pba-innovation-kpi"><strong>—</strong><span>Proyectos en la cartera anunciada</span></div>
+  <div class="pba-innovation-kpi"><strong>—</strong><span>Inversión agregada anunciada</span></div>
+  <div class="pba-innovation-kpi"><strong>—</strong><span>Universidades participantes informadas</span></div>
+  <div class="pba-innovation-kpi"><strong>—</strong><span>Investigadores involucrados</span></div>
+ </div>
+ <div class="pba-innovation-funds" id="pba-innovation-fund-cards" aria-live="polite"><div class="empty">Cargando fuentes provinciales de innovación…</div></div>
+ <div class="pba-innovation-evidence" id="pba-innovation-evidence"></div>
+ <div class="pba-innovation-note" id="pba-innovation-note">Los agregados no permiten identificar proyectos, empresas adoptantes o municipios concretos sin una nómina oficial. No se imputan montos, beneficiarios ni ubicaciones que no estén publicados.</div>
+ <div class="pba-innovation-sources" id="pba-innovation-sources"></div>
+ <span class="pba-innovation-status" id="pba-innovation-status" role="status" aria-live="polite"></span>
+</div>
+
 <div class="section-head pba-opportunities-head"><div><div class="eyebrow">Oportunidades e inteligencia local</div><h2>Registros económicos y empresariales.</h2></div><p>Contrataciones, obras, proyectos productivos, programas y oportunidades con fuente identificable, jurisdicción, vigencia y estado documental.</p></div>
 <div class="investment-tools"><input id="investment-search" type="search" placeholder="Buscar por nombre, sector o fuente" aria-label="Buscar oportunidades"><select id="investment-sector" aria-label="Filtrar por sector"><option value="all">Todos los sectores</option></select><select id="investment-scope" aria-label="Filtrar por alcance"><option value="all">Todos los alcances</option><option value="provincial">Provincial</option><option value="municipal">Municipal</option></select><select id="investment-stage" aria-label="Filtrar por etapa"><option value="all">Todas las etapas</option></select><select id="investment-status" aria-label="Filtrar por disponibilidad"><option value="all">Todos los estados</option><option value="open">Abierta según fuente</option><option value="unknown">Disponibilidad no confirmada</option><option value="closed">Cerrada</option><option value="expired">Vencida</option></select><select id="investment-verification" aria-label="Filtrar por verificación de fuente"><option value="all">Todas las verificaciones</option><option value="verified">Fuente verificada</option><option value="not_verified">No verificada</option><option value="outdated">Desactualizada</option></select></div>
 <div class="investment-summary"><p class="investment-count"><span id="investment-count" aria-live="polite">0 / 0</span> <span>registros bonaerenses documentados</span></p><button type="button" id="export-investment-results" class="export-btn" disabled>Exportar resultados CSV</button><span id="investment-export-status" role="status" aria-live="polite"></span></div>
@@ -390,6 +447,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <script src="../assets/profile-comparison.js"></script>
 <script src="../assets/investment-export.js"></script>
 <script src="../assets/pba-school-allocations.js"></script>
+<script src="../assets/pba-innovation-funds.js"></script>
 <script>
 let points=[];
 const colors={"Ciudad":"#C7A35B","Puerto":"#337D68","Aeropuerto":"#547FA5","Paso fronterizo":"#547FA5","Logística":"#337D68","Industria":"#9D7040","Turismo":"#9D7040"};
@@ -932,6 +990,72 @@ document.getElementById("pba-territory-search").addEventListener("input",()=>{
 document.getElementById("export-investment-results").addEventListener("click",exportVisibleInvestmentOpportunities);
 
 
+
+async function loadPbaInnovationFunds(){
+ const root=document.getElementById("pba-innovation-funds");
+ if(!root)return;
+ const status=document.getElementById("pba-innovation-status");
+ try{
+  const response=await fetch("../data/pba-innovation-funds-2026.json",{cache:"no-store"});
+  if(!response.ok)throw new Error("No se pudo recuperar el catálogo FITBA/FONICS.");
+  const data=await response.json();
+  const api=window.MapaFederalPbaInnovationFunds;
+  if(!api)throw new Error("No está disponible el validador FITBA/FONICS.");
+  const summary=api.validateDataset(data);
+  const fmt=n=>new Intl.NumberFormat("es-AR",{maximumFractionDigits:0}).format(n);
+  const moneyMillions=n=>"ARS "+fmt(n/1000000)+" M";
+  const pct=n=>n.toLocaleString("es-AR",{minimumFractionDigits:1,maximumFractionDigits:1})+"%";
+  const portfolio=data.portfolio;
+  document.getElementById("pba-innovation-kpis").innerHTML=[
+   '<div class="pba-innovation-kpi"><strong>'+fmt(summary.projectCount)+'</strong><span>Proyectos en la cartera anunciada el '+escapeHtml(data.announcement.publishedAt.split("-").reverse().join("/"))+'</span></div>',
+   '<div class="pba-innovation-kpi"><strong>'+escapeHtml(moneyMillions(portfolio.announcedInvestment.value))+'</strong><span>Agregado informado para FITBA + FONICS; no equivale a desembolso ejecutado.</span></div>',
+   '<div class="pba-innovation-kpi"><strong>'+fmt(portfolio.universities)+'</strong><span>Universidades mencionadas en el anuncio conjunto.</span></div>',
+   '<div class="pba-innovation-kpi"><strong>Más de '+fmt(portfolio.researchers.minimum)+'</strong><span>Investigadores y científicos involucrados, según la Provincia.</span></div>'
+  ].join("");
+  document.getElementById("pba-innovation-fund-cards").innerHTML=data.funds.map(fund=>{
+   const ratio=api.selectionRatioPct(fund);
+   const amount=fund.awardedAmount?moneyMillions(fund.awardedAmount.value)+" en ANR adjudicados":fund.budgetAnnouncement?moneyMillions(fund.budgetAnnouncement.value)+" de presupuesto anunciado para la convocatoria":"Monto no desglosado";
+   const kpis=[
+    '<div><strong>'+fmt(fund.projectCount)+'</strong><span>Proyectos '+(fund.stage==="awarded"?"adjudicados":"incluidos en la cartera anunciada")+'</span></div>',
+    '<div><strong>'+escapeHtml(amount)+'</strong><span>'+(fund.awardedAmount?"Monto publicado para esta edición.": "Anuncio del "+escapeHtml(fund.budgetAnnouncement.publishedAt.split("-").reverse().join("/"))+"; no es un desglose final de adjudicaciones.")+'</span></div>'
+   ];
+   if(fund.submittedProjects)kpis.push('<div><strong>'+fmt(fund.submittedProjects)+'</strong><span>Proyectos presentados</span></div>');
+   if(ratio!==null)kpis.push('<div><strong>'+pct(ratio)+'</strong><span>Relación calculada entre cartera y presentaciones; no es una tasa oficial publicada.</span></div>');
+   const details=[];
+   if(fund.beneficiaries)details.push('<p><strong>Alcance de beneficiarios informado:</strong> '+fmt(fund.beneficiaries.institutions)+' universidades y centros de investigación; '+fmt(fund.beneficiaries.municipalities)+' municipios; '+fmt(fund.beneficiaries.publicAgencies)+' organismos provinciales; '+fmt(fund.beneficiaries.businesses)+' PyMEs y cooperativas industriales. No se publican aquí sus nombres.</p>');
+   if(fund.maximumPerProject)details.push('<p><strong>Condiciones publicadas:</strong> ANR de hasta '+escapeHtml(moneyMillions(fund.maximumPerProject.value))+' por proyecto; plazo máximo de '+fund.maximumDurationMonths+' meses.'+(fund.lineACounterpartMinPct? " En Línea A, contraparte empresarial mínima del "+fund.lineACounterpartMinPct+"% del beneficio solicitado.":"")+'</p>');
+   if(fund.targetGroups)details.push('<p><strong>Destinatarios:</strong> '+fund.targetGroups.map(escapeHtml).join("; ")+'.</p>');
+   const topics=fund.topicAreas?'<ul>'+fund.topicAreas.map(item=>'<li>'+escapeHtml(item)+'</li>').join("")+'</ul>':"";
+   const examples=fund.portfolioExamples?'<p><strong>Ejemplos de líneas temáticas:</strong> '+fund.portfolioExamples.map(escapeHtml).join("; ")+'. Son descripciones agregadas, no proyectos atribuidos a municipios o empresas.</p>':"";
+   const links=fund.sourceIds.map(id=>{
+    const source=data.sources.find(item=>item.id===id);
+    const url=safeUrl(source?.url);
+    return source&&url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(source.name)+' ↗</a>':"";
+   }).filter(Boolean).join("");
+   return '<article class="pba-innovation-fund"><div class="pba-innovation-fund-head"><div><h4>'+escapeHtml(fund.name)+'</h4><span class="fund-edition">'+escapeHtml(fund.editionLabel)+'</span></div><span class="pba-innovation-stage">'+escapeHtml(fund.stageLabel)+'</span></div><div class="pba-innovation-fund-kpis">'+kpis.join("")+'</div>'+details.join("")+topics+examples+'<div class="pba-innovation-fund-links">'+links+'</div></article>';
+  }).join("");
+  const evidence=data.evidence;
+  document.getElementById("pba-innovation-evidence").innerHTML=[
+   '<div><strong>Participación informada</strong><p>Más de '+fmt(portfolio.pymes.minimum)+' PyMEs, '+fmt(portfolio.universities)+' universidades y más de '+fmt(portfolio.researchers.minimum)+' investigadores, además de municipios y organismos provinciales. El anuncio conjunto no ofrece una nómina nominal.</p></div>',
+   '<div><strong>Lectura de montos y etapas</strong><p>'+escapeHtml(data.reconciliation.note)+'</p></div>'
+  ].join("");
+  document.getElementById("pba-innovation-note").textContent=data.evidenceLimits.join(" ");
+  document.getElementById("pba-innovation-sources").innerHTML=data.sources.map(source=>{
+   const url=safeUrl(source.url);
+   return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(source.name)+' ↗</a>':"";
+  }).filter(Boolean).join("");
+  document.getElementById("pba-innovation-cut").textContent="Verificado "+data.checkedAt.split("-").reverse().join("/");
+  status.textContent=summary.sourceCount+" fuentes oficiales · "+summary.fundCount+" fondos · datos revisados "+data.checkedAt;
+  root.setAttribute("aria-busy","false");
+  root.dataset.loaded="true";
+ }catch(error){
+  root.dataset.loaded="false";
+  root.setAttribute("aria-busy","false");
+  if(status)status.textContent="El catálogo no pudo cargarse o validarse. Consultá las publicaciones oficiales enlazadas cuando estén disponibles.";
+  document.getElementById("pba-innovation-fund-cards").innerHTML='<div class="empty">No fue posible validar el catálogo de innovación.</div>';
+ }
+}
+
 async function loadPbaSchoolAllocations(){
  const root=document.getElementById("pba-school-allocations");
  if(!root)return;
@@ -1160,6 +1284,7 @@ loadNews();
 loadProfiles();
 loadInvestmentFinder();
 loadPbaIndustrialIntelligence();
+loadPbaInnovationFunds();
 loadPbaSchoolAllocations();
 loadPbaRpieIntelligence();
 loadModules();

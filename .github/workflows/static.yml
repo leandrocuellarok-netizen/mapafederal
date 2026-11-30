@@ -1725,6 +1725,9 @@ jobs:
       - name: Test IA Finder RPIE operational intelligence
         run: node tests/pba-rpie-intelligence.test.js
 
+      - name: Test IA Finder FITBA and FONICS innovation portfolio
+        run: node tests/pba-innovation-funds-2026.test.js
+
       - name: Validate IA Finder module manifest
         run: |
           python - <<'PY'

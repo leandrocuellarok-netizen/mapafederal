@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "pba-innovation-funds-2026",
+  "title": "Cartera de innovación FITBA y FONICS — Provincia de Buenos Aires",
+  "jurisdiction": "Provincia de Buenos Aires",
+  "updatedAt": "2026-11-30",
+  "checkedAt": "2026-11-30",
+  "announcement": {
+    "publishedAt": "2026-11-16",
+    "status": "announced",
+    "totalProjects": 108,
+    "description": "La Provincia informó una inversión agregada de ARS 3.800.000.000 para impulsar 108 proyectos científicos y tecnológicos: 76 correspondientes al FITBA y 32 al FONICS."
+  },
+  "portfolio": {
+    "announcedInvestment": {
+      "value": 3800000000,
+      "currency": "ARS",
+      "basis": "Monto agregado anunciado el 16/11/2026 para FITBA y FONICS; no acredita desembolsos ni ejecución financiera."
+    },
+    "totalProjects": 108,
+    "universities": 30,
+    "researchers": {
+      "minimum": 1000,
+      "qualifier": "more_than",
+      "unit": "investigadores y científicos"
+    },
+    "pymes": {
+      "minimum": 50,
+      "qualifier": "more_than",
+      "unit": "PyMEs"
+    }
+  },
+  "funds": [
+    {
+      "id": "fitba-2026-fifth-edition",
+      "name": "Fondo de Innovación Tecnológica de Buenos Aires (FITBA)",
+      "editionLabel": "Quinta convocatoria · cartera anunciada",
+      "edition": 5,
+      "projectCount": 76,
+      "submittedProjects": 350,
+      "stage": "announced",
+      "stageLabel": "Financiamiento anunciado para 76 proyectos",
+      "budgetAnnouncement": {
+        "value": 3500000000,
+        "currency": "ARS",
+        "publishedAt": "2026-08-06",
+        "basis": "Monto anunciado para la quinta convocatoria mientras los proyectos estaban en evaluación; no se publica aquí el desglose final por proyecto."
+      },
+      "targetGroups": [
+        "PyMEs y cooperativas locales",
+        "Municipios bonaerenses",
+        "Organismos provinciales",
+        "Centros universitarios de servicios tecnológicos"
+      ],
+      "sourceIds": [
+        "gba-fitba-fonics-aggregate-2026",
+        "gba-fitba-fifth-call-budget-2026"
+      ]
+    },
+    {
+      "id": "fonics-2026-first-edition",
+      "name": "Fondo de Innovación en Ciencias Sociales y Humanidades (FONICS)",
+      "editionLabel": "Primera convocatoria · adjudicación publicada",
+      "edition": 1,
+      "projectCount": 32,
+      "submittedProjects": 180,
+      "stage": "awarded",
+      "stageLabel": "32 proyectos adjudicados",
+      "awardedAmount": {
+        "value": 300000000,
+        "currency": "ARS",
+        "type": "ANR",
+        "basis": "Monto total anunciado para los 32 proyectos adjudicados."
+      },
+      "maximumPerProject": {
+        "value": 10000000,
+        "currency": "ARS"
+      },
+      "maximumDurationMonths": 6,
+      "lineACounterpartMinPct": 20,
+      "beneficiaries": {
+        "institutions": 20,
+        "institutionsLabel": "universidades y centros de investigación",
+        "municipalities": 14,
+        "publicAgencies": 9,
+        "businesses": 7,
+        "businessesLabel": "PyMEs y cooperativas industriales"
+      },
+      "topicAreas": [
+        "Educación, salud y género",
+        "Digitalización y gobierno abierto",
+        "Seguridad alimentaria y ambiente",
+        "Infraestructura, turismo y cultura",
+        "Memoria, justicia, industria y gestión empresarial"
+      ],
+      "portfolioExamples": [
+        "Videojuegos y herramientas de gestión para cooperativas textiles",
+        "Mapas georreferenciados para trabajo y logística agropecuaria",
+        "Sistemas de sostenibilidad para la industria alimentaria",
+        "Herramientas de información territorial para políticas municipales"
+      ],
+      "sourceIds": [
+        "gba-fonics-awards-2026",
+        "gba-fitba-fonics-aggregate-2026"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "fitbaCallBudgetArs": 3500000000,
+    "fitbaCallBudgetPublishedAt": "2026-08-06",
+    "fonicsAwardedAmountArs": 300000000,
+    "fonicsAwardedAmountPublishedAt": "2026-10-21",
+    "combinedPortfolioAmountArs": 3800000000,
+    "combinedPortfolioPublishedAt": "2026-11-16",
+    "note": "Los ARS 3.500 millones del FITBA corresponden al presupuesto anunciado para la convocatoria durante su evaluación; los ARS 300 millones del FONICS corresponden a una adjudicación publicada. El total de ARS 3.800 millones procede del anuncio conjunto del 16/11. Los distintos cortes y etapas no deben leerse como desembolsos ejecutados ni como distribución final por proyecto."
+  },
+  "evidence": {
+    "municipalityNamesPublished": false,
+    "note": "El comunicado del FONICS informa 14 municipios beneficiarios, pero no publica sus nombres en la nota consultada."
+  },
+  "evidenceLimits": [
+    "No se publican en estas fuentes los nombres de los 14 municipios, la nómina completa de proyectos, los montos individuales ni el estado de ejecución de cada iniciativa.",
+    "Las 76 iniciativas FITBA se muestran como cartera cuyo financiamiento fue anunciado; la fuente consultada no aporta una ficha individual de adjudicación para cada proyecto.",
+    "No se asignan proyectos a municipios por la presencia de autoridades en el acto ni por la localización de universidades o empresas."
+  ],
+  "sources": [
+    {
+      "id": "gba-fitba-fonics-aggregate-2026",
+      "name": "Provincia de Buenos Aires — anuncio agregado FITBA + FONICS",
+      "url": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_anunci%C3%B3_una_inversi%C3%B3n_de_3800_millones_para_financiar",
+      "publishedAt": "2026-11-16",
+      "checkedAt": "2026-11-30",
+      "sourceType": "official_provincial_press_release",
+      "note": "Informa ARS 3.800 millones para 108 proyectos: 76 FITBA y 32 FONICS; menciona más de mil investigadores, 30 universidades y más de 50 PyMEs."
+    },
+    {
+      "id": "gba-fitba-fifth-call-budget-2026",
+      "name": "Ministerio de Producción PBA — presupuesto de la quinta convocatoria FITBA",
+      "url": "https://gba.gob.ar/produccion/noticias/fitba_mantuvo_su_nivel_de_convocatoria_y_financiar%C3%A1_proyectos_por_3500_millones",
+      "publishedAt": "2026-08-06",
+      "checkedAt": "2026-11-30",
+      "sourceType": "official_provincial_press_release",
+      "note": "Anuncia ARS 3.500 millones para la quinta convocatoria FITBA y 350 proyectos recibidos; aclara que entonces la convocatoria estaba en evaluación."
+    },
+    {
+      "id": "gba-fonics-awards-2026",
+      "name": "Ministerio de Producción PBA — adjudicación de 32 proyectos FONICS",
+      "url": "https://gba.gob.ar/produccion/noticias/la_provincia_adjudic%C3%B3_32_proyectos_en_la_primera_convocatoria_del_fonics",
+      "publishedAt": "2026-10-21",
+      "checkedAt": "2026-11-30",
+      "sourceType": "official_provincial_press_release",
+      "note": "Informa 32 proyectos adjudicados, ARS 300 millones en ANR, 180 presentaciones, 20 universidades y centros, 14 municipios, 9 organismos provinciales y 7 PyMEs/cooperativas industriales."
+    }
+  ]
+}
