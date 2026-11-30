@@ -8,7 +8,7 @@
   "profileYear": "2025",
   "profilePublisher": "Ministerio de Economía — Panel de Indicadores Provinciales",
   "profileIndexUrl": "https://www.argentina.gob.ar/economia/politicaeconomica/informes-productivos-0/informes-provinciales/panel-de-indicadores-provinciales",
-  "methodology": "Exportaciones de bienes atribuidas al origen provincial. Variación interanual frente a 2024 y participación sobre el total nacional. Las cifras son nominales y no representan el PBG, el empleo ni el tamaño total de la economía provincial. Las fichas complementarias tituladas 2025 contienen indicadores con distintos años de referencia; revisar la fecha de cada indicador antes de comparar.",
+  "methodology": "Exportaciones de bienes atribuidas al origen provincial. Variación interanual frente a 2024 y participación sobre el total nacional. La composición por grandes rubros se informa en millones de USD redondeados: PP (productos primarios), MOA (manufacturas de origen agropecuario), MOI (manufacturas de origen industrial) y CyE (combustibles y energía). La suma de rubros puede diferir del total provincial por redondeo. Las cifras son nominales y no representan el PBG, el empleo ni el tamaño total de la economía provincial. Las fichas complementarias tituladas 2025 contienen indicadores con distintos años de referencia; revisar la fecha de cada indicador antes de comparar.",
   "profiles": [
     {
       "province": "Buenos Aires",
@@ -16,7 +16,14 @@
       "exportsUsdMillions": 31684,
       "yearOnYearPct": 7.3,
       "nationalSharePct": 36.4,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/buenos_aires_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/buenos_aires_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 6920,
+        "MOA": 9867,
+        "MOI": 11664,
+        "CyE": 3233
+      },
+      "sourcePage": 6
     },
     {
       "province": "CABA",
@@ -24,7 +31,14 @@
       "exportsUsdMillions": 409,
       "yearOnYearPct": 12.5,
       "nationalSharePct": 0.5,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/caba_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/caba_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 0,
+        "MOA": 36,
+        "MOI": 373,
+        "CyE": 0
+      },
+      "sourcePage": 6
     },
     {
       "province": "Córdoba",
@@ -32,7 +46,14 @@
       "exportsUsdMillions": 10913,
       "yearOnYearPct": 6.7,
       "nationalSharePct": 12.5,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/cordoba_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/cordoba_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 5017,
+        "MOA": 4280,
+        "MOI": 1594,
+        "CyE": 22
+      },
+      "sourcePage": 7
     },
     {
       "province": "Entre Ríos",
@@ -40,7 +61,14 @@
       "exportsUsdMillions": 2115,
       "yearOnYearPct": 30.8,
       "nationalSharePct": 2.4,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/entre_rios_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/entre_rios_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 1257,
+        "MOA": 673,
+        "MOI": 114,
+        "CyE": 72
+      },
+      "sourcePage": 7
     },
     {
       "province": "La Pampa",
@@ -48,7 +76,14 @@
       "exportsUsdMillions": 939,
       "yearOnYearPct": -3.7,
       "nationalSharePct": 1.1,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/la_pampa_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/la_pampa_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 669,
+        "MOA": 221,
+        "MOI": 9,
+        "CyE": 40
+      },
+      "sourcePage": 8
     },
     {
       "province": "Santa Fe",
@@ -56,7 +91,14 @@
       "exportsUsdMillions": 16190,
       "yearOnYearPct": 5.2,
       "nationalSharePct": 18.6,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/santa_fe_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/santa_fe_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 2634,
+        "MOA": 11919,
+        "MOI": 1500,
+        "CyE": 137
+      },
+      "sourcePage": 8
     },
     {
       "province": "Chubut",
@@ -64,7 +106,14 @@
       "exportsUsdMillions": 3966,
       "yearOnYearPct": 12.9,
       "nationalSharePct": 4.6,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/chubut_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/chubut_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 667,
+        "MOA": 91,
+        "MOI": 1073,
+        "CyE": 2135
+      },
+      "sourcePage": 10
     },
     {
       "province": "Neuquén",
@@ -72,7 +121,14 @@
       "exportsUsdMillions": 4534,
       "yearOnYearPct": 18.8,
       "nationalSharePct": 5.2,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/neuquen_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/neuquen_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 61,
+        "MOA": 23,
+        "MOI": 68,
+        "CyE": 4382
+      },
+      "sourcePage": 10
     },
     {
       "province": "Río Negro",
@@ -80,7 +136,14 @@
       "exportsUsdMillions": 670,
       "yearOnYearPct": 11.4,
       "nationalSharePct": 0.8,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/rio_negro_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/rio_negro_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 326,
+        "MOA": 117,
+        "MOI": 7,
+        "CyE": 221
+      },
+      "sourcePage": 11
     },
     {
       "province": "Santa Cruz",
@@ -88,7 +151,14 @@
       "exportsUsdMillions": 2953,
       "yearOnYearPct": 30.2,
       "nationalSharePct": 3.4,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/santa_cruz_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/santa_cruz_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 437,
+        "MOA": 75,
+        "MOI": 2094,
+        "CyE": 347
+      },
+      "sourcePage": 11
     },
     {
       "province": "Tierra del Fuego",
@@ -96,7 +166,14 @@
       "exportsUsdMillions": 490,
       "yearOnYearPct": 18.2,
       "nationalSharePct": 0.6,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/tierra_del_fuego_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/tierra_del_fuego_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 74,
+        "MOA": 22,
+        "MOI": 44,
+        "CyE": 351
+      },
+      "sourcePage": 12
     },
     {
       "province": "Catamarca",
@@ -104,7 +181,14 @@
       "exportsUsdMillions": 402,
       "yearOnYearPct": 22.2,
       "nationalSharePct": 0.5,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/catamarca_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/catamarca_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 24,
+        "MOA": 12,
+        "MOI": 366,
+        "CyE": 0
+      },
+      "sourcePage": 14
     },
     {
       "province": "Jujuy",
@@ -112,7 +196,14 @@
       "exportsUsdMillions": 1259,
       "yearOnYearPct": 17.2,
       "nationalSharePct": 1.4,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/jujuy_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/jujuy_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 523,
+        "MOA": 165,
+        "MOI": 571,
+        "CyE": 0
+      },
+      "sourcePage": 14
     },
     {
       "province": "La Rioja",
@@ -120,7 +211,14 @@
       "exportsUsdMillions": 163,
       "yearOnYearPct": -25.7,
       "nationalSharePct": 0.2,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/la_rioja_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/la_rioja_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 7,
+        "MOA": 115,
+        "MOI": 41,
+        "CyE": 0
+      },
+      "sourcePage": 15
     },
     {
       "province": "Salta",
@@ -128,7 +226,14 @@
       "exportsUsdMillions": 1432,
       "yearOnYearPct": 28.6,
       "nationalSharePct": 1.6,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/salta_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/salta_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 791,
+        "MOA": 110,
+        "MOI": 502,
+        "CyE": 28
+      },
+      "sourcePage": 15
     },
     {
       "province": "Santiago del Estero",
@@ -136,7 +241,14 @@
       "exportsUsdMillions": 796,
       "yearOnYearPct": 25.4,
       "nationalSharePct": 0.9,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/santiago_del_estero_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/santiago_del_estero_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 731,
+        "MOA": 65,
+        "MOI": 0,
+        "CyE": 0
+      },
+      "sourcePage": 16
     },
     {
       "province": "Tucumán",
@@ -144,7 +256,14 @@
       "exportsUsdMillions": 967,
       "yearOnYearPct": 3.9,
       "nationalSharePct": 1.1,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/tucuman_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/tucuman_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 257,
+        "MOA": 373,
+        "MOI": 335,
+        "CyE": 2
+      },
+      "sourcePage": 16
     },
     {
       "province": "Mendoza",
@@ -152,7 +271,14 @@
       "exportsUsdMillions": 1539,
       "yearOnYearPct": -4.1,
       "nationalSharePct": 1.8,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/mendoza_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/mendoza_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 208,
+        "MOA": 995,
+        "MOI": 233,
+        "CyE": 103
+      },
+      "sourcePage": 18
     },
     {
       "province": "San Juan",
@@ -160,7 +286,14 @@
       "exportsUsdMillions": 2101,
       "yearOnYearPct": 11.1,
       "nationalSharePct": 2.4,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/san_juan_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/san_juan_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 64,
+        "MOA": 181,
+        "MOI": 1857,
+        "CyE": 0
+      },
+      "sourcePage": 18
     },
     {
       "province": "San Luis",
@@ -168,7 +301,14 @@
       "exportsUsdMillions": 686,
       "yearOnYearPct": 2,
       "nationalSharePct": 0.8,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/san_luis_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/san_luis_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 370,
+        "MOA": 179,
+        "MOI": 138,
+        "CyE": 0
+      },
+      "sourcePage": 19
     },
     {
       "province": "Chaco",
@@ -176,7 +316,14 @@
       "exportsUsdMillions": 235,
       "yearOnYearPct": 8.7,
       "nationalSharePct": 0.3,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/chaco_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/chaco_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 152,
+        "MOA": 79,
+        "MOI": 4,
+        "CyE": 0
+      },
+      "sourcePage": 21
     },
     {
       "province": "Corrientes",
@@ -184,7 +331,14 @@
       "exportsUsdMillions": 336,
       "yearOnYearPct": 31.6,
       "nationalSharePct": 0.4,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/corrientes_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/corrientes_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 179,
+        "MOA": 114,
+        "MOI": 43,
+        "CyE": 0
+      },
+      "sourcePage": 21
     },
     {
       "province": "Formosa",
@@ -192,7 +346,14 @@
       "exportsUsdMillions": 29,
       "yearOnYearPct": 18.2,
       "nationalSharePct": 0,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/formosa_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/formosa_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 24,
+        "MOA": 5,
+        "MOI": 0,
+        "CyE": 0
+      },
+      "sourcePage": 22
     },
     {
       "province": "Misiones",
@@ -200,12 +361,19 @@
       "exportsUsdMillions": 533,
       "yearOnYearPct": 20.8,
       "nationalSharePct": 0.6,
-      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/misiones_infografia_2025.pdf"
+      "profileUrl": "https://www.argentina.gob.ar/sites/default/files/misiones_infografia_2025.pdf",
+      "rubrosUsdMillions": {
+        "PP": 107,
+        "MOA": 260,
+        "MOI": 166,
+        "CyE": 0
+      },
+      "sourcePage": 22
     }
   ],
   "verification": {
     "status": "verified",
-    "checkedAt": "2026-11-21",
-    "scope": "Los 24 registros de exportaciones de bienes, variación interanual y participación nacional fueron cotejados con el cuadro 1 del informe OPEX 2025 del INDEC. Esta verificación no cubre las fichas provinciales complementarias ni los nodos geográficos."
+    "checkedAt": "2026-11-30",
+    "scope": "Los 24 totales provinciales, variaciones interanuales y participaciones nacionales fueron cotejados con el cuadro 1 del informe OPEX 2025 del INDEC. Los cuatro grandes rubros de cada jurisdicción y la página de referencia fueron cotejados con las fichas provinciales del mismo informe (páginas 6 a 22). Los montos por rubro están redondeados a millones de USD y pueden no sumar exactamente el total provincial. Esta verificación no cubre las fichas complementarias ministeriales ni los nodos geográficos."
   }
 }
