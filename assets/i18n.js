@@ -343,7 +343,8 @@ const translations={en:{
 "Ver publicación oficial ↗":"View official publication ↗",
 "El catálogo del ecosistema proveedor no está disponible.":"The supplier ecosystem catalogue is unavailable.",
 "Las cifras son contexto documental y no identifican oportunidades contractuales abiertas.":"These figures are documentary context and do not identify open contract opportunities.",
-"Los proyectos presentados no equivalen a proyectos aprobados. Las jurisdicciones con proveedores no se desagregan territorialmente en las fuentes consultadas. Los porcentajes y cantidades se reproducen como declaraciones oficiales, sin extrapolaciones propias.":"Submitted projects are not equivalent to approved projects. The sources do not provide a territorial breakdown of jurisdictions with suppliers. Percentages and counts are reproduced as official statements, without our own extrapolations."
+"Los proyectos presentados no equivalen a proyectos aprobados. Las jurisdicciones con proveedores no se desagregan territorialmente en las fuentes consultadas. Los porcentajes y cantidades se reproducen como declaraciones oficiales, sin extrapolaciones propias.":"Submitted projects are not equivalent to approved projects. The sources do not provide a territorial breakdown of jurisdictions with suppliers. Percentages and counts are reproduced as official statements, without our own extrapolations.",
+"Consultando indicadores oficiales del ecosistema proveedor…":"Loading official supplier ecosystem indicators…"
 
 }};
 const storageKey="mapa-federal-language", originalText=new WeakMap(), originalAttrs=new WeakMap();
