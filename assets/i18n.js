@@ -344,7 +344,30 @@ const translations={en:{
 "El catálogo del ecosistema proveedor no está disponible.":"The supplier ecosystem catalogue is unavailable.",
 "Las cifras son contexto documental y no identifican oportunidades contractuales abiertas.":"These figures are documentary context and do not identify open contract opportunities.",
 "Los proyectos presentados no equivalen a proyectos aprobados. Las jurisdicciones con proveedores no se desagregan territorialmente en las fuentes consultadas. Los porcentajes y cantidades se reproducen como declaraciones oficiales, sin extrapolaciones propias.":"Submitted projects are not equivalent to approved projects. The sources do not provide a territorial breakdown of jurisdictions with suppliers. Percentages and counts are reproduced as official statements, without our own extrapolations.",
-"Consultando indicadores oficiales del ecosistema proveedor…":"Loading official supplier ecosystem indicators…"
+"Consultando indicadores oficiales del ecosistema proveedor…":"Loading official supplier ecosystem indicators…",
+"La escala del mercado proveedor y las próximas rondas":"The scale of the supplier market and upcoming business rounds",
+"Indicadores oficiales de la primera Ronda de Negocios RIGI y la convocatoria de la segunda edición. Describen participación y contexto del ecosistema; no constituyen contratos disponibles, adjudicaciones ni demanda garantizada.":"Official indicators from the first RIGI Business Round and the announcement of the second edition. They describe participation and ecosystem context; they are not available contracts, awards or guaranteed demand.",
+"Los proyectos presentados no equivalen a proyectos aprobados. Las cifras de la segunda ronda son anuncios previos, no asistentes confirmados. Las jurisdicciones con proveedores no se desagregan territorialmente en las fuentes consultadas. Los porcentajes y cantidades se reproducen como declaraciones oficiales, sin extrapolaciones propias.":"Submitted projects are not equivalent to approved projects. Figures for the second round are advance announcements, not confirmed attendees. The sources do not provide a territorial breakdown of suppliers by jurisdiction. Percentages and counts are reproduced as official statements, without our own extrapolations.",
+"Segunda Ronda de Negocios RIGI — hidrocarburos y energía":"Second RIGI Business Round — hydrocarbons and energy",
+"El Ministerio de Economía anunció la segunda Ronda de Negocios RIGI para el 2/12/2026, con foco en hidrocarburos y energía. La convocatoria prevé 60 empresas compradoras y más de 2.000 proveedoras. El lugar figura como «a designar» en el anuncio. Las cifras son expectativas publicadas, no confirmación de asistencia.":"The Ministry of Economy announced the second RIGI Business Round for 2 Dec 2026, focused on hydrocarbons and energy. The call anticipates 60 buying companies and more than 2,000 suppliers. The announcement lists the venue as to be determined. These are published expectations, not confirmed attendance.",
+"Lugar a designar · Argentina":"Venue to be announced · Argentina",
+"Próximo encuentro":"Upcoming event",
+"Fecha programada transcurrida; resultado no verificado":"Scheduled date passed; outcome not verified",
+"Fechas de inscripción":"Registration dates",
+"Reuniones B2B":"B2B meetings",
+"Asistencia como participante":"Attendance as a participant",
+"Inscripción cerrada":"Registration closed",
+"Fecha límite hoy (inclusive)":"Deadline today (inclusive)",
+"Fecha límite anunciada":"Announced deadline",
+"Plazo finalizado":"Registration period ended",
+"Charlas, paneles, networking y visita a espacios institucionales; no incluye reuniones B2B.":"Talks, panels, networking and visits to institutional stands; B2B meetings are not included.",
+"El portal oficial consultado el 30/11/2026 indica que la inscripción de proveedores y compradores está cerrada; la categoría participante mantiene la fecha límite 30/11 inclusive.":"The official portal checked on 30 Nov 2026 states that supplier and buyer registration is closed; participant attendance registration remains open through 30 Nov inclusive.",
+"Hora de cierre no informada por la fuente.":"Closing time not stated by the source.",
+"Consultar portal oficial ↗":"Check the official portal ↗",
+"Empresas compradoras anunciadas":"Buying companies announced",
+"Proveedores convocados":"Suppliers invited",
+"El anuncio informa 60 empresas compradoras para el encuentro; no publica la nómina individual ni confirma asistencia efectiva.":"The announcement lists 60 buying companies for the event; it does not publish their names or confirm attendance.",
+"La fuente anunció más de 2.000 proveedoras de todo el país; no es un registro de inscripciones ni de asistentes confirmados.":"The source announced more than 2,000 suppliers from across the country; this is not a registration or confirmed-attendance count."
 
 }};
 const storageKey="mapa-federal-language", originalText=new WeakMap(), originalAttrs=new WeakMap();

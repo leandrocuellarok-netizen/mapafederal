@@ -20,22 +20,33 @@
     const metrics=new Map(data.metrics.map(metric=>[metric.id,metric]));
     const urls=new Set();
     for(const source of data.sources){
-      let parsed;
-      try{parsed=new URL(source.sourceUrl);}catch(_){throw new Error("URL de fuente inválida");}
+      let parsed;try{parsed=new URL(source.sourceUrl);}catch(_){throw new Error("URL de fuente inválida");}
       if(parsed.protocol!=="https:")throw new Error("Las fuentes deben usar HTTPS");
-      if(urls.has(source.sourceUrl))throw new Error("URL de fuente duplicada");
-      urls.add(source.sourceUrl);
+      if(urls.has(source.sourceUrl))throw new Error("URL de fuente duplicada");urls.add(source.sourceUrl);
       if(!isoDate(source.publishedAt)||!isoDate(source.checkedAt)||source.checkedAt<source.publishedAt||source.checkedAt>data.updatedAt)throw new Error("Fechas de fuente inválidas");
       if(typeof source.sourceName!=="string"||!source.sourceName.trim()||typeof source.scope!=="string"||!source.scope.trim())throw new Error("Falta el nombre o alcance de la fuente");
     }
     const usedMetrics=new Set(),metricSectionSources=new Map();
     for(const section of data.sections){
-      if(!isoDate(section.date)||section.date>data.updatedAt)throw new Error("Fecha de sección inválida");
+      const upcoming=section.eventStatus==="upcoming";
+      if(!isoDate(section.date)||(!upcoming&&section.date>data.updatedAt))throw new Error("Fecha de sección inválida");
+      if(section.eventStatus&&!upcoming)throw new Error("Estado de evento no admitido");
+      if(upcoming&&(!isoDate(section.announcedAt)||section.announcedAt>data.updatedAt||section.announcedAt>section.date))throw new Error("Fecha de anuncio de evento inválida");
       if(typeof section.title!=="string"||!section.title.trim()||typeof section.description!=="string"||!section.description.trim()||typeof section.location!=="string"||!section.location.trim())throw new Error("Sección sin título, descripción o ubicación");
       if(!Array.isArray(section.metricIds)||!section.metricIds.length||!Array.isArray(section.sourceIds)||!section.sourceIds.length)throw new Error("Sección sin métricas o fuentes");
       if(new Set(section.metricIds).size!==section.metricIds.length||new Set(section.sourceIds).size!==section.sourceIds.length)throw new Error("Referencias duplicadas dentro de una sección");
       for(const id of section.metricIds){if(!metrics.has(id)||usedMetrics.has(id))throw new Error("Métrica ausente o asignada más de una vez");usedMetrics.add(id);metricSectionSources.set(id,new Set(section.sourceIds));}
       for(const id of section.sourceIds)if(!sources.has(id))throw new Error("Fuente de sección inexistente");
+      if(section.registration||section.registrationUrl){
+        const registration=section.registration;
+        if(!upcoming||!registration||typeof section.registrationUrl!=="string")throw new Error("Registro de inscripción incompleto");
+        if(!isoDate(registration.businessRoundsDeadline)||!isoDate(registration.participantDeadline)||!isoDate(registration.checkedAt))throw new Error("Fechas de inscripción inválidas");
+        if(registration.checkedAt>data.updatedAt||registration.checkedAt<section.announcedAt||registration.businessRoundsDeadline>registration.participantDeadline||registration.participantDeadline>section.date)throw new Error("Secuencia de fechas de inscripción inválida");
+        for(const field of ["participantScope","note","cutoffTime"])if(typeof registration[field]!=="string"||!registration[field].trim())throw new Error("Falta detalle de inscripción: "+field);
+        let registrationUrl;try{registrationUrl=new URL(section.registrationUrl);}catch(_){throw new Error("URL de inscripción inválida");}
+        if(registrationUrl.protocol!=="https:")throw new Error("La URL de inscripción debe usar HTTPS");
+        if(urls.has(section.registrationUrl))throw new Error("URL de inscripción duplicada");urls.add(section.registrationUrl);
+      }
     }
     if(usedMetrics.size!==data.metrics.length)throw new Error("Hay métricas sin sección");
     for(const metric of data.metrics){
@@ -61,6 +72,7 @@
     if(text!==undefined)node.textContent=text;
     return node;
   }
+  function dateLabel(value){return value.split("-").reverse().join("/");}
   function render(root,data){
     validate(data);
     const sourceMap=new Map(data.sources.map(source=>[source.id,source]));
@@ -69,36 +81,49 @@
     data.sections.forEach(section=>{
       const article=element("article","rigi-supplier-section");
       article.append(element("h4","",section.title));
-      const meta=element("p","rigi-supplier-section-meta",section.date.split("-").reverse().join("/")+" · "+section.location);
-      article.append(meta);
-      article.append(element("p","rigi-supplier-section-description",section.description));
+      const meta=element("p","rigi-supplier-section-meta");
+      if(section.eventStatus==="upcoming"){
+        meta.append(element("span","rigi-supplier-event-status",section.date>=data.updatedAt?"Próximo encuentro":"Fecha programada transcurrida; resultado no verificado"));
+        const eventDate=element("time","",dateLabel(section.date));eventDate.dateTime=section.date;
+        meta.append(eventDate,element("span","",section.location));
+      }else meta.textContent=dateLabel(section.date)+" · "+section.location;
+      article.append(meta,element("p","rigi-supplier-section-description",section.description));
       const grid=element("div","rigi-supplier-metrics");
       section.metricIds.forEach(id=>{
-        const metric=metricMap.get(id);
-        const card=element("div","rigi-supplier-metric");
-        card.append(element("strong","",formatMetric(metric)));
-        card.append(element("span","",metric.label));
-        card.append(element("small","",metric.note));
+        const metric=metricMap.get(id),card=element("div","rigi-supplier-metric");
+        card.append(element("strong","",formatMetric(metric)),element("span","",metric.label),element("small","",metric.note));
         grid.append(card);
       });
       article.append(grid);
+      if(section.registration){
+        const registration=section.registration,box=element("div","rigi-supplier-registration");
+        box.append(element("h5","","Fechas de inscripción"));
+        const addRow=(label,deadline,status)=>{
+          const row=element("div","rigi-supplier-registration-row");
+          row.append(element("strong","",label),element("span","",status));
+          const date=element("time","",dateLabel(deadline));date.dateTime=deadline;row.append(date);box.append(row);
+        };
+        const b2bStatus=registration.checkedAt>registration.businessRoundsDeadline?"Inscripción cerrada":registration.checkedAt===registration.businessRoundsDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
+        const participantStatus=registration.checkedAt>registration.participantDeadline?"Plazo finalizado":registration.checkedAt===registration.participantDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
+        addRow("Reuniones B2B",registration.businessRoundsDeadline,b2bStatus);
+        addRow("Asistencia como participante",registration.participantDeadline,participantStatus);
+        box.append(element("p","rigi-supplier-registration-note",registration.participantScope));
+        box.append(element("p","rigi-supplier-registration-note",registration.note));
+        box.append(element("p","rigi-supplier-registration-note",registration.cutoffTime));
+        const registrationLink=element("a","rigi-supplier-registration-link","Consultar portal oficial ↗");
+        registrationLink.href=section.registrationUrl;registrationLink.target="_blank";registrationLink.rel="noopener noreferrer";box.append(registrationLink);
+        article.append(box);
+      }
       const links=element("div","rigi-supplier-sources");
       section.sourceIds.forEach(id=>{
-        const source=sourceMap.get(id);
-        const link=element("a","",source.sourceName+" ↗");
-        link.href=source.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";
-        links.append(link);
-        const published=element("span","", "Fuente oficial · publicada");
-        const publishedDate=element("time","",source.publishedAt.split("-").reverse().join("/"));
-        publishedDate.dateTime=source.publishedAt;
-        links.append(published,publishedDate);
+        const source=sourceMap.get(id),link=element("a","",source.sourceName+" ↗");
+        link.href=source.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";links.append(link);
+        const published=element("span","","Fuente oficial · publicada"),publishedDate=element("time","",dateLabel(source.publishedAt));
+        publishedDate.dateTime=source.publishedAt;links.append(published,publishedDate);
       });
-      article.append(links);
-      root.append(article);
+      article.append(links);root.append(article);
     });
-    root.setAttribute("aria-busy","false");
-    root.dataset.updatedAt=data.updatedAt;
-    return root;
+    root.setAttribute("aria-busy","false");root.dataset.updatedAt=data.updatedAt;return root;
   }
   function mount(){
     const root=document.getElementById("rigi-supplier-ecosystem-content");

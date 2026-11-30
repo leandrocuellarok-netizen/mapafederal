@@ -3,7 +3,7 @@
   "title": "Ecosistema proveedor RIGI",
   "updatedAt": "2026-11-30",
   "publisher": "Mapa Federal — curaduría documental",
-  "note": "Indicadores oficiales de la primera Ronda de Negocios RIGI y de su anuncio previo. Las cifras describen el encuentro y el contexto informado por el Gobierno; no constituyen contratos disponibles, adjudicaciones ni demanda garantizada.",
+  "note": "Indicadores oficiales de la primera Ronda de Negocios RIGI y de la convocatoria de la segunda edición. Las cifras describen participación y contexto del ecosistema; no constituyen contratos disponibles, adjudicaciones ni demanda garantizada. Los datos de la segunda ronda son anuncios previos, no asistentes confirmados.",
   "sections": [
     {
       "id": "rigi-business-round-rosario-2026",
@@ -38,6 +38,31 @@
       "sourceIds": [
         "pre-round-announcement-2026-09-18"
       ]
+    },
+    {
+      "id": "rigi-business-round-2-hydrocarbons-2026",
+      "title": "Segunda Ronda de Negocios RIGI — hidrocarburos y energía",
+      "date": "2026-12-02",
+      "announcedAt": "2026-11-11",
+      "eventStatus": "upcoming",
+      "location": "Lugar a designar · Argentina",
+      "description": "El Ministerio de Economía anunció la segunda Ronda de Negocios RIGI para el 2/12/2026, con foco en hidrocarburos y energía. La convocatoria prevé 60 empresas compradoras y más de 2.000 proveedoras. El lugar figura como «a designar» en el anuncio. Las cifras son expectativas publicadas, no confirmación de asistencia.",
+      "metricIds": [
+        "second-round-buyers-announced",
+        "second-round-suppliers-announced"
+      ],
+      "sourceIds": [
+        "second-round-announcement-2026-11-11"
+      ],
+      "registration": {
+        "businessRoundsDeadline": "2026-11-16",
+        "participantDeadline": "2026-11-30",
+        "checkedAt": "2026-11-30",
+        "participantScope": "Charlas, paneles, networking y visita a espacios institucionales; no incluye reuniones B2B.",
+        "note": "El portal oficial consultado el 30/11/2026 indica que la inscripción de proveedores y compradores está cerrada; la categoría participante mantiene la fecha límite 30/11 inclusive.",
+        "cutoffTime": "Hora de cierre no informada por la fuente."
+      },
+      "registrationUrl": "https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/ronda-de-negocios-rigi"
     }
   ],
   "metrics": [
@@ -121,6 +146,24 @@
       "qualifier": "reported",
       "note": "Porcentaje comunicado por el Gobierno; la nota no detalla denominador ni metodología.",
       "sourceId": "pre-round-announcement-2026-09-18"
+    },
+    {
+      "id": "second-round-buyers-announced",
+      "label": "Empresas compradoras anunciadas",
+      "value": 60,
+      "unit": "empresas",
+      "qualifier": "reported",
+      "note": "El anuncio informa 60 empresas compradoras para el encuentro; no publica la nómina individual ni confirma asistencia efectiva.",
+      "sourceId": "second-round-announcement-2026-11-11"
+    },
+    {
+      "id": "second-round-suppliers-announced",
+      "label": "Proveedores convocados",
+      "value": 2000,
+      "unit": "proveedores",
+      "qualifier": "more_than",
+      "note": "La fuente anunció más de 2.000 proveedoras de todo el país; no es un registro de inscripciones ni de asistentes confirmados.",
+      "sourceId": "second-round-announcement-2026-11-11"
     }
   ],
   "sources": [
@@ -147,6 +190,14 @@
       "publishedAt": "2026-09-18",
       "checkedAt": "2026-11-30",
       "scope": "La nota previa informa que más de 1.200 proveedores ofrecían bienes y servicios a proyectos aprobados y que el 86% de lo invertido se destinaba a empresas nacionales. La publicación no detalla metodología, denominador del porcentaje ni nómina de proveedores; se conserva como declaración institucional."
+    },
+    {
+      "id": "second-round-announcement-2026-11-11",
+      "sourceName": "Argentina.gob.ar — Segunda Ronda de Negocios RIGI: convocatoria oficial",
+      "sourceUrl": "https://www.argentina.gob.ar/noticias/ya-esta-abierta-la-inscripcion-para-la-segunda-ronda-de-negocios-rigi-con-foco-en",
+      "publishedAt": "2026-11-11",
+      "checkedAt": "2026-11-30",
+      "scope": "El anuncio oficial informa el encuentro del 02/12/2026, lugar a designar, 60 empresas compradoras y más de 2.000 proveedoras. El portal oficial de la ronda, consultado el 30/11/2026, confirma que la inscripción de proveedores y compradores está cerrada y que la categoría participante admite asistencia a charlas, paneles, networking y espacios institucionales hasta el 30/11 inclusive, sin reuniones B2B. La fuente no publica hora de cierre, sede definitiva, nómina de compradores ni asistentes confirmados."
     }
   ]
 }

@@ -16,8 +16,8 @@ assert.equal(record.recordType, "investment_project");
 assert.equal(record.scope, "national");
 assert.equal(record.jurisdiction, null, "Un corredor que cruza dos provincias no debe asignarse a una sola jurisdicción.");
 assert.equal(record.jurisdictionLabel, "Neuquén · Buenos Aires");
-assert.equal(record.stage, "approved");
-assert.equal(record.stageLabel, "Aprobado por RIGI");
+assert.equal(record.stage, "under_construction");
+assert.equal(record.stageLabel, "En construcción según cronograma declarado en el plan aprobado");
 assert.equal(record.opportunityStatus, "unknown", "La adhesión al RIGI no es una convocatoria abierta para proveedores.");
 assert.deepEqual(record.amount, {
   value: 1849581183.36,
@@ -30,6 +30,9 @@ assert.equal(record.sourcePublishedAt, "2026-11-13");
 assert.equal(record.validFrom, null);
 assert.equal(record.validUntil, null, "El proyecto no debe recibir una ventana de convocatoria inventada.");
 assert.match(record.period, /14\/10\/2026/);
+assert.match(record.period, /inicio de construcción en mayo de 2026/);
+assert.match(record.period, /no una inspección independiente/);
+assert.equal(record.verification.checkedAt, "2026-11-30");
 assert.match(record.period, /499\.351\.994/);
 assert.match(record.period, /606\.974\.509/);
 assert.match(record.period, /31\/07\/2027/);
@@ -40,6 +43,7 @@ assert.match(record.description, /USD 1\.849\.581\.183,36/);
 assert.match(record.description, /predominantemente para exportación/);
 assert.match(record.territorialRelevance, /Neuquén/);
 assert.match(record.territorialRelevance, /Bahía Blanca/);
+assert.match(record.verification.scope, /no equivale a verificación física independiente/);
 assert.match(record.verification.scope, /No se verificaron FID, desembolsos/);
 assert.ok(record.relatedSources.some(source => source.url === "https://www.argentina.gob.ar/normativa/nacional/norma-432183"));
 
@@ -53,13 +57,14 @@ const filters = {
   scope: "national",
   sector: "all",
   jurisdiction: "Neuquén · Buenos Aires",
-  stage: "approved",
+  stage: "under_construction",
   status: "unknown"
 };
 assert.deepEqual(Array.from(filter([record], filters)).map(item => item.id), [id]);
 assert.equal(filter([record], { ...filters, jurisdiction: "Nacional" }).length, 0);
 assert.equal(filter([record], { ...filters, status: "open" }).length, 0);
-assert.equal(filter([record], { ...filters, stage: "under_construction" }).length, 0);
+assert.equal(filter([record], { ...filters, stage: "under_construction" }).length, 1);
+assert.equal(filter([record], { ...filters, stage: "approved" }).length, 0);
 assert.equal(filter([record], { ...filters, query: "Bahía Blanca" }).length, 1);
 
 assert.ok(page.includes('id="investment-total-count">182</strong>'));
@@ -74,6 +79,7 @@ const stageEnd = page.indexOf("\nfunction investmentStatusLabel", stageStart);
 assert.ok(stageStart >= 0 && stageEnd > stageStart, "Debe existir el mapeo de etapas.");
 const stageLabel = vm.runInNewContext("(" + page.slice(stageStart, stageEnd) + ")");
 assert.equal(stageLabel("approved"), "Aprobado por RIGI / PEELP");
+assert.equal(stageLabel("under_construction"), "En construcción");
 
 const inline = [...page.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
   .filter(match => !/application\/ld\+json/.test(match[1]) && !/src=/.test(match[1]))
