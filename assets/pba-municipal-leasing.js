@@ -158,14 +158,15 @@
       exportButton.disabled=visible.length===0;
       exportButton.onclick=()=>{
         const blob=new Blob(["\uFEFF",toCsv(visible,data)],{type:"text/csv;charset=utf-8"});
-        const url=root.URL.createObjectURL(blob);
+        const urlApi=document.defaultView?document.defaultView.URL:URL;
+        const url=urlApi.createObjectURL(blob);
         const link=document.createElement("a");
         link.href=url;
         link.download="pba-leasing-municipios-2026.csv";
         document.body.appendChild(link);
         link.click();
         link.remove();
-        root.URL.revokeObjectURL(url);
+        urlApi.revokeObjectURL(url);
         if(exportStatus)exportStatus.textContent="CSV preparado con municipio, sección, fuente y alcance de verificación.";
       };
     };
