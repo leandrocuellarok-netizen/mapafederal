@@ -4,7 +4,8 @@
 - Foco principal: IA Finder Bs. As. (`investment-finder/`)
 - Repositorio: `leandrocuellarok-netizen/mapafederal`
 - HEAD inspeccionado antes de la mejora: `bad0ea0c27957f2e712c06c58d3dbf432829fc1c`
-- HEAD de `main` al cerrar esta bitácora: `763272f3d4d66114701fb54389eba4bece029ebd`
+- HEAD funcional de `main` al validar la mejora: `763272f3d4d66114701fb54389eba4bece029ebd`
+- Commit inicial de esta bitácora: `8889724434b5174953efd118040a441edd9c5a55`
 
 ## Mejora incorporada
 
@@ -75,6 +76,7 @@ El primer workflow del commit funcional falló únicamente porque una aserción 
 - `Upload artifact`: success.
 - `Deploy to GitHub Pages`: success.
 - Artefacto `github-pages`: ID 15352101870, 2.020.432 bytes, SHA-256 `2b7ed7234e9eb788d676db4d1a85d8f177b44724c50ce4d028876936ff202ffc`.
+- Workflow disparado por el commit inicial de bitácora #46365681031: `validate` y `deploy` completados con `success`, incluido `Deploy to GitHub Pages`.
 
 GitHub Actions confirmó la publicación. La comprobación HTTP independiente de la página pública no estuvo disponible en esta ejecución, por lo que no se certifica visualmente la respuesta servida por CDN.
 
