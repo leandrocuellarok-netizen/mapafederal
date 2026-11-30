@@ -34,7 +34,7 @@ assert.deepEqual(
   [[30, 5, 65, 15], [25, 4, 60, 14], [20, 3, 55, 13]]
 );
 assert.equal(data.baseBenefitTiers[2].extendedFiscalStabilityRequestYears, 30);
-assert.ok(data.boundaryWarnings.some(item => item.valueUsd === 50000000 && /dos rangos/i.test(item.message)));
+assert.ok(data.boundaryWarnings.some(item => item.valueUsd === 50000000 && /primer tramo.*segundo/i.test(item.message)));
 
 assert.equal(data.additionalBenefits.length, 2);
 assert.deepEqual(data.additionalBenefits.map(item => [item.exemptionIncrementPct, item.termIncrementYears]), [[10, 2], [5, 1]]);
