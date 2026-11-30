@@ -40,7 +40,10 @@ assert.ok(html.includes("function loadRegionalOpex()"));
 assert.ok(html.includes("loadRegionalOpex();"));
 assert.ok(html.includes("escapeHtml(item.region)"));
 assert.ok(html.includes("safeUrl(data.sourceUrl)"));
-assert.ok(html.includes("No reemplaza los 24 perfiles provinciales"));
+assert.ok(html.includes("la tabla provincial siguiente incorpora los 24 totales jurisdiccionales"));
+assert.ok(html.includes('id="provincial-opex-2026"'));
+assert.ok(html.includes('id="provincial-opex-content"'));
+assert.ok(html.includes('../assets/opex-provincial-2026.js'));
 console.log("OPEX regional 1S 2026: 5 regiones, valores, fuente, período, IDs, trazabilidad y renderizado verificados.");
 
 const provincial = JSON.parse(fs.readFileSync("data/provincial-profiles.json", "utf8"));
