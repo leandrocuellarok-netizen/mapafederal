@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "pba-energy-mining-business-round-2026",
+  "updatedAt": "2026-11-30",
+  "checkedAt": "2026-11-30",
+  "jurisdiction": "Provincia de Buenos Aires",
+  "note": "Agenda comercial sectorial. Se mantiene separada del catálogo de licitaciones y oportunidades de inversión: asistir a una ronda no equivale a adjudicación, contrato ni venta.",
+  "events": [
+    {
+      "id": "energy-mining-round-2026-12-01",
+      "name": "2.ª Ronda de Negocios de Energía y Minería",
+      "eventStatus": "scheduled",
+      "eventDate": "2026-12-01",
+      "startAt": "2026-12-01T08:30:00-03:00",
+      "startTime": "08:30",
+      "venue": "Teatro Argentino",
+      "city": "La Plata",
+      "municipality": "La Plata",
+      "province": "Buenos Aires",
+      "attendance": "Presencial",
+      "buyerCount": {
+        "value": 50,
+        "qualifier": "approximately",
+        "label": "Cerca de 50 empresas compradoras confirmadas, según la convocatoria oficial publicada el 05/11/2026."
+      },
+      "sectors": [
+        "Petróleo y gas",
+        "Electricidad",
+        "Minería",
+        "Construcción"
+      ],
+      "activities": [
+        "Reuniones comerciales",
+        "Espacios de networking",
+        "Charlas",
+        "Áreas de exposición"
+      ],
+      "buyerSegments": [
+        {
+          "id": "oil-gas",
+          "label": "Petróleo y gas",
+          "companies": [
+            "YPF",
+            "Shell",
+            "Mercuria",
+            "PAE",
+            "Axion",
+            "Trafigura",
+            "Puma",
+            "Pampa Energía",
+            "Quintana Energy",
+            "Tecpetrol",
+            "Techint IC",
+            "PAMPetrol",
+            "Oldelval"
+          ]
+        },
+        {
+          "id": "electricity",
+          "label": "Generación y transporte de electricidad",
+          "companies": [
+            "Central Puerto",
+            "BAESA",
+            "YPF Luz",
+            "Genneia",
+            "Central Dock Sud",
+            "Transener"
+          ]
+        },
+        {
+          "id": "gas-transport",
+          "label": "Distribución y transporte de gas",
+          "companies": [
+            "Camuzzi",
+            "MetroGAS",
+            "Ecogas",
+            "Naturgy",
+            "BAGSA",
+            "TGS",
+            "TGN"
+          ]
+        },
+        {
+          "id": "mining-construction",
+          "label": "Minería y construcción",
+          "companies": [
+            "Cementos Avellaneda",
+            "Loma Negra",
+            "Constructora Sudamericana",
+            "Holcim"
+          ]
+        }
+      ],
+      "internationalBuyers": [
+        {
+          "name": "Chile Lands & Minerals",
+          "country": "Chile"
+        },
+        {
+          "name": "WSAM SpA",
+          "country": "Chile"
+        },
+        {
+          "name": "SARL TPI Algérie",
+          "country": "Argelia"
+        },
+        {
+          "name": "Serquiz Angola",
+          "country": "Angola"
+        },
+        {
+          "name": "Tech Look Lda",
+          "country": "Angola"
+        },
+        {
+          "name": "EGASA",
+          "country": "Perú"
+        },
+        {
+          "name": "C&P Industrial and Mining Supplies",
+          "country": "Perú"
+        }
+      ],
+      "buyerListNote": "Ejemplos de empresas nombradas en la convocatoria oficial; la fuente agrega «entre otras». No constituye una nómina completa ni confirma reuniones individuales.",
+      "registration": {
+        "status": "closed",
+        "closedAt": "2026-11-13",
+        "checkedAt": "2026-11-30",
+        "officialPageUrl": "https://www.gba.gob.ar/produccion/ronda_de_negocios",
+        "statusEvidence": "La página oficial de Rondas de Negocios consultada el 30/11/2026 muestra expresamente «INSCRIPCIÓN CERRADA» para este evento.",
+        "eligibility": "PyMEs bonaerenses que ofrezcan bienes y servicios para los sectores de energía y minería.",
+        "selectionRule": "La inscripción no garantizaba una reunión: la participación en entrevistas dependía de que una empresa compradora seleccionara a la PyME como contraparte."
+      },
+      "previousEdition": {
+        "year": 2025,
+        "buyerCompanies": 45,
+        "supplierPymesMinimum": 200,
+        "supplierPymesQualifier": "more_than",
+        "note": "La Provincia informó más de 200 PyMEs y 45 empresas compradoras en la primera edición. Son cifras históricas de 2025, no resultados de la ronda 2026."
+      },
+      "sourceIds": [
+        "pba-energy-mining-call-2026",
+        "pba-energy-mining-event-logistics-2026",
+        "pba-rounds-live-status-2026",
+        "pba-energy-mining-selection-conditions-2026"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se verificaron la convocatoria para PyMEs del 05/11/2026, la fecha y sede anunciadas el 24/11/2026, el cierre de inscripción indicado en la página oficial de rondas consultada el 30/11/2026 y la regla de selección de contrapartes. No se verificaron asistentes finales, agendas individuales, reuniones efectivamente realizadas, contratos ni resultados posteriores."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "pba-energy-mining-call-2026",
+      "name": "Ministerio de Producción PBA — convocatoria a PyMEs para la 2.ª Ronda de Energía y Minería",
+      "url": "https://gba.gob.ar/node/55308",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-11-30",
+      "note": "Informa cerca de 50 empresas compradoras confirmadas, sectores, ejemplos de compradores, países de firmas extranjeras, requisitos de destinatarios y cierre de inscripción el 13/11/2026."
+    },
+    {
+      "id": "pba-energy-mining-event-logistics-2026",
+      "name": "Ministerio de Producción PBA — información logística de la 2.ª Ronda",
+      "url": "https://gba.gob.ar/produccion/noticias/la_provincia_invita_los_medios_la_2%C2%B0_ronda_de_negocios_de_energ%C3%ADa_y_miner%C3%ADa",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
+      "note": "Confirma el 1/12/2026, horario 08:30, Teatro Argentino de La Plata, unas 50 grandes empresas compradoras y actividades de networking, charlas y exposición."
+    },
+    {
+      "id": "pba-rounds-live-status-2026",
+      "name": "Provincia de Buenos Aires — página oficial Rondas de Negocios",
+      "url": "https://www.gba.gob.ar/produccion/ronda_de_negocios",
+      "publishedAt": null,
+      "checkedAt": "2026-11-30",
+      "note": "La página identifica la ronda del 1/12/2026, Teatro Argentino, La Plata, y muestra el estado «INSCRIPCIÓN CERRADA»."
+    },
+    {
+      "id": "pba-energy-mining-selection-conditions-2026",
+      "name": "Ministerio de Producción PBA — inscripción y selección de contrapartes",
+      "url": "https://gba.gob.ar/produccion/noticias/kicillof_impulsa_la_inserci%C3%B3n_de_proveedores_bonaerenses_en_energ%C3%ADa_y_miner%C3%ADa",
+      "publishedAt": "2026-10-14",
+      "checkedAt": "2026-11-30",
+      "note": "Aclara que la inscripción era una preinscripción y que las reuniones dependían de la selección de cada empresa compradora."
+    }
+  ]
+}
