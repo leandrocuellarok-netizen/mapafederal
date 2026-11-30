@@ -25,6 +25,7 @@ assert.equal(catalog.lastModifiedAt, "2026-05-20");
 assert.equal(catalog.format, "CSV");
 assert.equal(catalog.license, "Creative Commons Attribution 4.0");
 assert.equal(catalog.previewStatus, "unavailable");
+assert.equal(catalog.checkedAt, "2026-11-30");
 assert.match(catalog.note, /no se importaron registros individuales/i);
 const p = data.program;
 assert.equal(p.id, "arriba-parques");
