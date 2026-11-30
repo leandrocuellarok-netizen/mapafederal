@@ -314,7 +314,7 @@ const translations={en:{
 "Unión Europea":"European Union",
 "Brasil":"Brazil",
 "Estados Unidos":"United States",
-"Se cotejaron el resumen ejecutivo y los cuadros del informe técnico de octubre de 2026 del INDEC: exportaciones, importaciones, saldo, acumulados enero-octubre, grandes rubros, usos económicos y cinco socios principales. El informe presenta cifras estimadas y provisorias. Este corte nacional no atribuye exportaciones a provincias ni reemplaza el OPEX semestral o anual. Los totales pueden diferir por redondeo.":"The INDEC executive summary and tables for October 2026 were checked: exports, imports, trade balance, January–October cumulative figures, major categories, economic uses and five leading trading partners. The report contains estimated and provisional figures. This national release does not attribute exports to provinces or replace semiannual or annual OPEX. Totals may differ due to rounding.",,
+"Se cotejaron el resumen ejecutivo y los cuadros del informe técnico de octubre de 2026 del INDEC: exportaciones, importaciones, saldo, acumulados enero-octubre, grandes rubros, usos económicos y cinco socios principales. El informe presenta cifras estimadas y provisorias. Este corte nacional no atribuye exportaciones a provincias ni reemplaza el OPEX semestral o anual. Los totales pueden diferir por redondeo.":"The INDEC executive summary and tables for October 2026 were checked: exports, imports, trade balance, January–October cumulative figures, major categories, economic uses and five leading trading partners. The report contains estimated and provisional figures. This national release does not attribute exports to provinces or replace semiannual or annual OPEX. Totals may differ due to rounding.",
 "Ecosistema de proveedores del RIGI":"RIGI supplier ecosystem",
 "Cadena de suministro · RIGI · corte documental al 30/11/2026":"Supply chain · RIGI · documentary cut-off: 30 Nov 2026",
 "La escala del mercado proveedor":"The scale of the supplier market",
@@ -342,7 +342,8 @@ const translations={en:{
 "Fuente oficial · publicada":"Official source · published",
 "Ver publicación oficial ↗":"View official publication ↗",
 "El catálogo del ecosistema proveedor no está disponible.":"The supplier ecosystem catalogue is unavailable.",
-"Las cifras son contexto documental y no identifican oportunidades contractuales abiertas.":"These figures are documentary context and do not identify open contract opportunities."
+"Las cifras son contexto documental y no identifican oportunidades contractuales abiertas.":"These figures are documentary context and do not identify open contract opportunities.",
+"Los proyectos presentados no equivalen a proyectos aprobados. Las jurisdicciones con proveedores no se desagregan territorialmente en las fuentes consultadas. Los porcentajes y cantidades se reproducen como declaraciones oficiales, sin extrapolaciones propias.":"Submitted projects are not equivalent to approved projects. The sources do not provide a territorial breakdown of jurisdictions with suppliers. Percentages and counts are reproduced as official statements, without our own extrapolations."
 
 }};
 const storageKey="mapa-federal-language", originalText=new WeakMap(), originalAttrs=new WeakMap();
