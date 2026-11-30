@@ -1967,6 +1967,9 @@ jobs:
       - name: Test Argentina LNG RIGI approval record
         run: node tests/argentina-lng-rigi-approval.test.js
 
+      - name: Test Agua Rica RIGI approval record
+        run: node tests/agua-rica-rigi-approval.test.js
+
       - name: Test OPEX regional first semester 2026
         run: node tests/opex-regional-2026.test.js
 
