@@ -32,7 +32,7 @@ assert.match(record.period, /30\/06\/2031/);
 assert.match(record.description, /1\.416 pozos/);
 assert.match(record.description, /524 km cada uno/);
 assert.match(record.description, /45% de los bienes y obras/);
-assert.match(record.description, /FID el 27\/11\/2026/);
+assert.match(record.description, /Decisión Final de Inversión \(FID\) el 27\/11\/2026/);
 assert.match(record.description, /no acredita por sí sola inicio físico de obras/);
 assert.match(record.verification.scope, /no se verificaron inicio físico de obras, desembolsos, contratos o adjudicaciones/i);
 assert.ok(record.relatedSources.some(source => source.url === "https://www.eni.com/en-IT/media/press-release/2026/08/argentina-lng-submits-application-for-rigi-approval.html"));
