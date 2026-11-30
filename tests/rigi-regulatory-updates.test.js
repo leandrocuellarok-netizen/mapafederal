@@ -21,7 +21,7 @@ assert.ok(catalog.note.includes("No es un listado de proyectos"));
 const ids = new Set();
 const urls = new Set();
 const isoDate = value => {
-  assert.match(value, /^\\d{4}-\\d{2}-\\d{2}$/);
+  assert.match(value, /^\d{4}-\d{2}-\d{2}$/);
   assert.equal(new Date(value + "T00:00:00Z").toISOString().slice(0, 10), value);
 };
 
@@ -40,7 +40,10 @@ for (const record of catalog.records) {
   assert.match(record.sourceUrl, /^https:\/\//);
   assert.ok(!urls.has(record.sourceUrl), "URL principal duplicada: " + record.sourceUrl);
   urls.add(record.sourceUrl);
-  for (const source of record.relatedSources || []) assert.match(source.url, /^https:\/\//);
+  for (const source of record.relatedSources || []) {
+    assert.match(source.url, /^https:\/\//);
+    assert.ok(source.label);
+  }
   assert.ok(record.verification.scope.length > 50);
 }
 
@@ -52,6 +55,7 @@ assert.ok(railway.businessReading.includes("mantenimiento ordinario"));
 const suppliers = catalog.records.find(record => record.id === expectedIds[1]);
 assert.equal(suppliers.effectiveAt, "2026-11-16");
 assert.ok(suppliers.summary.includes("composición de su capital"));
+assert.equal(suppliers.relatedSources, undefined);
 const bcra = catalog.records.find(record => record.id === expectedIds[2]);
 assert.equal(bcra.issuedAt, "2026-11-26");
 assert.equal(bcra.effectiveAt, "2026-11-27");
@@ -61,20 +65,20 @@ assert.ok(bcra.businessReading.includes("cinco días hábiles"));
 assert.ok(bcra.businessReading.includes("23/04/2026"));
 assert.ok(bcra.businessReading.includes("19/11/2026"));
 
-for (const id of [
+for (const marker of [
   'id="rigi-regulatory"',
   'id="rigi-regulatory-grid"',
   'id="rigi-regulatory-note"',
-  'async function loadRigiRegulatoryUpdates(){',
+  "async function loadRigiRegulatoryUpdates(){",
   'fetch("../data/rigi-regulatory-updates.json"',
   "loadRigiRegulatoryUpdates();",
   "rigi-regulatory-card",
   "escapeHtml(record.businessReading)",
   "safeUrl(record.sourceUrl)"
-]) assert.ok(page.includes(id), "Falta integración del radar normativo: " + id);
+]) assert.ok(page.includes(marker), "Falta integración del radar normativo: " + marker);
 
 for (const phrase of [
-  "Marco normativo · RIGI",
+  "Marco normativo · RIGI · Corte verificado al 30/11/2026",
   "Reglas que inciden en inversión, proveedores y logística",
   "Lectura empresarial",
   "Consultar texto oficial ↗",
@@ -83,8 +87,8 @@ for (const phrase of [
   "Comunicación A 8512: trazabilidad de divisas para los VPU"
 ]) assert.ok(translations.includes(JSON.stringify(phrase) + ":"), "Falta traducción al inglés: " + phrase);
 
-const inlineScripts = [...page.matchAll(/<script([^>]*)>([\\s\\S]*?)<\\/script>/gi)]
-  .filter(match => !/application\\/ld\\+json/.test(match[1]) && !/src=/.test(match[1]))
+const inlineScripts = [...page.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
+  .filter(match => !/application\/ld\+json/.test(match[1]) && !/src=/.test(match[1]))
   .map(match => match[2]);
 assert.ok(inlineScripts.length > 0, "No se encontraron scripts inline de Invertí en Argentina");
 for (const code of inlineScripts) new Function(code);
