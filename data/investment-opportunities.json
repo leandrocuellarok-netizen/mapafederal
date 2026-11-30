@@ -3204,7 +3204,7 @@
       "jurisdiction": "Partido de Malvinas Argentinas, Provincia de Buenos Aires",
       "location": "Partido de Malvinas Argentinas, Provincia de Buenos Aires",
       "stage": "announced",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": {
         "value": 1282839360,
         "currency": "ARS",
@@ -3215,13 +3215,13 @@
       "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Malvinas Argentinas",
       "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14523/descargar",
       "sourcePublishedAt": "2026-11-20",
-      "period": "Segundo llamado. Vista y consultas: 25/11/2026, 09:00–14:00, Dirección de Compras, Av. Pte. Perón 4276, 3º piso. Adquisición de pliegos: 26 y 27/11/2026, 09:00–14:00, misma sede. Recepción de ofertas hasta 30/11/2026 a las 11:00; apertura 30/11/2026 a las 12:00. Valor del pliego ARS 1.300.000. Decreto 4564/2026; expediente 4132-05337/2026.",
+      "period": "Segundo llamado. Vista y consultas: 25/11/2026, 09:00–14:00, Dirección de Compras, Av. Pte. Perón 4276, 3º piso. Adquisición de pliegos: 26 y 27/11/2026, 09:00–14:00, misma sede. Recepción de ofertas hasta 30/11/2026 a las 11:00; apertura 30/11/2026 a las 12:00. Valor del pliego ARS 1.300.000. Decreto 4564/2026; expediente 4132-05337/2026. Control de vigencia al 30/11/2026 19:00 ART: la recepción de ofertas venció a las 11:00. No se obtuvo el acta de apertura ni el resultado.",
       "description": "Provisión de seis pórticos metálicos de aproximadamente 24 metros de luz para la puesta en valor e identificación de los principales accesos al Partido de Malvinas Argentinas. Presupuesto oficial ARS 1.282.839.360. No se presume adjudicación ni ejecución.",
       "territorialRelevance": "Oportunidad para metalúrgicas, fabricantes de estructuras, ingeniería, montaje y contratistas de obra pública del norte y noroeste del GBA. Confirmar especificaciones, garantías y requisitos del segundo llamado.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Verificado en el Boletín Oficial bonaerense, edición 30366, sección oficial, página 80. Se comprobaron segundo llamado, objeto, cantidad y dimensión aproximada, presupuesto, valor del pliego, consulta, adquisición, recepción, apertura, sede, decreto y expediente. No se revisó el pliego completo ni se verificaron oferentes, adjudicación o ejecución."
+        "checkedAt": "2026-11-30",
+        "scope": "Reconsulta documental el 30/11/2026 a las 19:00 ART en el Boletín Oficial de la Provincia de Buenos Aires, edición 30366, sección oficial, página 80. Se revalidaron el segundo llamado, objeto, presupuesto, recepción de ofertas hasta el 30/11/2026 a las 11:00 y apertura prevista a las 12:00. El plazo de recepción ya venció; el estado closed se refiere exclusivamente a la presentación de ofertas. No se obtuvo el acta de apertura ni se verificaron oferentes, adjudicación, contrato o ejecución."
       }
     },
     {
@@ -3713,20 +3713,20 @@
       "jurisdiction": null,
       "location": "Argentina — contratación nacional mediante COMPR.AR",
       "stage": "announced",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "validFrom": "2026-11-18",
       "validUntil": "2026-11-30",
       "sourceName": "Boletín Oficial de la República Argentina — Fuerza Aérea Argentina",
       "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2420760/20261118",
       "sourcePublishedAt": "2026-11-18",
-      "period": "Consultas hasta el 25/11/2026 a las 13:00; retiro del pliego y presentación de ofertas hasta el 30/11/2026 a las 11:00; apertura electrónica el 30/11/2026 a las 11:00, por COMPR.AR.",
+      "period": "Consultas hasta el 25/11/2026 a las 13:00; retiro del pliego y presentación de ofertas hasta el 30/11/2026 a las 11:00; apertura electrónica el 30/11/2026 a las 11:00, por COMPR.AR. Control de vigencia al 30/11/2026 19:00 ART: el plazo de presentación y apertura electrónica venció a las 11:00. No se obtuvo el acta de apertura de COMPR.AR.",
       "description": "Licitación Pública 0140/2026 de la Fuerza Aérea Argentina para contratar el servicio de arrendamiento con mantenimiento de una plataforma de comunicaciones unificadas en la nube (tipo Cloud PBX). El aviso oficial fija consultas hasta el 25/11/2026 a las 13:00 y presentación de ofertas y apertura electrónica hasta/el 30/11/2026 a las 11:00 por COMPR.AR. El aviso no publica presupuesto. Confirmar el pliego completo, requisitos técnicos, garantías, habilitaciones y eventuales circulares antes de considerar una oferta.",
       "territorialRelevance": "Alcance nacional; posible interés para proveedores de telecomunicaciones, telefonía IP, comunicaciones empresariales y servicios cloud con capacidad para contratar con el Estado. No hay adjudicación ni monto publicado.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Verificado el aviso oficial del Boletín Oficial de la República Argentina, publicado el 18/11/2026. Se comprobaron objeto, organismo, expediente, plataforma de contratación y fechas de consulta, presentación y apertura. No se revisó el pliego completo ni se verificaron elegibilidad de proveedores, garantías, ofertas, adjudicación o ejecución."
+        "checkedAt": "2026-11-30",
+        "scope": "Reconsulta documental el 30/11/2026 a las 19:00 ART en el aviso oficial del Boletín Oficial de la República Argentina. Se revalidaron organismo, objeto, plataforma COMPR.AR y presentación de ofertas y apertura electrónica previstas para el 30/11/2026 a las 11:00. El plazo ya venció; el estado closed se refiere exclusivamente a la presentación de ofertas. No se obtuvo el acta electrónica ni se verificaron ofertas, adjudicación, contrato o ejecución."
       }
     },
     {
@@ -5262,15 +5262,15 @@
       "sector": "Infraestructura hospitalaria / construcción / impermeabilización / mantenimiento edilicio",
       "jurisdiction": null,
       "location": "Hospital Naval Buenos Aires Cirujano Mayor Doctor Pedro Mallo, Ciudad Autónoma de Buenos Aires, Argentina; dirección no consignada en el aviso.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
-      "period": "Retiro del pliego y presentación de ofertas hasta el 30/11/2026 a las 10:00; consultas hasta el 25/11/2026 a las 10:00; apertura electrónica el 30/11/2026 a las 10:00 por COMPR.AR. El aviso no publica presupuesto.",
+      "period": "Retiro del pliego y presentación de ofertas hasta el 30/11/2026 a las 10:00; consultas hasta el 25/11/2026 a las 10:00; apertura electrónica el 30/11/2026 a las 10:00 por COMPR.AR. El aviso no publica presupuesto. Control de vigencia al 30/11/2026 19:00 ART: el plazo de presentación y apertura electrónica venció a las 10:00. No se obtuvo el acta de apertura de COMPR.AR.",
       "description": "Licitación Pública 0541/2026 para impermeabilizar la terraza del 5.º piso del Hospital Naval Buenos Aires. La adquisición del pliego se realiza mediante COMPR.AR. El aviso no publica presupuesto, superficie ni especificaciones completas; revisar el pliego antes de evaluar costos y requisitos de participación.",
       "territorialRelevance": "Contratación nacional de mantenimiento de infraestructura sanitaria, potencialmente relevante para empresas de impermeabilización, construcción y mantenimiento edilicio con capacidad de contratar con la Armada. La sede de referencia es CABA; no corresponde al Partido de Escobar.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Se abrió el aviso individual del Boletín Oficial publicado el 19/11/2026. Se verificaron organismo, UOC, expediente, objeto, retiro del pliego hasta el 30/11/2026 a las 10:00, consultas hasta el 25/11/2026 a las 10:00, presentación de ofertas y apertura el 30/11/2026 a las 10:00. El aviso no publica presupuesto; no se revisó el pliego completo ni se verificaron requisitos, ofertas, adjudicación o ejecución."
+        "checkedAt": "2026-11-30",
+        "scope": "Reconsulta documental el 30/11/2026 a las 19:00 ART en el aviso oficial del Boletín Oficial de la República Argentina. Se revalidaron organismo, Hospital Naval Buenos Aires, objeto, plataforma COMPR.AR y presentación de ofertas y apertura electrónica previstas para el 30/11/2026 a las 10:00. El plazo ya venció; el estado closed se refiere exclusivamente a la presentación de ofertas. No se obtuvo el acta electrónica ni se verificaron ofertas, adjudicación, contrato o ejecución."
       },
       "relatedSources": []
     }
