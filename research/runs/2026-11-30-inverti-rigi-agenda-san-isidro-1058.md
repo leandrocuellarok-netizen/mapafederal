@@ -5,8 +5,8 @@
 - Repositorio: `leandrocuellarok-netizen/mapafederal`.
 - HEAD de `main` inspeccionado antes de escribir: `0379dfbbbdbc450189f56d715384f4430f65faee`.
 - Rama de trabajo: `automation/inverti-rigi-agenda-2026-11-30`.
-- SHA funcional de la rama: `85701cc8ff0bb8f027311af8711b07ded63f9866`.
-- PR e integración: pendientes al crear esta bitácora.
+- SHA funcional de la rama: `93ea13e1f35ac29a31a773b0a4292d2e6dfc47ec` (último cambio de código antes de esta actualización de bitácora).
+- PR #76: https://github.com/leandrocuellarok-netizen/mapafederal/pull/76 (abierta; integración pendiente).
 
 ## Cobertura y registros
 
@@ -56,7 +56,9 @@ No se modificaron los catálogos de oportunidades, nodos ni perfiles provinciale
 - JavaScript del módulo RIGI: sintaxis comprobada.
 - Catálogo de traducciones: sintaxis comprobada y nuevas claves sin duplicados.
 - Script inline de la página: sintaxis comprobada.
-- El test específico se amplió; su ejecución real queda pendiente del workflow de GitHub Actions.
+- Prevalidación del módulo: el validador se ejecutó sobre el catálogo y el render se probó con fechas simuladas 30/11 y 03/12; los estados pasan de “Fecha límite hoy” a “Plazo finalizado” y de “Próximo encuentro” a “Fecha programada transcurrida; resultado no verificado”.
+- Sintaxis del módulo RIGI, catálogo i18n, test y script inline de la página: comprobada.
+- El test Node completo queda pendiente del workflow de GitHub Actions.
 
 ## Workflow y GitHub Pages
 
