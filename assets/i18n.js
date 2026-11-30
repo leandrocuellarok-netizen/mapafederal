@@ -235,8 +235,7 @@ const translations={en:{
 "En operación":"Operational",
 "Finalizado":"Completed",
 "Cancelado":"Cancelled",
-"Etapa no informada":"Stage not reported"
-
+"Etapa no informada":"Stage not reported",
 "Marco normativo · RIGI · Corte verificado al 30/11/2026":"Regulatory framework · RIGI · Verified as of 30 Nov 2026",
 "Reglas que inciden en inversión, proveedores y logística":"Rules affecting investment, suppliers and logistics",
 "Tres cambios oficiales sobre infraestructura ferroviaria, condición de proveedor local y trazabilidad de divisas. Son referencias normativas, no proyectos aprobados ni convocatorias abiertas.":"Three official changes concerning railway infrastructure, local supplier status and foreign-currency traceability. These are regulatory references, not approved projects or open calls.",
