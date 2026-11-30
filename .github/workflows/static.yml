@@ -448,7 +448,8 @@ jobs:
           moreno_data = json.loads(Path("data/moreno-territory.json").read_text(encoding="utf-8"))
           assert "Foco Moreno" in moreno_html and '../assets/foco-moreno.js' in moreno_html
           assert 'id="moreno-localities"' in moreno_html and 'id="moreno-industrial"' in moreno_html
-          assert "Francisco Álvarez" in moreno_js and "Cuartel V" in moreno_js and "Trujui" in moreno_js
+          assert "moreno-territory.json" in moreno_js
+          assert {item["name"] for item in moreno_data["localityProfiles"]} == {"Moreno", "Paso del Rey", "La Reja", "Francisco Álvarez", "Cuartel V", "Trujui"}
           assert len(moreno_data["administrativeLocalities"]) == 6
           assert len(moreno_data["industrialAreas"]) == 15
           assert all(item["sourceUrl"].startswith("https://") for item in moreno_data["industrialAreas"])
