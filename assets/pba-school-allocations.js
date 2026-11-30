@@ -5,10 +5,10 @@
 })(typeof globalThis!=="undefined"?globalThis:this,function(){
   "use strict";
   function normalize(value){
-    return String(value??"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/gi,"").toLowerCase();
+    return String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/gi,"").toLowerCase();
   }
   function dateIsValid(value){
-    return typeof value==="string"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value+"T00:00:00Z"));
+    return typeof value==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value+"T00:00:00Z"));
   }
   function validateDataset(data,territories){
     if(!data||data.schemaVersion!==1||data.datasetId!=="pba-school-maintenance-allocation-2026")throw new Error("Identidad o versión del catálogo inválida.");
@@ -74,16 +74,7 @@
     const sourceMap=new Map((data.sources||[]).map(item=>[item.id,item.url]));
     const headers=["Municipio","Etiqueta del anexo","Sección electoral","Asignación autorizada (ARS)","Destinatario","Estado de asignación","Transferencia","Resolución","Fuentes oficiales","Fecha de verificación"];
     const rows=(records||[]).map(record=>[
-      record.municipality,
-      record.sourceDistrictLabel,
-      record.electoralSection.name,
-      record.allocationArs,
-      record.recipient,
-      record.status,
-      record.paymentStatus,
-      data.resolution.number,
-      record.sourceIds.map(id=>sourceMap.get(id)||"").filter(Boolean).join(" | "),
-      data.checkedAt
+      record.municipality,record.sourceDistrictLabel,record.electoralSection.name,record.allocationArs,record.recipient,record.status,record.paymentStatus,data.resolution.number,record.sourceIds.map(id=>sourceMap.get(id)||"").filter(Boolean).join(" | "),data.checkedAt
     ]);
     return {headers,rows};
   }
