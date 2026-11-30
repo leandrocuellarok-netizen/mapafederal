@@ -1259,13 +1259,27 @@ async function loadPbaIndustrialIntelligence(){
     const milestones=Array.isArray(documentedCase.milestones)?documentedCase.milestones:[];
     const inspection=milestones.find(item=>/inspecci[oó]n/i.test(item.label||""));
     const closure=milestones.find(item=>/cierre|cumplid/i.test(item.label||""));
+    const financialStages=Array.isArray(documentedCase.financialStages)?documentedCase.financialStages:[];
+    const factItems=financialStages.length?[
+     {label:"Aporte provincial aprobado · "+(grant.nominalYear||"año no informado"),value:grantAmount,note:grant.note||"Importe publicado por la fuente."},
+     ...financialStages.map(item=>({label:item.label||"Etapa financiera",value:item.currency==="ARS"?"ARS "+new Intl.NumberFormat("es-AR").format(item.value):"Monto no disponible",note:item.note||"Estado informado por la fuente."}))
+    ]:[
+     {label:"Aporte no reintegrable aprobado · "+(grant.nominalYear||"año no informado"),value:grantAmount,note:grant.note||"Importe publicado por la fuente."},
+     {label:"Acta de inspección",value:displayDate(inspection?.date),note:inspection?.detail||"Fecha o detalle no consignado en la fuente."},
+     {label:"Cierre administrativo",value:displayDate(closure?.date),note:closure?.detail||"No se localizó un acto de cierre en el expediente consultado."}
+    ];
+    const factsHtml=factItems.map(item=>'<article class="industrial-case-fact"><small>'+escapeHtml(item.label)+'</small><strong>'+escapeHtml(item.value)+'</strong><span>'+escapeHtml(item.note)+'</span></article>').join("");
     const caseSources=(documentedCase.sourceIds||[]).map(source).filter(Boolean);
     const sourceLinks=caseSources.map(item=>{const url=safeUrl(item.url);return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(item.name)+' ↗</a>':"";}).filter(Boolean).join(" · ");
-    const works=(documentedCase.finalVerifiedWorks||[]).map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+    const verifiedWorks=Array.isArray(documentedCase.finalVerifiedWorks)?documentedCase.finalVerifiedWorks:[];
+    const plannedWorks=Array.isArray(documentedCase.plannedWorks)?documentedCase.plannedWorks:[];
+    const workItems=verifiedWorks.length?verifiedWorks:plannedWorks;
+    const workHeading=verifiedWorks.length?"Obras verificadas":plannedWorks.length?"Alcance de obra informado":"Obras verificadas";
+    const works=workItems.map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
     const milestoneItems=milestones.map(item=>'<li><time datetime="'+escapeHtml(item.date)+'">'+escapeHtml(displayDate(item.date))+'</time><strong>'+escapeHtml(item.label)+'</strong><span>'+escapeHtml(item.detail)+'</span></li>').join("");
     const cautions=(documentedCase.cautions||[]).map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
     const amended=documentedCase.amendedScope?'<p class="note">'+escapeHtml(documentedCase.amendedScope)+'</p>':"";
-    return '<article class="industrial-case-entry"><div class="industrial-case-heading"><span class="micro">Caso municipal documentado · '+escapeHtml(documentedCase.municipality)+', '+escapeHtml(documentedCase.province)+'</span><h3>'+escapeHtml(documentedCase.name)+'</h3><p>'+escapeHtml(documentedCase.statusLabel||"Estado no informado")+'</p></div><div class="industrial-case-facts"><article class="industrial-case-fact"><small>Aporte no reintegrable aprobado · '+escapeHtml(grant.nominalYear||"Año no informado")+'</small><strong>'+escapeHtml(grantAmount)+'</strong><span>'+escapeHtml(grant.note||"Importe publicado por la fuente.")+'</span></article><article class="industrial-case-fact"><small>Acta de inspección</small><strong>'+escapeHtml(displayDate(inspection?.date))+'</strong><span>'+escapeHtml(inspection?.detail||"Fecha o detalle no consignado en la fuente.")+'</span></article><article class="industrial-case-fact"><small>Cierre administrativo</small><strong>'+escapeHtml(displayDate(closure?.date))+'</strong><span>'+escapeHtml(closure?.detail||"No se localizó un acto de cierre en el expediente consultado.")+'</span></article></div><div class="industrial-case-body"><div><h4>Obras verificadas</h4><ul>'+works+'</ul>'+amended+'</div><div><h4>Secuencia documental</h4><ol>'+milestoneItems+'</ol></div></div><div class="industrial-case-caveat"><strong>Alcance y cautelas:</strong> '+escapeHtml(documentedCase.verification?.scope||"Alcance de verificación no informado.")+'<ul>'+cautions+'</ul></div><div class="industrial-case-sources">'+sourceLinks+'</div></article>';
+    return '<article class="industrial-case-entry"><div class="industrial-case-heading"><span class="micro">Caso municipal documentado · '+escapeHtml(documentedCase.municipality)+', '+escapeHtml(documentedCase.province)+'</span><h3>'+escapeHtml(documentedCase.name)+'</h3><p>'+escapeHtml(documentedCase.statusLabel||"Estado no informado")+'</p></div><div class="industrial-case-facts">'+factsHtml+'</div><div class="industrial-case-body"><div><h4>'+escapeHtml(workHeading)+'</h4><ul>'+works+'</ul>'+amended+'</div><div><h4>Secuencia documental</h4><ol>'+milestoneItems+'</ol></div></div><div class="industrial-case-caveat"><strong>Alcance y cautelas:</strong> '+escapeHtml(documentedCase.verification?.scope||"Alcance de verificación no informado.")+'<ul>'+cautions+'</ul></div><div class="industrial-case-sources">'+sourceLinks+'</div></article>';
    }).join("");
    caseRoot.hidden=false;
   }

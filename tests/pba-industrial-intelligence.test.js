@@ -69,7 +69,7 @@ assert.ok(!html.includes('<small>Base industrial</small><strong>203</strong>'));
 
 const documentedCases = data.documentedCases;
 assert.ok(Array.isArray(documentedCases), "Falta el catálogo de casos documentados.");
-assert.equal(documentedCases.length, 2, "Se esperan dos casos municipales documentados, sin duplicados.");
+assert.equal(documentedCases.length, 3, "Se esperan tres casos municipales documentados, sin duplicados.");
 const generalBelgrano = documentedCases.find(item => item.id === "arriba-parques-general-belgrano-completed-2026");
 assert.ok(generalBelgrano, "Falta el caso de General Belgrano.");
 assert.equal(generalBelgrano.programId, "arriba-parques");
@@ -117,6 +117,36 @@ for (const sourceId of ayacucho.sourceIds) assert.ok(data.sources.some(item => i
 assert.equal(data.sources.find(item => item.id === "arriba-parques-ayacucho-approval-746-2022").url, "https://normas.gba.gob.ar/ar-b/resolucion/2022/746/333061");
 assert.equal(data.sources.find(item => item.id === "arriba-parques-ayacucho-closure-72-2025").url, "https://normas.gba.gob.ar/ar-b/resolucion/2025/72/497902");
 assert.equal(data.sources.find(item => item.id === "arriba-parques-ayacucho-closure-72-2025-pdf").url, "https://normas.gba.gob.ar/documentos/0ZYG7yHq.pdf");
+
+const miramar = documentedCases.find(item => item.id === "arriba-parques-miramar-second-installment-authorized-2024");
+assert.ok(miramar, "Falta el caso documentado de Miramar.");
+assert.equal(miramar.programId, "arriba-parques");
+assert.equal(miramar.name, "Sector Industrial Planificado Miramar");
+assert.equal(miramar.municipality, "General Alvarado");
+assert.equal(miramar.province, "Buenos Aires");
+assert.equal(miramar.scope, "municipal");
+assert.equal(miramar.status, "second-installment-authorized");
+assert.equal(miramar.approvedGrant.value, 20860000);
+assert.equal(miramar.approvedGrant.currency, "ARS");
+assert.equal(miramar.approvedGrant.nominalYear, 2022);
+assert.equal(miramar.financialStages.length, 2);
+assert.equal(miramar.financialStages[0].value, 14602000);
+assert.equal(miramar.financialStages[0].status, "rendition-submitted");
+assert.equal(miramar.financialStages[1].value, 6258000);
+assert.equal(miramar.financialStages[1].status, "payment-authorized");
+assert.match(miramar.financialStages[1].note, /no prueba que la transferencia bancaria se haya concretado/i);
+assert.deepEqual(miramar.plannedWorks, ["Cerco perimetral", "Cordón perimetral", "Portón de acceso"]);
+assert.deepEqual(miramar.finalVerifiedWorks, []);
+assert.ok(miramar.milestones.some(item => item.date === "2022-11-03"));
+assert.ok(miramar.milestones.some(item => item.date === "2024-09-04" && /segunda etapa autorizada/i.test(item.label)));
+assert.equal(miramar.verification.status, "verified");
+assert.equal(miramar.verification.checkedAt, "2026-11-30");
+assert.equal(miramar.sourceIds.length, 2);
+for (const sourceId of miramar.sourceIds) assert.ok(data.sources.some(item => item.id === sourceId), "Fuente de Miramar sin correspondencia: " + sourceId);
+assert.equal(data.sources.find(item => item.id === "resolucion-general-alvarado-arriba-parques-343-2024").url, "https://normas.gba.gob.ar/ar-b/resolucion/2024/343/457638");
+assert.equal(data.sources.find(item => item.id === "resolucion-general-alvarado-arriba-parques-343-2024-pdf").url, "https://normas.gba.gob.ar/documentos/BlWeevhY.pdf");
+assert.ok(miramar.cautions.some(item => /no se verificó el acreditamiento bancario/i.test(item)));
+
 assert.ok(html.includes("documentedCases.map(documentedCase=>"));
 assert.ok(html.includes("industrial-case-entry"));
 assert.ok(!html.includes('>14/07/2026</strong>'));
@@ -126,7 +156,7 @@ assert.ok(data.sources.every(item => new URL(item.url).protocol === "https:"));
 assert.equal(new Set(data.sources.map(item => item.id)).size, data.sources.length);
 assert.equal(new Set(data.sources.map(item => item.url)).size, data.sources.length);
 assert.ok(html.includes('id="arriba-parques-case"'), "Falta el contenedor del caso documentado.");
-for (const token of ["documentedCases", "finalVerifiedWorks", "caseRoot.hidden=false", "industrial-case-facts", "industrial-case-body", "escapeHtml(item.detail)", "safeUrl(item.url)"]) {
+for (const token of ["documentedCases", "finalVerifiedWorks", "financialStages", "plannedWorks", "factsHtml", "Alcance de obra informado", "caseRoot.hidden=false", "industrial-case-facts", "industrial-case-body", "escapeHtml(item.detail)", "safeUrl(item.url)"]) {
   assert.ok(html.includes(token), "Falta el renderizado trazable del caso: " + token);
 }
 assert.ok(html.includes("@media(max-width:620px){.industrial-case"));

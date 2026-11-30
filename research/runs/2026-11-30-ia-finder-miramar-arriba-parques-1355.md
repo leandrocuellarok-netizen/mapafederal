@@ -1,0 +1,31 @@
+# IA Finder — trazabilidad financiera del Sector Industrial Planificado Miramar
+
+- Fecha y hora de ejecución: 30/11/2026, 13:55:55 ART.
+- Repositorio: `leandrocuellarok-netizen/mapafederal`.
+- HEAD de `main` inspeccionado antes de editar: `d025b0123cbf12c1eb7ede0ba1984c5d85a30a05`.
+- Foco principal: `investment-finder/` — inteligencia industrial bonaerense.
+- Mejora: incorporación de un tercer caso documentado de ArriBA Parques, General Alvarado (Sector Industrial Planificado Miramar), con separación entre aporte aprobado, rendición del primer desembolso y autorización del segundo.
+- Fuentes primarias verificadas:
+  - SINDMA PBA, Resolución 343/2024, promulgada el 04/09/2024 y publicada el 13/09/2024: https://normas.gba.gob.ar/ar-b/resolucion/2024/343/457638
+  - Texto original de la Resolución 343/2024: https://normas.gba.gob.ar/documentos/BlWeevhY.pdf
+- Datos documentados:
+  - Convenio firmado el 03/11/2022; asistencia provincial prevista de hasta ARS 20.860.000 para cerco perimetral, cordón perimetral y portón de acceso.
+  - Primera etapa del 70%: ARS 14.602.000; la resolución de 2024 registra la presentación de su rendición por el municipio.
+  - Segunda etapa del 30%: ARS 6.258.000; el artículo 1 autoriza a efectuar el pago.
+  - No se afirma que el segundo tramo se haya acreditado ni que la obra esté terminada.
+- Cobertura: tres casos municipales documentados en el catálogo ArriBA Parques: Ayacucho (cierre administrativo), General Belgrano (cierre administrativo) y Miramar/General Alvarado (segunda etapa de ANR autorizada). No son un padrón de parques ni un conteo de todos los agrupamientos.
+- Registros: +1 caso; +2 fuentes oficiales; sin duplicados. Total del catálogo de casos: 3.
+- Archivos:
+  - `data/pba-industrial-intelligence.json`
+  - `investment-finder/index.html`
+  - `tests/pba-industrial-intelligence.test.js`
+  - `.github/workflows/static.yml` — cambio acotado de validador: se agrega Foco Moreno a la lista de URLs esperadas del sitemap, porque la página ya está en el sitemap y el workflow anterior falló por mantener solo cinco URLs.
+  - `research/runs/2026-11-30-ia-finder-miramar-arriba-parques-1355.md`
+- Pruebas previstas:
+  - JSON parseable; IDs y URLs de fuentes únicos; fechas y jurisdicción verificadas.
+  - `node tests/pba-industrial-intelligence.test.js`.
+  - Validación integral del workflow `Deploy static content to Pages`.
+- Estado previo de CI: el workflow #990 (run 46466789343), sobre el HEAD inspeccionado, pasó las pruebas IA Finder y falló en `Validate SEO, GEO and brand assets`: el sitemap ya contenía `/foco-moreno/`, pero la lista esperada del workflow todavía tenía cinco páginas. El job `deploy` quedó omitido. Se corrige únicamente esa aserción para que coincida con el sitemap vigente; no se modifican archivos de Foco Moreno.
+- SHA funcional, PR, workflow posterior y Pages: se completarán tras la integración y verificación.
+- Brechas: no se encontró en las fuentes consultadas un acta de inspección, acto de cierre o evidencia del acreditamiento bancario del segundo desembolso. Tampoco hay evidencia suficiente aquí sobre terminación, operación actual, empresas radicadas, lotes disponibles o empleo generado.
+- Alcance: no se tocaron `nodos-estrategicos/`, otros módulos ni la automatización nacional pausada.
