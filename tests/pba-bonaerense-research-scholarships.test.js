@@ -60,6 +60,8 @@ const filter = vm.runInNewContext("(" + html.slice(start, end) + ")", { normaliz
 const base = { query: "", sector: "all", scope: "all", section: "all", municipality: "all", locality: "all", stage: "all", status: "all", verification: "all" };
 assert.equal(filter([item], { ...base, status: "open" }).length, 1);
 assert.equal(filter([item], { ...base, query: "SIGEVA" }).length, 1);
+assert.equal(filter([item], { ...base, query: "Bases y condiciones" }).length, 1);
+assert.equal(filter([item], { ...base, query: "15/12/2026" }).length, 1);
 assert.equal(filter([item], { ...base, query: "UNGS" }).length, 1);
 assert.equal(filter([item], { ...base, section: "Sexta" }).length, 1);
 assert.equal(filter([item], { ...base, municipality: "Escobar" }).length, 1);
