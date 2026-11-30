@@ -1,10 +1,11 @@
 # Bitácora — Invertí en Argentina: radar normativo RIGI
 
-- Fecha y hora ART: 2026-11-30 02:16
+- Fecha y hora ART: 2026-11-30 02:18
 - Foco principal: `nodos-estrategicos/`
 - HEAD previo de `main`: `a4a13506c5e9c5439fa69dc7ec5c213a5ceb3a58`
 - PR: [#60](https://github.com/leandrocuellarok-netizen/mapafederal/pull/60), integrado mediante squash.
 - Commit de integración: `f1458d8e89201877d610ca04643aa469458ddc66`
+- HEAD de `main` observado al cierre de la revisión: `b14de0700fbd2f46530c85aa9577a3bceb7b02c7` (commit de esta bitácora)
 
 ## Mejora incorporada
 
@@ -38,8 +39,8 @@ Cada ficha diferencia emisión, publicación, vigencia y verificación, enlaza e
 - JSON parseado; tres IDs y tres URLs principales únicos.
 - Fechas ISO, estados `in_force`, alcance nacional, fuentes HTTPS y verificación fechada comprobados.
 - JavaScript inline, loader, traducciones y prueba dedicada compilados sin errores en la revisión previa a la integración.
-- Workflow `.github/workflows/static.yml`: paso de prueba incorporado. La consulta del SHA de integración todavía no devolvió una ejecución de Actions; estado de CI pendiente de confirmación.
-- GitHub Pages: publicación pendiente de confirmación por workflow y comprobación HTTP independiente. No se declara despliegue verificado.
+- Workflow `.github/workflows/static.yml`: paso de prueba incorporado. A las 02:18 ART, `fetch_commit_workflow_runs` y el estado combinado no devolvieron ejecuciones ni checks para el commit de integración ni para el commit de bitácora; CI no confirmado.
+- GitHub Pages: la consulta HTTP independiente de la URL pública no pudo completarse y no hay job de Pages asociado disponible para inspección. No se declara despliegue verificado.
 
 ## Límites y brechas
 
