@@ -79,8 +79,14 @@
     return node;
   }
   function dateLabel(value){return value.split("-").reverse().join("/");}
-  function render(root,data){
+  function argentinaDate(value){
+    const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(value);
+    const date=Object.fromEntries(parts.map(part=>[part.type,part.value]));
+    return date.year+"-"+date.month+"-"+date.day;
+  }
+  function render(root,data,now){
     validate(data);
+    const today=argentinaDate(now||new Date());
     const sourceMap=new Map(data.sources.map(source=>[source.id,source]));
     const metricMap=new Map(data.metrics.map(metric=>[metric.id,metric]));
     root.replaceChildren();
@@ -89,7 +95,7 @@
       article.append(element("h4","",section.title));
       const meta=element("p","rigi-supplier-section-meta");
       if(section.eventStatus==="upcoming"){
-        meta.append(element("span","rigi-supplier-event-status",section.date>=data.updatedAt?"Próximo encuentro":"Fecha programada transcurrida; resultado no verificado"));
+        meta.append(element("span","rigi-supplier-event-status",section.date>=today?"Próximo encuentro":"Fecha programada transcurrida; resultado no verificado"));
         const eventDate=element("time","",dateLabel(section.date));eventDate.dateTime=section.date;
         meta.append(eventDate,element("span","",section.location));
       }else meta.textContent=dateLabel(section.date)+" · "+section.location;
@@ -122,8 +128,9 @@
           row.append(element("strong","",label),element("span","",status));
           const date=element("time","",dateLabel(deadline));date.dateTime=deadline;row.append(date);box.append(row);
         };
-        const b2bStatus=registration.checkedAt>registration.businessRoundsDeadline?"Inscripción cerrada":registration.checkedAt===registration.businessRoundsDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
-        const participantStatus=registration.checkedAt>registration.participantDeadline?"Plazo finalizado":registration.checkedAt===registration.participantDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
+        const statusDate=today<registration.checkedAt?registration.checkedAt:today;
+        const b2bStatus=statusDate>registration.businessRoundsDeadline?"Inscripción cerrada":statusDate===registration.businessRoundsDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
+        const participantStatus=statusDate>registration.participantDeadline?"Plazo finalizado":statusDate===registration.participantDeadline?"Fecha límite hoy (inclusive)":"Fecha límite anunciada";
         addRow("Reuniones B2B",registration.businessRoundsDeadline,b2bStatus);
         addRow("Asistencia como participante",registration.participantDeadline,participantStatus);
         box.append(element("p","rigi-supplier-registration-note",registration.participantScope));
