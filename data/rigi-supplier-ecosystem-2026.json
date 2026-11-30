@@ -45,24 +45,41 @@
       "date": "2026-12-02",
       "announcedAt": "2026-11-11",
       "eventStatus": "upcoming",
-      "location": "Lugar a designar · Argentina",
-      "description": "El Ministerio de Economía anunció la segunda Ronda de Negocios RIGI para el 2/12/2026, con foco en hidrocarburos y energía. La convocatoria prevé 60 empresas compradoras y más de 2.000 proveedoras. El lugar figura como «a designar» en el anuncio. Las cifras son expectativas publicadas, no confirmación de asistencia.",
+      "location": "Hipódromo de San Isidro, Provincia de Buenos Aires, Argentina",
+      "description": "La convocatoria oficial prevé 60 empresas compradoras y más de 2.000 proveedoras. La agenda oficial consultada el 30/11/2026 confirma sede en el Hipódromo de San Isidro, acreditaciones de 08:00 a 09:30 y jornada de 08:00 a 18:00; las reuniones B2B están programadas de 10:00 a 18:00. El anuncio del 11/11/2026 informó 14 proyectos RIGI aprobados y otros 13 en evaluación para Oil & Gas y energía; esos conteos corresponden a la fecha del anuncio, no a un padrón actualizado al 30/11.",
       "metricIds": [
         "second-round-buyers-announced",
-        "second-round-suppliers-announced"
+        "second-round-suppliers-announced",
+        "approved-projects-total",
+        "approved-oil-gas-investment",
+        "approved-energy-investment",
+        "evaluation-projects-total",
+        "evaluation-oil-gas-investment",
+        "evaluation-energy-investment"
       ],
       "sourceIds": [
-        "second-round-announcement-2026-11-11"
+        "second-round-announcement-2026-11-11",
+        "second-round-agenda-2026-11-30"
       ],
       "registration": {
         "businessRoundsDeadline": "2026-11-16",
         "participantDeadline": "2026-11-30",
         "checkedAt": "2026-11-30",
         "participantScope": "Charlas, paneles, networking y visita a espacios institucionales; no incluye reuniones B2B.",
-        "note": "El portal oficial consultado el 30/11/2026 indica que la inscripción de proveedores y compradores está cerrada; la categoría participante mantiene la fecha límite 30/11 inclusive.",
+        "note": "El portal oficial consultado el 30/11/2026 confirma que la inscripción de proveedores y compradores está cerrada; la categoría participante permite inscripción hasta el 30/11 inclusive. La fuente no informa hora de cierre.",
         "cutoffTime": "Hora de cierre no informada por la fuente."
       },
-      "registrationUrl": "https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/ronda-de-negocios-rigi"
+      "registrationUrl": "https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/ronda-de-negocios-rigi",
+      "agenda": {
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "accreditationStart": "08:00",
+        "accreditationEnd": "09:30",
+        "b2bStart": "10:00",
+        "b2bEnd": "18:00",
+        "sourceId": "second-round-agenda-2026-11-30",
+        "checkedAt": "2026-11-30"
+      }
     }
   ],
   "metrics": [
@@ -164,6 +181,60 @@
       "qualifier": "more_than",
       "note": "La fuente anunció más de 2.000 proveedoras de todo el país; no es un registro de inscripciones ni de asistentes confirmados.",
       "sourceId": "second-round-announcement-2026-11-11"
+    },
+    {
+      "id": "approved-projects-total",
+      "label": "Proyectos RIGI aprobados en Oil & Gas y energía",
+      "value": 14,
+      "unit": "proyectos",
+      "qualifier": "reported",
+      "note": "Corte comunicado el 11/11/2026: 11 proyectos de Oil & Gas y 3 de energía. No es una actualización al 30/11 ni acredita obras o desembolsos.",
+      "sourceId": "second-round-announcement-2026-11-11"
+    },
+    {
+      "id": "approved-oil-gas-investment",
+      "label": "Inversión aprobada en Oil & Gas (millones de USD)",
+      "value": 49000,
+      "unit": "millones de USD",
+      "qualifier": "reported",
+      "note": "Monto de inversión comunicado el 11/11/2026 para los 11 proyectos aprobados de Oil & Gas; no equivale a desembolsos ni ejecución material.",
+      "sourceId": "second-round-announcement-2026-11-11"
+    },
+    {
+      "id": "approved-energy-investment",
+      "label": "Inversión aprobada en energía (millones de USD)",
+      "value": 706,
+      "unit": "millones de USD",
+      "qualifier": "reported",
+      "note": "Monto comunicado el 11/11/2026 para tres proyectos de energía aprobados; no acredita desembolsos ni obras iniciadas.",
+      "sourceId": "second-round-announcement-2026-11-11"
+    },
+    {
+      "id": "evaluation-projects-total",
+      "label": "Proyectos RIGI en evaluación en Oil & Gas y energía",
+      "value": 13,
+      "unit": "proyectos",
+      "qualifier": "reported",
+      "note": "Corte comunicado el 11/11/2026: 11 proyectos de Oil & Gas y 2 de energía. En evaluación no significa aprobados.",
+      "sourceId": "second-round-announcement-2026-11-11"
+    },
+    {
+      "id": "evaluation-oil-gas-investment",
+      "label": "Inversión en evaluación en Oil & Gas (millones de USD)",
+      "value": 117436,
+      "unit": "millones de USD",
+      "qualifier": "reported",
+      "note": "Monto informado el 11/11/2026 para 11 proyectos en evaluación; no es inversión aprobada ni desembolsada.",
+      "sourceId": "second-round-announcement-2026-11-11"
+    },
+    {
+      "id": "evaluation-energy-investment",
+      "label": "Inversión en evaluación en energía (millones de USD)",
+      "value": 458,
+      "unit": "millones de USD",
+      "qualifier": "reported",
+      "note": "Monto informado el 11/11/2026 para dos proyectos en evaluación; no es inversión aprobada ni desembolsada.",
+      "sourceId": "second-round-announcement-2026-11-11"
     }
   ],
   "sources": [
@@ -198,6 +269,15 @@
       "publishedAt": "2026-11-11",
       "checkedAt": "2026-11-30",
       "scope": "El anuncio oficial informa el encuentro del 02/12/2026, lugar a designar, 60 empresas compradoras y más de 2.000 proveedoras. El portal oficial de la ronda, consultado el 30/11/2026, confirma que la inscripción de proveedores y compradores está cerrada y que la categoría participante admite asistencia a charlas, paneles, networking y espacios institucionales hasta el 30/11 inclusive, sin reuniones B2B. La fuente no publica hora de cierre, sede definitiva, nómina de compradores ni asistentes confirmados."
+    },
+    {
+      "id": "second-round-agenda-2026-11-30",
+      "sourceName": "Argentina.gob.ar — Agenda oficial de la Ronda de Negocios RIGI, San Isidro",
+      "sourceUrl": "https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/agenda-ronda-de-negocios-rigi-san-isidro-buenos-aires",
+      "publishedAt": null,
+      "publicationDateStatus": "not_disclosed",
+      "checkedAt": "2026-11-30",
+      "scope": "La agenda oficial consultada el 30/11/2026 confirma Hipódromo de San Isidro, acreditaciones de 08:00 a 09:30, jornada de 08:00 a 18:00 y reuniones B2B de 10:00 a 18:00. La página consultada no informa fecha de publicación."
     }
   ]
 }
