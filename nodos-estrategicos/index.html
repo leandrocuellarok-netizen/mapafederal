@@ -294,7 +294,7 @@ async function loadRigiRegulatoryUpdates(){
     const response=await fetch("../data/rigi-regulatory-updates.json",{cache:"no-store"});
     if(!response.ok)throw new Error("No se pudo cargar el radar normativo");
     const data=await response.json();
-    if(data.schemaVersion!==1||!Array.isArray(data.records)||data.records.length!==3)throw new Error("Contrato del radar normativo inválido");
+    if(data.schemaVersion!==1||!Array.isArray(data.records)||!data.records.length)throw new Error("Contrato del radar normativo inválido");
     const seen=new Set();
     for(const record of data.records){
       if(!record||typeof record.id!=="string"||seen.has(record.id))throw new Error("ID normativo ausente o duplicado");
