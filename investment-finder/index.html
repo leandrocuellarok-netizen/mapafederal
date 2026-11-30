@@ -962,6 +962,20 @@ async function loadModules(){
 }
 
 
+function classifyPbaRpieInvestment(amount,data){
+ if(!Number.isFinite(amount)||amount<=0)return {status:"invalid"};
+ if(amount<data.program.minimumInvestmentUsd)return {status:"below-minimum",minimumUsd:data.program.minimumInvestmentUsd};
+ const boundary=(data.boundaryWarnings||[]).find(item=>Math.abs(amount-item.valueUsd)<0.01);
+ if(boundary)return {status:"boundary",message:boundary.message,valueUsd:boundary.valueUsd};
+ const tier=(data.baseBenefitTiers||[]).find(item=>{
+  const aboveMinimum=item.minimumExclusive?amount>item.minimumUsd:amount>=item.minimumUsd;
+  const belowMaximum=item.maximumUsd===null||item.maximumUsd===undefined?(true):(item.maximumInclusive===false?amount<item.maximumUsd:amount<=item.maximumUsd);
+  return aboveMinimum&&belowMaximum;
+ });
+ if(!tier)return {status:"unresolved"};
+ return {status:"tier",tier,extendedStabilityRequestYears:amount>200000000?(tier.extendedFiscalStabilityRequestYears||null):null};
+}
+
 async function loadPbaRpieIntelligence(){
  const root=document.getElementById("rpie-dossier");
  if(!root)return;
@@ -1010,12 +1024,13 @@ async function loadPbaRpieIntelligence(){
   const boundary=data.boundaryWarnings.find(item=>item.valueUsd===50000000);
   const classify=()=>{
    const amount=Number(amountInput.value);
-   if(!amountInput.value||!Number.isFinite(amount)||amount<=0){result.textContent="Ingresá un monto válido en dólares.";return;}
-   if(amount<program.minimumInvestmentUsd){result.textContent="El monto está por debajo del mínimo publicado de USD "+fmt(program.minimumInvestmentUsd)+". Esto no sustituye una consulta sobre proyectos declarados de interés estratégico.";return;}
-   if(Math.abs(amount-50000000)<0.01){result.innerHTML="<strong>Encuadre a confirmar: USD 50M</strong><span>"+escapeHtml(boundary?.message||"El material oficial utiliza USD 50M en dos rangos.")+"</span>";return;}
-   const tier=amount<50000000?data.baseBenefitTiers.find(item=>item.id==="tier-5-50"):amount<=200000000?data.baseBenefitTiers.find(item=>item.id==="tier-50-200"):data.baseBenefitTiers.find(item=>item.id==="tier-over-200");
-   if(!tier){result.textContent="No se pudo determinar un tramo con la tabla oficial.";return;}
-   let extra=amount>200000000?" Para proyectos superiores a USD 200M puede solicitarse estabilidad fiscal extendida de hasta 30 años, sujeta a evaluación.":"";
+   const classification=classifyPbaRpieInvestment(amount,data);
+   if(classification.status==="invalid"){result.textContent="Ingresá un monto válido en dólares.";return;}
+   if(classification.status==="below-minimum"){result.textContent="El monto está por debajo del mínimo publicado de USD "+fmt(classification.minimumUsd)+". Esto no sustituye una consulta sobre proyectos declarados de interés estratégico.";return;}
+   if(classification.status==="boundary"){result.innerHTML="<strong>Encuadre a confirmar: USD "+fmt(classification.valueUsd)+"</strong><span>"+escapeHtml(classification.message)+"</span>";return;}
+   if(classification.status!=="tier"){result.textContent="No se pudo determinar un tramo con la tabla oficial.";return;}
+   const tier=classification.tier;
+   const extra=classification.extendedStabilityRequestYears?" Para proyectos superiores a USD 200M puede solicitarse estabilidad fiscal extendida de hasta "+classification.extendedStabilityRequestYears+" años, sujeta a evaluación.":"";
    result.innerHTML="<strong>Tramo de referencia: "+escapeHtml(tier.rangeLabel)+"</strong><span>Beneficio base publicado: hasta "+tier.baseExemptionPct+"% durante un plazo máximo de "+tier.baseTermYears+" años.</span><span>Máximos aplicables publicados: "+tier.maximumApplicableExemptionPct+"% y "+tier.maximumApplicableTermYears+" años. No son automáticos ni garantizados.</span><span>"+escapeHtml(extra.trim())+"</span>";
   };
   evaluate.addEventListener("click",classify);
