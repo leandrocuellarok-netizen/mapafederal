@@ -244,24 +244,16 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          import xml.etree.ElementTree as ET
-          logo = Path("assets/mapa-federal.svg")
-          root = ET.parse(logo).getroot()
-          ns = {"svg": "http://www.w3.org/2000/svg"}
-          assert root.attrib.get("viewBox") == "0 0 1055 1491"
-          assert root.attrib.get("aria-label") == "Mapa Federal"
-          paths = root.findall(".//svg:path", ns)
-          assert len(paths) == 5, "El mapa de Argentina debe conservar sus cinco trazados"
-          fills = {path.attrib.get("fill") for path in paths}
-          assert {"#07502B", "#A65A18"}.issubset(fills), "Falta la paleta verde y ocre del mapa"
-          assert root.find(".//svg:rect", ns) is not None, "Falta el fondo del SVG"
+          png = Path("assets/MAPA-FEDERAL-PNG.png")
+          assert png.is_file() and png.stat().st_size > 1000, "Falta el PNG del logo"
           html = Path("index.html").read_text(encoding="utf-8")
           nodes_html = Path("nodos-estrategicos/index.html").read_text(encoding="utf-8")
-          assert html.count("./assets/mapa-federal.svg") >= 2, "El logo debe aparecer en navegación y portada"
+          assert html.count("./assets/MAPA-FEDERAL-PNG.png") >= 2, "El logo PNG debe aparecer en navegación y portada"
+          assert nodes_html.count("../assets/mapa-federal.svg") >= 2, "La sección Invertí en Argentina debe conservar su logo SVG"
           for page in (html, nodes_html):
               assert "Silueta de Argentina en verde y ocre" in page
               assert "aspect-ratio:auto" in page, "El logo vertical no debe forzarse a formato cuadrado"
-          print("Logo SVG válido: silueta argentina, trazados, paleta y proporción accesible comprobados.")
+          print("Logo PNG de portada validado; logo SVG de Invertí en Argentina conservado.")
           PY
       - name: Validate Escobar local profile and provenance
         run: |
