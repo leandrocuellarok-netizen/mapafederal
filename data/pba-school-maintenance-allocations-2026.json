@@ -1,0 +1,1218 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "pba-school-maintenance-allocation-2026",
+  "title": "Asignaciones para mantenimiento preventivo y correctivo de infraestructura edilicia escolar",
+  "jurisdiction": "Provincia de Buenos Aires",
+  "updatedAt": "2026-11-30",
+  "checkedAt": "2026-11-30",
+  "period": "Ejercicio fiscal 2026",
+  "resolution": {
+    "number": "RESOC-2026-4774-GDEBA-DGCYE",
+    "promulgatedAt": "2026-09-16",
+    "publishedAt": null,
+    "lastUpdatedAt": "2026-10-23",
+    "status": "authorized",
+    "boletinOfficialNumber": null
+  },
+  "recipient": "Consejos Escolares de los distritos",
+  "purpose": "Mantenimiento preventivo y correctivo de infraestructura edilicia escolar",
+  "allocationTotalArs": 1183468191,
+  "recordCount": 64,
+  "coverage": {
+    "municipalityCount": 135,
+    "municipalitiesWithAllocation": 64,
+    "coveragePct": 47.4,
+    "notListedInterpretation": "Los distritos no enumerados en este anexo no deben interpretarse como asignación cero; esta resolución identifica 64 distritos."
+  },
+  "scope": {
+    "allocationMeaning": "Asignación autorizada por resolución a favor de Consejos Escolares; no acredita por sí sola transferencia efectivizada, gasto ejecutado ni una obra individual.",
+    "paymentCondition": "El artículo 2 autoriza emitir órdenes de pago, supeditadas al cumplimiento del artículo 12 de la RESOC-2020-2508-GDEBA-DGCYE.",
+    "contracting": "Los Consejos Escolares deben tramitar las contrataciones necesarias según el marco normativo indicado en el artículo 3.",
+    "priorInvoiceException": "Por única vez, el artículo 4 permite rendir y solicitar el pago de facturas anteriores a la percepción, únicamente por contrataciones efectivamente ejecutadas, documentadas y aún no abonadas.",
+    "verificationScope": "Los importes por distrito se transcribieron del anexo oficial y concilian con el total del artículo 1. No se verificaron transferencias bancarias, rendiciones, contrataciones ni obras individuales."
+  },
+  "records": [
+    {
+      "id": "pba-school-maintenance-2026-alberti",
+      "municipality": "Alberti",
+      "sourceDistrictLabel": "ALBERTI",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 2019798,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-almirantebrown",
+      "municipality": "Almirante Brown",
+      "sourceDistrictLabel": "ALMIRANTE BROWN",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 66055410,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-avellaneda",
+      "municipality": "Avellaneda",
+      "sourceDistrictLabel": "AVELLANEDA",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 40510917,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-ayacucho",
+      "municipality": "Ayacucho",
+      "sourceDistrictLabel": "AYACUCHO",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "allocationArs": 5343397,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-azul",
+      "municipality": "Azul",
+      "sourceDistrictLabel": "AZUL",
+      "electoralSection": {
+        "number": 7,
+        "name": "Séptima"
+      },
+      "allocationArs": 9134075,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-bahiablanca",
+      "municipality": "Bahía Blanca",
+      "sourceDistrictLabel": "BAHÍA BLANCA",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "allocationArs": 22819348,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-balcarce",
+      "municipality": "Balcarce",
+      "sourceDistrictLabel": "BALCARCE",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "allocationArs": 6058364,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-baradero",
+      "municipality": "Baradero",
+      "sourceDistrictLabel": "BARADERO",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "allocationArs": 4640729,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-berazategui",
+      "municipality": "Berazategui",
+      "sourceDistrictLabel": "BERAZATEGUI",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 42499976,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-canuelas",
+      "municipality": "Cañuelas",
+      "sourceDistrictLabel": "CAÑUELAS",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 14195804,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-capitansarmiento",
+      "municipality": "Capitán Sarmiento",
+      "sourceDistrictLabel": "CAPITÁN SARMIENTO",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "allocationArs": 2033852,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-carlostejedor",
+      "municipality": "Carlos Tejedor",
+      "sourceDistrictLabel": "CARLOS TEJEDOR",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 3203657,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-chacabuco",
+      "municipality": "Chacabuco",
+      "sourceDistrictLabel": "CHACABUCO",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 6224589,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-brandsen",
+      "municipality": "Brandsen",
+      "sourceDistrictLabel": "CORONEL BRANDSEN",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 8442046,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-coronelpringles",
+      "municipality": "Coronel Pringles",
+      "sourceDistrictLabel": "CORONEL PRINGLES",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "allocationArs": 4404763,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-coroneldemarinaleonardorosales",
+      "municipality": "Coronel de Marina Leonardo Rosales",
+      "sourceDistrictLabel": "CORONEL ROSALES",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "allocationArs": 6038918,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-coronelsuarez",
+      "municipality": "Coronel Suárez",
+      "sourceDistrictLabel": "CORONEL SUÁREZ",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "allocationArs": 6458375,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-ensenada",
+      "municipality": "Ensenada",
+      "sourceDistrictLabel": "ENSENADA",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 10451041,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-exaltaciondelacruz",
+      "municipality": "Exaltación de la Cruz",
+      "sourceDistrictLabel": "EXALTACIÓN DE LA CRUZ",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "allocationArs": 7073046,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-ezeiza",
+      "municipality": "Ezeiza",
+      "sourceDistrictLabel": "EZEIZA",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 28046552,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-florenciovarela",
+      "municipality": "Florencio Varela",
+      "sourceDistrictLabel": "FLORENCIO VARELA",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 62200658,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-florentinoameghino",
+      "municipality": "Florentino Ameghino",
+      "sourceDistrictLabel": "FLORENTINO AMEGHINO",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 1868278,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-generalalvarado",
+      "municipality": "General Alvarado",
+      "sourceDistrictLabel": "GENERAL ALVARADO",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "allocationArs": 4952801,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-generalarenales",
+      "municipality": "General Arenales",
+      "sourceDistrictLabel": "GENERAL ARENALES",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 2184422,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-generallamadrid",
+      "municipality": "General La Madrid",
+      "sourceDistrictLabel": "GENERAL LA MADRID",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "allocationArs": 3369312,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-generallasheras",
+      "municipality": "General Las Heras",
+      "sourceDistrictLabel": "GENERAL LAS HERAS",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 4108784,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-generalmadariaga",
+      "municipality": "General Madariaga",
+      "sourceDistrictLabel": "GENERAL MADARIAGA",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "allocationArs": 4266900,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-generalsanmartin",
+      "municipality": "General San Martín",
+      "sourceDistrictLabel": "GENERAL SAN MARTÍN",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 36710018,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-generalvillegas",
+      "municipality": "General Villegas",
+      "sourceDistrictLabel": "GENERAL VILLEGAS",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 6443570,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-hipolitoyrigoyen",
+      "municipality": "Hipólito Yrigoyen",
+      "sourceDistrictLabel": "HIPÓLITO YRIGOYEN",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 1644911,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-hurlingham",
+      "municipality": "Hurlingham",
+      "sourceDistrictLabel": "HURLINGHAM",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 17806950,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-lamatanza",
+      "municipality": "La Matanza",
+      "sourceDistrictLabel": "LA MATANZA",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 191483579,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-laplata",
+      "municipality": "La Plata",
+      "sourceDistrictLabel": "LA PLATA",
+      "electoralSection": {
+        "number": 8,
+        "name": "Octava / Capital"
+      },
+      "allocationArs": 90477876,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-lanus",
+      "municipality": "Lanús",
+      "sourceDistrictLabel": "LANÚS",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 45072891,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-lasflores",
+      "municipality": "Las Flores",
+      "sourceDistrictLabel": "LAS FLORES",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "allocationArs": 4667473,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-leandronalem",
+      "municipality": "Leandro N. Alem",
+      "sourceDistrictLabel": "LEANDRO N. ALEM",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 3227985,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-lezama",
+      "municipality": "Lezama",
+      "sourceDistrictLabel": "LEZAMA",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "allocationArs": 1203855,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-lincoln",
+      "municipality": "Lincoln",
+      "sourceDistrictLabel": "LINCOLN",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 7604509,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-lobos",
+      "municipality": "Lobos",
+      "sourceDistrictLabel": "LOBOS",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 5287042,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-lomasdezamora",
+      "municipality": "Lomas de Zamora",
+      "sourceDistrictLabel": "LOMAS DE ZAMORA",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 75214517,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-lujan",
+      "municipality": "Luján",
+      "sourceDistrictLabel": "LUJÁN",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 16827393,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-magdalena",
+      "municipality": "Magdalena",
+      "sourceDistrictLabel": "MAGDALENA",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 4714822,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-malvinasargentinas",
+      "municipality": "Malvinas Argentinas",
+      "sourceDistrictLabel": "MALVINAS ARGENTINAS",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 31615393,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-marcospaz",
+      "municipality": "Marcos Paz",
+      "sourceDistrictLabel": "MARCOS PAZ",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 12780773,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-mercedes",
+      "municipality": "Mercedes",
+      "sourceDistrictLabel": "MERCEDES",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 6886203,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-moreno",
+      "municipality": "Moreno",
+      "sourceDistrictLabel": "MORENO",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 80685989,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-moron",
+      "municipality": "Morón",
+      "sourceDistrictLabel": "MORÓN",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 31369508,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-navarro",
+      "municipality": "Navarro",
+      "sourceDistrictLabel": "NAVARRO",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 3186011,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-olavarria",
+      "municipality": "Olavarría",
+      "sourceDistrictLabel": "OLAVARRÍA",
+      "electoralSection": {
+        "number": 7,
+        "name": "Séptima"
+      },
+      "allocationArs": 13837334,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-pehuajo",
+      "municipality": "Pehuajó",
+      "sourceDistrictLabel": "PEHUAJÓ",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 7419393,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-pila",
+      "municipality": "Pila",
+      "sourceDistrictLabel": "PILA",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "allocationArs": 2172535,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-pinamar",
+      "municipality": "Pinamar",
+      "sourceDistrictLabel": "PINAMAR",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "allocationArs": 3592218,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-presidenteperon",
+      "municipality": "Presidente Perón",
+      "sourceDistrictLabel": "PRESIDENTE PERÓN",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 16173648,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-ramallo",
+      "municipality": "Ramallo",
+      "sourceDistrictLabel": "RAMALLO",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "allocationArs": 5259749,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-salto",
+      "municipality": "Salto",
+      "sourceDistrictLabel": "SALTO",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "allocationArs": 3997482,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-sanandresdegiles",
+      "municipality": "San Andrés de Giles",
+      "sourceDistrictLabel": "SAN ANDRÉS DE GILES",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "allocationArs": 3917684,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-sanantoniodeareco",
+      "municipality": "San Antonio de Areco",
+      "sourceDistrictLabel": "SAN ANTONIO DE ARECO",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "allocationArs": 3162696,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-sanisidro",
+      "municipality": "San Isidro",
+      "sourceDistrictLabel": "SAN ISIDRO",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "allocationArs": 18322629,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-sannicolas",
+      "municipality": "San Nicolás",
+      "sourceDistrictLabel": "SAN NICOLÁS",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "allocationArs": 11627630,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-sanvicente",
+      "municipality": "San Vicente",
+      "sourceDistrictLabel": "SAN VICENTE",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "allocationArs": 18485650,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-tornquist",
+      "municipality": "Tornquist",
+      "sourceDistrictLabel": "TORNQUIST",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "allocationArs": 2752282,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-trenquelauquen",
+      "municipality": "Trenque Lauquen",
+      "sourceDistrictLabel": "TRENQUE LAUQUEN",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "allocationArs": 8303248,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-treslomas",
+      "municipality": "Tres Lomas",
+      "sourceDistrictLabel": "TRES LOMAS",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "allocationArs": 1717999,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    },
+    {
+      "id": "pba-school-maintenance-2026-villarino",
+      "municipality": "Villarino",
+      "sourceDistrictLabel": "VILLARINO",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "allocationArs": 9208934,
+      "currency": "ARS",
+      "status": "authorized",
+      "paymentStatus": "not_confirmed",
+      "recipient": "Consejo Escolar",
+      "sourceIds": [
+        "resoc-2026-4774-dgcye",
+        "resoc-2026-4774-annex-allocation"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "resoc-2026-4774-dgcye",
+      "name": "SINDMA PBA — Resolución conjunta 4774/2026",
+      "url": "https://normas.gba.gob.ar/ar-b/resolucion-conjunta/2026/4774/629878",
+      "promulgatedAt": "2026-09-16",
+      "lastUpdatedAt": "2026-10-23",
+      "publishedAt": null,
+      "checkedAt": "2026-11-30",
+      "note": "Ficha oficial: asigna fondos a Consejos Escolares para mantenimiento preventivo y correctivo de infraestructura edilicia; indica promulgación y última actualización, pero no fecha ni número de publicación en el Boletín Oficial."
+    },
+    {
+      "id": "resoc-2026-4774-dgcye-pdf",
+      "name": "Provincia de Buenos Aires — Texto original RESOC-2026-4774-GDEBA-DGCYE",
+      "url": "https://normas.gba.gob.ar/documentos/BLpdZGhM.pdf",
+      "promulgatedAt": "2026-09-16",
+      "publishedAt": null,
+      "checkedAt": "2026-11-30",
+      "note": "Artículo 1 fija el total en ARS 1.183.468.191; artículos 2 a 4 regulan órdenes de pago, contrataciones y excepción por única vez para facturas anteriores efectivamente ejecutadas, documentadas y no pagadas."
+    },
+    {
+      "id": "resoc-2026-4774-annex-allocation",
+      "name": "Provincia de Buenos Aires — Anexo: detalle de asignación por Consejo Escolar",
+      "url": "https://normas.gba.gob.ar/anexos/descargar/rBMy2eYB.pdf",
+      "promulgatedAt": "2026-09-16",
+      "publishedAt": null,
+      "checkedAt": "2026-11-30",
+      "note": "Anexo de dos páginas con 64 distritos y sus importes. La suma de las filas concilia exactamente con el total del artículo 1."
+    }
+  ]
+}
