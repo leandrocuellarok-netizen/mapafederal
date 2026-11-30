@@ -3,7 +3,8 @@ const catalog = require("../data/pba-investment-opportunities.json");
 const territories = require("../data/pba-territories.json");
 
 const source = "https://boletinoficial.gba.gob.ar/secciones/14533/ver";
-const checkedAt = "2026-11-30";
+const checkedAt = "2026-11-29";
+const catalogUpdatedAt = "2026-11-30";
 const expectedExisting = {
   "opisu-licitacion-publica-1-2027-espacio-polideportivo-salliquelo": {
     scope: "provincial", jurisdiction: "Buenos Aires", municipality: "Salliqueló",
@@ -49,8 +50,8 @@ const expectedNew = [
   ["pba-salud-hzga-eduardo-wilde-licitacion-privada-1-2027-insumos-laboratorio","provincial","Buenos Aires","Avellaneda","Tercera",3,"unknown",null,null,68818755]
 ];
 
-assert.equal(catalog.updatedAt, checkedAt);
-assert.equal(catalog.opportunityCount, 128);
+assert.equal(catalog.updatedAt, catalogUpdatedAt);
+assert.equal(catalog.opportunityCount, 129);
 assert.equal(catalog.opportunityCount, catalog.opportunities.length);
 const ids = catalog.opportunities.map(item => item.id);
 assert.equal(new Set(ids).size, ids.length, "Hay IDs duplicados en el catálogo PBA.");
