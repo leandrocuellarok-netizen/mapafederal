@@ -1,0 +1,28 @@
+# IA Finder Bs. As. — cobertura municipal: Chivilcoy
+
+- Fecha y hora de verificación: 2026-11-30 20:07 ART (UTC−3).
+- Sección trabajada: `investment-finder/` y su catálogo territorial `data/pba-investment-opportunities.json`.
+- Mejora principal: incorporación de dos licitaciones municipales verificadas de Chivilcoy, sección electoral Cuarta.
+- Cobertura: 37 de 135 municipios con al menos un registro municipal; 98 municipios siguen sin registro municipal en este catálogo. Registros municipales únicos: 103. Cobertura de la Cuarta: 2 de 19 municipios.
+- Registros agregados:
+  - `chivilcoy-licitacion-7-2026-plataforma-seguridad`: plataforma de seguridad, capacitación y mantenimiento; presupuesto oficial ARS 241.200.000; recepción y apertura 03/12/2026 10:00.
+  - `chivilcoy-licitacion-8-2026-residuos-patogenicos`: recolección de residuos patogénicos para establecimientos de salud; presupuesto oficial ARS 174.000.000; recepción y apertura 11/12/2026 10:00.
+- Fuentes primarias:
+  - Boletín Oficial PBA, edición 30359, 10/11/2026, página 89 (LP 7/2026): https://boletinoficial.gba.gob.ar/secciones/14500/ver#page=89
+  - Boletín Oficial PBA, edición 30364, 18/11/2026, página 79 (LP 8/2026): https://boletinoficial.gba.gob.ar/secciones/14517/descargar#page=79
+  - Portal oficial de licitaciones de Chivilcoy, consultado el 30/11/2026: https://chivilcoy.gov.ar/licitaciones-publicas/
+  - Pliegos municipales enlazados desde el portal oficial: cláusulas LP 7/2026 y LP 8/2026, y sus pliegos técnicos.
+- Archivos modificados:
+  - `data/pba-investment-opportunities.json`
+  - `tests/pba-municipal-coverage.test.js`
+  - `tests/pba-berisso-digital-tender.test.js`
+  - `tests/pba-san-isidro-concrete-tender.test.js`
+  - `tests/pba-bonaerense-research-scholarships.test.js`
+  - `tests/pba-boletin-14533-procurement.test.js`
+  - `research/runs/2026-11-30-ia-finder-chivilcoy-procurement-2007.md`
+- Pruebas previstas en el workflow existente: validación JSON y catálogos; cobertura de 135 municipios y ocho secciones; filtros por municipio y sección; exportación CSV; pruebas de licitaciones y validación del JavaScript de IA Finder.
+- SHA del commit de datos: `0ee48c9f10efe5bbe56fc76190fb0918019e1ded`.
+- SHA de la rama con pruebas: `40f50887e8e680d0af5260c754523d8e0ff83598`.
+- Pull request: https://github.com/leandrocuellarok-netizen/mapafederal/pull/99
+- Workflow y GitHub Pages: pendientes de integración y verificación; no se afirma despliegue antes de inspeccionar el job exacto.
+- Brechas y cautelas: 98 municipios continúan sin registros municipales en el catálogo; esto no implica ausencia de actividad económica o contrataciones. La fecha de publicación de LP 8/2026 se verificó en BOPBA edición 30364 (18/11/2026), página 79. No se verificaron actas de apertura, oferentes, adjudicaciones, contratos ni ejecución. No se modificó el catálogo nacional maestro ni otras secciones.
