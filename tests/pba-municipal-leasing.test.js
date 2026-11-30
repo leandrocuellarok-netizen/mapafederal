@@ -110,7 +110,7 @@ for (const id of [
   "pba-leasing-sources",
   "pba-leasing-status"
 ]) assert.ok(html.includes('id="' + id + '"'), "Falta el componente: " + id);
-const htmlIds = [...html.matchAll(/\\bid="([^"]+)"/g)].map(match => match[1]);
+const htmlIds = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
 assert.equal(new Set(htmlIds).size, htmlIds.length, "La página IA Finder no debe contener IDs HTML duplicados.");
 assert.ok(html.includes("../assets/pba-municipal-leasing.js"));
 assert.ok(script.includes("../data/pba-municipal-leasing-2026.json"));
