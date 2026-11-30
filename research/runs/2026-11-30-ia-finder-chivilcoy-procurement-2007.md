@@ -24,5 +24,9 @@
 - SHA del commit de datos: `0ee48c9f10efe5bbe56fc76190fb0918019e1ded`.
 - SHA de la rama con pruebas: `40f50887e8e680d0af5260c754523d8e0ff83598`.
 - Pull request: https://github.com/leandrocuellarok-netizen/mapafederal/pull/99
-- Workflow y GitHub Pages: pendientes de integración y verificación; no se afirma despliegue antes de inspeccionar el job exacto.
+- SHA de main tras la integración: `cd3b116911b4506f2f70cff6c8369c48fe9f8570`.
+- Workflow inspeccionado: `.github/workflows/static.yml` (blob `b8736b62ff87cd84c983c598e6c67a3314e63133`). Ejecución: https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46534237322 (run 1011, push sobre el SHA indicado).
+- Job `validate` (ID `142255831846`): éxito; incluyó JSON, cobertura 135/8, filtros, exportación, JavaScript inline y pruebas de IA Finder y catálogos.
+- Job `deploy` (ID `142256003740`): éxito. El paso `Deploy to GitHub Pages` finalizó correctamente y GitHub informó `Reported success!` para `https://leandrocuellarok-netizen.github.io/mapafederal/`.
+- Página objetivo: https://leandrocuellarok-netizen.github.io/mapafederal/investment-finder/. El lector web no pudo abrir esa URL para una comprobación HTTP independiente; por eso se confirma el éxito del despliegue de GitHub Pages, pero no se afirma una inspección independiente del HTML ya servido.
 - Brechas y cautelas: 98 municipios continúan sin registros municipales en el catálogo; esto no implica ausencia de actividad económica o contrataciones. La fecha de publicación de LP 8/2026 se verificó en BOPBA edición 30364 (18/11/2026), página 79. No se verificaron actas de apertura, oferentes, adjudicaciones, contratos ni ejecución. No se modificó el catálogo nacional maestro ni otras secciones.
