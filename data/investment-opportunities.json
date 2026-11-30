@@ -4,6 +4,42 @@
   "note": "Catálogo documental. Los estados de disponibilidad se mantienen desconocidos cuando la fuente no confirma apertura o ejecución. No constituye una recomendación de inversión. El estado open se reserva para llamados cuyo cronograma oficial de consulta/venta y apertura todavía no venció; unknown indica dudas de elegibilidad o vigencia; closed indica que pasó la fecha de apertura. Los presupuestos oficiales no equivalen a adjudicaciones ni a gasto ejecutado. Los proyectos adheridos al RIGI se describen con su etapa material y estado normativo; la aprobación no implica desembolso, capital abierto a terceros ni contratación garantizada.",
   "opportunities": [
     {
+      "id": "serca-reserva-confiabilidad-adicional-2026",
+      "name": "SerCA — Servicio de Reserva de Confiabilidad Adicional para nueva potencia firme",
+      "recordType": "public_program",
+      "scope": "national",
+      "sector": "Energía eléctrica / potencia firme / generación / almacenamiento BESS / confiabilidad del SADI",
+      "jurisdiction": null,
+      "location": "Argentina — Mercado Eléctrico Mayorista (MEM) y Sistema Argentino de Interconexión (SADI); regiones y nodos de conexión por definir en cada convocatoria.",
+      "stage": "announced",
+      "stageLabel": "Procedimiento aprobado; convocatorias específicas pendientes",
+      "opportunityStatus": "unknown",
+      "amount": null,
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la República Argentina — Secretaría de Energía, Resolución 325/2026 (Primera Sección, edición 36.041)",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350903/20261127",
+      "sourcePublishedAt": "2026-11-27",
+      "period": "Vigencia desde el 27/11/2026. Valor referencial de remuneración: USD 9.000/MW-mes de potencia disponible; acuerdos de servicio de hasta 15 años desde la habilitación comercial, según tecnología y convocatoria. Cada convocatoria deberá definir potencia firme objetivo, tecnologías, regiones, nodos de conexión y requisitos. La Resolución SE 325/2026 no fija una fecha para la primera convocatoria. La comunicación oficial de Argentina.gob.ar del 27/11 describe convocatorias al menos semestrales, mientras que el texto normativo delega la frecuencia a la autoridad convocante.",
+      "description": "La Resolución SE 325/2026, sancionada el 26/11 y publicada el 27/11/2026, aprueba el Procedimiento de Gestión para la Incorporación del Servicio de Reserva de Confiabilidad Adicional (SerCA) y modifica la Resolución SE 400/2025. El mecanismo busca incorporar potencia firme al SADI mediante convocatorias competitivas. El artículo 11 actualizado contempla generación térmica, hidráulica, renovable y nuclear, además de unidades de almacenamiento BESS, con habilitación comercial posterior al 01/01/2025. El procedimiento admite proyectos térmicos, renovables, BESS y combinaciones tecnológicas; también contempla otras propuestas y promueve la admisibilidad hidráulica y nuclear. Cada convocatoria fijará la potencia objetivo, tecnologías, regiones, nodos de conexión y condiciones. Las ofertas adjudicadas darán lugar a acuerdos de servicio instrumentados entre el Órgano Encargado del Despacho (OED, operado por CAMMESA) y el adjudicatario, por hasta 15 años según la tecnología. El valor referencial es USD 9.000 por MW-mes disponible, sujeto a aprobación de la Secretaría de Energía y a la necesidad de reserva en el nodo. Este valor es una referencia de remuneración, no el monto de inversión del proyecto. A la fecha de verificación no se identificó una convocatoria específica con potencia, región, nodo, requisitos o plazo de presentación publicados; por eso la disponibilidad permanece desconocida y no se presenta como licitación abierta.",
+      "territorialRelevance": "Esquema de alcance nacional cuyo efecto territorial depende de la potencia requerida y de los nodos y regiones definidos en cada convocatoria. Puede ser relevante para desarrolladores de generación térmica y renovable, almacenamiento BESS, proyectos híbridos, ingeniería, equipamiento, conexión, EPC y operación y mantenimiento. Sin una convocatoria concreta no es posible asignar demanda a una provincia ni inferir capacidad disponible.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se revisó el texto completo de la Resolución SE 325/2026 en el Boletín Oficial, sancionada el 26/11/2026 y publicada el 27/11/2026. Se verificaron el procedimiento, las tecnologías contempladas, la vigencia desde la publicación, el valor referencial de USD 9.000/MW-mes, los acuerdos de hasta 15 años y la obligación de que cada convocatoria determine potencia objetivo, tecnologías, regiones, nodos y requisitos. Se contrastó la comunicación oficial de Argentina.gob.ar del 27/11/2026, que describe convocatorias al menos semestrales; la resolución no fija ese intervalo y deja la frecuencia a la autoridad convocante. No se verificaron convocatoria abierta, cupos, nodos prioritarios, potencia objetivo, adjudicaciones, inversiones, elegibilidad de un proyecto concreto ni remuneraciones aprobadas."
+      },
+      "relatedSources": [
+        {
+          "label": "Argentina.gob.ar — El Gobierno nacional adopta nuevas medidas para sumar potencia firme y reducir el riesgo de cortes de luz (27/11/2026)",
+          "url": "https://www.argentina.gob.ar/node/522651"
+        },
+        {
+          "label": "Argentina.gob.ar — Resolución 325/2026, texto original",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432676/texto"
+        }
+      ]
+    },
+    {
       "id": "argentina-casa-moneda-licitacion-1016-licencias-seguridad-informatica",
       "name": "Casa de Moneda Argentina — LP 1016: licencias de seguridad informática y soporte oficial de hardware y software",
       "recordType": "tender",
