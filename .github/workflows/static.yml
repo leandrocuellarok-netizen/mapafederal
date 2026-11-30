@@ -1739,6 +1739,9 @@ jobs:
       - name: Test IA Finder FITBA and FONICS innovation portfolio
         run: node tests/pba-innovation-funds-2026.test.js
 
+      - name: Test IA Finder BBI27 research scholarship opportunity
+        run: node tests/pba-bonaerense-research-scholarships.test.js
+
       - name: Validate IA Finder module manifest
         run: |
           python - <<'PY'
