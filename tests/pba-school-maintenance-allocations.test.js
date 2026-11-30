@@ -79,9 +79,10 @@ for (const id of [
 ]) assert.ok(html.includes('id="' + id + '"'), "Falta el componente: " + id);
 assert.ok(html.includes('../assets/pba-school-allocations.js'));
 assert.ok(html.includes("loadPbaSchoolAllocations();"));
-assert.ok(html.includes("MapaFederalPbaSchoolAllocations.validateDataset"));
-assert.ok(html.includes("MapaFederalPbaSchoolAllocations.filterAllocations"));
-assert.ok(html.includes("MapaFederalPbaSchoolAllocations.toExportTable"));
+assert.ok(html.includes("window.MapaFederalPbaSchoolAllocations"));
+assert.ok(html.includes("api.validateDataset(data,territories)"));
+assert.ok(html.includes("api.filterAllocations(data.records"));
+assert.ok(html.includes("api.toExportTable(visible,data)"));
 assert.ok(html.includes("no acredita que la transferencia se haya efectivizado"));
 
 console.log("IA Finder: 64 asignaciones distritales, conciliación presupuestaria, correspondencia con 135 municipios, filtros y exportación trazable validados.");
