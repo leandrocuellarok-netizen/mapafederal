@@ -52,6 +52,28 @@ footer{background:#061b14;color:#d9e2db;padding:30px 0}.foot{display:flex;justif
 
 </style>
 
+<style id="rigi-supplier-ecosystem-style">
+.rigi-supplier-ecosystem{margin:22px 0 24px;padding:22px;background:#edf2ed;border:1px solid var(--line);border-radius:8px}
+.rigi-supplier-head{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:17px}
+.rigi-supplier-head h3{font:clamp(23px,2.5vw,30px) Georgia,serif;color:var(--forest);margin:8px 0}
+.rigi-supplier-head p{max-width:720px;margin:0;color:var(--muted);font-size:12px;line-height:1.65}
+.rigi-supplier-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.rigi-supplier-section{min-width:0;padding:17px;background:#fff;border:1px solid var(--line);border-radius:6px}
+.rigi-supplier-section h4{font:19px Georgia,serif;color:var(--forest);margin:0 0 5px}
+.rigi-supplier-section-meta{font-size:10px;color:var(--muted);margin:0 0 12px}
+.rigi-supplier-section-description{font-size:11px;line-height:1.6;color:#64736a;margin:0 0 14px}
+.rigi-supplier-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.rigi-supplier-metric{min-width:0;padding:12px 10px;background:#f5f7f3;border:1px solid #e5eae3;border-radius:4px}
+.rigi-supplier-metric strong{display:block;font:clamp(20px,2vw,27px) Georgia,serif;color:var(--forest);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rigi-supplier-metric span{display:block;margin-top:5px;font-size:10px;line-height:1.4;font-weight:700;color:#45574b}
+.rigi-supplier-metric small{display:block;margin-top:6px;font-size:9px;line-height:1.45;color:#78847c}
+.rigi-supplier-sources{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:13px;padding-top:11px;border-top:1px solid var(--line)}
+.rigi-supplier-sources a{font-size:10px;color:#82672f;text-decoration:underline;text-underline-offset:3px}
+.rigi-supplier-sources span{font-size:9px;color:var(--muted)}
+.rigi-supplier-caveat{margin:14px 0 0;font-size:10px;line-height:1.6;color:#69766e}
+@media(max-width:850px){.rigi-supplier-sections{grid-template-columns:1fr}.rigi-supplier-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.rigi-supplier-ecosystem{padding:15px}.rigi-supplier-head{display:block}.rigi-supplier-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rigi-supplier-metric strong{font-size:22px}}
+</style>
 <style id="home-tools-layout">
 .tool-hub{padding:58px 0;background:#fff}
 .tool-hub .section-head{margin-bottom:22px}
@@ -207,6 +229,13 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
   </div>
   <div class="rigi-regulatory-grid" id="rigi-regulatory-grid" aria-live="polite"><div class="empty">Cargando actualizaciones normativas…</div></div>
   <p class="rigi-regulatory-note" id="rigi-regulatory-note">La lectura empresarial es orientativa. La elegibilidad, los requisitos y los efectos de cada norma requieren análisis individual de la documentación y del texto vigente.</p>
+</div>
+<div class="rigi-supplier-ecosystem" id="rigi-supplier-ecosystem" aria-label="Ecosistema de proveedores del RIGI">
+  <div class="rigi-supplier-head">
+    <div><span class="micro">Cadena de suministro · RIGI · corte documental al 30/11/2026</span><h3>La escala del mercado proveedor</h3><p>Indicadores oficiales de la primera Ronda de Negocios RIGI y de su anuncio previo. Describen participación y contexto del ecosistema; no constituyen contratos disponibles, adjudicaciones ni demanda garantizada.</p></div>
+  </div>
+  <div class="rigi-supplier-sections" id="rigi-supplier-ecosystem-content" aria-live="polite" aria-busy="true"><div class="empty">Consultando indicadores oficiales del ecosistema proveedor…</div></div>
+  <p class="rigi-supplier-caveat">Los proyectos presentados no equivalen a proyectos aprobados. Las jurisdicciones con proveedores no se desagregan territorialmente en las fuentes consultadas. Los porcentajes y cantidades se reproducen como declaraciones oficiales, sin extrapolaciones propias.</p>
 </div>
 <div class="ica-pulse" id="ica-pulse" aria-label="Pulso nacional del comercio exterior" aria-busy="true">
   <div class="ica-pulse-head">
@@ -767,4 +796,5 @@ loadIcaNationalPulse();
 loadInvestmentFinder();
 loadModules();
 </script>
+<script src="../assets/rigi-supplier-ecosystem.js" defer></script>
 </body></html>
