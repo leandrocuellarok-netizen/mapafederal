@@ -26,6 +26,11 @@
   - `node tests/pba-industrial-intelligence.test.js`.
   - Validación integral del workflow `Deploy static content to Pages`.
 - Estado previo de CI: el workflow #990 (run 46466789343), sobre el HEAD inspeccionado, pasó las pruebas IA Finder y falló en `Validate SEO, GEO and brand assets`: el sitemap ya contenía `/foco-moreno/`, pero la lista esperada del workflow todavía tenía cinco páginas. El job `deploy` quedó omitido. Se corrige únicamente esa aserción para que coincida con el sitemap vigente; no se modifican archivos de Foco Moreno.
-- SHA funcional, PR, workflow posterior y Pages: se completarán tras la integración y verificación.
+- Integración: PR [#85](https://github.com/leandrocuellarok-netizen/mapafederal/pull/85), integrada por squash.
+- SHA funcional en `main`: `c2683e6efcbc1fdc4564e833245b837ebfbb5194`.
+- Workflow #991: [run 46468660497](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46468660497), sobre el SHA funcional. `validate` completado con éxito; pasó el test `Test IA Finder industrial intelligence and Arriba Parques`, el validador SEO/GEO y las pruebas restantes. `deploy` completado con éxito; los pasos `Setup Pages`, `Upload artifact` y `Deploy to GitHub Pages` finalizaron en `success`.
+- Artefacto Pages: `github-pages`, ID `15402511489`, SHA-256 `364a64428e1b5d4b13198ef3825dc1dbb6e5da5be03e7f2f106b648386c3ae4b`.
+- Verificación HTTP independiente: no completada. El navegador de consulta devolvió un error interno para la URL de Pages y el entorno de descarga no pudo resolver el dominio. Por tanto, se confirma el job de despliegue y la generación del artefacto, pero no se certifica el renderizado servido por CDN.
+- Corrección de CI: el workflow #990 previo fallaba porque su lista esperada de URLs no incluía Foco Moreno, aunque ya figuraba en el sitemap. El ajuste acotado quedó validado en el workflow #991.
 - Brechas: no se encontró en las fuentes consultadas un acta de inspección, acto de cierre o evidencia del acreditamiento bancario del segundo desembolso. Tampoco hay evidencia suficiente aquí sobre terminación, operación actual, empresas radicadas, lotes disponibles o empleo generado.
 - Alcance: no se tocaron `nodos-estrategicos/`, otros módulos ni la automatización nacional pausada.
