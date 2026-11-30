@@ -3,7 +3,7 @@
   "updatedAt": "2026-11-30",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 130,
+  "opportunityCount": 131,
   "opportunities": [
     {
       "recordType": "tender",
@@ -5528,6 +5528,81 @@
           "label": "Bases y condiciones BBI27 (PDF)",
           "url": "https://www.cic.gba.gob.ar/wp-content/uploads/2026/11/BBI27-Becas-Bonaerenses-Bases.docx-1.pdf",
           "sourceName": "Comisión de Investigaciones Científicas de la Provincia de Buenos Aires"
+        }
+      ]
+    },
+    {
+      "id": "san-isidro-licitacion-46-2026-hormigon-elaborado",
+      "name": "San Isidro — LP 46/2026: provisión de hormigón elaborado para obras viales y veredas",
+      "recordType": "tender",
+      "scope": "municipal",
+      "sector": "Construcción / materiales de obra / hormigón elaborado / bombeo",
+      "jurisdiction": "Partido de San Isidro, Provincia de Buenos Aires",
+      "location": "Partido de San Isidro, Provincia de Buenos Aires; Dirección General de Compras, Av. Centenario 77, 1.º piso.",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 254000810,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial del pliego; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "validFrom": "2026-11-18",
+      "validUntil": "2026-12-21",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de San Isidro, Licitación Pública 46/2026",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14517/ver",
+      "sourcePublishedAt": "2026-11-18",
+      "period": "Pliego gratuito. Apertura: 21/12/2026 a las 10:00 en la Dirección General de Compras, Av. Centenario 77, 1.º piso. El pliego particular admite ofertas hasta el día y hora de apertura; mantenimiento de oferta: 90 días corridos. Contrato previsto: 18 meses desde el acta de inicio, con prórroga opcional municipal. Entregas a demanda: la autoridad comunica cantidad, lugar y día con al menos 24 horas de anticipación.",
+      "description": "Licitación Pública 46/2026 para la provisión de hormigón elaborado destinado a repavimentación, pavimentación, bacheo y ejecución de veredas en el partido de San Isidro. Presupuesto oficial: ARS 254.000.810. Contratación por unidad de medida y plazo de 18 meses. El pliego técnico contempla hormigones H38, H17, H21 y RDC 330, además de servicios de bombeo. El pliego exige planta propia con antigüedad mínima de 10 años, situada dentro de 60 km del municipio y con capacidad instalada superior a 60 m³/h. No se publica un volumen total garantizado ni se conoce el monto adjudicado.",
+      "territorialRelevance": "Puede interesar a plantas hormigoneras, proveedores de cemento y agregados, operadores de bombeo y logística de camiones mixer capaces de atender obras en el partido. La elegibilidad exige planta propia con al menos 10 años de antigüedad, dentro de un radio máximo de 60 km y capacidad instalada superior a 60 m³/h, además de requisitos técnicos y contables. No es una oportunidad abierta a cualquier pyme ni confirma que proveedores indirectos puedan contratar.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Verificado el 30/11/2026 en el Boletín Oficial PBA, edición 30364 del 18/11, la ficha oficial municipal y los pliegos particulares y técnicos. Se comprobaron objeto, presupuesto oficial ARS 254.000.810, pliego gratuito, apertura 21/12/2026 a las 10:00, admisión de ofertas hasta el acto de apertura, mantenimiento de oferta por 90 días, contrato de 18 meses, entregas a demanda con aviso mínimo de 24 horas y requisitos de planta propia (10 años, radio máximo de 60 km y capacidad superior a 60 m³/h). También se revisaron las especificaciones de hormigón y bombeo. No se verificaron oferentes, adjudicación, orden de compra, volumen de demanda garantizado ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "San Isidro"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Municipalidad de San Isidro — ficha oficial de la Licitación Pública 46/2026",
+          "url": "https://www.sanisidro.gob.ar/gobierno/gestion-municipal/compras/licitacion-publica-no-46",
+          "sourceName": "Municipalidad de San Isidro — Dirección General de Compras",
+          "status": "Ficha oficial vigente al 30/11/2026",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "Confirma objeto, pliego sin costo, presupuesto oficial, mantenimiento de oferta por 90 días y apertura del 21/12/2026 a las 10:00."
+          }
+        },
+        {
+          "label": "Pliego de bases y condiciones particulares — Licitación Pública 46/2026",
+          "url": "https://www.sanisidro.gob.ar/sites/default/files/documentos/2026/11/licitacion_publica_no_46_de_2026-pliego_de_condiciones_particulares.pdf",
+          "sourceName": "Municipalidad de San Isidro — Pliego de Bases y Condiciones Particulares",
+          "status": "Documento contractual publicado",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "Verifica el sistema por unidad de medida, contrato de 18 meses, admisión de ofertas hasta la apertura y requisitos de planta propia, antigüedad, distancia y capacidad instalada."
+          }
+        },
+        {
+          "label": "Pliego de especificaciones técnicas — hormigón elaborado y bombeo",
+          "url": "https://www.sanisidro.gob.ar/sites/default/files/documentos/2026/11/licitacion_publica_no_46_de_2026-pliego_de_especificaciones_tecnicas.pdf",
+          "sourceName": "Municipalidad de San Isidro — Subsecretaría General de Obras Públicas",
+          "status": "Documento técnico publicado",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "Detalla H38, H17, H21, RDC 330, servicio de bombeo, normas IRAM/CIRSOC y controles de calidad."
+          }
         }
       ]
     }
