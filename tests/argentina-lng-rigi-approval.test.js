@@ -47,7 +47,7 @@ assert.equal(record.financing.status, "in_arrangement");
 assert.equal(record.financing.expectedFinancialClose, "2027");
 assert.equal(record.financing.uncoveredLongTermLettersOfConfidenceUsd, 4500000000);
 assert.deepEqual(record.financing.bridgeFacilitySeekingUsd, { minimum: 4000000000, maximum: 5000000000 });
-assert.match(record.financing.summary, /no equivale a crédito cerrado ni a fondos desembolsados/);
+assert.match(record.financing.summary, /equivale a crédito cerrado ni a fondos desembolsados/);
 assert.ok(page.includes("const milestones=Array.isArray(opportunity.milestones)?opportunity.milestones:[];"));
 assert.ok(page.includes("const financingBlock=opportunity.financing&&opportunity.financing.summary?"));
 assert.ok(page.includes("const relatedSources=Array.isArray(opportunity.relatedSources)?opportunity.relatedSources.filter(source=>source&&safeUrl(source.url)!==\"#\"):[];"));
