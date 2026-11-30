@@ -1952,6 +1952,7 @@ jobs:
               "https://leandrocuellarok-netizen.github.io/mapafederal/radar-norte/",
               "https://leandrocuellarok-netizen.github.io/mapafederal/investment-finder/",
               "https://leandrocuellarok-netizen.github.io/mapafederal/foco-escobar/",
+              "https://leandrocuellarok-netizen.github.io/mapafederal/foco-moreno/",
           ]
           assert urls == expected_urls
           assert '<svg' in logo and 'aria-label="Mapa Federal"' in logo and '#07502B' in logo and '#A65A18' in logo
