@@ -19,7 +19,7 @@ const result = buildCoverage(territories, catalog.opportunities);
 assert.equal(result.municipalityCount, 135);
 assert.equal(result.coveredMunicipalityCount, 36);
 assert.equal(result.unrecordedMunicipalityCount, 99);
-assert.equal(result.municipalRecordCount, 100);
+assert.equal(result.municipalRecordCount, 101);
 assert.deepEqual(
   result.sections.map(item => [item.name, item.covered, item.total]),
   [
