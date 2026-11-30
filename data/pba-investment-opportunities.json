@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 128,
+  "opportunityCount": 129,
   "opportunities": [
     {
       "recordType": "tender",
@@ -5401,6 +5401,51 @@
           3
         ]
       }
+    },
+    {
+      "id": "cic-becas-bonaerenses-investigacion-bbi27-2026",
+      "name": "CIC — Becas Bonaerenses de Investigación BBI27: 24 becas doctorales",
+      "recordType": "public_program",
+      "scope": "provincial",
+      "sector": "Ciencia y tecnología / formación doctoral / investigación aplicada",
+      "jurisdiction": "Provincia de Buenos Aires",
+      "location": "14 universidades participantes en la Provincia de Buenos Aires",
+      "stage": "announced",
+      "stageLabel": "Convocatoria abierta",
+      "opportunityStatus": "open",
+      "amount": null,
+      "validFrom": "2026-11-16",
+      "validUntil": "2026-12-15",
+      "sourceName": "Comisión de Investigaciones Científicas de la Provincia de Buenos Aires — anuncio oficial BBI27",
+      "sourceUrl": "https://www.cic.gba.gob.ar/abre-una-nueva-convocatoria-de-becas-bonaerenses-de-investigacion/",
+      "sourcePublishedAt": "2026-11-16",
+      "period": "Inscripción del 16/11/2026 al 15/12/2026, hasta las 23:59. Presentación exclusiva mediante SIGEVA-CIC; solo se consideran válidas las postulaciones que queden en estado «enviado». Las becas podrán entrar en vigencia a partir de 2027.",
+      "description": "La CIC y el Consejo Provincial de Coordinación del Sistema Universitario y Científico convocan a 24 becas doctorales para investigaciones en 14 universidades bonaerenses: UNAB, UNAHUR, UNCPBA, UNGS, UNLu, UNLaM, UNSAM, UNAJ, UNMDP, UNM, UNLa, UNQ, UPSO y UPE. Pueden postularse egresados universitarios argentinos o extranjeros residentes en la Provincia de Buenos Aires cuyo último título de grado haya sido obtenido dentro de los cinco años previos; las bases también admiten hasta cuatro materias pendientes, pero exigen graduación para tomar posesión. El lugar de trabajo debe ser una institución científico-tecnológica reconocida radicada en la Provincia. La beca exige dedicación exclusiva y admite compatibilidad con un cargo docente universitario de dedicación simple. No es un subsidio a empresas ni financiamiento directo de proyectos productivos.",
+      "territorialRelevance": "Oportunidad provincial de formación de capital humano e investigación aplicada. Las bases distribuyen las líneas temáticas por universidad; incluyen mejoramiento vegetal, energía y transición energética, transformación digital e IA, desarrollo territorial, salud, empleo y juventud, ambiente, género, agregado de valor en origen y tecnologías cuánticas. La ficha conserva alcance provincial y no imputa sedes a municipios o secciones electorales.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Verificados en el anuncio y la página oficial de la convocatoria: apertura 16/11/2026, cierre 15/12/2026, 24 becas, 14 universidades y presentación por SIGEVA-CIC. Las bases PDF confirman cierre a las 23:59, requisitos de residencia y antigüedad del título, excepción de hasta cuatro materias pendientes, lugar de trabajo en PBA, dedicación exclusiva, compatibilidad docente limitada e inicio posible en 2027. No se incorpora monto de estipendio: el enlace de estipendios disponible no acredita un valor específico y actualizado para BBI27."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "province",
+        "sections": [],
+        "municipalities": [],
+        "sectionNumbers": []
+      },
+      "relatedSources": [
+        {
+          "label": "Convocatoria BBI27 — fechas, SIGEVA y documentación",
+          "url": "https://www.cic.gba.gob.ar/convocatorias/becas-bonaerenses-de-investigacion-bbi27/",
+          "sourceName": "Comisión de Investigaciones Científicas de la Provincia de Buenos Aires"
+        },
+        {
+          "label": "Bases y condiciones BBI27 (PDF)",
+          "url": "https://www.cic.gba.gob.ar/wp-content/uploads/2026/11/BBI27-Becas-Bonaerenses-Bases.docx-1.pdf",
+          "sourceName": "Comisión de Investigaciones Científicas de la Provincia de Buenos Aires"
+        }
+      ]
     }
   ]
 }
