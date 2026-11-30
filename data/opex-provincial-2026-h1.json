@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "title": "Exportaciones provinciales de bienes — primer semestre de 2026",
+  "period": "Primer semestre de 2026",
+  "periodStart": "2026-01-01",
+  "periodEnd": "2026-06-30",
+  "unit": "millones de USD FOB",
+  "publisher": "INDEC",
+  "published": "2026-09-02",
+  "checkedAt": "2026-11-30",
+  "dataStatus": "provisional",
+  "sourceTitle": "Origen provincial de las exportaciones. Bienes. Primer semestre de 2026",
+  "sourceUrl": "https://biblioteca.indec.gob.ar/bases/minde/opex_09_26.pdf",
+  "landingPageUrl": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-2-79",
+  "sourceTable": "Cuadro 1 — página impresa 4 de 28",
+  "methodology": "El OPEX asigna el origen de los bienes exportados a la provincia donde se originan. Los valores provinciales, las variaciones interanuales y las participaciones se transcriben del cuadro 1 del informe del INDEC. Las cifras del primer semestre de 2026 están marcadas como provisorias.",
+  "limitations": [
+    "Las exportaciones de bienes no equivalen al PBG, al empleo, a la inversión ejecutada ni a la rentabilidad de una jurisdicción.",
+    "Las participaciones nacionales utilizan el total país publicado por INDEC, que incluye extranjero y plataforma continental e indeterminado.",
+    "La composición por grandes rubros y los principales destinos por provincia no se replican en esta tabla; las fichas anuales 2025 conservan su período original.",
+    "Los importes se expresan en millones de USD y pueden presentar diferencias por redondeo."
+  ],
+  "reconciliation": {
+    "countryTotalUsdMillions": 49511,
+    "sumOf24JurisdictionsUsdMillions": 47951,
+    "foreignAndContinentalShelfUsdMillions": 919,
+    "indeterminateUsdMillions": 641,
+    "arithmeticCheck": "47951 + 919 + 641 = 49511"
+  },
+  "regions": [
+    {
+      "id": "pampeana",
+      "name": "Pampeana",
+      "jurisdictionCount": 6
+    },
+    {
+      "id": "patagonia",
+      "name": "Patagonia",
+      "jurisdictionCount": 5
+    },
+    {
+      "id": "noa",
+      "name": "NOA",
+      "jurisdictionCount": 6
+    },
+    {
+      "id": "cuyo",
+      "name": "Cuyo",
+      "jurisdictionCount": 3
+    },
+    {
+      "id": "nea",
+      "name": "NEA",
+      "jurisdictionCount": 4
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "buenos-aires",
+      "province": "Buenos Aires",
+      "officialLabel": "Provincia de Buenos Aires",
+      "region": "Pampeana",
+      "exportsUsdMillions": 15965,
+      "yearOnYearPct": 10.1,
+      "nationalSharePct": 32.2,
+      "regionalSharePct": 48.7,
+      "sourcePage": 4
+    },
+    {
+      "id": "caba",
+      "province": "CABA",
+      "officialLabel": "Ciudad Autónoma de Buenos Aires",
+      "region": "Pampeana",
+      "exportsUsdMillions": 192,
+      "yearOnYearPct": 3.9,
+      "nationalSharePct": 0.4,
+      "regionalSharePct": 0.6,
+      "sourcePage": 4
+    },
+    {
+      "id": "cordoba",
+      "province": "Córdoba",
+      "officialLabel": "Provincia de Córdoba",
+      "region": "Pampeana",
+      "exportsUsdMillions": 5601,
+      "yearOnYearPct": 9.3,
+      "nationalSharePct": 11.3,
+      "regionalSharePct": 17.1,
+      "sourcePage": 4
+    },
+    {
+      "id": "entre-rios",
+      "province": "Entre Ríos",
+      "officialLabel": "Provincia de Entre Ríos",
+      "region": "Pampeana",
+      "exportsUsdMillions": 1050,
+      "yearOnYearPct": 9.7,
+      "nationalSharePct": 2.1,
+      "regionalSharePct": 3.2,
+      "sourcePage": 4
+    },
+    {
+      "id": "la-pampa",
+      "province": "La Pampa",
+      "officialLabel": "Provincia de La Pampa",
+      "region": "Pampeana",
+      "exportsUsdMillions": 594,
+      "yearOnYearPct": 28.4,
+      "nationalSharePct": 1.2,
+      "regionalSharePct": 1.8,
+      "sourcePage": 4
+    },
+    {
+      "id": "santa-fe",
+      "province": "Santa Fe",
+      "officialLabel": "Provincia de Santa Fe",
+      "region": "Pampeana",
+      "exportsUsdMillions": 9357,
+      "yearOnYearPct": 29.8,
+      "nationalSharePct": 18.9,
+      "regionalSharePct": 28.6,
+      "sourcePage": 4
+    },
+    {
+      "id": "chubut",
+      "province": "Chubut",
+      "officialLabel": "Provincia del Chubut",
+      "region": "Patagonia",
+      "exportsUsdMillions": 1760,
+      "yearOnYearPct": 60.2,
+      "nationalSharePct": 3.6,
+      "regionalSharePct": 20,
+      "sourcePage": 4
+    },
+    {
+      "id": "neuquen",
+      "province": "Neuquén",
+      "officialLabel": "Provincia del Neuquén",
+      "region": "Patagonia",
+      "exportsUsdMillions": 4304,
+      "yearOnYearPct": 42.5,
+      "nationalSharePct": 8.7,
+      "regionalSharePct": 48.9,
+      "sourcePage": 4
+    },
+    {
+      "id": "rio-negro",
+      "province": "Río Negro",
+      "officialLabel": "Provincia de Río Negro",
+      "region": "Patagonia",
+      "exportsUsdMillions": 301,
+      "yearOnYearPct": 1.4,
+      "nationalSharePct": 0.6,
+      "regionalSharePct": 3.4,
+      "sourcePage": 4
+    },
+    {
+      "id": "santa-cruz",
+      "province": "Santa Cruz",
+      "officialLabel": "Provincia de Santa Cruz",
+      "region": "Patagonia",
+      "exportsUsdMillions": 2150,
+      "yearOnYearPct": 86.2,
+      "nationalSharePct": 4.3,
+      "regionalSharePct": 24.4,
+      "sourcePage": 4
+    },
+    {
+      "id": "tierra-del-fuego",
+      "province": "Tierra del Fuego",
+      "officialLabel": "Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+      "region": "Patagonia",
+      "exportsUsdMillions": 292,
+      "yearOnYearPct": 24.9,
+      "nationalSharePct": 0.6,
+      "regionalSharePct": 3.3,
+      "sourcePage": 4
+    },
+    {
+      "id": "catamarca",
+      "province": "Catamarca",
+      "officialLabel": "Provincia de Catamarca",
+      "region": "NOA",
+      "exportsUsdMillions": 392,
+      "yearOnYearPct": 119.6,
+      "nationalSharePct": 0.8,
+      "regionalSharePct": 12.1,
+      "sourcePage": 4
+    },
+    {
+      "id": "jujuy",
+      "province": "Jujuy",
+      "officialLabel": "Provincia de Jujuy",
+      "region": "NOA",
+      "exportsUsdMillions": 973,
+      "yearOnYearPct": 100.8,
+      "nationalSharePct": 2,
+      "regionalSharePct": 30,
+      "sourcePage": 4
+    },
+    {
+      "id": "la-rioja",
+      "province": "La Rioja",
+      "officialLabel": "Provincia de La Rioja",
+      "region": "NOA",
+      "exportsUsdMillions": 78,
+      "yearOnYearPct": 18.9,
+      "nationalSharePct": 0.2,
+      "regionalSharePct": 2.4,
+      "sourcePage": 4
+    },
+    {
+      "id": "salta",
+      "province": "Salta",
+      "officialLabel": "Provincia de Salta",
+      "region": "NOA",
+      "exportsUsdMillions": 959,
+      "yearOnYearPct": 85.2,
+      "nationalSharePct": 1.9,
+      "regionalSharePct": 29.6,
+      "sourcePage": 4
+    },
+    {
+      "id": "santiago-del-estero",
+      "province": "Santiago del Estero",
+      "officialLabel": "Provincia de Santiago del Estero",
+      "region": "NOA",
+      "exportsUsdMillions": 380,
+      "yearOnYearPct": 30,
+      "nationalSharePct": 0.8,
+      "regionalSharePct": 11.7,
+      "sourcePage": 4
+    },
+    {
+      "id": "tucuman",
+      "province": "Tucumán",
+      "officialLabel": "Provincia de Tucumán",
+      "region": "NOA",
+      "exportsUsdMillions": 458,
+      "yearOnYearPct": 18.4,
+      "nationalSharePct": 0.9,
+      "regionalSharePct": 14.1,
+      "sourcePage": 4
+    },
+    {
+      "id": "mendoza",
+      "province": "Mendoza",
+      "officialLabel": "Provincia de Mendoza",
+      "region": "Cuyo",
+      "exportsUsdMillions": 840,
+      "yearOnYearPct": 14,
+      "nationalSharePct": 1.7,
+      "regionalSharePct": 33.3,
+      "sourcePage": 4
+    },
+    {
+      "id": "san-juan",
+      "province": "San Juan",
+      "officialLabel": "Provincia de San Juan",
+      "region": "Cuyo",
+      "exportsUsdMillions": 1284,
+      "yearOnYearPct": 14.5,
+      "nationalSharePct": 2.6,
+      "regionalSharePct": 50.9,
+      "sourcePage": 4
+    },
+    {
+      "id": "san-luis",
+      "province": "San Luis",
+      "officialLabel": "Provincia de San Luis",
+      "region": "Cuyo",
+      "exportsUsdMillions": 397,
+      "yearOnYearPct": 12.9,
+      "nationalSharePct": 0.8,
+      "regionalSharePct": 15.7,
+      "sourcePage": 4
+    },
+    {
+      "id": "chaco",
+      "province": "Chaco",
+      "officialLabel": "Provincia del Chaco",
+      "region": "NEA",
+      "exportsUsdMillions": 152,
+      "yearOnYearPct": 49.3,
+      "nationalSharePct": 0.3,
+      "regionalSharePct": 24.4,
+      "sourcePage": 4
+    },
+    {
+      "id": "corrientes",
+      "province": "Corrientes",
+      "officialLabel": "Provincia de Corrientes",
+      "region": "NEA",
+      "exportsUsdMillions": 184,
+      "yearOnYearPct": 12.3,
+      "nationalSharePct": 0.4,
+      "regionalSharePct": 29.5,
+      "sourcePage": 4
+    },
+    {
+      "id": "formosa",
+      "province": "Formosa",
+      "officialLabel": "Provincia de Formosa",
+      "region": "NEA",
+      "exportsUsdMillions": 15,
+      "yearOnYearPct": -3.3,
+      "nationalSharePct": 0,
+      "regionalSharePct": 2.3,
+      "sourcePage": 4
+    },
+    {
+      "id": "misiones",
+      "province": "Misiones",
+      "officialLabel": "Provincia de Misiones",
+      "region": "NEA",
+      "exportsUsdMillions": 273,
+      "yearOnYearPct": 3.5,
+      "nationalSharePct": 0.6,
+      "regionalSharePct": 43.8,
+      "sourcePage": 4
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "checkedAt": "2026-11-30",
+    "scope": "Los 24 totales jurisdiccionales, variaciones interanuales, participaciones nacionales y participaciones regionales fueron cotejados con el cuadro 1 del informe OPEX del primer semestre de 2026, página impresa 4. La suma de las 24 jurisdicciones (USD 47.951 millones) más extranjero y plataforma continental (USD 919 millones) e indeterminado (USD 641 millones) reconcilia con el total país de USD 49.511 millones. Los valores de origen están marcados como provisorios por INDEC."
+  }
+}
