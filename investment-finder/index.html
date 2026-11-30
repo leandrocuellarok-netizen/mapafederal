@@ -75,6 +75,8 @@ footer{background:#061b14;color:#d9e2db;padding:30px 0}.foot{display:flex;justif
 @media(max-width:560px){.pba-coverage{padding:15px}.pba-coverage-head{display:block}.pba-coverage-cut{display:inline-block;margin-top:10px}.pba-coverage-kpis,.pba-coverage-grid{grid-template-columns:1fr}}
 .pba-selected-card{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;padding:18px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px}.pba-selected-card h3{font:22px Georgia,serif;color:var(--forest);margin:0 0 9px}.pba-selected-card p{font-size:11px;line-height:1.65;color:var(--muted);margin:5px 0}.pba-selected-card strong{color:var(--forest)}.pba-selected-card .pba-locality-note{grid-column:1/-1;padding-top:10px;border-top:1px solid var(--line)}.pba-source-note{font-size:10px;color:var(--muted);margin:8px 0}.pba-opportunities-head{margin-top:48px}@media(max-width:900px){.pba-territory-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.pba-territory-controls,.pba-selected-card{grid-template-columns:1fr}}
 .industrial-case{margin-top:14px;padding:20px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:7px;box-shadow:0 12px 35px #092d2010}
+.industrial-case-entry{padding:0 0 22px;margin:0 0 22px;border-bottom:1px solid var(--line)}
+.industrial-case-entry:last-child{padding-bottom:0;margin-bottom:0;border-bottom:0}
 .industrial-case[hidden]{display:none}
 .industrial-case-heading h3{margin:7px 0 8px;color:var(--forest);font:24px/1.2 Georgia,serif}
 .industrial-case-heading p{max-width:850px;margin:0;color:var(--muted);font-size:12px;line-height:1.7}
@@ -792,16 +794,23 @@ async function loadPbaIndustrialIntelligence(){
   setLink("pba-industrial-history-link",source(historical.sourceId));
   setLink("pba-industrial-catalog-link",source(catalog.sourceId));
   const caseRoot=document.getElementById("arriba-parques-case");
-  const documentedCase=Array.isArray(data.documentedCases)?data.documentedCases.find(item=>item.id==="arriba-parques-general-belgrano-completed-2026"):null;
-  if(caseRoot&&documentedCase){
-   const grant=documentedCase.approvedGrant||{};
-   const grantAmount=grant.currency==="ARS"?"ARS "+new Intl.NumberFormat("es-AR").format(grant.value):"Monto no disponible";
-   const caseSources=(documentedCase.sourceIds||[]).map(source).filter(Boolean);
-   const sourceLinks=caseSources.map(item=>{const url=safeUrl(item.url);return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(item.name)+' ↗</a>':"";}).filter(Boolean).join(" · ");
-   const works=(documentedCase.finalVerifiedWorks||[]).map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
-   const milestones=(documentedCase.milestones||[]).map(item=>'<li><time datetime="'+escapeHtml(item.date)+'">'+escapeHtml(item.date)+'</time><strong>'+escapeHtml(item.label)+'</strong><span>'+escapeHtml(item.detail)+'</span></li>').join("");
-   const cautions=(documentedCase.cautions||[]).map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
-   caseRoot.innerHTML='<div class="industrial-case-heading"><span class="micro">Caso municipal documentado · Evidencia de ejecución</span><h3>'+escapeHtml(documentedCase.name)+'</h3><p>Un antecedente concreto del programa Arriba Parques: aporte aprobado, modificación del alcance, inspección de obra y cierre administrativo respaldados por documentación provincial.</p></div><div class="industrial-case-facts"><article class="industrial-case-fact"><small>Aporte no reintegrable aprobado · '+escapeHtml(grant.nominalYear)+'</small><strong>'+escapeHtml(grantAmount)+'</strong><span>'+escapeHtml(grant.note)+'</span></article><article class="industrial-case-fact"><small>Acta de inspección</small><strong>14/07/2026</strong><span>La inspección provincial-municipal constató las obras descriptas en la resolución.</span></article><article class="industrial-case-fact"><small>Resolución de cierre</small><strong>18/09/2026</strong><span>Resolución 361/2026: objetivos del programa y compromiso municipal dados por cumplidos.</span></article></div><div class="industrial-case-body"><div><h4>Obras verificadas</h4><ul>'+works+'</ul><p class="note">'+escapeHtml(documentedCase.amendedScope)+'</p></div><div><h4>Secuencia documental</h4><ol>'+milestones+'</ol></div></div><div class="industrial-case-caveat"><strong>Alcance y cautelas:</strong> '+escapeHtml(documentedCase.verification.scope)+'<ul>'+cautions+'</ul></div><div class="industrial-case-sources">'+sourceLinks+'</div>';
+  const documentedCases=Array.isArray(data.documentedCases)?data.documentedCases:[];
+  if(caseRoot&&documentedCases.length){
+   const displayDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value||"")?value.slice(8,10)+"/"+value.slice(5,7)+"/"+value.slice(0,4):(value||"No informado");
+   caseRoot.innerHTML=documentedCases.map(documentedCase=>{
+    const grant=documentedCase.approvedGrant||{};
+    const grantAmount=grant.currency==="ARS"?"ARS "+new Intl.NumberFormat("es-AR").format(grant.value):"Monto no disponible";
+    const milestones=Array.isArray(documentedCase.milestones)?documentedCase.milestones:[];
+    const inspection=milestones.find(item=>/inspecci[oó]n/i.test(item.label||""));
+    const closure=milestones.find(item=>/cierre|cumplid/i.test(item.label||""));
+    const caseSources=(documentedCase.sourceIds||[]).map(source).filter(Boolean);
+    const sourceLinks=caseSources.map(item=>{const url=safeUrl(item.url);return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(item.name)+' ↗</a>':"";}).filter(Boolean).join(" · ");
+    const works=(documentedCase.finalVerifiedWorks||[]).map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+    const milestoneItems=milestones.map(item=>'<li><time datetime="'+escapeHtml(item.date)+'">'+escapeHtml(displayDate(item.date))+'</time><strong>'+escapeHtml(item.label)+'</strong><span>'+escapeHtml(item.detail)+'</span></li>').join("");
+    const cautions=(documentedCase.cautions||[]).map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+    const amended=documentedCase.amendedScope?'<p class="note">'+escapeHtml(documentedCase.amendedScope)+'</p>':"";
+    return '<article class="industrial-case-entry"><div class="industrial-case-heading"><span class="micro">Caso municipal documentado · '+escapeHtml(documentedCase.municipality)+', '+escapeHtml(documentedCase.province)+'</span><h3>'+escapeHtml(documentedCase.name)+'</h3><p>'+escapeHtml(documentedCase.statusLabel||"Estado no informado")+'</p></div><div class="industrial-case-facts"><article class="industrial-case-fact"><small>Aporte no reintegrable aprobado · '+escapeHtml(grant.nominalYear||"Año no informado")+'</small><strong>'+escapeHtml(grantAmount)+'</strong><span>'+escapeHtml(grant.note||"Importe publicado por la fuente.")+'</span></article><article class="industrial-case-fact"><small>Acta de inspección</small><strong>'+escapeHtml(displayDate(inspection?.date))+'</strong><span>'+escapeHtml(inspection?.detail||"Fecha o detalle no consignado en la fuente.")+'</span></article><article class="industrial-case-fact"><small>Cierre administrativo</small><strong>'+escapeHtml(displayDate(closure?.date))+'</strong><span>'+escapeHtml(closure?.detail||"No se localizó un acto de cierre en el expediente consultado.")+'</span></article></div><div class="industrial-case-body"><div><h4>Obras verificadas</h4><ul>'+works+'</ul>'+amended+'</div><div><h4>Secuencia documental</h4><ol>'+milestoneItems+'</ol></div></div><div class="industrial-case-caveat"><strong>Alcance y cautelas:</strong> '+escapeHtml(documentedCase.verification?.scope||"Alcance de verificación no informado.")+'<ul>'+cautions+'</ul></div><div class="industrial-case-sources">'+sourceLinks+'</div></article>';
+   }).join("");
    caseRoot.hidden=false;
   }
  }catch(error){

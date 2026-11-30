@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "jurisdiction": "Provincia de Buenos Aires",
   "industrialClusters": {
     "reportedTotal": 202,
@@ -10,7 +10,7 @@
     "interiorSharePct": 60,
     "ambaSharePct": 40,
     "sourceId": "arriba-parques-programa",
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-11-30",
     "publishedAt": null,
     "scope": "La página oficial del Programa Arriba Parques informa estos valores, pero no fecha el corte estadístico ni ofrece en esa sección un padrón nominal por municipio. Se muestran como cifras publicadas por la Provincia, no como conteo independiente."
   },
@@ -32,7 +32,8 @@
     "sourceId": "catalogo-agrupamientos-industriales",
     "resourceSourceId": "csv-agrupamientos-industriales",
     "previewStatus": "unavailable",
-    "note": "El catálogo declara actualización al 20/05/2026. La vista previa del CSV no estuvo disponible en la consulta del 29/11/2026; no se importaron registros individuales ni se asignaron agrupamientos a municipios a partir de ese recurso."
+    "note": "El catálogo declara actualización al 20/05/2026. La vista previa del CSV no estuvo disponible en la consulta del 30/11/2026; no se importaron registros individuales ni se asignaron agrupamientos a municipios a partir de ese recurso.",
+    "checkedAt": "2026-11-30"
   },
   "program": {
     "id": "arriba-parques",
@@ -40,7 +41,7 @@
     "scope": "provincial",
     "availabilityStatus": "unknown",
     "publishedAt": null,
-    "checkedAt": "2026-11-29",
+    "checkedAt": "2026-11-30",
     "sourceId": "arriba-parques-programa",
     "mapSourceId": "mapa-agrupamientos-pba",
     "validFrom": null,
@@ -93,7 +94,7 @@
       "name": "Ministerio de Producción PBA — Programa Arriba Parques",
       "url": "https://www.gba.gob.ar/produccion/programa_arriba_parques",
       "publishedAt": null,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "note": "La página consultada no informa fecha de actualización estadística ni fecha de publicación del programa."
     },
     {
@@ -101,7 +102,7 @@
       "name": "Datos Abiertos PBA — Agrupamientos Industriales",
       "url": "https://catalogo.datos.gba.gob.ar/dataset/parques-industriales",
       "lastModifiedAt": "2026-05-20",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "note": "Dataset de agrupamientos industriales aprobados por decreto; frecuencia anual y licencia CC BY 4.0."
     },
     {
@@ -109,9 +110,9 @@
       "name": "Datos Abiertos PBA — Recurso CSV de agrupamientos aprobados por decreto",
       "url": "https://catalogo.datos.gba.gob.ar/dataset/348dddc1-9578-4fad-9349-6b8bb72630dc/resource/0945236f-6aea-4ff3-8899-41c347c2b0f9/download/agrupamientos-industriales-aprobados-por-decreto-2026.csv",
       "lastModifiedAt": "2026-05-20",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "previewStatus": "unavailable",
-      "note": "La descarga y la vista previa no pudieron inspeccionarse en esta consulta; no se importan registros individuales."
+      "note": "La vista previa del CSV continúa no disponible; la descarga directa no pudo recuperarse para inspeccionar el contenido en la consulta del 30/11/2026. No se importaron registros individuales."
     },
     {
       "id": "comunicacion-industrial-2025",
@@ -144,6 +145,30 @@
       "publishedAt": "2026-09-18",
       "checkedAt": "2026-11-29",
       "note": "Texto original: aporte no reintegrable de ARS 30.000.000 aprobado en 2022; adenda de 2024; acta de inspección del 14/07/2026; obra de badén de hormigón y alumbrado público finalizada; objetivos del programa dados por cumplidos."
+    },
+    {
+      "id": "arriba-parques-ayacucho-approval-746-2022",
+      "name": "SINDMA PBA — Resolución 746/2022, Municipio de Ayacucho",
+      "url": "https://normas.gba.gob.ar/ar-b/resolucion/2022/746/333061",
+      "publishedAt": "2022-12-27",
+      "checkedAt": "2026-11-30",
+      "note": "Resumen oficial: aprueba la solicitud de asistencia del Municipio de Ayacucho para obras en el Sector Industrial Planificado."
+    },
+    {
+      "id": "arriba-parques-ayacucho-closure-72-2025",
+      "name": "SINDMA PBA — Resolución 72/2025, cierre del caso Ayacucho",
+      "url": "https://normas.gba.gob.ar/ar-b/resolucion/2025/72/497902",
+      "publishedAt": "2025-03-10",
+      "checkedAt": "2026-11-30",
+      "note": "Resumen oficial: da por cumplidos los objetivos del Programa ArriBA Parques y el compromiso asumido con el Municipio de Ayacucho."
+    },
+    {
+      "id": "arriba-parques-ayacucho-closure-72-2025-pdf",
+      "name": "Provincia de Buenos Aires — Resolución 72/2025, texto original (PDF)",
+      "url": "https://normas.gba.gob.ar/documentos/0ZYG7yHq.pdf",
+      "publishedAt": "2025-03-10",
+      "checkedAt": "2026-11-30",
+      "note": "El texto original detalla el ANR de ARS 26.903.812,05 aprobado en 2022, desembolsos en dos etapas, adenda de 2024, acta de inspección del 15/10/2024, obras terminadas y cierre administrativo."
     }
   ],
   "documentedCases": [
@@ -208,6 +233,71 @@
       "sourceIds": [
         "resolucion-general-belgrano-arriba-parques-361-2026",
         "resolucion-general-belgrano-arriba-parques-361-2026-pdf"
+      ]
+    },
+    {
+      "id": "arriba-parques-ayacucho-completed-2025",
+      "programId": "arriba-parques",
+      "name": "Sector Industrial Planificado de Ayacucho",
+      "municipality": "Ayacucho",
+      "province": "Buenos Aires",
+      "scope": "municipal",
+      "status": "completed",
+      "statusLabel": "Obras inspeccionadas y objetivos del programa cumplidos",
+      "approvedGrant": {
+        "value": 26903812.05,
+        "currency": "ARS",
+        "nominalYear": 2022,
+        "label": "Aporte no reintegrable aprobado en 2022",
+        "note": "Importe nominal del ANR aprobado en 2022; no está actualizado por inflación y no representa el costo final total de la obra."
+      },
+      "initialScope": [
+        "Construcción de cordón cuneta",
+        "Instalación de luminarias LED",
+        "Asfalto de alto tránsito en el acceso al agrupamiento"
+      ],
+      "amendedScope": "La adenda aprobada en 2024 ajustó los metros lineales de cordón cuneta y amplió la diferencia de monto a cargo del Municipio. La resolución de cierre mantiene como objeto verificado las obras de cordón cuneta, luminarias LED y asfalto de alto tránsito en el acceso.",
+      "finalVerifiedWorks": [
+        "Construcción de cordón cuneta",
+        "Instalación de luminarias LED",
+        "Colocación de asfalto de alto tránsito en la entrada del agrupamiento industrial"
+      ],
+      "milestones": [
+        {
+          "date": "2022-12-27",
+          "label": "Aprobación del aporte",
+          "detail": "La Resolución 746/2022 aprobó un ANR de ARS 26.903.812,05 para cordón cuneta, luminarias LED y asfalto de alto tránsito en el acceso al Sector Industrial Planificado."
+        },
+        {
+          "date": "2024-04-10",
+          "label": "Adenda del convenio",
+          "detail": "La Resolución 89/2024 aprobó una adenda que ajustó los metros lineales de cordón cuneta y estableció que el Municipio asumiría las diferencias entre el ANR y el costo efectivo."
+        },
+        {
+          "date": "2024-10-15",
+          "label": "Inspección de obra",
+          "detail": "El acta provincial-municipal constató la finalización de las obras y documentó un relevamiento fotográfico de cordón cuneta, luminarias LED y asfalto de alto tránsito en el acceso."
+        },
+        {
+          "date": "2025-03-10",
+          "label": "Cierre administrativo",
+          "detail": "La Resolución 72/2025 dio por cumplidos los objetivos del programa y el compromiso con el Municipio de Ayacucho; el texto también recuerda la obligación de rendir los fondos ante el Tribunal de Cuentas."
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "La Resolución 72/2025 y su texto original verifican el ANR nominal aprobado, las dos etapas de desembolso, la modificación del convenio, el acta de inspección y el cierre administrativo. No acreditan el estado actual de conservación u operación del agrupamiento, el costo final actualizado, la productividad, las empresas radicadas ni el empleo generado."
+      },
+      "cautions": [
+        "Los ARS 26.903.812,05 son el importe nominal del ANR aprobado en 2022; no están actualizados por inflación.",
+        "La inspección del 15/10/2024 constató la finalización de las obras; el cierre administrativo fue publicado el 10/03/2025. Esto no acredita su condición actual ni su mantenimiento.",
+        "El caso no acredita una convocatoria vigente, fondos disponibles ni elegibilidad automática para otros municipios o agrupamientos."
+      ],
+      "sourceIds": [
+        "arriba-parques-ayacucho-approval-746-2022",
+        "arriba-parques-ayacucho-closure-72-2025",
+        "arriba-parques-ayacucho-closure-72-2025-pdf"
       ]
     }
   ]
