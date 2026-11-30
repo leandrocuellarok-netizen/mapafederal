@@ -156,6 +156,34 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 @media(max-width:850px){.regional-opex-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.regional-opex-head{display:block}.regional-opex-head a{display:inline-block;margin-top:10px}}
 @media(max-width:560px){.regional-opex{padding:13px}.regional-opex-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.regional-opex-card{padding:11px}.regional-opex-card strong{font-size:22px}}
 </style>
+<style id="provincial-opex-2026">
+.provincial-opex{background:#F4F6F2;border:1px solid var(--line);border-radius:7px;padding:18px;margin:0 0 18px}
+.provincial-opex-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:14px}
+.provincial-opex-head h3{font:22px Georgia,serif;color:var(--forest);margin:7px 0}
+.provincial-opex-head p{font-size:11px;line-height:1.65;color:var(--muted);margin:0;max-width:760px}
+.provincial-opex-head>a{flex:0 0 auto;color:#82652f;font-size:10px;text-decoration:underline;text-underline-offset:3px}
+.provincial-opex-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-bottom:13px}
+.provincial-opex-kpi{min-width:0;padding:13px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:5px}
+.provincial-opex-kpi span{display:block;color:#738078;font-size:9px;letter-spacing:.07em;text-transform:uppercase;line-height:1.45}
+.provincial-opex-kpi strong{display:block;color:var(--forest);font:clamp(19px,2vw,25px) Georgia,serif;margin:7px 0 4px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.provincial-opex-kpi small{display:block;color:var(--muted);font-size:9px;line-height:1.5}
+.provincial-opex-tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:0 0 10px}
+.provincial-opex-tools input,.provincial-opex-tools select{min-width:150px;max-width:100%;border:1px solid var(--line);background:#fff;padding:10px 12px;border-radius:4px;color:var(--ink);font-size:11px}
+.provincial-opex-count{font-size:10px;color:var(--muted);font-variant-numeric:tabular-nums}
+.provincial-opex-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:5px}
+.provincial-opex-table{width:100%;min-width:690px;border-collapse:collapse}
+.provincial-opex-table th,.provincial-opex-table td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:right;font-size:10px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.provincial-opex-table thead th{background:#edf1eb;color:#65746a;font-size:9px;text-transform:uppercase;letter-spacing:.07em}
+.provincial-opex-table th:first-child,.provincial-opex-table td:first-child{text-align:left}
+.provincial-opex-table tbody th{font-weight:700;color:var(--forest)}
+.provincial-opex-table tbody tr:last-child th,.provincial-opex-table tbody tr:last-child td{border-bottom:0}
+.provincial-opex-table tbody tr:hover{background:#f8f9f6}
+.provincial-opex-table .positive{color:#287454;font-weight:700}
+.provincial-opex-table .negative{color:#9b5146;font-weight:700}
+.provincial-opex-provenance{margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.65}
+@media(max-width:850px){.provincial-opex-head{display:block}.provincial-opex-head>a{display:inline-block;margin-top:10px}.provincial-opex-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.provincial-opex{padding:13px}.provincial-opex-kpi{padding:11px}.provincial-opex-kpi strong{font-size:20px}.provincial-opex-tools{align-items:stretch}.provincial-opex-tools input,.provincial-opex-tools select{flex:1 1 145px;min-width:0}}
+</style>
 <style id="rigi-regulatory-updates">
 .rigi-regulatory{background:#F4F6F2;border:1px solid var(--line);border-radius:7px;padding:18px;margin:0 0 18px}
 .rigi-regulatory-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:14px}
@@ -272,18 +300,25 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
   <p class="ica-pulse-note" id="ica-pulse-note">Cargando fuente, período, verificación y límites estadísticos.</p>
 </div>
 <div class="poi-tools"><p id="poi-count">Puntos seleccionados</p><input id="poi-search" placeholder="Filtrar por nombre o provincia" aria-label="Buscar en el directorio"><select id="poi-province" aria-label="Filtrar directorio por provincia"><option value="Todas">Todas las provincias</option></select><select id="poi-type" aria-label="Filtrar directorio por categoría"><option value="Todos">Todas las categorías</option></select><button type="button" id="export-nodes" class="export-btn">Exportar nodos CSV</button><span id="nodes-export-status" class="micro" role="status" aria-live="polite"></span></div><div class="province-card" id="province-card" aria-live="polite">Elegí una provincia para consultar la cobertura de nodos registrada en el catálogo. Esta ficha no reemplaza un informe territorial integral.</div><div style="overflow-x:auto"><table class="poi-table"><thead><tr><th>Ubicación</th><th>Provincia</th><th>Tipo</th><th>Referencia</th></tr></thead><tbody id="poi-body"></tbody></table></div><nav class="poi-pagination" aria-label="Paginación del directorio de nodos"><button type="button" id="poi-prev" disabled>← Anterior</button><span class="poi-page-status" id="poi-page-status" role="status" aria-live="polite">Página 1</span><button type="button" id="poi-next" disabled>Siguiente →</button></nav></div></section>
-<section class="profiles" id="perfiles"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / Perfil económico provincial</div><h2>24 jurisdicciones. Datos comparables.</h2></div><p>Exportaciones de bienes por provincia, con cifras oficiales del INDEC para 2025. Cada perfil enlaza además a la ficha provincial 2025 del Ministerio de Economía.</p></div><div class="profiles-tools"><input id="profile-search" type="search" placeholder="Buscar provincia" aria-label="Buscar provincia"><select id="profile-region" aria-label="Filtrar perfiles por región"><option value="Todas">Todas las regiones</option></select><select id="profile-sector" aria-label="Filtrar por rubro exportador predominante"><option value="Todas">Todos los rubros predominantes</option><option value="PP">Productos primarios (PP)</option><option value="MOA">Manufacturas agropecuarias (MOA)</option><option value="MOI">Manufacturas industriales (MOI)</option><option value="CyE">Combustibles y energía (CyE)</option></select><span id="profile-count" class="micro">24 jurisdicciones</span><button type="button" id="export-profiles" class="export-btn">Exportar perfiles CSV</button><span id="profiles-export-status" class="micro" role="status" aria-live="polite"></span></div><div class="brief-builder" aria-label="Generador de ficha de prospección territorial">
+<section class="profiles" id="perfiles"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / Perfil económico provincial</div><h2>24 jurisdicciones. Datos comparables.</h2></div><p>Perfiles anuales homogéneos 2025 y un corte provincial semestral 2026 en tabla separada, con período, estado estadístico y fuentes explícitos. Cada perfil enlaza además a la ficha provincial 2025 del Ministerio de Economía.</p></div><div class="profiles-tools"><input id="profile-search" type="search" placeholder="Buscar provincia" aria-label="Buscar provincia"><select id="profile-region" aria-label="Filtrar perfiles por región"><option value="Todas">Todas las regiones</option></select><select id="profile-sector" aria-label="Filtrar por rubro exportador predominante"><option value="Todas">Todos los rubros predominantes</option><option value="PP">Productos primarios (PP)</option><option value="MOA">Manufacturas agropecuarias (MOA)</option><option value="MOI">Manufacturas industriales (MOI)</option><option value="CyE">Combustibles y energía (CyE)</option></select><span id="profile-count" class="micro">24 jurisdicciones</span><button type="button" id="export-profiles" class="export-btn">Exportar perfiles CSV</button><span id="profiles-export-status" class="micro" role="status" aria-live="polite"></span></div><div class="brief-builder" aria-label="Generador de ficha de prospección territorial">
   <div class="brief-copy"><span class="micro">Herramienta funcional</span><strong>Ficha de prospección territorial</strong><p>Descargá un informe por jurisdicción con exportaciones oficiales, nodos de infraestructura registrados y enlaces de origen. No es una recomendación de inversión.</p></div>
   <div class="brief-control"><label for="brief-province">Jurisdicción</label><select id="brief-province" aria-label="Elegir jurisdicción para la ficha"><option value="">Cargando jurisdicciones…</option></select></div>
   <div class="brief-action"><button type="button" id="export-province-brief" class="export-btn" disabled>Descargar ficha .md</button><span id="brief-export-status" class="micro" role="status" aria-live="polite"></span></div>
 </div><div class="profile-insights" id="profile-insights" aria-label="Señales descriptivas de exportaciones provinciales" aria-live="polite"><div class="insight-card"><span>Mayor volumen exportador</span><strong>Cargando…</strong><small>INDEC · OPEX 2025</small></div><div class="insight-card"><span>Mayor crecimiento interanual</span><strong>Cargando…</strong><small>Variación frente a 2024</small></div><div class="insight-card"><span>Región con mayor exportación</span><strong>Cargando…</strong><small>Suma de exportaciones provinciales</small></div></div><div class="regional-opex" id="regional-opex" aria-label="Variación regional de exportaciones de bienes, primer semestre de 2026" aria-busy="true">
   <div class="regional-opex-head">
-    <div><span class="micro">Último corte regional disponible · INDEC</span><h3>Exportaciones de bienes · Primer semestre 2026</h3><p>Variación interanual de las cinco regiones económicas. No reemplaza los 24 perfiles provinciales: el desempeño individual continúa documentado con el último corte homogéneo verificado, año 2025.</p></div>
+    <div><span class="micro">Último corte regional disponible · INDEC</span><h3>Exportaciones de bienes · Primer semestre 2026</h3><p>En el primer semestre de 2026, el origen provincial de las exportaciones (OPEX) registra subas en las cinco regiones. Este panel resume la variación regional; la tabla provincial siguiente aporta volumen y participaciones por jurisdicción.</p></div>
     <a id="regional-opex-source" href="https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-2-79" target="_blank" rel="noopener noreferrer">Informe oficial ↗</a>
   </div>
   <div class="regional-opex-grid" id="regional-opex-grid" aria-live="polite"><div class="empty">Cargando el último corte regional…</div></div>
   <p class="regional-opex-note" id="regional-opex-note">Cargando fecha, fuente y alcance de verificación.</p>
-</div><div class="profile-comparison" aria-label="Comparador de jurisdicciones">
+</div><div class="provincial-opex" id="provincial-opex-2026" aria-label="Exportaciones provinciales de bienes, primer semestre de 2026">
+  <div class="provincial-opex-head">
+    <div><span class="micro">INDEC · OPEX · corte provincial más reciente</span><h3>Exportaciones por jurisdicción · primer semestre de 2026</h3><p>Los 24 registros provinciales del cuadro 1 permiten comparar volumen, variación interanual y participación nacional y regional. El INDEC identifica estas cifras como provisorias.</p></div>
+    <a href="https://biblioteca.indec.gob.ar/bases/minde/opex_09_26.pdf" target="_blank" rel="noopener noreferrer">Informe completo · cuadro 1 ↗</a>
+  </div>
+  <div id="provincial-opex-content" aria-live="polite" aria-busy="true"><div class="empty">Cargando las 24 jurisdicciones del OPEX…</div></div>
+</div>
+<div class="profile-comparison" aria-label="Comparador de jurisdicciones">
   <div class="profile-comparison-head"><span class="micro">Federal Reports · Comparación homogénea</span><strong>Compará dos jurisdicciones</strong><p>Compará exportaciones, variación interanual y participación nacional usando el mismo conjunto estadístico OPEX. La comparación es descriptiva y no constituye una recomendación de inversión.</p></div>
   <div class="profile-comparison-controls">
     <label for="comparison-province-a">Primera jurisdicción<select id="comparison-province-a"><option value="">Seleccioná una jurisdicción</option></select></label>
@@ -818,4 +853,5 @@ loadInvestmentFinder();
 loadModules();
 </script>
 <script src="../assets/rigi-supplier-ecosystem.js" defer></script>
+<script src="../assets/opex-provincial-2026.js" defer></script>
 </body></html>
