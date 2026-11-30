@@ -117,5 +117,6 @@ const inlineScripts = [...html.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)
   .map(match => match[2]);
 assert.ok(inlineScripts.length > 0);
 for (const code of inlineScripts) new Function(code);
+new Function(translations);
 
 console.log("ICA octubre 2026: cifras nacionales, acumulados, rubros, usos, socios, trazabilidad, advertencias, traducciones e integración verificados.");
