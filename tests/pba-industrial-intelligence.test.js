@@ -117,7 +117,7 @@ for (const sourceId of ayacucho.sourceIds) assert.ok(data.sources.some(item => i
 assert.equal(data.sources.find(item => item.id === "arriba-parques-ayacucho-approval-746-2022").url, "https://normas.gba.gob.ar/ar-b/resolucion/2022/746/333061");
 assert.equal(data.sources.find(item => item.id === "arriba-parques-ayacucho-closure-72-2025").url, "https://normas.gba.gob.ar/ar-b/resolucion/2025/72/497902");
 assert.equal(data.sources.find(item => item.id === "arriba-parques-ayacucho-closure-72-2025-pdf").url, "https://normas.gba.gob.ar/documentos/0ZYG7yHq.pdf");
-assert.ok(html.includes("documentedCases.map(documentedCase =>"));
+assert.ok(html.includes("documentedCases.map(documentedCase=>"));
 assert.ok(html.includes("industrial-case-entry"));
 assert.ok(!html.includes('>14/07/2026</strong>'));
 assert.ok(!html.includes('>18/09/2026</strong>'));
