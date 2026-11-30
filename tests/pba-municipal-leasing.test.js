@@ -113,6 +113,6 @@ assert.ok(html.includes("../assets/pba-municipal-leasing.js"));
 assert.ok(html.includes("pba-municipal-leasing-2026.json"));
 assert.ok(html.includes("Los importes por municipio y la entrega de bienes no están publicados"));
 assert.ok(!opportunities.opportunities.some(item => item.id.startsWith("leasing-2026-")));
-assert.ok(manifest.modules.find(item => item.id === "investment-finder").currentCapability.includes("leasing municipal"));
+assert.ok(manifest.modules.find(item => item.id === "investment-finder").currentCapability.includes("Línea Municipios 2026 de Provincia Leasing"));
 
 console.log("IA Finder: 13 convenios de leasing municipal, secciones electorales, montos agregados, límites de ejecución y CSV trazable validados.");
