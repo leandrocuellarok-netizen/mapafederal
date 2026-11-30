@@ -48,7 +48,7 @@
         if(urls.has(section.registrationUrl))throw new Error("URL de inscripción duplicada");urls.add(section.registrationUrl);
       }
       if(section.agenda){
-        const agenda=section.agenda,time=/^(?:[01]\\d|2[0-3]):[0-5]\\d$/;
+        const agenda=section.agenda,time=/^(?:[01]\d|2[0-3]):[0-5]\d$/;
         if(!upcoming||![agenda.startTime,agenda.endTime,agenda.accreditationStart,agenda.accreditationEnd,agenda.b2bStart,agenda.b2bEnd].every(value=>typeof value==="string"&&time.test(value)))throw new Error("Horario de agenda inválido");
         if(!(agenda.startTime<=agenda.accreditationStart&&agenda.accreditationStart<agenda.accreditationEnd&&agenda.accreditationEnd<=agenda.b2bStart&&agenda.b2bStart<agenda.b2bEnd&&agenda.b2bEnd<=agenda.endTime))throw new Error("Secuencia de agenda inválida");
         if(!isoDate(agenda.checkedAt)||agenda.checkedAt>data.updatedAt||!sources.has(agenda.sourceId)||!section.sourceIds.includes(agenda.sourceId))throw new Error("Fuente o fecha de agenda inválida");
