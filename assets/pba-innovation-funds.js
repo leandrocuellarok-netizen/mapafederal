@@ -1,7 +1,7 @@
 
 (function(root){
  "use strict";
- const isoDate=value=>typeof value==="string"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value+"T00:00:00Z"));
+ const isoDate=value=>{if(typeof value!=="string"||value.length!==10||value[4]!=="-"||value[7]!=="-")return false;const parsed=new Date(value+"T00:00:00Z");return !Number.isNaN(parsed.valueOf())&&parsed.toISOString().slice(0,10)===value;};
  const unique=values=>new Set(values).size===values.length;
  function validateDataset(data){
   if(!data||data.schemaVersion!==1||data.datasetId!=="pba-innovation-funds-2026")throw new Error("Identidad o versión del catálogo FITBA/FONICS inválida.");
