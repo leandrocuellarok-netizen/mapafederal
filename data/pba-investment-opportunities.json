@@ -3,7 +3,7 @@
   "updatedAt": "2026-11-30",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 131,
+  "opportunityCount": 133,
   "opportunities": [
     {
       "recordType": "tender",
@@ -5605,6 +5605,134 @@
           }
         }
       ]
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-17",
+      "validUntil": "2026-12-03",
+      "sourceName": "Municipalidad de Chivilcoy — Pliego de cláusulas generales y particulares, Licitación Pública 7/2026",
+      "sourceUrl": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliego-Clausulas-Generales-y-Particulares-N7.pdf",
+      "sourcePublishedAt": "2026-11-10",
+      "id": "chivilcoy-licitacion-7-2026-plataforma-seguridad",
+      "name": "Chivilcoy — LP 7/2026: plataforma de seguridad, capacitación y mantenimiento",
+      "sector": "Tecnología / seguridad urbana / plataformas de software / capacitación y mantenimiento",
+      "jurisdiction": "Partido de Chivilcoy, Provincia de Buenos Aires",
+      "location": "Chivilcoy, Partido de Chivilcoy, Provincia de Buenos Aires — Secretaría de Seguridad municipal.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 241200000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado en el pliego municipal. No equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Vista, venta y retiro de pliegos: del 17/11/2026 al 01/12/2026 inclusive, días hábiles de 09:00 a 13:00. Presentación de ofertas y apertura: 03/12/2026 a las 10:00 en el Palacio Municipal, 25 de Mayo 35, Chivilcoy. Valor del pliego: ARS 200.000. Contrato previsto: 12 meses, del 01/01/2027 al 31/12/2027.",
+      "description": "Licitación Pública municipal N.º 7/2026, expediente 4031-276662, para contratar un sistema de plataforma de seguridad destinado a la Secretaría de Seguridad de Chivilcoy, incluyendo capacitación y mantenimiento. El presupuesto oficial es ARS 241.200.000. La recepción de ofertas y apertura están previstas para el 03/12/2026 a las 10:00. El llamado no acredita adjudicación, firma de contrato ni prestación en curso.",
+      "territorialRelevance": "Oportunidad para proveedores de plataformas de seguridad, integración de sistemas, capacitación y mantenimiento. El pliego exige inscripción en el Registro de Proveedores municipal y constancias de ARCA e Ingresos Brutos; también establece una garantía de mantenimiento de oferta no inferior al 5% del presupuesto oficial (ARS 12.060.000). La elegibilidad y los requisitos técnicos deben comprobarse en los documentos completos; no se presume que cualquier empresa pueda participar.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se contrastó el aviso del Boletín Oficial bonaerense, edición 30359 del 10/11/2026, página 89, con el pliego de cláusulas y el pliego técnico publicados por la Municipalidad de Chivilcoy. Se verificaron número, expediente, objeto, jurisdicción, presupuesto, ventana de vista/venta de pliegos, valor, recepción y apertura de ofertas, plazo contractual y garantía mínima. No se verificaron oferentes, acta de apertura, adjudicación, contrato ni ejecución."
+      },
+      "relatedSources": [
+        {
+          "label": "Boletín Oficial PBA — aviso municipal, edición 30359, página 89",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14500/ver#page=89",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "sourcePublicationNote": "Edición 30359 · 10/11/2026 · página 89",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "El aviso oficial identifica a la Municipalidad de Chivilcoy, Licitación Pública 7/2026, objeto, apertura del 03/12/2026, plazo de vista y venta de pliegos, valor y presupuesto oficial."
+          }
+        },
+        {
+          "label": "Municipalidad de Chivilcoy — pliego técnico de la Licitación Pública 7/2026",
+          "url": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliego-tecnico-N7.pdf",
+          "sourceName": "Municipalidad de Chivilcoy",
+          "status": "Pliego técnico publicado",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "Documento técnico enlazado desde el portal oficial de licitaciones; se verificó su disponibilidad y correspondencia con el aviso de la LP 7/2026."
+          }
+        }
+      ],
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Cuarta"
+        ],
+        "municipalities": [
+          "Chivilcoy"
+        ],
+        "sectionNumbers": [
+          4
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-25",
+      "validUntil": "2026-12-11",
+      "sourceName": "Municipalidad de Chivilcoy — Pliego de cláusulas generales y particulares, Licitación Pública 8/2026",
+      "sourceUrl": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliegos-Clausulas-Generales-y-Particulares.pdf",
+      "sourcePublishedAt": null,
+      "id": "chivilcoy-licitacion-8-2026-residuos-patogenicos",
+      "name": "Chivilcoy — LP 8/2026: recolección de residuos patogénicos para establecimientos de salud",
+      "sector": "Salud / gestión ambiental / residuos patogénicos / logística sanitaria",
+      "jurisdiction": "Partido de Chivilcoy, Provincia de Buenos Aires",
+      "location": "Partido de Chivilcoy, Provincia de Buenos Aires — Hospital Municipal, Hospital Primario de Moquehuá, CAPS, hogares municipales y SAME.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 174000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado en el pliego municipal. No equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Vista de pliegos: del 25/11/2026 al 10/12/2026. Venta, retiro y consultas: días hábiles de 09:00 a 13:00 durante ese período. Presentación de ofertas y apertura: 11/12/2026 a las 10:00 en el Palacio Municipal, 25 de Mayo 35, Chivilcoy. Valor del pliego: ARS 150.000. Contrato previsto: seis meses, del 01/01/2027 al 30/06/2027, con posibilidad de prórroga o ampliación según el pliego.",
+      "description": "Licitación Pública municipal N.º 8/2026, expediente 4031-277208, para contratar el servicio de recolección de residuos patogénicos del Hospital Municipal de Chivilcoy, Hospital Primario de Moquehuá, Centros de Atención Primaria de la Salud, Hogar San José, Hogar Municipal de Adultos Mayores Nuestra Señora del Carmen y SAME Chivilcoy. El presupuesto oficial es ARS 174.000.000. La presentación y apertura de ofertas están previstas para el 11/12/2026 a las 10:00. El llamado no acredita adjudicación ni ejecución.",
+      "territorialRelevance": "Oportunidad para operadores de recolección y gestión de residuos patogénicos, logística sanitaria y servicios ambientales especializados. El pliego completo debe revisarse para confirmar habilitaciones, capacidad operativa, documentación y condiciones técnicas exigidas; la ficha no presume elegibilidad automática.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se verificó la ficha oficial de licitaciones de la Municipalidad de Chivilcoy y el pliego de cláusulas generales y particulares. Se comprobaron número, expediente, objeto, establecimientos alcanzados, jurisdicción, presupuesto, período de vista/venta de pliegos, valor, recepción y apertura de ofertas y plazo contractual. La ficha municipal no muestra una fecha de publicación explícita, por lo que sourcePublishedAt se mantiene nulo. No se verificaron oferentes, acta de apertura, adjudicación, contrato ni ejecución."
+      },
+      "relatedSources": [
+        {
+          "label": "Municipalidad de Chivilcoy — ficha oficial de licitaciones",
+          "url": "https://chivilcoy.gov.ar/licitaciones-publicas/",
+          "sourceName": "Municipalidad de Chivilcoy",
+          "status": "Publicado en portal oficial",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "La ficha municipal identifica la LP 8/2026, su objeto, establecimientos alcanzados, apertura del 11/12/2026, período de vista/venta de pliegos, valor y presupuesto oficial."
+          }
+        },
+        {
+          "label": "Municipalidad de Chivilcoy — pliego técnico de la Licitación Pública 8/2026",
+          "url": "https://chivilcoy.gov.ar/wp-content/uploads/2026/11/Pliego-tecnico.pdf",
+          "sourceName": "Municipalidad de Chivilcoy",
+          "status": "Pliego técnico enlazado",
+          "verification": {
+            "checkedAt": "2026-11-30",
+            "scope": "Documento técnico enlazado desde la ficha oficial de licitaciones; se verificó su disponibilidad y asociación con la LP 8/2026."
+          }
+        }
+      ],
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Cuarta"
+        ],
+        "municipalities": [
+          "Chivilcoy"
+        ],
+        "sectionNumbers": [
+          4
+        ]
+      }
     }
   ]
 }
