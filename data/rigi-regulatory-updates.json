@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "title": "Radar normativo RIGI",
+  "updatedAt": "2026-11-30",
+  "publisher": "Mapa Federal — curaduría documental",
+  "sourceUrl": "https://www.argentina.gob.ar/economia/rigi",
+  "note": "Registro de normas nacionales relacionadas con el RIGI. No es un listado de proyectos, una convocatoria ni una confirmación de elegibilidad. Cada empresa y proyecto requiere revisión jurídica, financiera y técnica individual.",
+  "records": [
+    {
+      "id": "decreto-748-2026-infraestructura-ferroviaria-rigi",
+      "type": "Decreto 748/2026",
+      "category": "Infraestructura ferroviaria",
+      "title": "Infraestructura ferroviaria: alcance de las inversiones comprendidas",
+      "issuedAt": "2026-08-14",
+      "publishedAt": "2026-08-18",
+      "effectiveAt": "2026-08-18",
+      "status": "in_force",
+      "scope": "national",
+      "sourceName": "Poder Ejecutivo Nacional — texto oficial del Decreto 748/2026",
+      "sourceUrl": "https://www.argentina.gob.ar/normativa/nacional/norma-428894/texto",
+      "summary": "El decreto precisa que el sector de infraestructura ferroviaria comprende la construcción de infraestructura nueva y la renovación, sustitución, transformación o desarrollo de infraestructura existente, además de infraestructura accesoria necesaria para la logística y el transporte ferroviario.",
+      "businessReading": "Puede ser relevante para nuevas trazas, duplicación o renovación integral de vías, puentes, señalamiento, telecomunicaciones, electrificación, cruces a distinto nivel y nodos logísticos ferroviarios. El mantenimiento ordinario queda fuera de esta precisión. Para considerar una ampliación sobre infraestructura preexistente debe demostrarse un aumento verificable de la capacidad de transporte mediante parámetros técnicos objetivos. La norma no aprueba proyectos ni garantiza adhesión al RIGI.",
+      "relatedSources": [
+        {
+          "label": "Publicación en Boletín Oficial",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/345955/20260818"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se cotejaron el texto íntegro del decreto, sus artículos 1 a 3 y la publicación oficial del 18/08/2026. La ficha resume el alcance ferroviario; no evalúa la elegibilidad de un proyecto concreto ni certifica la capacidad de una red."
+      }
+    },
+    {
+      "id": "decreto-1366-2026-proveedores-locales-rigi",
+      "type": "Decreto 1366/2026",
+      "category": "Proveedores locales y estructura del VPU",
+      "title": "Proveedores locales: constitución y domicilio en Argentina",
+      "issuedAt": "2026-11-13",
+      "publishedAt": "2026-11-16",
+      "effectiveAt": "2026-11-16",
+      "status": "in_force",
+      "scope": "national",
+      "sourceName": "Boletín Oficial de la República Argentina — Decreto 1366/2026",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350325/20261116",
+      "summary": "El decreto establece que, para personas jurídicas, la condición de proveedor local RIGI se determina por su constitución y domicilio en el país, sin atender a la nacionalidad o residencia de sus accionistas ni a la composición de su capital. Para bienes, exige aplicar los criterios de origen nacional del Anexo I del Acuerdo de Complementación Económica N.º 18 del MERCOSUR.",
+      "businessReading": "La radicación jurídica de una sociedad en Argentina puede ser relevante para su consideración como proveedor local aunque su capital tenga participación extranjera. En bienes, el origen nacional debe acreditarse con los criterios MERCOSUR y la metodología que precise la Autoridad de Aplicación. La norma no equivale a homologación, contrato, inscripción automática ni compra garantizada. También introduce precisiones sobre proyectos PEELP, reorganizaciones de VPU y trazabilidad de divisas.",
+      "relatedSources": [
+        {
+          "label": "Texto oficial en Argentina.gob.ar",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350325/20261116"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se cotejaron los considerandos y artículos 1 a 5 del Decreto 1366/2026, incluida la nueva definición de proveedor local, la vigencia desde su publicación y las modificaciones complementarias. No se evaluó la condición de una empresa específica ni el origen de bienes concretos."
+      }
+    },
+    {
+      "id": "bcra-comunicacion-a-8512-2026-rigi-divisas",
+      "type": "Comunicación BCRA A 8512/2026",
+      "category": "Exterior y cambios · financiamiento RIGI",
+      "title": "Comunicación A 8512: trazabilidad de divisas para los VPU",
+      "issuedAt": "2026-11-26",
+      "publishedAt": "2026-11-30",
+      "effectiveAt": "2026-11-27",
+      "status": "in_force",
+      "scope": "national",
+      "sourceName": "Banco Central de la República Argentina — Comunicación A 8512",
+      "sourceUrl": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8512.pdf",
+      "summary": "La comunicación actualiza los puntos 14.4.3.1 y 14.4.3.2 de Exterior y Cambios para el RIGI. Permite computar determinados aportes o endeudamientos ingresados y liquidados por integrantes de contratos asociativos, accionistas directos o indirectos y otros sujetos vinculados al VPU, siempre que se cumplan las condiciones de transferencia, afectación contable y trazabilidad.",
+      "businessReading": "La porción de fondos registrada a favor del VPU debe transferirse a una cuenta bancaria local a nombre del VPU dentro de los cinco días hábiles de su liquidación y quedar contabilizada como afectada al proyecto. La comunicación contiene reglas transitorias con fechas de corte diferentes para fondos liquidados hasta el 23/04/2026 y el 19/11/2026, según el sujeto que los ingresó. Deben revisarse además declaraciones juradas, registros bancarios y procedimientos del BCRA. No garantiza acceso al mercado de cambios ni sustituye asesoramiento legal o financiero.",
+      "relatedSources": [
+        {
+          "label": "Publicación en Boletín Oficial",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351048/20261130"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se cotejaron el texto de la Comunicación A 8512, sus puntos 14.4.3.1 y 14.4.3.2, la vigencia indicada del 27/11/2026 y la publicación en el Boletín Oficial del 30/11/2026. El anexo del aviso del Boletín no se publica allí; se enlaza el PDF oficial del BCRA. No se evaluó una operación financiera individual."
+      }
+    }
+  ]
+}
