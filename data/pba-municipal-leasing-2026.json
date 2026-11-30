@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "pba-municipal-leasing-2026",
+  "updatedAt": "2026-11-30",
+  "checkedAt": "2026-11-30",
+  "jurisdiction": "Provincia de Buenos Aires",
+  "program": {
+    "id": "linea-municipios-2026",
+    "name": "Línea Municipios 2026 — Provincia Leasing",
+    "announcementDate": "2026-09-28",
+    "status": "agreements_signed",
+    "implementationStatus": "not_verified",
+    "aggregateAmount": {
+      "value": 7855000000,
+      "currency": "ARS",
+      "displayLabel": "ARS 7.855 millones",
+      "basis": "Monto agregado anunciado en la comunicación oficial para convenios de leasing con municipios; no se publicó un desglose por municipio."
+    },
+    "purposeCategories": [
+      "Maquinaria",
+      "Equipamiento de salud y seguridad",
+      "Vehículos",
+      "Bienes para obra pública",
+      "Servicios urbanos"
+    ],
+    "beneficiaryType": "Municipios bonaerenses",
+    "note": "La comunicación oficial del 28/09/2026 nombra 13 municipios en el párrafo de convenios de leasing. La nómina documenta los municipios mencionados en esa comunicación y no se presenta como padrón exhaustivo de beneficiarios de toda la línea."
+  },
+  "coverage": {
+    "municipalityUniverse": 135,
+    "namedMunicipalityCount": 13,
+    "representedElectoralSections": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "records": [
+    {
+      "id": "leasing-2026-adolfo-gonzales-chaves",
+      "municipality": "Adolfo Gonzales Chaves",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-alberti",
+      "municipality": "Alberti",
+      "electoralSection": {
+        "number": 4,
+        "name": "Cuarta"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-bolivar",
+      "municipality": "Bolívar",
+      "electoralSection": {
+        "number": 7,
+        "name": "Séptima"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-coronel-pringles",
+      "municipality": "Coronel Pringles",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-las-flores",
+      "municipality": "Las Flores",
+      "electoralSection": {
+        "number": 5,
+        "name": "Quinta"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-malvinas-argentinas",
+      "municipality": "Malvinas Argentinas",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-magdalena",
+      "municipality": "Magdalena",
+      "electoralSection": {
+        "number": 3,
+        "name": "Tercera"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-marcos-paz",
+      "municipality": "Marcos Paz",
+      "electoralSection": {
+        "number": 1,
+        "name": "Primera"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-monte-hermoso",
+      "municipality": "Monte Hermoso",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-pergamino",
+      "municipality": "Pergamino",
+      "electoralSection": {
+        "number": 2,
+        "name": "Segunda"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-roque-perez",
+      "municipality": "Roque Pérez",
+      "electoralSection": {
+        "number": 7,
+        "name": "Séptima"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-tres-arroyos",
+      "municipality": "Tres Arroyos",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    },
+    {
+      "id": "leasing-2026-villarino",
+      "municipality": "Villarino",
+      "electoralSection": {
+        "number": 6,
+        "name": "Sexta"
+      },
+      "agreementStatus": "signed",
+      "implementationStatus": "not_verified",
+      "individualAmountArs": null,
+      "equipmentDetail": null,
+      "sourceIds": [
+        "provincia-leasing-municipios-2026",
+        "junta-electoral-pba-secciones-2025",
+        "datos-abiertos-pba-secciones-electorales"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "El municipio está nombrado en la comunicación oficial sobre convenios de leasing; la sección electoral se contrastó con el directorio territorial bonaerense basado en fuentes oficiales. No se publica importe individual ni se verifica entrega, pago o ejecución."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "provincia-leasing-municipios-2026",
+      "name": "Provincia de Buenos Aires — convenios de Provincia Leasing para bienes de capital",
+      "url": "https://gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_cuattromo_firmaron_convenios_con_municipios_para_la_7",
+      "publishedAt": "2026-09-28",
+      "checkedAt": "2026-11-30",
+      "role": "Municipios nombrados, monto agregado y destinos elegibles"
+    },
+    {
+      "id": "junta-electoral-pba-secciones-2025",
+      "name": "Junta Electoral PBA — Boletín Oficial, distritos y secciones electorales",
+      "url": "https://boletinoficial.gba.gob.ar/secciones/13411/ver",
+      "publishedAt": "2025-04-09",
+      "checkedAt": "2026-11-25",
+      "role": "Correspondencia entre municipios y secciones electorales"
+    },
+    {
+      "id": "datos-abiertos-pba-secciones-electorales",
+      "name": "Datos Abiertos PBA — Secciones electorales, IDEBA / IGN",
+      "url": "https://catalogo.datos.gba.gob.ar/sl/dataset/secciones-electorales",
+      "publishedAt": null,
+      "checkedAt": "2026-11-25",
+      "role": "Referencia territorial complementaria para secciones electorales"
+    }
+  ],
+  "scope": {
+    "aggregateAmount": "ARS 7.855 millones es el monto agregado publicado para los convenios de leasing mencionados; no se distribuye entre los 13 municipios ni se infieren importes individuales.",
+    "roster": "Los 13 municipios son los nombrados en la comunicación del 28/09/2026. No se presume que sean todos los municipios alcanzados por la Línea Municipios 2026.",
+    "execution": "La firma de convenios no acredita por sí sola pagos, entregas, instalación, recepción definitiva ni uso operativo de los bienes.",
+    "microcredits": "La misma comunicación informa financiamiento a emprendedores de ocho municipios, pero su párrafo de convenios identifica seis municipios. Ese componente se excluye hasta contar con una nómina oficial completa."
+  },
+  "verification": {
+    "checkedAt": "2026-11-30",
+    "scope": "Se verificaron fecha, monto agregado, categorías de bienes y los 13 municipios mencionados en la comunicación oficial. Las secciones electorales se contrastaron con data/pba-territories.json y sus fuentes oficiales. No se verificaron montos individuales, bienes efectivamente adquiridos, pagos ni entregas."
+  }
+}
