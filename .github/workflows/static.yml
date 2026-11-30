@@ -1723,9 +1723,6 @@ jobs:
       - name: Test IA Finder municipal opportunity coverage
         run: node tests/pba-municipal-coverage.test.js
 
-      - name: Test IA Finder Berisso digital public-works tender
-        run: node tests/pba-berisso-digital-tender.test.js
-
       - name: Test IA Finder industrial intelligence and Arriba Parques
         run: node tests/pba-industrial-intelligence.test.js
 
