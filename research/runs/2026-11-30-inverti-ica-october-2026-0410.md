@@ -50,7 +50,7 @@ Las cifras 2026 están identificadas como estimadas/provisorias. Los rubros de i
 - Exportaciones por rubro concilian con el total mensual; importaciones presentan diferencia de redondeo de USD 1 millón.
 - Prueba dedicada ejecutada sobre los contenidos reales de la rama en prevalidación: aserciones aprobadas.
 - JavaScript inline de la página y `assets/i18n.js` parseados sin errores.
-- Comparación de rama contra base: nueve commits por delante, cero por detrás; cinco archivos cambiados, todos dentro del alcance permitido.
+- Comparación de rama contra base: nueve commits por delante, cero por detrás; seis archivos cambiados, incluida la bitácora, todos dentro del alcance permitido.
 - GitHub Actions y el job de GitHub Pages: confirmados exitosos en el workflow #945. La consulta HTTP independiente de la página pública no estuvo disponible.
 
 ## Límites y brechas
