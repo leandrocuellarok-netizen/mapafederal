@@ -1952,6 +1952,9 @@ jobs:
       - name: Test Argentina LNG RIGI approval record
         run: node tests/argentina-lng-rigi-approval.test.js
 
+      - name: Test OPEX regional first semester 2026
+        run: node tests/opex-regional-2026.test.js
+
       - name: Test Midstream de Gas del Sur RIGI cross-provincial project
         run: node tests/midstream-gas-del-sur-rigi-approval.test.js
 
