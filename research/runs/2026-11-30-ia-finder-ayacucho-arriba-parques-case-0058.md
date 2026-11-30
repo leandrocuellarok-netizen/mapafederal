@@ -1,6 +1,6 @@
 # IA Finder — segundo caso documentado de ArriBA Parques: Ayacucho
 
-- Fecha y hora de verificación: 30/11/2026, 00:58 ART.
+- Inicio de investigación: 30/11/2026, 00:58 ART. PR preparado: 30/11/2026, 01:03 ART.
 - Repositorio: `leandrocuellarok-netizen/mapafederal`.
 - HEAD de `main` inspeccionado antes de editar: `eb8ac7120506f36c3b68e60a613a9b82895852e3`.
 - Foco principal: `investment-finder/` — inteligencia industrial bonaerense.
