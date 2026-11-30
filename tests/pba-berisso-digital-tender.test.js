@@ -1,0 +1,84 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const vm = require("node:vm");
+
+const catalog = JSON.parse(fs.readFileSync("data/pba-investment-opportunities.json", "utf8"));
+const master = JSON.parse(fs.readFileSync("data/investment-opportunities.json", "utf8"));
+const territories = JSON.parse(fs.readFileSync("data/pba-territories.json", "utf8"));
+const manifest = JSON.parse(fs.readFileSync("data/ai-modules.json", "utf8"));
+const html = fs.readFileSync("investment-finder/index.html", "utf8");
+const id = "berisso-licitacion-1003-0017-lpu26-estaciones-bombeo-operacion-mantenimiento";
+const record = catalog.opportunities.find(item => item.id === id);
+
+assert.equal(catalog.schemaVersion, 1);
+assert.equal(catalog.updatedAt, "2026-11-30");
+assert.equal(catalog.opportunityCount, catalog.opportunities.length);
+assert.equal(catalog.opportunityCount, 130);
+assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, catalog.opportunities.length);
+assert.ok(record, "Falta la licitación digital de Berisso.");
+assert.ok(!(master.opportunities || []).some(item => item.id === id || JSON.stringify(item).includes("1003-0017-LPU26")), "El proceso ya existe en el catálogo maestro.");
+
+assert.equal(record.recordType, "tender");
+assert.equal(record.scope, "provincial");
+assert.equal(record.stage, "announced");
+assert.equal(record.opportunityStatus, "open");
+assert.equal(record.validFrom, "2026-11-06");
+assert.equal(record.validUntil, "2026-12-10");
+assert.equal(record.sourcePublishedAt, "2026-11-16");
+assert.equal(record.sourceUrl, "https://boletinoficial.gba.gob.ar/secciones/14512/ver");
+assert.equal(record.amount.value, 5814145373);
+assert.equal(record.amount.currency, "ARS");
+assert.match(record.amount.basis, /6\.046\.711\.187,92/);
+assert.match(record.period, /30\/11\/2026 a las 16:00/);
+assert.match(record.period, /10\/12\/2026 a las 16:00/);
+assert.match(record.period, /11\/12\/2026 a las 12:00/);
+assert.match(record.period, /plazo vencido/);
+assert.match(record.description, /nueve estaciones de bombeo/);
+assert.match(record.description, /no se presenta como adjudicado ni en ejecución/i);
+assert.equal(record.verification.status, "verified");
+assert.equal(record.verification.checkedAt, "2026-11-30");
+assert.match(record.verification.scope, /No se verificaron oferentes, adjudicación, contrato ni ejecución física/);
+assert.equal(record.territorialClassification.province, "Buenos Aires");
+assert.equal(record.territorialClassification.level, "municipal");
+assert.deepEqual(record.territorialClassification.sections, ["Tercera"]);
+assert.deepEqual(record.territorialClassification.municipalities, ["Berisso"]);
+assert.deepEqual(record.territorialClassification.sectionNumbers, [3]);
+const berissoSection = territories.sections.find(section => section.municipalities.some(municipality => municipality.name === "Berisso"));
+assert.equal(berissoSection.name, "Tercera");
+assert.equal(berissoSection.number, 3);
+
+const related = record.relatedSources || [];
+assert.ok(related.length >= 3);
+const urls = [record.sourceUrl, ...related.map(item => item.url)];
+assert.equal(new Set(urls).size, urls.length, "Las URLs de la ficha deben ser únicas.");
+for (const url of urls) assert.equal(new URL(url).protocol, "https:");
+assert.ok(related.some(item => item.url === "https://www.minfra.gba.gob.ar/licitacionesV2/bidding/show/1202/"));
+assert.ok(related.some(item => item.url === "https://pbacontrataciones.minfra.gba.gob.ar/ListarAperturaProxima.aspx"));
+assert.ok(related.some(item => item.url === "https://boletinoficial.gba.gob.ar/secciones/14496/descargar"));
+
+const start = html.indexOf("function filterInvestmentOpportunities(records,filters){");
+const end = html.indexOf("\nfunction investmentStageLabel", start);
+assert.ok(start >= 0 && end > start, "Falta el filtro reutilizable de IA Finder.");
+const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es").trim();
+const filter = vm.runInNewContext("(" + html.slice(start, end) + ")", { normalizeText });
+const base = { query: "", sector: "all", scope: "all", section: "all", municipality: "all", locality: "all", stage: "all", status: "all", verification: "all" };
+assert.deepEqual(Array.from(filter([record], { ...base, municipality: "Berisso" }), item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, section: "Tercera" }), item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, scope: "provincial" }), item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, status: "open" }), item => item.id), [id]);
+assert.deepEqual(Array.from(filter([record], { ...base, query: "1003-0017-LPU26" }), item => item.id), [id]);
+assert.equal(filter([record], { ...base, section: "Primera" }).length, 0);
+
+const { toExportTable } = require("./assets/investment-export.js");
+const table = toExportTable([record], catalog);
+const column = name => table.headers.indexOf(name);
+assert.equal(table.rows.length, 1);
+assert.ok(column("URL de la fuente") >= 0);
+assert.ok(column("Período") >= 0);
+assert.equal(table.rows[0][column("URL de la fuente")], record.sourceUrl);
+assert.equal(table.rows[0][column("Período")], record.period);
+
+const finderModule = manifest.modules.find(item => item.id === "investment-finder");
+assert.ok(finderModule.currentCapability.includes("1003-0017-LPU26"));
+assert.ok(finderModule.nextStep.includes("acta de apertura"));
+console.log("IA Finder Berisso: licitación oficial, cronograma, clasificación Tercera, filtros, exportación y trazabilidad comprobados.");
