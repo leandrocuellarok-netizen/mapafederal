@@ -1723,6 +1723,9 @@ jobs:
       - name: Test IA Finder industrial intelligence and Arriba Parques
         run: node tests/pba-industrial-intelligence.test.js
 
+      - name: Test IA Finder Energy and Mining business round intelligence
+        run: node tests/pba-energy-mining-round.test.js
+
       - name: Test IA Finder school maintenance allocations 2026
         run: node tests/pba-school-maintenance-allocations.test.js
 

@@ -129,6 +129,44 @@ footer{background:#061b14;color:#d9e2db;padding:30px 0}.foot{display:flex;justif
 .industrial-case-sources a{color:#82652f;font-size:10px;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:620px){.industrial-case{padding:15px}.industrial-case-facts,.industrial-case-body{grid-template-columns:1fr}}
 
+
+.pba-event-shell{margin-top:14px;padding:22px;background:linear-gradient(135deg,#fff,#f4f6f1);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:7px;box-shadow:0 12px 35px #092d2010}
+.pba-event-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.pba-event-heading{min-width:0;max-width:760px}
+.pba-event-kicker{display:block;color:#82652f;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.pba-event-heading h3{margin:8px 0;color:var(--forest);font:clamp(22px,2.6vw,30px)/1.2 Georgia,serif}
+.pba-event-heading p{margin:0;color:#58675e;font-size:12px;line-height:1.65}
+.pba-event-badges{display:flex;gap:7px;flex-wrap:wrap}
+.pba-event-status{display:inline-flex;align-items:center;padding:7px 10px;border-radius:30px;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.pba-event-upcoming{background:#f4ecd8;color:#765b27;border:1px solid #e3d3ac}
+.pba-event-closed{background:#f8e9e6;color:#8a3c32;border:1px solid #e9c8c2}
+.pba-event-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:18px}
+.pba-event-fact{min-width:0;padding:13px;background:#fff;border:1px solid var(--line);border-radius:5px}
+.pba-event-fact small{display:block;color:#738078;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.pba-event-fact strong{display:block;margin-top:7px;color:var(--forest);font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.pba-event-caveat{margin-top:13px;padding:13px 15px;background:#f8f7f2;border:1px solid #e8e1d0;border-radius:5px;color:#685e4a;font-size:11px;line-height:1.7}
+.pba-event-columns{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:19px}
+.pba-event-columns h4{margin:0 0 8px;color:var(--forest);font:18px Georgia,serif}
+.pba-event-muted{margin:0 0 10px;color:var(--muted);font-size:10px;line-height:1.65}
+.pba-event-details{margin-top:11px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:11px 0}
+.pba-event-details summary{color:#82652f;font-size:11px;font-weight:700;cursor:pointer}
+.pba-event-buyer-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:13px}
+.pba-event-buyer-group{min-width:0}
+.pba-event-buyer-group strong{display:block;margin-bottom:6px;color:var(--forest);font-size:10px}
+.pba-event-company-list{margin:0;padding-left:16px;color:#58675e;font-size:10px;line-height:1.7}
+.pba-event-international{padding:14px;background:#fff;border:1px solid var(--line);border-radius:5px}
+.pba-event-international .pba-event-company-list{columns:1}
+.pba-event-activities{display:flex;align-items:flex-start;gap:13px;flex-wrap:wrap;margin-top:17px;padding-top:15px;border-top:1px solid var(--line)}
+.pba-event-activity-list{display:flex;gap:7px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.pba-event-activity-list li{padding:6px 9px;border-radius:30px;background:#edf1eb;color:#52675b;font-size:9px}
+.pba-event-footer{display:grid;grid-template-columns:1fr auto;gap:12px 18px;align-items:start;margin-top:17px;padding-top:14px;border-top:1px solid var(--line)}
+.pba-event-sources{display:flex;gap:8px 15px;flex-wrap:wrap}
+.pba-event-sources a,.pba-event-official a{color:#82652f;font-size:10px;text-decoration:underline;text-underline-offset:3px}
+.pba-event-verified{grid-column:1/-1;color:#879188;font-size:9px;line-height:1.5}
+.pba-event-loading{padding:16px;background:#fff;border:1px solid var(--line);border-radius:6px;color:var(--muted);font-size:11px}
+@media(max-width:760px){.pba-event-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.pba-event-columns{grid-template-columns:1fr}.pba-event-footer{grid-template-columns:1fr}}
+@media(max-width:520px){.pba-event-shell{padding:15px}.pba-event-facts,.pba-event-buyer-groups{grid-template-columns:1fr}.pba-event-activities{display:block}.pba-event-activity-list{margin-top:9px}}
+
 </style>
 
 <style id="home-tools-layout">
@@ -387,9 +425,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 </div>
 <div class="premium-source" id="arriba-parques-status" role="status" aria-live="polite">Disponibilidad no confirmada: la página oficial no informa fecha de cierre ni saldo presupuestario. El tope de ARS 60.000.000 es el publicado en la página consultada; no se verificó una actualización normativa posterior. No es un subsidio directo a empresas ni una convocatoria abierta de contratación.</div>
 <div class="industrial-case" id="arriba-parques-case" hidden aria-live="polite"></div>
-<div class="premium-program" style="grid-template-columns:1fr">
-<div><span class="micro">Agenda de negocios · 1 de diciembre de 2026</span><h3>Ronda Energía y Minería · La Plata</h3><p>La Provincia anuncia una ronda de negocios para petróleo, gas, electricidad y minería, con foco en integración de valor agregado bonaerense. Verificá agenda, condiciones y acreditación en el sitio oficial antes de trasladarte.</p><a href="https://inversiones.gba.gob.ar/" target="_blank" rel="noopener noreferrer">Consultar información oficial ↗</a></div>
-</div>
+<div id="pba-energy-mining-round" class="pba-event-mount" aria-live="polite" aria-busy="true"><p class="pba-event-loading">Verificando fecha, inscripción y empresas compradoras con fuentes oficiales…</p></div>
 </div>
 <div class="pba-territory-controls pba-territory-steps"><label><span>1. Sección electoral</span><select id="investment-section" aria-label="1. Elegir sección electoral"><option value="all">Elegí una sección electoral</option></select></label><label><span>2. Municipio</span><select id="investment-municipality" aria-label="2. Elegir municipio" disabled><option value="all">Primero elegí una sección</option></select></label><label><span>3. Ciudad o localidad</span><select id="investment-locality" aria-label="3. Elegir ciudad o localidad" disabled><option value="all">Primero elegí un municipio</option></select></label><label><span>Buscar municipio, intendente o fuerza</span><input id="pba-territory-search" type="search" placeholder="Ej. Escobar, intendente, PJ"></label></div>
 <div id="pba-territory-list" class="pba-territory-list" aria-live="polite"><div class="investment-empty">Elegí una sección electoral para comenzar. Después seleccioná un municipio y una ciudad o localidad.</div></div>
@@ -448,6 +484,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <script src="../assets/investment-export.js"></script>
 <script src="../assets/pba-school-allocations.js"></script>
 <script src="../assets/pba-innovation-funds.js"></script>
+<script src="../assets/pba-energy-mining-round.js"></script>
 <script>
 let points=[];
 const colors={"Ciudad":"#C7A35B","Puerto":"#337D68","Aeropuerto":"#547FA5","Paso fronterizo":"#547FA5","Logística":"#337D68","Industria":"#9D7040","Turismo":"#9D7040"};
