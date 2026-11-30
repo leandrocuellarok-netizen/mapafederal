@@ -61,3 +61,9 @@ La Resolución 1808/2026 fue sancionada el 15/10/2026 y publicada el 19/10/2026.
 ## Próxima prioridad
 
 Alternar el foco a `investment-finder/` en la próxima ejecución horaria. La automatización nacional anterior continúa pausada.
+
+## Incidencias de integración y correcciones
+
+- Workflow inicial del commit de integración: [#46388226745](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46388226745). El test nuevo de búsqueda tenía un normalizador de prueba incorrecto; la consulta quedaba vacía y la prueba devolvía todos los proyectos aprobados. Se corrigió en el PR [#66](https://github.com/leandrocuellarok-netizen/mapafederal/pull/66).
+- Segundo workflow: [#46388578731](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46388578731). El test específico de Agua Rica pasó; el test previo de Midstream detectó que aún esperaba 181 oportunidades. Se actualizó el contador visible, la aserción del workflow y el test de Midstream a 182, sin cambiar sus registros ni su clasificación.
+- Validación y publicación del ajuste final: pendientes de inspección del workflow y del job exacto de Pages.
