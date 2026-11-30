@@ -3,7 +3,7 @@ const catalog = require("../data/pba-investment-opportunities.json");
 const territories = require("../data/pba-territories.json");
 
 const source = "https://boletinoficial.gba.gob.ar/secciones/14533/ver";
-const checkedAt = "2026-11-29";
+const checkedAt = "2026-11-30";
 const expectedExisting = {
   "opisu-licitacion-publica-1-2027-espacio-polideportivo-salliquelo": {
     scope: "provincial", jurisdiction: "Buenos Aires", municipality: "Salliqueló",
