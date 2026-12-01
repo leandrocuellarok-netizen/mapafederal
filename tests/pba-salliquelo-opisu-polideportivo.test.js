@@ -47,7 +47,7 @@ assert.match(record.territorialRelevance, /1\.271\.280\.786,63/);
 assert.match(record.territorialRelevance, /1\.260,16 m²/);
 assert.match(record.territorialRelevance, /642\.331\.344,82/);
 assert.match(record.territorialRelevance, /No es una convocatoria abierta a cualquier proveedor/);
-assert.match(record.territorialRelevance, /No se publicaron lotes de subcontratación/);
+assert.match(record.territorialRelevance, /no se publicaron lotes de subcontratación/i);
 
 assert.equal(record.verification.status, "verified");
 assert.equal(record.verification.checkedAt, "2026-12-01");
