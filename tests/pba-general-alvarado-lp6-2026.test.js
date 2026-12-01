@@ -10,7 +10,7 @@ const { toExportTable } = require("../assets/investment-export.js");
 
 const id = "general-alvarado-licitacion-6-2026-puesta-en-valor-frente-maritimo-miramar";
 const municipalUrl = "https://mga.gov.ar/2o-llamado-a-licitacion-publica-no-06-2026/";
-const bulletinUrl = "https://boletinoficial.gba.gob.ar/secciones/14523/descargar#page=79";
+const bulletinUrl = "https://boletinoficial.gba.gob.ar/secciones/14523/descargar#page=78";
 const record = catalog.opportunities.find(item => item.id === id);
 
 assert.equal(catalog.schemaVersion, 1);
@@ -29,7 +29,7 @@ assert.equal(record.validFrom, "2026-11-20");
 assert.equal(record.validUntil, "2026-12-03");
 assert.equal(record.sourcePublishedAt, "2026-11-20");
 assert.equal(record.sourceUrl, bulletinUrl);
-assert.match(record.sourceName, /edición 30366.*página 79/i);
+assert.match(record.sourceName, /edición 30366.*página 78/i);
 assert.equal(record.amount.value, 386017911.12);
 assert.equal(record.amount.currency, "ARS");
 assert.match(record.amount.basis, /no equivale al monto adjudicado ni al gasto ejecutado/i);
