@@ -121,6 +121,10 @@ const route = catalog.opportunities.find(item => item.id === "buenos-aires-direc
 assert.equal(route.sourceUrl, source);
 assert.equal(route.sourcePublishedAt, "2026-11-27");
 assert.equal(route.validUntil, "2026-12-01");
-assert.equal(route.verification.checkedAt, checkedAt);
+assert.equal(route.opportunityStatus, "closed", "La recepción de ofertas cerró el 01/12/2026 a las 10:00.");
+assert.equal(route.verification.checkedAt, "2026-12-01");
+assert.match(route.period, /plazo vencido al corte 10:03 ART/i);
+assert.match(route.period, /apertura programada a las 10:30/i);
+assert.match(route.verification.scope, /no se verificaron acta de apertura, oferentes, adjudicación, contrato ni ejecución/i);
 assert.ok(route.relatedSources.some(item => item.url === "https://boletinoficial.gba.gob.ar/secciones/14528/ver"));
 console.log("BOPBA 30370: 27 nuevas oportunidades, 3 registros previos, actualización de la prórroga Ruta 11, 135 municipios y ocho secciones electorales comprobados.");
