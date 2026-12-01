@@ -51,7 +51,7 @@ const expectedNew = [
 ];
 
 assert.equal(catalog.updatedAt, catalogUpdatedAt);
-assert.equal(catalog.opportunityCount, 136);
+assert.equal(catalog.opportunityCount, 150);
 assert.equal(catalog.opportunityCount, catalog.opportunities.length);
 const ids = catalog.opportunities.map(item => item.id);
 assert.equal(new Set(ids).size, ids.length, "Hay IDs duplicados en el catálogo PBA.");
