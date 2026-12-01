@@ -167,7 +167,7 @@ assert.equal(new Set(allTerritorialMunicipalities.map(item => item.districtCode)
 for (const municipality of allTerritorialMunicipalities) {
   assert.equal(municipality.districtCode, expectedDistrictCodes.get(municipality.name), "Código de distrito incorrecto para " + municipality.name);
   assert.deepEqual(municipality.electoralSourceIds, [bopSectionSource.id, juntaResultsSource.id]);
-  assert.match(municipality.districtCode, /^\\d{3}$/);
+  assert.match(municipality.districtCode, /^\d{3}$/);
 }
 const expectedCodesBySection = {
   "Primera": ["016","035","045","051","052","053","071","075","076","077","079","080","081","089","105","106","110","113","118","122","129","130","133","134"],
@@ -261,7 +261,7 @@ assert.ok(!provenanceRoot.innerHTML.includes("javascript:"));
 const territoryRoot = { innerHTML: "" };
 const territoryValues = { "investment-section": "Primera", "investment-municipality": "Moreno", "investment-locality": "all" };
 const renderTerritoriesStart = html.indexOf("function renderPbaTerritories(){");
-const renderTerritoriesEnd = html.indexOf("\\nfunction ", renderTerritoriesStart + 1);
+const renderTerritoriesEnd = html.indexOf("\nfunction ", renderTerritoriesStart + 1);
 assert.ok(renderTerritoriesStart >= 0 && renderTerritoriesEnd > renderTerritoriesStart, "Falta el renderizador de fichas municipales.");
 const renderTerritories = vm.runInNewContext("(" + html.slice(renderTerritoriesStart, renderTerritoriesEnd) + ")", {
   document: { getElementById: id => id === "pba-territory-list" ? territoryRoot : { value: territoryValues[id] } },
