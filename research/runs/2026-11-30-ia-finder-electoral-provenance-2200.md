@@ -11,7 +11,7 @@
 
 Se reforzó la trazabilidad visible de la clasificación electoral en el directorio territorial de IA Finder, sin alterar las asignaciones de municipios, autoridades ni signos políticos.
 
-- Se verificó la ficha de Datos Abiertos PBA para el dataset oficial de secciones electorales: IDEBA / IGN; recurso actualizado en noviembre de 2026 y con último cambio publicado el 04/11/2026.
+- Se verificó la ficha de Datos Abiertos PBA para el dataset oficial de secciones electorales: IDEBA / IGN; recurso CSV actualizado en noviembre de 2026 y con último cambio publicado el 04/11/2026.
 - Se reconsultó el portal institucional de la Junta Electoral bonaerense, que publica el mapa provincial y accesos a las ocho secciones electorales.
 - La interfaz ahora muestra fuentes, responsable, actualización del recurso y fecha de consulta, junto con el alcance y las limitaciones de verificación.
 - Se añadió una prueba de regresión para Moreno: Primera Sección, no Tercera. El registro conserva intendente y signo político en `null`, porque esta mejora no verificó esos datos.
