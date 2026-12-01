@@ -37,13 +37,14 @@ La ficha del CSV oficial informa su actualización de noviembre de 2026, pero la
 
 ## Commits, workflow y Pages
 
-- Rama de trabajo: `automation/ia-finder-electoral-provenance-20261130-2200`.
-- La rama contiene ocho commits secuenciales de actualización de archivos; SHA de cabeza antes de integrar: `ea4ebf4069fb1eab9ed50b7dcb490d56d0452c9b`.
-- Pull request: https://github.com/leandrocuellarok-netizen/mapafederal/pull/103
-- SHA de integración, ejecución del workflow y job de Pages: pendientes de la integración.
-- Workflow exacto: `.github/workflows/static.yml`, `Deploy static content to Pages`. El test de regresión está incluido en el job `validate` existente.
+- Rama de trabajo: `automation/ia-finder-electoral-provenance-20261130-2200`; nueve commits secuenciales; SHA de cabeza antes de integrar: `8d616ed7eed8062973df3ed2fb1cf0682dff6e11`.
+- Pull request [#103](https://github.com/leandrocuellarok-netizen/mapafederal/pull/103): integrada mediante squash.
+- SHA funcional de integración en `main`: `4bba51c54fcd7528f85de664588094e03461fc76`.
+- Workflow exacto: `.github/workflows/static.yml` (blob `9695b76f96d83b374e4809f2db7399b1fce8118e`), nombre `Deploy static content to Pages`.
+- Ejecución [46550331700](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46550331700): `validate=success` (job `142311707106`) y `deploy=success` (job `142311909600`). El paso `Test IA Finder municipal opportunity coverage`, la sintaxis JavaScript inline y el resto de las pruebas del workflow finalizaron correctamente.
+- Artefacto Pages: `github-pages`, ID `15440737371`, 2.496.896 bytes. El paso `Deploy to GitHub Pages` informó `Reported success!`; ID de deployment `4bba51c54fcd7528f85de664588094e03461fc76`.
 - URL objetivo: https://leandrocuellarok-netizen.github.io/mapafederal/investment-finder/
-- Verificación HTTP independiente de la página publicada: pendiente; no se afirmará despliegue hasta comprobar el resultado de Pages.
+- Verificación HTTP independiente del HTML servido: no completada; el lector web y la descarga externa no pudieron recuperar la página. Se confirma el éxito del job de despliegue de GitHub Pages, pero no se certifica independientemente el contenido ya servido por CDN.
 
 ## Alcance preservado
 
