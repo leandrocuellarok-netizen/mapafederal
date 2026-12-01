@@ -1567,7 +1567,7 @@ jobs:
           assert "20%" in pgs["verification"]["scope"] and "No se verificaron" in pgs["verification"]["scope"], "La verificación debe distinguir compromiso declarado de compras ejecutadas"
           with open("nodos-estrategicos/index.html", encoding="utf-8") as f:
               federal_page = f.read()
-          assert 'id="investment-total-count">186</strong>' in federal_page, "El tablero federal debe reflejar las 186 oportunidades"
+          assert 'id="investment-total-count">187</strong>' in federal_page, "El tablero federal debe reflejar las 186 oportunidades"
           assert 'document.getElementById("investment-total-count").textContent=investmentOpportunities.length' in federal_page, "El conteo de oportunidades debe actualizarse desde el catálogo cargado"
           presidente_peron_tender = next((item for item in opportunities if item["id"] == "presidente-peron-licitacion-14-2026-recoleccion-residuos"), None)
           assert presidente_peron_tender is not None and presidente_peron_tender["validUntil"] == "2026-11-26" and presidente_peron_tender["opportunityStatus"] == "unknown" and presidente_peron_tender["verification"]["status"] == "outdated", "La licitación vencida de Presidente Perón no debe seguir marcada como oportunidad abierta"
@@ -2065,6 +2065,9 @@ jobs:
 
       - name: Test AMBA I transmission concession and public hearing provenance
         run: node tests/amba-i-transmission-project.test.js
+
+      - name: Test EPEC Villa María solar project and access review
+        run: node tests/epec-villa-maria-solar-project.test.js
 
   deploy:
     needs: validate

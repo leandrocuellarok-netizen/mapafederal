@@ -9,8 +9,8 @@ const translations = fs.readFileSync("assets/i18n.js", "utf8");
 
 assert.equal(catalog.schemaVersion, 2);
 assert.equal(catalog.updatedAt, "2026-12-01");
-assert.equal(catalog.opportunities.length, 186);
-assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 186, "El resumen debe partir de IDs únicos.");
+assert.equal(catalog.opportunities.length, 187);
+assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 187, "El resumen debe partir de IDs únicos.");
 
 const buildStart = page.indexOf("function buildInvestmentExecutiveSummary(records,asOf){");
 const buildEnd = page.indexOf("\nfunction renderInvestmentExecutiveSummary", buildStart);
@@ -18,8 +18,8 @@ assert.ok(buildStart >= 0 && buildEnd > buildStart, "Falta el cálculo del resum
 const build = vm.runInNewContext("(" + page.slice(buildStart, buildEnd) + ")");
 const summary = build(catalog.opportunities, catalog.updatedAt);
 
-assert.equal(summary.total, 186);
-assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).total, 186, "Un ID repetido no debe inflar el resumen.");
+assert.equal(summary.total, 187);
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).total, 187, "Un ID repetido no debe inflar el resumen.");
 assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 14, "Un ID repetido no debe inflar los plazos transcurridos.");
 assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   announced: 160,
@@ -27,7 +27,7 @@ assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   under_construction: 10,
   operational: 2
 });
-assert.equal(summary.otherStages, 9);
+assert.equal(summary.otherStages, 10);
 assert.equal(summary.deadlineElapsed, 14, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
 assert.equal(summary.deadlineElapsedUnknown, 4, "Cuatro licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
 assert.equal(build(catalog.opportunities).deadlineElapsed, 0, "Sin fecha de corte explícita no se deben inferir vencimientos.");
@@ -36,7 +36,7 @@ assert.equal(elapsedTenders.length, 14);
 assert.equal(elapsedTenders.filter(item => item.opportunityStatus === "unknown").length, 4);
 assert.deepEqual(JSON.parse(JSON.stringify(summary.availability)), {
   open: 112,
-  unknown: 63,
+  unknown: 64,
   closed: 11,
   expired: 0
 });
@@ -73,13 +73,13 @@ render();
 
 const rendered = nodes.get("investment-executive-grid").innerHTML;
 for (const fragment of [
-  "Registros en catálogo", "186", "Anunciados", "160", "Aprobados", "5",
-  "En construcción", "10", "En operación", "2", "Otras etapas", "9"
+  "Registros en catálogo", "187", "Anunciados", "160", "Aprobados", "5",
+  "En construcción", "10", "En operación", "2", "Otras etapas", "10"
 ]) assert.ok(rendered.includes(fragment), "El resumen no muestra: " + fragment);
 const availabilityHtml = nodes.get("investment-executive-availability").innerHTML;
 for (const fragment of [
   "Disponibilidad de oportunidad, separada de la etapa del proyecto:",
-  "112", "Abiertas según fuente", "63", "Disponibilidad no confirmada",
+  "112", "Abiertas según fuente", "64", "Disponibilidad no confirmada",
   "11", "Cerradas", "0", "Vencidas", "14", "Plazos de licitación transcurridos", "4", "sin estado posterior confirmado"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
 assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-01");
@@ -112,4 +112,4 @@ assert.ok(inlineScripts.length > 0);
 for (const code of inlineScripts) new Function(code);
 new Function(translations);
 
-console.log("Invertí en Argentina: resumen ejecutivo calculado desde 186 IDs únicos; etapas y disponibilidad separadas; fechas, accesibilidad, responsive, traducciones y JavaScript comprobados.");
+console.log("Invertí en Argentina: resumen ejecutivo calculado desde 187 IDs únicos; etapas y disponibilidad separadas; fechas, accesibilidad, responsive, traducciones y JavaScript comprobados.");
