@@ -22,7 +22,7 @@ assert.equal(new Set(territories.sources.map(source => source.url)).size, territ
 const idebaSource = territories.sources.find(source => source.url === "https://catalogo.datos.gba.gob.ar/dataset/secciones-electorales");
 assert.ok(idebaSource, "Falta el recurso oficial de secciones electorales de IDEBA/IGN.");
 assert.equal(idebaSource.publisher, "IDEBA / IGN");
-assert.equal(idebaSource.datasetUpdatedAt, "2026-11-04");
+assert.equal(idebaSource.resourceUpdatedAt, "2026-11-04");
 assert.equal(idebaSource.checkedAt, "2026-11-30");
 assert.match(idebaSource.verificationScope, /no se modificó la asignación nominal/i);
 assert.ok(territories.sources.some(source => source.url === "https://www.juntaelectoral.gba.gov.ar/mapa-provincia-bsas.php"));
