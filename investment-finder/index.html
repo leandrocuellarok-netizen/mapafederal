@@ -996,7 +996,7 @@ function renderPbaTerritoryProvenance(data){
   const url=safeUrl(source.url);
   const label=escapeHtml(source.name||"Fuente institucional");
   const link=url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>':label;
-  const metadata=[source.publisher,source.releaseLabel,source.datasetUpdatedAt?"Actualización del recurso: "+source.datasetUpdatedAt:null,source.checkedAt?"Consulta: "+source.checkedAt:null].filter(Boolean).join(" · ");
+  const metadata=[source.publisher,source.releaseLabel,source.resourceUpdatedAt?"Actualización del recurso: "+source.resourceUpdatedAt:null,source.checkedAt?"Consulta: "+source.checkedAt:null].filter(Boolean).join(" · ");
   const note=source.verificationScope?'<small>'+escapeHtml(source.verificationScope)+'</small>':"";
   return '<article class="pba-provenance-item">'+link+(metadata?'<span>'+escapeHtml(metadata)+'</span>':"")+note+'</article>';
  }).join("");
