@@ -109,8 +109,8 @@ assert.equal(summary.total, 186);
 assert.equal(summary.stages.announced, 160);
 assert.equal(summary.stages.approved, 5);
 assert.equal(summary.availability.unknown, 63);
-assert.equal(summary.availability.open, 113);
-assert.equal(summary.availability.closed, 10);
+assert.equal(summary.availability.open, 112);
+assert.equal(summary.availability.closed, 11);
 
 assert.ok(page.includes('id="investment-total-count">186</strong>'));
 assert.ok(page.includes('document.getElementById("investment-total-count").textContent=investmentOpportunities.length'));
