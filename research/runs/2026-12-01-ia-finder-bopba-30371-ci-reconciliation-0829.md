@@ -44,8 +44,11 @@ Se mantienen en cada prueba la igualdad entre el contador y la longitud real, la
 
 - Workflow previo inspeccionado: `46636235462`, workflow `.github/workflows/static.yml`, job `validate` fallido en el test de Berisso; job `deploy` omitido.
 - Corrección de las seis aserciones preparada sobre el HEAD auditado; no se tocó el catálogo ni se alteraron los 150 registros.
-- Workflow posterior a esta corrección: pendiente al momento de registrar este cambio; se añadirá el resultado efectivo de `validate`, `deploy` y Pages una vez finalice GitHub Actions.
-- SHA funcional, workflow final y estado de Pages: pendientes de confirmación.
+- Commit funcional integrado en `main`: `bfbe9573bf40125abcdaf6e862c0904e3ccecd28` (aclaración de alcance en la ficha BID 4427/OC-AR).
+- Workflow [46637893332](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46637893332), run 1050, sobre ese SHA: job `validate=success`; job `deploy=success`; paso `Deploy to GitHub Pages=success`.
+- Artefacto `github-pages` generado: 2.564.386 bytes; SHA-256 `849051ddef598fedf674ea13ccea259eab455e7fa8d7d53e83fff2076c6d6a0c`.
+- GitHub Actions informa despliegue de Pages exitoso. La comprobación HTTP independiente de `investment-finder/` no pudo recuperar el HTML público; se confirma el resultado del job, no una inspección visual externa.
+- SHA funcional validado y desplegado: `bfbe9573bf40125abcdaf6e862c0904e3ccecd28`.
 
 ## Brechas y límites
 
@@ -66,3 +69,11 @@ No se modificó `nodos-estrategicos/`. La automatización anterior del mapa naci
 - Se añadió a la descripción de `pba-bid-4427-consultoria-plan-director-arroyo-don-mario` la precisión de que el presupuesto corresponde exclusivamente a consultoría y que no se trata de una licitación de construcción. No se cambió monto, plazo, estado, fuente, jurisdicción ni clasificación.
 - El job `deploy` del workflow `46637621969` fue omitido por la falla de validación. El siguiente workflow debe aprobar antes de considerar publicada la corrección.
 - SHA de la corrección de expectativas: `cd293ec0b7c26a9aedb08e711e119f5126a82dd0`. SHA de esta corrección de contenido, workflow y Pages: pendiente.
+
+
+## Cierre de bitácora — 08:37 ART
+
+- La ejecución `46637893332` terminó con estado global `success`.
+- Los jobs `validate` y `deploy` finalizaron correctamente; las 60 etapas informadas por el job de validación concluyeron sin fallos.
+- El artefacto de Pages quedó asociado al commit funcional `bfbe9573bf40125abcdaf6e862c0904e3ccecd28`.
+- La URL pública de IA Finder se intentó abrir tras el despliegue, pero el verificador web devolvió que no era accesible. No se afirma una comprobación independiente del HTML servido.
