@@ -1006,7 +1006,7 @@ function renderInvestmentExecutiveSummary(){
     '<span class="investment-executive-availability-item"><strong>'+format(summary.availability.expired)+'</strong> Vencidas</span>';
   const updatedAt=investmentMetadata?.updatedAt||"No informado";
   cut.textContent=updatedAt;
-  if(/^\\d{4}-\\d{2}-\\d{2}$/.test(updatedAt))cut.setAttribute("datetime",updatedAt);
+  if(/^\d{4}-\d{2}-\d{2}$/.test(updatedAt))cut.setAttribute("datetime",updatedAt);
 }
 function renderInvestmentFinder(){
   const root=document.getElementById("investment-grid");
