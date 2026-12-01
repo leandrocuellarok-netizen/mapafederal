@@ -19,7 +19,7 @@ const build = vm.runInNewContext("(" + page.slice(buildStart, buildEnd) + ")");
 const summary = build(catalog.opportunities);
 
 assert.equal(summary.total, 185);
-assert.equal(build([...catalog.opportunities, catalog.opportunities[0]]undefined "Un ID repetido no debe inflar el resumen.");
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]]).total, 185, "Un ID repetido no debe inflar el resumen.");
 assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   announced: 159,
   approved: 5,
