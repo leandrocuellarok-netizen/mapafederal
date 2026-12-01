@@ -79,7 +79,7 @@ assert.match(record.description, /Resolución 2027\/2026/);
 const filterStart = page.indexOf("function filterInvestmentOpportunities(records,filters){");
 const filterEnd = page.indexOf("\nfunction investmentStageLabel", filterStart);
 assert.ok(filterStart >= 0 && filterEnd > filterStart, "Debe existir el filtro federal de oportunidades.");
-const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es").trim();
+const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es").trim();
 const filter = vm.runInNewContext("(" + page.slice(filterStart, filterEnd) + ")", { normalizeText });
 const filters = {
   query: "San Matías",
@@ -113,8 +113,8 @@ assert.equal(table.rows[0][col("Fecha de verificación")], "2026-11-30");
 assert.ok(page.includes('id="investment-total-count">184</strong>'));
 assert.ok(page.includes('document.getElementById("investment-total-count").textContent=investmentOpportunities.length'));
 assert.ok(page.includes("const jurisdiction=opportunity.jurisdictionLabel||(opportunity.scope===\"national\"?\"Nacional\":(opportunity.jurisdiction||\"No informada\"));"));
-const inline = [...page.matchAll(/<script([^>]*)>([\\s\\S]*?)<\\/script>/gi)]
-  .filter(match => !/application\\/ld\\+json/.test(match[1]) && !/src=/.test(match[1]))
+const inline = [...page.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
+  .filter(match => !/application\/ld\+json/.test(match[1]) && !/src=/.test(match[1]))
   .map(match => match[2]);
 for (const code of inline) new Function(code);
 
