@@ -28,9 +28,9 @@ assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
 });
 assert.equal(summary.otherStages, 9);
 assert.deepEqual(JSON.parse(JSON.stringify(summary.availability)), {
-  open: 113,
+  open: 112,
   unknown: 63,
-  closed: 10,
+  closed: 11,
   expired: 0
 });
 assert.equal(Object.values(summary.stages).reduce((sum, value) => sum + value, 0) + summary.otherStages, summary.total);

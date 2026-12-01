@@ -1015,15 +1015,15 @@
       "sector": "Infraestructura vial / obra pública / transporte / seguridad vial",
       "jurisdiction": "Buenos Aires",
       "location": "Tramo Mar de Ajó–Pinamar, lotes 1 y 2; partidos de La Costa, General Lavalle, Pinamar y General Madariaga, Provincia de Buenos Aires",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
-      "period": "Prórroga: presentación física de ofertas hasta el 01/12/2026 a las 10:00; apertura a las 10:30 en Av. 122 N.º 825, La Plata. La publicación no informa presupuesto.",
-      "description": "Licitación Pública Internacional 1/2026 BID para construir la Autovía Ruta Provincial 11 entre Mar de Ajó y Pinamar, en dos lotes de 24,75 km y 22,46 km. La edición 30370 del 27/11/2026 vuelve a publicar la prórroga y confirma la recepción física de ofertas hasta el 01/12/2026 a las 10:00 y la apertura a las 10:30. No publica presupuesto.",
+      "period": "Recepción física de ofertas hasta el 01/12/2026 a las 10:00; plazo vencido al corte 10:03 ART. Apertura programada a las 10:30 en Av. 122 N.º 825, La Plata. Resultado no verificado. La publicación no informa presupuesto.",
+      "description": "Licitación Pública Internacional 1/2026 BID para construir la Autovía Ruta Provincial 11 entre Mar de Ajó y Pinamar, en dos lotes de 24,75 km y 22,46 km. La recepción física de ofertas cerró el 01/12/2026 a las 10:00; la apertura estaba programada para las 10:30. No se verificaron acta de apertura, oferentes, adjudicación, contrato ni ejecución. La publicación no informa presupuesto.",
       "territorialRelevance": "Proyecto vial de alcance provincial, relevante para constructoras, ingeniería, seguridad vial, movimiento de suelos y proveedores de infraestructura. Afecta el corredor atlántico; no corresponde a Escobar.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-29",
-        "scope": "BOPBA edición 30370, sección oficial, página 106. La publicación del 27/11 confirma la prórroga: recepción física hasta 01/12/2026 10:00 y apertura 10:30 en Av. 122 N.º 825, La Plata; tramo, lotes y jurisdicciones coinciden con el aviso anterior. No se revisó el pliego completo ni se verificaron presupuesto, oferentes, adjudicación o ejecución."
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30370, sección oficial, página 106. Verificado el 01/12/2026 a las 10:03 ART: recepción física hasta las 10:00 y apertura prevista a las 10:30 en Av. 122 N.º 825, La Plata; el plazo de presentación ya transcurrió. El estado closed se refiere exclusivamente al cierre de recepción de ofertas. No se verificaron acta de apertura, oferentes, adjudicación, contrato ni ejecución."
       },
       "territorialClassification": {
         "province": "Buenos Aires",
@@ -3235,7 +3235,7 @@
       "jurisdiction": "Partido de Malvinas Argentinas, Provincia de Buenos Aires",
       "location": "Partido de Malvinas Argentinas, Provincia de Buenos Aires",
       "stage": "announced",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": {
         "value": 1282839360,
         "currency": "ARS",
@@ -3246,13 +3246,13 @@
       "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Malvinas Argentinas",
       "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14523/descargar",
       "sourcePublishedAt": "2026-11-20",
-      "period": "Segundo llamado. Vista y consultas: 25/11/2026, 09:00–14:00, Dirección de Compras, Av. Pte. Perón 4276, 3º piso. Adquisición de pliegos: 26 y 27/11/2026, 09:00–14:00, misma sede. Recepción de ofertas hasta 30/11/2026 a las 11:00; apertura 30/11/2026 a las 12:00. Valor del pliego ARS 1.300.000. Decreto 4564/2026; expediente 4132-05337/2026.",
+      "period": "Segundo llamado. Vista y consultas: 25/11/2026, 09:00–14:00, Dirección de Compras, Av. Pte. Perón 4276, 3º piso. Adquisición de pliegos: 26 y 27/11/2026, 09:00–14:00, misma sede. Recepción de ofertas hasta 30/11/2026 a las 11:00; apertura prevista 30/11/2026 a las 12:00. Control al 01/12/2026: plazo de recepción vencido; acta y resultado no verificados. Valor del pliego ARS 1.300.000. Decreto 4564/2026; expediente 4132-05337/2026.",
       "description": "Provisión de seis pórticos metálicos de aproximadamente 24 metros de luz para la puesta en valor e identificación de los principales accesos al Partido de Malvinas Argentinas. Presupuesto oficial ARS 1.282.839.360. No se presume adjudicación ni ejecución.",
       "territorialRelevance": "Oportunidad para metalúrgicas, fabricantes de estructuras, ingeniería, montaje y contratistas de obra pública del norte y noroeste del GBA. Confirmar especificaciones, garantías y requisitos del segundo llamado.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Verificado en el Boletín Oficial bonaerense, edición 30366, sección oficial, página 80. Se comprobaron segundo llamado, objeto, cantidad y dimensión aproximada, presupuesto, valor del pliego, consulta, adquisición, recepción, apertura, sede, decreto y expediente. No se revisó el pliego completo ni se verificaron oferentes, adjudicación o ejecución."
+        "checkedAt": "2026-12-01",
+        "scope": "Verificado en el Boletín Oficial bonaerense, edición 30366, sección oficial, página 80; revisión de vigencia al 01/12/2026. Se comprobaron segundo llamado, objeto, presupuesto, valor del pliego, consulta, adquisición, recepción de ofertas hasta el 30/11/2026 a las 11:00 y apertura prevista a las 12:00. La recepción de ofertas ya venció. El estado closed se refiere solo al cierre de presentación; no se obtuvo el acta de apertura ni se verificaron oferentes, adjudicación, contrato o ejecución."
       },
       "territorialClassification": {
         "province": "Buenos Aires",
@@ -3277,7 +3277,7 @@
       "jurisdiction": "Partido de Presidente Perón, Provincia de Buenos Aires",
       "location": "Guernica, Partido de Presidente Perón, Provincia de Buenos Aires",
       "stage": "announced",
-      "opportunityStatus": "open",
+      "opportunityStatus": "unknown",
       "amount": {
         "value": 124000000,
         "currency": "ARS",
@@ -3288,13 +3288,13 @@
       "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Presidente Perón",
       "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14523/descargar",
       "sourcePublishedAt": "2026-11-20",
-      "period": "Venta de pliegos hasta el 25/11/2026 de 08:00 a 13:00 en Dirección de Compras, Crisólogo Larralde 241, Guernica; consultas en la misma dirección de 08:00 a 14:00. Presentación de ofertas hasta el 26/11/2026 a las 09:00; apertura 26/11/2026 a las 10:00. Valor del pliego ARS 119.400. Expediente 004128-2026-146499-I.",
+      "period": "Venta de pliegos hasta el 25/11/2026 de 08:00 a 13:00 en Dirección de Compras, Crisólogo Larralde 241, Guernica; consultas en la misma dirección de 08:00 a 14:00. Presentación de ofertas hasta el 26/11/2026 a las 09:00; apertura prevista 26/11/2026 a las 10:00. Al 01/12/2026 no se verificaron prórroga ni resultado. Valor del pliego ARS 119.400. Expediente 004128-2026-146499-I.",
       "description": "Contratación del servicio de recolección de residuos para toda el área del distrito de Presidente Perón. Presupuesto oficial ARS 124.000.000 y valor del pliego ARS 119.400. La venta del pliego finaliza el 25/11; la recepción de ofertas vence el 26/11 a las 09:00.",
       "territorialRelevance": "Oportunidad de servicios ambientales y logística urbana para operadores con capacidad de recolección, flota y gestión de residuos. El plazo es inmediato y debe verificarse la documentación completa.",
       "verification": {
-        "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Verificado en el Boletín Oficial bonaerense, edición 30366, sección oficial, página 81. Se comprobaron objeto, presupuesto, valor del pliego, venta, consultas, fecha y hora límite de presentación, apertura, sede y expediente. No se revisó el pliego completo ni se verificaron ofertas, adjudicación o ejecución."
+        "status": "outdated",
+        "checkedAt": "2026-12-01",
+        "scope": "Revisión al 01/12/2026 del aviso publicado en BOPBA edición 30366, sección oficial, página 81. El aviso fijó presentación de ofertas hasta el 26/11/2026 a las 09:00 y apertura prevista a las 10:00. No se verificó prórroga, acta de apertura, ofertas ni adjudicación. Se conserva disponibilidad desconocida y verificación desactualizada; no se infiere cierre contractual ni adjudicación."
       },
       "territorialClassification": {
         "province": "Buenos Aires",

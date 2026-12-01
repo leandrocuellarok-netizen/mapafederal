@@ -125,23 +125,31 @@
       "validFrom": "2026-11-25",
       "validUntil": "2026-12-01",
       "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Dirección de Vialidad",
-      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14528/ver",
-      "sourcePublishedAt": "2026-11-25",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14533/ver",
+      "sourcePublishedAt": "2026-11-27",
       "id": "buenos-aires-direccion-vialidad-lpi-1-2026-bid-autovia-ruta-11-mar-de-ajo-pinamar",
       "name": "Provincia de Buenos Aires — LPI 1/2026 BID: Autovía Ruta Provincial 11, tramo Mar de Ajó–Pinamar",
       "sector": "Infraestructura vial / obra pública / transporte / seguridad vial",
       "jurisdiction": "Buenos Aires",
       "location": "Tramo Mar de Ajó–Pinamar, lotes 1 y 2; partidos de La Costa, General Lavalle, Pinamar y General Madariaga, Provincia de Buenos Aires",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
-      "period": "Prórroga: presentación física de ofertas hasta el 01/12/2026 a las 10:00; apertura a las 10:30 en Av. 122 N.º 825, La Plata. La publicación no informa presupuesto.",
-      "description": "Licitación Pública Internacional 1/2026 BID para construir la Autovía Ruta Provincial 11 entre Mar de Ajó y Pinamar, en dos lotes de 24,75 km y 22,46 km. La edición 25/11 confirma la prórroga de recepción y apertura al 01/12/2026; no publica presupuesto en este aviso.",
+      "period": "Recepción física de ofertas hasta el 01/12/2026 a las 10:00; plazo vencido al corte 10:03 ART. Apertura programada a las 10:30 en Av. 122 N.º 825, La Plata. Resultado no verificado. La publicación no informa presupuesto.",
+      "description": "Licitación Pública Internacional 1/2026 BID para construir la Autovía Ruta Provincial 11 entre Mar de Ajó y Pinamar, en dos lotes de 24,75 km y 22,46 km. La recepción física de ofertas cerró el 01/12/2026 a las 10:00; la apertura estaba programada para las 10:30. No se verificaron acta de apertura, oferentes, adjudicación, contrato ni ejecución. La publicación no informa presupuesto.",
       "territorialRelevance": "Proyecto vial de alcance provincial, relevante para constructoras, ingeniería, seguridad vial, movimiento de suelos y proveedores de infraestructura. Afecta el corredor atlántico; no corresponde a Escobar.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "BOPBA edición 30368, sección oficial, página 37. Se verificaron tramo, lotes, jurisdicciones, Préstamo BID 5418/OC-AR y nueva fecha/hora de recepción y apertura. No se revisó el pliego completo ni se verificaron presupuesto, oferentes, adjudicación o ejecución."
-      }
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30370, sección oficial, página 106. Verificado el 01/12/2026 a las 10:03 ART: recepción física hasta las 10:00 y apertura prevista a las 10:30 en Av. 122 N.º 825, La Plata; el plazo de presentación ya transcurrió. El estado closed se refiere exclusivamente al cierre de recepción de ofertas. No se verificaron acta de apertura, oferentes, adjudicación, contrato ni ejecución."
+      },
+      "relatedSources": [
+        {
+          "label": "Publicación anterior de la prórroga — BOPBA edición 30368, 25/11/2026",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14528/ver",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "sourcePublishedAt": "2026-11-25"
+        }
+      ]
     },
     {
       "recordType": "tender",
