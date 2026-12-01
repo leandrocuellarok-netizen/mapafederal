@@ -38,11 +38,10 @@ La ficha del CSV oficial informa su actualización de noviembre de 2026, pero la
 ## Commits, workflow y Pages
 
 - Rama de trabajo: `automation/ia-finder-electoral-provenance-20261130-2200`.
-- Commits de rama:
-  - `data/pba-territories.json`: `288e016670f294622f9088856110f0a6d6516f52`
-  - `investment-finder/index.html`: `c8da09537d64fd245466f54fcc985c7c64a99570`
-  - `tests/pba-municipal-coverage.test.js`: `8c6c42820e8b60303c485ffdbda442e09bda6eac`
-- Pull request, SHA final de integración, ejecución del workflow y job de Pages: pendientes de la revisión e integración.
+- La rama contiene ocho commits secuenciales de actualización de archivos; SHA de cabeza antes de integrar: `ea4ebf4069fb1eab9ed50b7dcb490d56d0452c9b`.
+- Pull request: https://github.com/leandrocuellarok-netizen/mapafederal/pull/103
+- SHA de integración, ejecución del workflow y job de Pages: pendientes de la integración.
+- Workflow exacto: `.github/workflows/static.yml`, `Deploy static content to Pages`. El test de regresión está incluido en el job `validate` existente.
 - URL objetivo: https://leandrocuellarok-netizen.github.io/mapafederal/investment-finder/
 - Verificación HTTP independiente de la página publicada: pendiente; no se afirmará despliegue hasta comprobar el resultado de Pages.
 
