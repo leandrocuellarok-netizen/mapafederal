@@ -269,7 +269,7 @@
       "value": 60,
       "unit": "empresas",
       "qualifier": "reported",
-      "note": "Antecedente del anuncio inicial del 11/11/2026: 60 empresas compradoras previstas. La actualización oficial del 01/12 informa 56; se conserva el dato anterior por trazabilidad, sin sumarlo ni interpretarlo como asistencia.",
+      "note": "Antecedente del anuncio inicial del 11/11/2026: 60 empresas compradoras previstas. La actualización oficial del 01/12 informa 56; se conserva el dato anterior por trazabilidad. No confirma asistencia efectiva ni publica la nómina individual.",
       "sourceId": "second-round-announcement-2026-11-11"
     },
     {
@@ -278,7 +278,7 @@
       "value": 2000,
       "unit": "proveedores",
       "qualifier": "more_than",
-      "note": "Antecedente del anuncio inicial del 11/11/2026: más de 2.000 proveedoras previstas. La actualización oficial del 01/12 informa 2.800 empresas y PyMEs proveedoras; se conserva el dato anterior por trazabilidad, sin sumarlo ni interpretarlo como asistencia.",
+      "note": "Antecedente del anuncio inicial del 11/11/2026: más de 2.000 proveedoras previstas. La actualización oficial del 01/12 informa 2.800 empresas y PyMEs proveedoras; se conserva el dato anterior por trazabilidad. No es un registro de inscripciones ni de asistentes confirmados.",
       "sourceId": "second-round-announcement-2026-11-11"
     },
     {

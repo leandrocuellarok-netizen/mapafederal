@@ -98,8 +98,8 @@ assert.throws(()=>api.validate(unlinkedProgram),/Programa técnico sin fuente/);
 for(const phrase of ["Próximo encuentro","Fecha programada transcurrida; resultado no verificado","Fecha límite hoy (inclusive)","Inscripción cerrada","Plazo finalizado","Consultar portal oficial ↗","Empresas compradoras anunciadas","Proveedores convocados","Agenda y sede oficial","Acreditaciones","Jornada general","Ver agenda oficial ↗","Fuente oficial · fecha de publicación no informada · consultada","Charlas técnicas · programa oficial","Ver programa técnico oficial ↗","RIGI-TEC","Instrumentos mercado de capitales","Energía PyME: cómo ser parte de la cadena de valor YPF","Caso articulación proveedores Parque Eólico Olavarría","Programa técnico oficial consultado el 01/12/2026. Los horarios y participantes se reproducen tal como figuran en Argentina.gob.ar. No acredita realización efectiva ni disponibilidad de inscripción.",
 "Empresas compradoras anunciadas (11/11)",
 "Proveedores convocados (11/11)",
-"Antecedente del anuncio inicial del 11/11/2026: 60 empresas compradoras previstas. La actualización oficial del 01/12 informa 56; se conserva el dato anterior por trazabilidad, sin sumarlo ni interpretarlo como asistencia.",
-"Antecedente del anuncio inicial del 11/11/2026: más de 2.000 proveedoras previstas. La actualización oficial del 01/12 informa 2.800 empresas y PyMEs proveedoras; se conserva el dato anterior por trazabilidad, sin sumarlo ni interpretarlo como asistencia.",
+"Antecedente del anuncio inicial del 11/11/2026: 60 empresas compradoras previstas. La actualización oficial del 01/12 informa 56; se conserva el dato anterior por trazabilidad. No confirma asistencia efectiva ni publica la nómina individual.",
+"Antecedente del anuncio inicial del 11/11/2026: más de 2.000 proveedoras previstas. La actualización oficial del 01/12 informa 2.800 empresas y PyMEs proveedoras; se conserva el dato anterior por trazabilidad. No es un registro de inscripciones ni de asistentes confirmados.",
 "Empresas compradoras informadas (01/12)",
 "Empresas y PyMEs proveedoras informadas (01/12)",
 "Mesas de negocios y networking anunciadas",
@@ -143,9 +143,9 @@ assert.match(rendered,/17:30/);
 assert.match(rendered,/Hipódromo de San Isidro/);
 assert.match(rendered,/60/);
 assert.match(rendered,/56/);
-assert.match(rendered,/2\\.800/);
+assert.match(rendered,/2\.800/);
 assert.match(rendered,/120/);
-assert.match(rendered,/14\\.145/);
+assert.match(rendered,/14\.145/);
 assert.match(rendered,/57%/);
 const collectLinks=node=>[...(node.tagName==="a"?[node]:[]),...node.children.flatMap(collectLinks)];
 assert.ok(collectLinks(root).some(link=>link.href===data.sources.find(item=>item.id===event.registration.sourceId).sourceUrl));
