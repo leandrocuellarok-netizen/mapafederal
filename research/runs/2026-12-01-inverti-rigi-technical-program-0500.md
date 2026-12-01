@@ -1,0 +1,26 @@
+# Invertí en Argentina — programa técnico oficial de la Segunda Ronda RIGI
+
+- Inicio de ejecución: 2026-12-01 05:00 ART.
+- Sección principal: `nodos-estrategicos/`; `investment-finder/` permanece sin cambios.
+- Repositorio: `leandrocuellarok-netizen/mapafederal`.
+- HEAD de `main` inspeccionado antes de escribir: `dfea0078d084cfb07b7089ce39a7d615226222cf`.
+- Commits recientes revisados: `dfea007`, `053d713`, `c0ec7a6`, `99270e0` y `86b5639`.
+- Archivos inspeccionados: `nodos-estrategicos/index.html`, `assets/rigi-supplier-ecosystem.js`, `data/rigi-supplier-ecosystem-2026.json`, `assets/i18n.js`, `tests/rigi-supplier-ecosystem.test.js` y `.github/workflows/static.yml`.
+- Catálogo previo: 3 secciones, 17 métricas y 5 fuentes. La segunda Ronda RIGI tenía agenda general y sede, pero no exponía el programa técnico de las charlas.
+- Mejora principal: incorporación del programa oficial de 14 charlas técnicas del 02/12/2026, con horarios y participantes publicados por Argentina.gob.ar; renderizado responsive, orden cronológico, hora semántica y enlace a la fuente.
+- Fuentes primarias consultadas el 01/12/2026:
+  - Agenda general y sede: https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/agenda-ronda-de-negocios-rigi-san-isidro-buenos-aires
+  - Programa de charlas técnicas: https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/agenda-ronda-de-negocios-rigi-san-isidro-buenos-aires/charlas
+  - Portal oficial y estado de inscripción: https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/ronda-de-negocios-rigi
+  - Anuncio oficial del 11/11/2026: https://www.argentina.gob.ar/noticias/ya-esta-abierta-la-inscripcion-para-la-segunda-ronda-de-negocios-rigi-con-foco-en
+- Programa agregado: 14 sesiones, de 10:00 a 17:30; incluye YPF, Parque Eólico Olavarría, proveedores RIGI, KIT 4.0, VUCE, acreditación, innovación industrial, estándares, operaciones hidrocarburíferas y soldadura/ensayos no destructivos.
+- Estado de inscripción actualizado al 01/12/2026: el portal oficial indica que la inscripción de proveedores y compradores está cerrada. El anuncio fijó el 30/11 inclusive como límite para asistencia a charlas, paneles y networking; ese plazo ya transcurrió. No se publica nómina de asistentes confirmados.
+- Las cifras del anuncio del 11/11 (60 compradoras, más de 2.000 proveedoras, 14 proyectos aprobados y 13 en evaluación) se conservaron con fecha de corte; no se presentan como asistencia efectiva, contratos, desembolsos ni padrón actualizado.
+- Trazabilidad prevista: 3 secciones, 17 métricas y 7 fuentes; IDs y URLs únicos. Agenda, programa e inscripción verificados el 01/12/2026; las páginas no informan fecha de publicación.
+- Pruebas: JSON parseado; sintaxis JS/i18n; validación de fuentes HTTPS, IDs, fechas y enlaces; sesiones únicas, completas y ordenadas; renderizado y estados de inscripción.
+- Archivos funcionales modificados: `data/rigi-supplier-ecosystem-2026.json`, `assets/rigi-supplier-ecosystem.js`, `tests/rigi-supplier-ecosystem.test.js`, `nodos-estrategicos/index.html`, `assets/i18n.js`.
+- Workflow exacto inspeccionado: `.github/workflows/static.yml`, `Deploy static content to Pages`; job `validate` ejecuta `node tests/rigi-supplier-ecosystem.test.js`; job `deploy` depende de validate y usa `actions/upload-pages-artifact@v3` y `actions/deploy-pages@v5`.
+- SHA funcional, PR, workflow y Pages: se completarán al integrar y verificar la ejecución.
+- Brechas: no se verificaron asistentes, empresas compradoras presentes, reuniones realizadas, contratos, cupos, realización de charlas ni resultados comerciales. No se habilitó inscripción ni se contactó a terceros.
+- Fuera de alcance: no se modificó `investment-finder/`, los catálogos PBA, otros módulos de `nodos-estrategicos/` ni la automatización pausada del mapa nacional.
+- Automatización anterior del mapa nacional: permanece pausada y sin cambios.
