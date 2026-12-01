@@ -72,7 +72,7 @@ for (const fragment of [
 const availabilityHtml = nodes.get("investment-executive-availability").innerHTML;
 for (const fragment of [
   "Disponibilidad de oportunidad, separada de la etapa del proyecto:",
-  "113", "Abiertas según fuente", "61", "Disponibilidad no confirmada",
+  "113", "Abiertas según fuente", "62", "Disponibilidad no confirmada",
   "10", "Cerradas", "0", "Vencidas"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad: " + fragment);
 assert.equal(nodes.get("investment-executive-cut").textContent, "2026-11-30");
