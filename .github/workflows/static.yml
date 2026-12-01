@@ -1739,6 +1739,9 @@ jobs:
       - name: Test IA Finder General Alvarado coastal public-works tender
         run: node tests/pba-general-alvarado-lp6-2026.test.js
 
+      - name: Test IA Finder OPISU Salliqueló sports facility tender and bidder eligibility
+        run: node tests/pba-salliquelo-opisu-polideportivo.test.js
+
       - name: Test IA Finder San Isidro concrete supply tender
         run: node tests/pba-san-isidro-concrete-tender.test.js
       - name: Test IA Finder Alberti potable-water public-works tender
