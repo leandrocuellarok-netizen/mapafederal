@@ -57,3 +57,12 @@ Se mantienen en cada prueba la igualdad entre el contador y la longitud real, la
 ## Alcance preservado
 
 No se modificó `nodos-estrategicos/`. La automatización anterior del mapa nacional permanece pausada y sin cambios.
+
+
+## Addendum de validación — 08:35 ART
+
+- Workflow de corrección de expectativas `46637621969`: el job `validate` avanzó y aprobó los seis tests afectados por el conteo antiguo, incluidos Berisso, San Isidro, Alberti, becas BBI27, BOPBA 30370 y el test municipal BOPBA 30371.
+- El mismo workflow falló luego en `Test IA Finder BOPBA 30371 expanded procurement and BID consultancy`. La aserción señaló que la descripción de la expresión de interés BID 4427/OC-AR no explicitaba que el presupuesto era de consultoría y no de ejecución de las obras. El período y la relevancia territorial ya lo aclaraban; se reforzó también la descripción para que la distinción quede visible en la ficha.
+- Se añadió a la descripción de `pba-bid-4427-consultoria-plan-director-arroyo-don-mario` la precisión de que el presupuesto corresponde exclusivamente a consultoría y que no se trata de una licitación de construcción. No se cambió monto, plazo, estado, fuente, jurisdicción ni clasificación.
+- El job `deploy` del workflow `46637621969` fue omitido por la falla de validación. El siguiente workflow debe aprobar antes de considerar publicada la corrección.
+- SHA de la corrección de expectativas: `cd293ec0b7c26a9aedb08e711e119f5126a82dd0`. SHA de esta corrección de contenido, workflow y Pages: pendiente.
