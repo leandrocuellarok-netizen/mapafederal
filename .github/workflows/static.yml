@@ -1736,6 +1736,8 @@ jobs:
 
       - name: Test IA Finder Berisso digital public-works tender
         run: node tests/pba-berisso-digital-tender.test.js
+      - name: Test IA Finder General Alvarado coastal public-works tender
+        run: node tests/pba-general-alvarado-lp6-2026.test.js
 
       - name: Test IA Finder San Isidro concrete supply tender
         run: node tests/pba-san-isidro-concrete-tender.test.js
