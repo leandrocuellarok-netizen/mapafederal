@@ -51,7 +51,7 @@ assert.match(data.metrics.find(item=>item.id==="jurisdictions-with-suppliers").n
 assert.match(data.metrics.find(item=>item.id==="second-round-buyers-announced").note,/no confirma asistencia efectiva/i);
 assert.match(data.metrics.find(item=>item.id==="second-round-suppliers-announced").note,/no es un registro de inscripciones/i);
 assert.match(data.sources.find(item=>item.id==="pre-round-announcement-2026-09-18").scope,/no detalla metodología/i);
-assert.match(data.sources.find(item=>item.id==="second-round-announcement-2026-11-11").scope,/no es un padrón actualizado/i);
+assert.match(data.sources.find(item=>item.id==="second-round-announcement-2026-11-11").scope,/no un padrón actualizado/i);
 assert.match(data.sources.find(item=>item.id==="second-round-agenda-2026-12-01").scope,/no acredita que las actividades se hayan realizado/i);
 assert.match(data.sources.find(item=>item.id==="second-round-technical-program-2026-12-01").scope,/14 charlas técnicas/i);
 assert.match(data.sources.find(item=>item.id==="second-round-registration-status-2026-12-01").scope,/inscripción de proveedores y compradores está cerrada/i);
