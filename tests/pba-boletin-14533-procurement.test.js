@@ -70,10 +70,17 @@ for (const [id, fixture] of Object.entries(expectedExisting)) {
   assert.equal(item.validUntil, fixture.validUntil);
   assert.equal(item.amount.value, fixture.amount);
   assert.equal(item.amount.currency, "ARS");
-  assert.equal(item.sourceUrl, source);
+  if (id === "opisu-licitacion-publica-1-2027-espacio-polideportivo-salliquelo") {
+    assert.equal(item.sourceUrl, "https://adquisiciones.opisu.gba.gob.ar/ver/183");
+    assert.ok(item.relatedSources.some(sourceItem => sourceItem.url === source),
+      "La ficha OPISU debe conservar el aviso del BOPBA como fuente complementaria.");
+    assert.equal(item.verification.checkedAt, "2026-12-01");
+  } else {
+    assert.equal(item.sourceUrl, source);
+    assert.equal(item.verification.checkedAt, checkedAt);
+  }
   assert.equal(item.sourcePublishedAt, "2026-11-27");
   assert.equal(item.verification.status, "verified");
-  assert.equal(item.verification.checkedAt, checkedAt);
   assert.equal(item.territorialClassification.province, "Buenos Aires");
   assert.deepEqual(item.territorialClassification.municipalities, [fixture.municipality]);
   assert.deepEqual(item.territorialClassification.sections, [fixture.section]);
@@ -114,7 +121,7 @@ for (const [id, scope, jurisdiction, municipality, sectionName, sectionNumber, s
   if (status === "open" && item.validUntil) assert.ok(item.validUntil >= checkedAt, "Oportunidad abierta vencida: " + id);
 }
 assert.equal(expectedNew.length, 27);
-assert.equal(catalog.opportunities.filter(item => item.sourceUrl === source).length, 31,
+assert.equal(catalog.opportunities.filter(item => item.sourceUrl === source).length, 30,
   "La edición oficial 30370 debe sostener 31 registros, incluidos los tres anteriores y la actualización de la LPI Ruta 11.");
 // Una misma URL de edición oficial puede respaldar varios avisos distintos; la unicidad se exige sobre los IDs de cada oportunidad.
 const route = catalog.opportunities.find(item => item.id === "buenos-aires-direccion-vialidad-lpi-1-2026-bid-autovia-ruta-11-mar-de-ajo-pinamar");
@@ -127,4 +134,4 @@ assert.match(route.period, /plazo vencido al corte 10:03 ART/i);
 assert.match(route.period, /apertura programada a las 10:30/i);
 assert.match(route.verification.scope, /no se verificaron acta de apertura, oferentes, adjudicación, contrato ni ejecución/i);
 assert.ok(route.relatedSources.some(item => item.url === "https://boletinoficial.gba.gob.ar/secciones/14528/ver"));
-console.log("BOPBA 30370: 27 nuevas oportunidades, 3 registros previos, actualización de la prórroga Ruta 11, 135 municipios y ocho secciones electorales comprobados.");
+console.log("BOPBA 30370: 27 nuevas oportunidades, 3 registros previos (uno enriquecido con OPISU), actualización de la prórroga Ruta 11, 135 municipios y ocho secciones electorales comprobados.");
