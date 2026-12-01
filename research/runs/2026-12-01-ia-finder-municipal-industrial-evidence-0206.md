@@ -19,9 +19,11 @@
 - Archivos funcionales modificados: `data/pba-industrial-intelligence.json`, `investment-finder/index.html`, `tests/pba-industrial-intelligence.test.js`.
 - Archivos ajenos: ninguno. No se modificaron `nodos-estrategicos/`, el directorio de municipios ni otros módulos.
 - Pruebas añadidas: esquema v2; IDs/URLs de fuentes únicos; fechas ISO; estados permitidos; referencias de fuente; coherencia de código/sección electoral; disponibilidad no confirmada; renderizado responsive; escape HTML y rechazo de URLs no HTTPS.
-- Validación local previa: pendiente de CI de GitHub Actions tras integrar el PR.
-- SHA funcional: pendiente de merge.
-- Workflow exacto: `.github/workflows/static.yml`, `Deploy static content to Pages`; run y jobs pendientes.
-- GitHub Pages: la última ejecución inspeccionada fue `46575549829`, con jobs `validate=success` y `deploy=success` para HEAD anterior. La consulta HTTP independiente de la URL publicada no estuvo disponible; no se afirma verificación del HTML servido.
+- Validación: la primera ejecución `46581547485` falló únicamente por una diferencia literal entre la nota del catálogo y el texto esperado por el test. Se corrigió la redacción de la nota sin alterar los datos; la ejecución final `46581642528` terminó con `validate=success` y `deploy=success`.
+- PR funcional: [#110](https://github.com/leandrocuellarok-netizen/mapafederal/pull/110), integrado mediante squash. Commit de integración: `ad0f3d97d9ae1fb0291f6efda58ffe28515de6e3`; commit de corrección: `f72cdcfc76fd35ceed09dc17d9c213ee03cd323b` (HEAD de `main` al validar la mejora).
+- Workflow exacto: `.github/workflows/static.yml`, `Deploy static content to Pages`, run [46581642528](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46581642528). Job `validate` ID `142417394183`: success, incluido `Check inline JavaScript syntax` y `Test IA Finder industrial intelligence and Arriba Parques`. Job `deploy` ID `142417535818`: success, incluidos `Setup Pages`, `Upload artifact` y `Deploy to GitHub Pages`.
+- URL de entorno informada por el job: `https://leandrocuellarok-netizen.github.io/mapafederal/`; ruta del módulo: `https://leandrocuellarok-netizen.github.io/mapafederal/investment-finder/`. El verificador HTTP externo no pudo recuperar la ruta exacta; se confirma el resultado exitoso del job de Pages, pero no se afirma una comprobación independiente del HTML servido.
 - Brechas: no hay padrón nominal completo de los 202 agrupamientos ni evidencia suficiente para asignar parques a los otros municipios. No se infiere disponibilidad comercial de suelo, cantidad de empresas, empleo ni servicios. El estado operativo de San Vicente se atribuye al texto de la ordenanza, no a inspección física actual.
 - Automatización anterior del mapa nacional: permanece pausada, sin reanudación ni cambios de alcance.
+
+- Cierre de ejecución: 2026-12-01 02:16 ART. La bitácora se actualiza después de la validación funcional; el commit documental dispara una ejecución adicional del workflow que se inspeccionará por separado.
