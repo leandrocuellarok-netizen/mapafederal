@@ -1,11 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "province": "Provincia de Buenos Aires",
   "municipalityCount": 135,
   "electoralSectionCount": 8,
-  "description": "Directorio bonaerense organizado por sección electoral y municipio. Intendencia y signo político solo se completan con verificación documental vigente.",
+  "description": "Directorio de los 135 municipios bonaerenses organizado por las ocho secciones electorales. Cada ficha incorpora el código oficial de distrito y fuentes de verificación electoral; intendencia y signo político requieren comprobación independiente.",
   "sources": [
+    {
+      "id": "bop-13404-secciones-electorales-2025",
+      "name": "Boletín Oficial PBA — Tabla oficial de secciones electorales (7 de abril de 2025, páginas 52–55)",
+      "shortLabel": "Boletín Oficial PBA · tabla 07/04/2025",
+      "url": "https://boletinoficial.gba.gob.ar/secciones/13404/ver#page=55",
+      "publisher": "Boletín Oficial de la Provincia de Buenos Aires",
+      "publishedAt": "2025-04-07",
+      "checkedAt": "2026-12-01",
+      "verificationScope": "La tabla oficial identifica los códigos de los 135 distritos y los agrupa por sección electoral, incluida Capital/La Plata. Se usa exclusivamente para la correspondencia distrito–código–sección; las cifras de electores publicadas en 2025 no se presentan como actuales."
+    },
+    {
+      "id": "junta-electoral-escrutinio-definitivo-2025",
+      "name": "Junta Electoral PBA — Resolución de aprobación del escrutinio definitivo de las elecciones provinciales 2025",
+      "shortLabel": "Junta Electoral PBA · escrutinio 2025",
+      "url": "https://www.juntaelectoral.gba.gov.ar/docs/resolucion-aprueba-escrutinio-2025.pdf",
+      "publisher": "Junta Electoral de la Provincia de Buenos Aires",
+      "publishedAt": "2025-09-26",
+      "checkedAt": "2026-12-01",
+      "verificationScope": "Resolución firmada digitalmente el 26/09/2025. Aprueba las actas del escrutinio definitivo por sección electoral y orden alfabético de distritos; las actas identifican código de distrito y sección. Se usa como contraste electoral, no para inferir intendencias ni signos políticos."
+    },
     {
       "name": "Junta Electoral PBA — Boletín Oficial, 9 de abril de 2025, distritos y secciones electorales",
       "url": "https://boletinoficial.gba.gob.ar/secciones/13411/ver",
@@ -14,18 +34,18 @@
     {
       "name": "Datos Abiertos PBA — Secciones electorales, IDEBA / IGN",
       "url": "https://catalogo.datos.gba.gob.ar/dataset/secciones-electorales",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "publisher": "IDEBA / IGN",
       "releaseLabel": "Recurso CSV actualizado en noviembre de 2026",
-      "verificationScope": "Se verificaron la ficha oficial, el responsable IDEBA/IGN y la fecha de actualización del recurso. La vista previa y la descarga del CSV no estuvieron disponibles para cotejo fila por fila en esta ejecución; por eso no se modificó la asignación nominal de municipios.",
+      "verificationScope": "Ficha oficial consultada el 01/12/2026: el recurso CSV y XLSX se anuncia actualizado en noviembre de 2026 y el último cambio del recurso figura el 04/11/2026; responsable IDEBA/IGN y licencia CC BY 4.0. La descarga del CSV no estuvo disponible para cotejo fila por fila, por lo que no se utilizó para modificar la asignación nominal.",
       "resourceUpdatedAt": "2026-11-04"
     },
     {
       "name": "Junta Electoral PBA — Mapa provincial, distritos y secciones",
       "url": "https://www.juntaelectoral.gba.gov.ar/mapa-provincia-bsas.php",
       "publisher": "Junta Electoral de la Provincia de Buenos Aires",
-      "checkedAt": "2026-11-30",
-      "verificationScope": "Se verificó el portal institucional y sus accesos al mapa provincial y a las ocho secciones electorales. Esta consulta no sustituye el cotejo fila por fila del recurso CSV de IDEBA/IGN."
+      "checkedAt": "2026-12-01",
+      "verificationScope": "Portal institucional consultado el 01/12/2026; ofrece accesos al mapa provincial, listado de distritos y ocho secciones electorales. Se utiliza como referencia institucional, no como sustituto del cotejo nominal del Boletín Oficial y del escrutinio definitivo."
     }
   ],
   "sections": [
@@ -43,7 +63,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "016",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Escobar",
@@ -53,7 +78,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "035",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Las Heras",
@@ -63,7 +93,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "045",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Rodríguez",
@@ -73,7 +108,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "051",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General San Martín",
@@ -83,7 +123,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "052",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Hurlingham",
@@ -93,7 +138,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "134",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Ituzaingó",
@@ -103,7 +153,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "133",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "José C. Paz",
@@ -113,7 +168,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "129",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Luján",
@@ -123,7 +183,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "071",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Malvinas Argentinas",
@@ -133,7 +198,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "130",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Marcos Paz",
@@ -143,7 +213,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "075",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Mercedes",
@@ -153,7 +228,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "076",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Merlo",
@@ -163,7 +243,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "077",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Moreno",
@@ -173,7 +258,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "079",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Morón",
@@ -183,7 +273,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "080",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Navarro",
@@ -193,7 +288,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "081",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Pilar",
@@ -203,7 +303,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "089",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Fernando",
@@ -213,7 +318,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "105",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Isidro",
@@ -223,7 +333,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "106",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Miguel",
@@ -233,7 +348,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "053",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Suipacha",
@@ -243,7 +363,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "110",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Tigre",
@@ -253,7 +378,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "113",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Tres de Febrero",
@@ -263,7 +393,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "118",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Vicente López",
@@ -273,7 +408,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "122",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         }
       ]
     },
@@ -291,7 +431,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "009",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Arrecifes",
@@ -301,7 +446,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "010",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Capitán Sarmiento",
@@ -311,7 +461,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "018",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Carmen de Areco",
@@ -321,7 +476,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "021",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Colón",
@@ -331,7 +491,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "024",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Exaltación de la Cruz",
@@ -341,7 +506,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "037",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Pergamino",
@@ -351,7 +521,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "087",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Ramallo",
@@ -361,7 +536,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "093",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Rojas",
@@ -371,7 +551,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "096",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Salto",
@@ -381,7 +566,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "101",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Andrés de Giles",
@@ -391,7 +581,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "102",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Antonio de Areco",
@@ -401,7 +596,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "103",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Nicolás",
@@ -411,7 +611,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "107",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Pedro",
@@ -421,7 +626,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "108",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Zárate",
@@ -431,7 +641,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "125",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         }
       ]
     },
@@ -449,7 +664,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "003",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Avellaneda",
@@ -459,7 +679,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "004",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Berazategui",
@@ -469,7 +694,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "011",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Berisso",
@@ -479,7 +709,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "012",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Brandsen",
@@ -489,7 +724,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "015",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Cañuelas",
@@ -499,7 +739,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "017",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Ensenada",
@@ -509,7 +754,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "034",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Esteban Echeverría",
@@ -519,7 +769,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "036",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Florencio Varela",
@@ -529,7 +784,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "038",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "La Matanza",
@@ -539,7 +799,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "061",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Lanús",
@@ -549,7 +814,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "062",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Lobos",
@@ -559,7 +829,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "069",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Lomas de Zamora",
@@ -569,7 +844,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "070",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Magdalena",
@@ -579,7 +859,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "072",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Quilmes",
@@ -589,7 +874,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "092",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Vicente",
@@ -599,7 +889,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "109",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Presidente Perón",
@@ -609,7 +904,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "128",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Punta Indio",
@@ -619,7 +919,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "131",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Ezeiza",
@@ -629,7 +934,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "132",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         }
       ]
     },
@@ -647,7 +957,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "002",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Bragado",
@@ -657,7 +972,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "014",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Carlos Casares",
@@ -667,7 +987,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "019",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Carlos Tejedor",
@@ -677,7 +1002,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "020",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Chacabuco",
@@ -687,7 +1017,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "029",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Chivilcoy",
@@ -697,7 +1032,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "031",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Arenales",
@@ -707,7 +1047,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "041",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Pinto",
@@ -717,7 +1062,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "049",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Viamonte",
@@ -727,7 +1077,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "054",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Villegas",
@@ -737,7 +1092,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "055",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Hipólito Yrigoyen",
@@ -747,7 +1107,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "058",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Junín",
@@ -757,7 +1122,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "060",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Leandro N. Alem",
@@ -767,7 +1137,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "066",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Lincoln",
@@ -777,7 +1152,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "067",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Nueve de Julio",
@@ -787,7 +1167,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "083",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Pehuajó",
@@ -797,7 +1182,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "085",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Rivadavia",
@@ -807,7 +1197,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "095",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Trenque Lauquen",
@@ -817,7 +1212,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "115",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Florentino Ameghino",
@@ -827,7 +1227,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "127",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         }
       ]
     },
@@ -845,7 +1250,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "005",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Balcarce",
@@ -855,7 +1265,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "008",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Castelli",
@@ -865,7 +1280,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "023",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Chascomús",
@@ -875,7 +1295,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "030",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Dolores",
@@ -885,7 +1310,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "033",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Alvarado",
@@ -895,7 +1325,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "039",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Belgrano",
@@ -905,7 +1340,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "042",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Guido",
@@ -915,7 +1355,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "043",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Lavalle",
@@ -925,7 +1370,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "046",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Madariaga",
@@ -935,7 +1385,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "047",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Paz",
@@ -945,7 +1400,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "048",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Pueyrredón",
@@ -955,7 +1415,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "050",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Las Flores",
@@ -965,7 +1430,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "065",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Lobería",
@@ -975,7 +1445,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "068",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Maipú",
@@ -985,7 +1460,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "073",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Mar Chiquita",
@@ -995,7 +1475,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "074",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Monte",
@@ -1005,7 +1490,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "078",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Necochea",
@@ -1015,7 +1505,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "082",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Pila",
@@ -1025,7 +1520,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "088",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Pinamar",
@@ -1035,7 +1535,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "090",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Rauch",
@@ -1045,7 +1550,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "094",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "San Cayetano",
@@ -1055,7 +1565,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "104",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Tandil",
@@ -1065,7 +1580,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "111",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Tordillo",
@@ -1075,7 +1595,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "116",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "La Costa",
@@ -1085,7 +1610,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "119",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Villa Gesell",
@@ -1095,7 +1625,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "123",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Lezama",
@@ -1105,7 +1640,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "135",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         }
       ]
     },
@@ -1123,7 +1663,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "001",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Bahía Blanca",
@@ -1133,7 +1678,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "007",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Patagones",
@@ -1143,7 +1693,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "022",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Coronel Dorrego",
@@ -1153,7 +1708,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "025",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Coronel Pringles",
@@ -1163,7 +1723,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "026",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Coronel de Marina Leonardo Rosales",
@@ -1173,7 +1738,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "027",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Coronel Suárez",
@@ -1183,7 +1753,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "028",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Daireaux",
@@ -1193,7 +1768,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "032",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General La Madrid",
@@ -1203,7 +1783,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "044",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Adolfo Gonzales Chaves",
@@ -1213,7 +1798,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "056",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Guaminí",
@@ -1223,7 +1813,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "057",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Benito Juárez",
@@ -1233,7 +1828,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "059",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Laprida",
@@ -1243,7 +1843,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "064",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Pellegrini",
@@ -1253,7 +1858,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "086",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Puan",
@@ -1263,7 +1873,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "091",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Saavedra",
@@ -1273,7 +1888,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "098",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Salliqueló",
@@ -1283,7 +1903,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "100",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Tornquist",
@@ -1293,7 +1918,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "114",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Tres Arroyos",
@@ -1303,7 +1933,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "117",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Monte Hermoso",
@@ -1313,7 +1948,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "120",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Villarino",
@@ -1323,7 +1963,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "124",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Tres Lomas",
@@ -1333,7 +1978,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "126",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         }
       ]
     },
@@ -1351,7 +2001,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "006",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Bolívar",
@@ -1361,7 +2016,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "013",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "General Alvear",
@@ -1371,7 +2031,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "040",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Olavarría",
@@ -1381,7 +2046,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "084",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Roque Pérez",
@@ -1391,7 +2061,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "097",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Saladillo",
@@ -1401,7 +2076,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "099",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Tapalqué",
@@ -1411,7 +2091,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "112",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         },
         {
           "name": "Veinticinco de Mayo",
@@ -1421,7 +2106,12 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "121",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         }
       ]
     },
@@ -1439,9 +2129,23 @@
           "governmentPeriod": "2023-2027",
           "verificationStatus": "pending",
           "verifiedAt": null,
-          "sourceUrl": null
+          "sourceUrl": null,
+          "districtCode": "063",
+          "electoralSourceIds": [
+            "bop-13404-secciones-electorales-2025",
+            "junta-electoral-escrutinio-definitivo-2025"
+          ]
         }
       ]
     }
-  ]
+  ],
+  "electoralClassification": {
+    "status": "verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "bop-13404-secciones-electorales-2025",
+      "junta-electoral-escrutinio-definitivo-2025"
+    ],
+    "scope": "Se incorporaron los códigos oficiales de distrito y se verificó la correspondencia de los 135 municipios con las ocho secciones usando la tabla del Boletín Oficial bonaerense del 07/04/2025 (páginas impresas 52–55). Se contrastó la estructura con la resolución de la Junta Electoral del 26/09/2025, que aprueba las actas del escrutinio definitivo ordenadas por sección y distrito. El CSV IDEBA/IGN figura actualizado en noviembre de 2026, pero su descarga no estuvo disponible para cotejo fila por fila; no se afirma una auditoría de ese recurso 2026. Intendencias y signos políticos permanecen pendientes de verificación independiente."
+  }
 }
