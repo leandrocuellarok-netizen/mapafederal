@@ -793,9 +793,9 @@
       "stage": "announced",
       "validFrom": "2026-11-25",
       "validUntil": "2026-12-09",
-      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de La Matanza, Secretaría de Economía y Hacienda / Secretaría de Obras Públicas",
-      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=90",
-      "sourcePublishedAt": "2026-11-30",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de La Matanza",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14528/ver",
+      "sourcePublishedAt": "2026-11-25",
       "id": "la-matanza-licitacion-146-2026-ampliacion-edificio-salud-espacios-comunitarios",
       "name": "La Matanza — LP 146/2026: puesta en valor y ampliación de edificio para salud y espacios comunitarios",
       "sector": "Infraestructura sanitaria / espacios comunitarios / construcción",
@@ -830,13 +830,13 @@
       },
       "relatedSources": [
         {
-          "label": "BOPBA edición 30368 — aviso inicial de la LP 146/2026, página impresa 43",
-          "url": "https://boletinoficial.gba.gob.ar/secciones/14528/ver#page=39",
+          "label": "BOPBA edición 30371 — reiteración de la LP 146/2026, página impresa 87",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=90",
           "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
-          "status": "Publicación inicial del 25/11/2026",
+          "status": "Reiteración / consulta actualizada al 30/11/2026",
           "verification": {
             "checkedAt": "2026-12-01",
-            "scope": "Confirma objeto, presupuesto oficial, apertura y datos de pliego de la misma Licitación Pública 146/2026."
+            "scope": "Reitera el objeto, presupuesto, apertura, valor del pliego y regla de adquisición del aviso inicial."
           }
         }
       ]
