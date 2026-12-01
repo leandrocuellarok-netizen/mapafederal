@@ -217,7 +217,7 @@ assert.equal(result.coveredMunicipalityCount, 44);
 assert.equal(result.unrecordedMunicipalityCount, 91);
 assert.equal(result.anyLocatedMunicipalityCount, 59);
 assert.equal(result.provincialOnlyMunicipalityCount, 15);
-assert.equal(result.unlocatedMunicipalityCount, 77);
+assert.equal(result.unlocatedMunicipalityCount, 76);
 assert.equal(result.municipalRecordCount, 122);
 assert.deepEqual(
   result.sections.map(item => [item.name, item.covered, item.located, item.provincialOnly, item.total]),
@@ -270,7 +270,7 @@ const renderCoverage = vm.runInNewContext("(" + html.slice(renderStart, renderEn
 renderCoverage();
 assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes("59 / 135"));
 assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">15</strong>"));
-assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">77</strong>"));
+assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">76</strong>"));
 assert.ok(coverageNodes.get("pba-coverage-grid").innerHTML.includes("71% con ubicación total (17 / 24)"));
 assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes("15 municipios adicionales"));
 assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes("brecha documental"));
