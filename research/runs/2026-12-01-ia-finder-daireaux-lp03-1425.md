@@ -56,11 +56,18 @@ No se modificó `nodos-estrategicos/`, otros módulos ni la automatización paus
 
 ## Pruebas, SHA y publicación
 
-- Validación previa de JSON, IDs y URLs: pendiente de ejecutar en GitHub Actions.
-- Pruebas funcionales: pendientes de ejecutar en GitHub Actions.
-- SHA funcional: pendiente.
-- Workflow exacto y jobs validate/deploy: pendientes.
-- GitHub Pages: pendiente de verificación; no se declara publicado hasta comprobar el resultado del job.
+- Validación JSON, esquema, IDs, conteo y clasificación territorial: aprobada por el workflow final.
+- Pruebas funcionales de filtros, cobertura municipal, Daireaux, las licitaciones PBA existentes, exportación CSV y trazabilidad: aprobadas.
+- Los workflows `46704668754` y `46704902592` fallaron en aserciones heredadas de cobertura (primero el conteo de municipios sin localización; luego las sumas agregadas de municipios cubiertos/localizados/sin localización). Se corrigieron de forma acotada en los PR #149 y #150.
+- Workflow final `46705145827`: todos los pasos de `validate` y el job `deploy` terminaron en `success`.
+- GitHub Pages: deployment exitoso según el job oficial; la lectura HTTP independiente de la subpágina no estuvo disponible.
+
+## Integración y correcciones
+
+- PR [#148](https://github.com/leandrocuellarok-netizen/mapafederal/pull/148): ficha, prueba y manifiesto integrados.
+- PR [#149](https://github.com/leandrocuellarok-netizen/mapafederal/pull/149): corrección del total de municipios sin localización (76).
+- PR [#150](https://github.com/leandrocuellarok-netizen/mapafederal/pull/150): corrección de las sumas agregadas (44 cubiertos, 59 localizados y 76 sin localización).
+- SHA de la integración funcional: `e52425aec8ebb899c944eee384cc132ad32d7ab4`; SHA final al terminar las correcciones y la validación: `2cb823ddefcfeaf092f7ac08bc8685da5739f33a`.
 
 ## Brechas y seguimiento
 
