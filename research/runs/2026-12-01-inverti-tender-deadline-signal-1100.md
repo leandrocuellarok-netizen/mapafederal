@@ -1,0 +1,51 @@
+# Invertí en Argentina — señal de plazos de licitación transcurridos
+
+- Fecha y hora de corte: 01/12/2026, 11:00 ART.
+- Sección intervenida: `nodos-estrategicos/`.
+- HEAD inspeccionado: `9f90a04546b9ae317675f8c2b294bee5c6131606`.
+- Foco: distinguir las fechas límite publicadas que ya pasaron del estado posterior del procedimiento.
+
+## Resultado documental
+
+El catálogo mantiene 186 oportunidades únicas y fecha de actualización `2026-12-01`. Sin cambiar estados ni agregar registros, el resumen ejecutivo calcula desde `validUntil` y el corte del catálogo:
+
+- 14 licitaciones con fecha límite publicada anterior al 01/12/2026.
+- 10 ya figuran como cerradas en el catálogo.
+- 4 conservan disponibilidad desconocida porque no se verificó el resultado posterior.
+- El indicador no convierte las cuatro en adjudicadas ni en cerradas; tampoco se suma al total de oportunidades.
+
+### Cuatro casos con resultado posterior no confirmado
+
+| Registro | Fecha límite publicada | Fuente documental |
+|---|---:|---|
+| Presidente Perón — LP 14/2026 | 26/11/2026 | [Boletín Oficial bonaerense, edición 30366](https://boletinoficial.gba.gob.ar/secciones/14523/descargar) |
+| Escobar — LP 66/2026, Polideportivo Maschwitz | 30/11/2026 | [Boletín Oficial bonaerense, sección 14508](https://boletinoficial.gba.gob.ar/secciones/14508/ver) |
+| Escobar — LP 69/2026, mobiliario urbano | 30/11/2026 | [Boletín Oficial bonaerense, sección 14508](https://boletinoficial.gba.gob.ar/secciones/14508/ver) |
+| Armada — LP 0403/2026, electrobombas | 19/11/2026 | [Boletín Oficial nacional, aviso 2420339](https://www.boletinoficial.gob.ar/detalleAviso/tercera/2420339/20261112) y [Circular 1, aviso 2421052](https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421052/20261125) |
+
+Las fuentes y la fecha límite ya están documentadas en las fichas existentes. Para los cuatro casos no se verificaron actas de apertura, adjudicaciones ni prórrogas que permitan cambiar su estado posterior; la ficha conserva esa incertidumbre.
+
+## Cambios
+
+- `nodos-estrategicos/index.html`: indicador de plazos transcurridos, separado de disponibilidad; corte explícito por `investmentMetadata.updatedAt`; estilo responsive.
+- `assets/i18n.js`: traducciones del indicador.
+- `tests/investment-executive-summary.test.js`: conteo de 14/4, corte explícito, deduplicación y render.
+- Este registro en `research/runs/`.
+
+## Validación previa
+
+Se inspeccionaron el catálogo JSON v2, el resumen y su prueba, la ficha Argentina LNG, el panel de proveedores RIGI, la interfaz de Invertí y el workflow `.github/workflows/static.yml`. La ejecución vigente en el HEAD base `9f90a04546b9ae317675f8c2b294bee5c6131606` tenía los jobs `validate` y `deploy` aprobados (workflow run [46659206005](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46659206005)). La prueba de resumen ejecutivo se ejecutará nuevamente en el PR.
+
+## Despliegue
+
+- SHA funcional: pendiente de merge.
+- Workflow de validación y Pages: pendiente de ejecución.
+- Pages público: pendiente de verificación HTTP independiente.
+
+## Brechas
+
+- No se comprobó el resultado de apertura, adjudicación, contrato o ejecución de los cuatro procedimientos.
+- No se incorporaron nuevas convocatorias ni se infirió disponibilidad comercial.
+- El indicador resume fechas límite del catálogo; no reemplaza el control individual de cada pliego.
+- IA Finder no fue modificado.
+- La automatización pausada del mapa nacional permanece sin cambios.

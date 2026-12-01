@@ -452,6 +452,8 @@ const translations={en:{
 "Abiertas según fuente":"Open according to source",
 "Cerradas":"Closed",
 "Vencidas":"Expired",
+"Plazos de licitación transcurridos":"Tender deadlines elapsed",
+"sin estado posterior confirmado":"without a subsequently confirmed status",
 "Los totales se calculan desde IDs únicos del catálogo; no representan montos invertidos ni contratos disponibles.":"Totals are calculated from unique catalogue IDs; they do not represent invested amounts or available contracts.",
 "Cargando resumen ejecutivo…":"Loading executive summary…",
 "No se pudo cargar el resumen del catálogo.":"The catalogue summary could not be loaded.",

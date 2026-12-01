@@ -16,10 +16,11 @@ const buildStart = page.indexOf("function buildInvestmentExecutiveSummary(record
 const buildEnd = page.indexOf("\nfunction renderInvestmentExecutiveSummary", buildStart);
 assert.ok(buildStart >= 0 && buildEnd > buildStart, "Falta el cálculo del resumen ejecutivo.");
 const build = vm.runInNewContext("(" + page.slice(buildStart, buildEnd) + ")");
-const summary = build(catalog.opportunities);
+const summary = build(catalog.opportunities, catalog.updatedAt);
 
 assert.equal(summary.total, 186);
-assert.equal(build([...catalog.opportunities, catalog.opportunities[0]]).total, 186, "Un ID repetido no debe inflar el resumen.");
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).total, 186, "Un ID repetido no debe inflar el resumen.");
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 14, "Un ID repetido no debe inflar los plazos transcurridos.");
 assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   announced: 160,
   approved: 5,
@@ -27,6 +28,12 @@ assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   operational: 2
 });
 assert.equal(summary.otherStages, 9);
+assert.equal(summary.deadlineElapsed, 14, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
+assert.equal(summary.deadlineElapsedUnknown, 4, "Cuatro licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
+assert.equal(build(catalog.opportunities).deadlineElapsed, 0, "Sin fecha de corte explícita no se deben inferir vencimientos.");
+const elapsedTenders = catalog.opportunities.filter(item => item.recordType === "tender" && item.validUntil && item.validUntil < catalog.updatedAt);
+assert.equal(elapsedTenders.length, 14);
+assert.equal(elapsedTenders.filter(item => item.opportunityStatus === "unknown").length, 4);
 assert.deepEqual(JSON.parse(JSON.stringify(summary.availability)), {
   open: 112,
   unknown: 63,
@@ -73,8 +80,8 @@ const availabilityHtml = nodes.get("investment-executive-availability").innerHTM
 for (const fragment of [
   "Disponibilidad de oportunidad, separada de la etapa del proyecto:",
   "112", "Abiertas según fuente", "63", "Disponibilidad no confirmada",
-  "11", "Cerradas", "0", "Vencidas"
-]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad: " + fragment);
+  "11", "Cerradas", "0", "Vencidas", "14", "Plazos de licitación transcurridos", "4", "sin estado posterior confirmado"
+]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
 assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-01");
 assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-01");
 assert.equal(nodes.get("investment-executive-grid").attributes["aria-busy"], "false");
@@ -90,7 +97,7 @@ const translationKeys = [
   "Evidencia documental de obra; verificar fecha y alcance en cada ficha.",
   "Operación informada por la fuente.", "Preparación, factibilidad u otras etapas.",
   "Disponibilidad de oportunidad, separada de la etapa del proyecto:",
-  "Abiertas según fuente", "Cerradas", "Vencidas",
+  "Abiertas según fuente", "Cerradas", "Vencidas", "Plazos de licitación transcurridos", "sin estado posterior confirmado",
   "Los totales se calculan desde IDs únicos del catálogo; no representan montos invertidos ni contratos disponibles."
 ];
 for (const phrase of translationKeys) {

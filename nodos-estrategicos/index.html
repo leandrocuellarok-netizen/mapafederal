@@ -42,9 +42,15 @@ footer{background:#061b14;color:#d9e2db;padding:30px 0}.foot{display:flex;justif
 .investment-executive-availability-label{flex:1 1 100%;color:#5d6b62;font-size:10px;font-weight:700}
 .investment-executive-availability-item{display:inline-flex;align-items:baseline;gap:5px;color:var(--muted);font-size:10px}
 .investment-executive-availability-item strong{color:var(--forest);font:18px Georgia,serif;font-variant-numeric:tabular-nums}
+.investment-executive-deadline{display:inline-flex;align-items:center;gap:8px;min-width:220px;color:var(--muted);font-size:10px}
+.investment-executive-deadline>strong{color:var(--forest);font:18px Georgia,serif;font-variant-numeric:tabular-nums}
+.investment-executive-deadline-copy{display:flex;flex-direction:column;gap:2px}
+.investment-executive-deadline-copy>span{color:var(--ink)}
+.investment-executive-deadline-copy small{font-size:9px;color:var(--muted)}
+.investment-executive-deadline-copy small strong{color:var(--forest);font-weight:700}
 .investment-executive-note{margin:10px 0 0;color:var(--muted);font-size:10px;line-height:1.6}
 @media(max-width:850px){.investment-executive-head{display:block}.investment-executive-cut{display:inline-grid;margin-top:10px}.investment-executive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.investment-executive{padding:13px}.investment-executive-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.investment-executive-card{min-height:110px;padding:11px}.investment-executive-card strong{font-size:25px}.investment-executive-availability{gap:8px 11px}.investment-executive-availability-item{font-size:9px}}
+@media(max-width:560px){.investment-executive{padding:13px}.investment-executive-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.investment-executive-card{min-height:110px;padding:11px}.investment-executive-card strong{font-size:25px}.investment-executive-availability{gap:8px 11px}.investment-executive-availability-item{font-size:9px}.investment-executive-deadline{min-width:100%}}
 .investment-tools{display:grid;grid-template-columns:minmax(210px,1.5fr) repeat(5,minmax(120px,1fr));gap:9px;margin:19px 0 10px}.investment-tools input,.investment-tools select{min-width:0;width:100%;border:1px solid var(--line);padding:11px 12px;background:white;border-radius:4px;font-size:11px;color:var(--ink)}.investment-count{font-size:10px;color:var(--muted);margin:12px 0}.investment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.investment-card{background:white;border:1px solid var(--line);border-radius:7px;padding:20px;min-width:0}.investment-card h3{font:22px/1.25 Georgia,serif;color:var(--forest);margin:11px 0}.investment-card p{font-size:11px;line-height:1.65;color:var(--muted)}.investment-badges{display:flex;gap:7px;flex-wrap:wrap}.investment-badge{display:inline-block;padding:5px 8px;border:1px solid #d9dfd8;border-radius:20px;font-size:9px;color:#5e6d63}.investment-badge.unknown{border-color:#d8bd82;background:#fbf7ed;color:#80612b}.investment-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:15px 0}.investment-meta div{padding:9px;background:#f6f7f3;border-radius:4px;min-width:0}.investment-meta strong{display:block;font-size:9px;color:var(--forest);margin-bottom:4px}.investment-meta span{display:block;font-size:10px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}.investment-provenance{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.investment-provenance p{margin:5px 0;font-size:10px}.investment-source{display:inline-block;margin-top:8px;color:#86692f;font-size:10px;text-transform:uppercase;letter-spacing:.1em}.investment-milestones,.investment-financing,.investment-related-sources{margin-top:12px;padding:11px 12px;background:#f6f7f3;border-left:3px solid var(--gold);border-radius:4px}.investment-milestones>strong,.investment-financing>strong,.investment-related-sources>strong{display:block;font-size:10px;color:var(--forest);margin-bottom:8px}.investment-milestone{padding:8px 0;border-top:1px solid var(--line)}.investment-milestone:first-of-type{border-top:0;padding-top:0}.investment-milestone span{display:block;font-size:9px;color:var(--muted);margin-bottom:4px}.investment-milestone b{display:block;font-size:11px;color:var(--forest)}.investment-milestone p,.investment-financing p{font-size:10px;line-height:1.6;margin:5px 0;color:var(--muted)}.investment-milestone a,.investment-related-sources a{color:#86692f;font-size:9px;text-decoration:underline;text-underline-offset:2px}.investment-financing small{display:block;font-size:9px;color:#82652f}.investment-related-sources ul{margin:7px 0 0;padding-left:17px;display:grid;gap:5px}.investment-empty{grid-column:1/-1;padding:25px;background:white;border:1px dashed #cbd5cc;border-radius:6px;color:var(--muted);font-size:12px}
 @media(max-width:850px){.investment-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.investment-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.investment-tools,.investment-grid{grid-template-columns:1fr}.investment-meta{grid-template-columns:1fr 1fr}}
@@ -960,7 +966,7 @@ function investmentStageLabel(stage){
 function investmentStatusLabel(status){
   return ({open:"Abierta según fuente",unknown:"Disponibilidad no confirmada",closed:"Cerrada",expired:"Vencida"})[status]||"Estado no informado";
 }
-function buildInvestmentExecutiveSummary(records){
+function buildInvestmentExecutiveSummary(records,asOf){
   const unique=new Map();
   (Array.isArray(records)?records:[]).forEach(record=>{
     if(record&&typeof record.id==="string"&&record.id.trim()&&!unique.has(record.id))unique.set(record.id,record);
@@ -968,12 +974,14 @@ function buildInvestmentExecutiveSummary(records){
   const items=[...unique.values()];
   const stages={announced:0,approved:0,under_construction:0,operational:0};
   const availability={open:0,unknown:0,closed:0,expired:0};
+  const cutoff=typeof asOf==="string"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(asOf)?asOf:null;
+  const elapsedTenderDeadlines=cutoff?items.filter(record=>record.recordType==="tender"&&typeof record.validUntil==="string"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(record.validUntil)&&record.validUntil<cutoff):[];
   items.forEach(record=>{
     if(Object.prototype.hasOwnProperty.call(stages,record.stage))stages[record.stage]+=1;
     if(Object.prototype.hasOwnProperty.call(availability,record.opportunityStatus))availability[record.opportunityStatus]+=1;
   });
   const primaryStages=Object.values(stages).reduce((sum,value)=>sum+value,0);
-  return {total:items.length,stages,otherStages:items.length-primaryStages,availability};
+  return {total:items.length,stages,otherStages:items.length-primaryStages,availability,deadlineElapsed:elapsedTenderDeadlines.length,deadlineElapsedUnknown:elapsedTenderDeadlines.filter(record=>record.opportunityStatus==="unknown").length};
 }
 function renderInvestmentExecutiveSummary(){
   const root=document.getElementById("investment-executive-grid");
@@ -987,7 +995,7 @@ function renderInvestmentExecutiveSummary(){
     cut.textContent="No disponible";
     return;
   }
-  const summary=buildInvestmentExecutiveSummary(investmentOpportunities);
+  const summary=buildInvestmentExecutiveSummary(investmentOpportunities,investmentMetadata?.updatedAt);
   const format=value=>new Intl.NumberFormat("es-AR").format(value);
   const cards=[
     {label:"Registros en catálogo",value:summary.total,note:"Registros únicos; no equivalen a montos ni a contratos disponibles."},
@@ -1003,7 +1011,8 @@ function renderInvestmentExecutiveSummary(){
     '<span class="investment-executive-availability-item"><strong>'+format(summary.availability.open)+'</strong> Abiertas según fuente</span>'+
     '<span class="investment-executive-availability-item"><strong>'+format(summary.availability.unknown)+'</strong> Disponibilidad no confirmada</span>'+
     '<span class="investment-executive-availability-item"><strong>'+format(summary.availability.closed)+'</strong> Cerradas</span>'+
-    '<span class="investment-executive-availability-item"><strong>'+format(summary.availability.expired)+'</strong> Vencidas</span>';
+    '<span class="investment-executive-availability-item"><strong>'+format(summary.availability.expired)+'</strong> Vencidas</span>'+
+    '<span class="investment-executive-deadline"><strong>'+format(summary.deadlineElapsed)+'</strong><span class="investment-executive-deadline-copy"><span>Plazos de licitación transcurridos</span><small><strong>'+format(summary.deadlineElapsedUnknown)+'</strong> sin estado posterior confirmado</small></span></span>';
   const updatedAt=investmentMetadata?.updatedAt||"No informado";
   cut.textContent=updatedAt;
   if(/^\d{4}-\d{2}-\d{2}$/.test(updatedAt))cut.setAttribute("datetime",updatedAt);
