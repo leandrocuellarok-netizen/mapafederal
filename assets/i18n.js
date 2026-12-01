@@ -433,6 +433,29 @@ const translations={en:{
 "Calidad y estándares: claves para la competitividad y las inversiones":"Quality and standards: keys to competitiveness and investment",
 "Más eficiencia en operaciones hidrocarburíferas: calidad de arenas y gestión del agua de flowback":"Greater efficiency in hydrocarbon operations: sand quality and flowback water management",
 "Soldadura, ensayos no destructivos. Materiales, corrosión y polímeros para aplicaciones industriales":"Welding, non-destructive testing, materials, corrosion and polymers for industrial applications"
+,
+"Lectura rápida · cartera documental":"Quick read · documented portfolio",
+"Resumen ejecutivo de la cartera":"Portfolio executive summary",
+"Distribución de registros por etapa y disponibilidad documental. Ambos ejes se muestran por separado.":"Distribution of records by stage and documented availability. The two dimensions are shown separately.",
+"Corte del catálogo":"Catalogue cut",
+"Registros en catálogo":"Catalogue records",
+"Anunciados":"Announced",
+"Aprobados":"Approved",
+"Otras etapas":"Other stages",
+"Registros únicos; no equivalen a montos ni a contratos disponibles.":"Unique records; they do not represent investment amounts or available contracts.",
+"Anuncio documentado; no acredita aprobación ni ejecución.":"Documented announcement; it does not confirm approval or execution.",
+"Aprobación normativa o decisión formal; no implica desembolso.":"Regulatory approval or formal decision; it does not imply disbursement.",
+"Evidencia documental de obra; verificar fecha y alcance en cada ficha.":"Documentary evidence of construction; check the date and scope in each record.",
+"Operación informada por la fuente.":"Operation reported by the source.",
+"Preparación, factibilidad u otras etapas.":"Preparation, feasibility or other stages.",
+"Disponibilidad de oportunidad, separada de la etapa del proyecto:":"Opportunity availability, separate from the project stage:",
+"Abiertas según fuente":"Open according to source",
+"Cerradas":"Closed",
+"Vencidas":"Expired",
+"Los totales se calculan desde IDs únicos del catálogo; no representan montos invertidos ni contratos disponibles.":"Totals are calculated from unique catalogue IDs; they do not represent invested amounts or available contracts.",
+"Cargando resumen ejecutivo…":"Loading executive summary…",
+"No se pudo cargar el resumen del catálogo.":"The catalogue summary could not be loaded.",
+"No disponible":"Not available"
 }};
 const storageKey="mapa-federal-language", originalText=new WeakMap(), originalAttrs=new WeakMap();
 let language="es", observer;
