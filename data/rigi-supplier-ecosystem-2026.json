@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Ecosistema proveedor RIGI",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "publisher": "Mapa Federal — curaduría documental",
   "note": "Indicadores oficiales de la primera Ronda de Negocios RIGI y de la convocatoria de la segunda edición. Las cifras describen participación y contexto del ecosistema; no constituyen contratos disponibles, adjudicaciones ni demanda garantizada. Los datos de la segunda ronda son anuncios previos, no asistentes confirmados.",
   "sections": [
@@ -46,7 +46,7 @@
       "announcedAt": "2026-11-11",
       "eventStatus": "upcoming",
       "location": "Hipódromo de San Isidro, Provincia de Buenos Aires, Argentina",
-      "description": "La convocatoria oficial prevé 60 empresas compradoras y más de 2.000 proveedoras. La agenda oficial consultada el 30/11/2026 confirma sede en el Hipódromo de San Isidro, acreditaciones de 08:00 a 09:30 y jornada de 08:00 a 18:00; las reuniones B2B están programadas de 10:00 a 18:00. El anuncio del 11/11/2026 informó 14 proyectos RIGI aprobados y otros 13 en evaluación para Oil & Gas y energía; esos conteos corresponden a la fecha del anuncio, no a un padrón actualizado al 30/11.",
+      "description": "La convocatoria oficial anunció 60 empresas compradoras y más de 2.000 proveedoras previstas; no publica una nómina individual ni confirma asistencia efectiva. La agenda consultada el 01/12/2026 confirma sede en el Hipódromo de San Isidro, jornada de 08:00 a 18:00, acreditaciones de 08:00 a 09:30 y reuniones B2B de 10:00 a 18:00. El anuncio del 11/11/2026 informó 14 proyectos RIGI aprobados y otros 13 en evaluación para Oil & Gas y energía; son cifras de ese corte, no un padrón actualizado al 01/12.",
       "metricIds": [
         "second-round-buyers-announced",
         "second-round-suppliers-announced",
@@ -59,17 +59,19 @@
       ],
       "sourceIds": [
         "second-round-announcement-2026-11-11",
-        "second-round-agenda-2026-11-30"
+        "second-round-agenda-2026-12-01",
+        "second-round-technical-program-2026-12-01",
+        "second-round-registration-status-2026-12-01"
       ],
       "registration": {
         "businessRoundsDeadline": "2026-11-16",
         "participantDeadline": "2026-11-30",
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-01",
         "participantScope": "Charlas, paneles, networking y visita a espacios institucionales; no incluye reuniones B2B.",
-        "note": "El portal oficial consultado el 30/11/2026 confirma que la inscripción de proveedores y compradores está cerrada; la categoría participante permite inscripción hasta el 30/11 inclusive. La fuente no informa hora de cierre.",
-        "cutoffTime": "Hora de cierre no informada por la fuente."
+        "note": "La página oficial consultada el 01/12/2026 confirma que la inscripción de proveedores y compradores está cerrada. El anuncio oficial fijó el 30/11/2026 inclusive como límite para asistir a charlas, paneles y networking; ese plazo ya transcurrió. La fuente no informa hora de cierre ni publica la nómina de asistentes.",
+        "cutoffTime": "Hora de cierre no informada por la fuente.",
+        "sourceId": "second-round-registration-status-2026-12-01"
       },
-      "registrationUrl": "https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/ronda-de-negocios-rigi",
       "agenda": {
         "startTime": "08:00",
         "endTime": "18:00",
@@ -77,8 +79,99 @@
         "accreditationEnd": "09:30",
         "b2bStart": "10:00",
         "b2bEnd": "18:00",
-        "sourceId": "second-round-agenda-2026-11-30",
-        "checkedAt": "2026-11-30"
+        "sourceId": "second-round-agenda-2026-12-01",
+        "checkedAt": "2026-12-01"
+      },
+      "technicalProgram": {
+        "sourceId": "second-round-technical-program-2026-12-01",
+        "checkedAt": "2026-12-01",
+        "note": "Programa técnico oficial consultado el 01/12/2026. Los horarios y participantes se reproducen tal como figuran en Argentina.gob.ar. No acredita realización efectiva ni disponibilidad de inscripción.",
+        "items": [
+          {
+            "id": "rigi-tec",
+            "time": "10:00",
+            "title": "RIGI-TEC",
+            "presenter": "Ramón Lanús, Intendente de San Isidro."
+          },
+          {
+            "id": "capital-markets-tools",
+            "time": "10:20",
+            "title": "Instrumentos mercado de capitales",
+            "presenter": "VetaCap."
+          },
+          {
+            "id": "ypf-sme-energy",
+            "time": "11:00",
+            "title": "Energía PyME: cómo ser parte de la cadena de valor YPF",
+            "presenter": "Walter Actis, YPF."
+          },
+          {
+            "id": "tax-tools",
+            "time": "11:45",
+            "title": "Herramientas tributarias",
+            "presenter": "ARCA y CERTIVA."
+          },
+          {
+            "id": "olavarria-wind-suppliers",
+            "time": "12:10",
+            "title": "Caso articulación proveedores Parque Eólico Olavarría",
+            "presenter": "Ariel Costanzo, Director de Energías Renovables PCR."
+          },
+          {
+            "id": "resource-efficiency",
+            "time": "12:45",
+            "title": "Eficiencia de recursos y competitividad",
+            "presenter": "Esteban Cordero SRL y Subsecretaría de Industria y Economía del Conocimiento."
+          },
+          {
+            "id": "rigi-suppliers",
+            "time": "14:15",
+            "title": "Proveedores RIGI",
+            "presenter": "Subsecretaría de Industria y Economía del Conocimiento."
+          },
+          {
+            "id": "kit-4-0",
+            "time": "14:30",
+            "title": "Programa KIT 4.0",
+            "presenter": "Subsecretaría de Industria y Economía del Conocimiento."
+          },
+          {
+            "id": "vuce-tools",
+            "time": "15:00",
+            "title": "Herramientas Ventanilla Única de Comercio Exterior (VUCE)",
+            "presenter": "Emmanuel Venice, Director Ejecutivo de Procesos, VUCE."
+          },
+          {
+            "id": "accreditation-recognition",
+            "time": "15:30",
+            "title": "Esquemas de acreditación y reconocimientos",
+            "presenter": "Organismo Argentino de Acreditación (OAA)."
+          },
+          {
+            "id": "industrial-tech-innovation",
+            "time": "16:00",
+            "title": "Innovación que agrega valor: oportunidades de desarrollo tecnológico para proveedores industriales",
+            "presenter": "Instituto Nacional de Tecnología Industrial (INTI)."
+          },
+          {
+            "id": "quality-standards",
+            "time": "16:30",
+            "title": "Calidad y estándares: claves para la competitividad y las inversiones",
+            "presenter": "Sebastián Piazza, Gerente de Formación y Servicios Industriales del Instituto Argentino de Normalización y Certificación (IRAM)."
+          },
+          {
+            "id": "hydrocarbon-efficiency",
+            "time": "17:00",
+            "title": "Más eficiencia en operaciones hidrocarburíferas: calidad de arenas y gestión del agua de flowback",
+            "presenter": "Instituto Nacional de Tecnología Industrial (INTI)."
+          },
+          {
+            "id": "welding-ndt-materials",
+            "time": "17:30",
+            "title": "Soldadura, ensayos no destructivos. Materiales, corrosión y polímeros para aplicaciones industriales",
+            "presenter": "Instituto Nacional de Tecnología Industrial (INTI)."
+          }
+        ]
       }
     }
   ],
@@ -267,17 +360,35 @@
       "sourceName": "Argentina.gob.ar — Segunda Ronda de Negocios RIGI: convocatoria oficial",
       "sourceUrl": "https://www.argentina.gob.ar/noticias/ya-esta-abierta-la-inscripcion-para-la-segunda-ronda-de-negocios-rigi-con-foco-en",
       "publishedAt": "2026-11-11",
-      "checkedAt": "2026-11-30",
-      "scope": "El anuncio oficial informa el encuentro del 02/12/2026, lugar a designar, 60 empresas compradoras y más de 2.000 proveedoras. El portal oficial de la ronda, consultado el 30/11/2026, confirma que la inscripción de proveedores y compradores está cerrada y que la categoría participante admite asistencia a charlas, paneles, networking y espacios institucionales hasta el 30/11 inclusive, sin reuniones B2B. La fuente no publica hora de cierre, sede definitiva, nómina de compradores ni asistentes confirmados."
+      "checkedAt": "2026-12-01",
+      "scope": "El anuncio oficial publicado el 11/11/2026 informa 60 empresas compradoras y más de 2.000 proveedoras previstas, además de 14 proyectos RIGI aprobados y 13 en evaluación en Oil & Gas y energía. Se verificó nuevamente el 01/12/2026. Son cifras del corte del anuncio, no un padrón actualizado ni confirmación de asistencia, contratos o desembolsos."
     },
     {
-      "id": "second-round-agenda-2026-11-30",
+      "id": "second-round-agenda-2026-12-01",
       "sourceName": "Argentina.gob.ar — Agenda oficial de la Ronda de Negocios RIGI, San Isidro",
       "sourceUrl": "https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/agenda-ronda-de-negocios-rigi-san-isidro-buenos-aires",
       "publishedAt": null,
       "publicationDateStatus": "not_disclosed",
-      "checkedAt": "2026-11-30",
-      "scope": "La agenda oficial consultada el 30/11/2026 confirma Hipódromo de San Isidro, acreditaciones de 08:00 a 09:30, jornada de 08:00 a 18:00 y reuniones B2B de 10:00 a 18:00. La página consultada no informa fecha de publicación."
+      "checkedAt": "2026-12-01",
+      "scope": "La agenda oficial consultada el 01/12/2026 confirma el Hipódromo de San Isidro, jornada de 08:00 a 18:00, acreditaciones de 08:00 a 09:30 y reuniones B2B de 10:00 a 18:00. La página no informa fecha de publicación. La agenda documenta horarios programados, no acredita que las actividades se hayan realizado."
+    },
+    {
+      "id": "second-round-technical-program-2026-12-01",
+      "sourceName": "Argentina.gob.ar — Programa oficial de charlas técnicas de la Segunda Ronda RIGI, San Isidro",
+      "sourceUrl": "https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/agenda-ronda-de-negocios-rigi-san-isidro-buenos-aires/charlas",
+      "publishedAt": null,
+      "publicationDateStatus": "not_disclosed",
+      "checkedAt": "2026-12-01",
+      "scope": "La subpágina oficial consultada el 01/12/2026 publica 14 charlas técnicas con horarios y participantes para el 02/12/2026. La página no informa fecha de publicación. El programa documenta sesiones anunciadas; no acredita realización efectiva, disponibilidad de cupos ni inscripción abierta."
+    },
+    {
+      "id": "second-round-registration-status-2026-12-01",
+      "sourceName": "Argentina.gob.ar — Portal de la Ronda de Negocios RIGI: estado de inscripción",
+      "sourceUrl": "https://www.argentina.gob.ar/economia/industria-comercio-y-pyme/ronda-de-negocios-rigi",
+      "publishedAt": null,
+      "publicationDateStatus": "not_disclosed",
+      "checkedAt": "2026-12-01",
+      "scope": "La página oficial consultada el 01/12/2026 indica que la inscripción de proveedores y compradores está cerrada. El anuncio del 11/11/2026 fijó el 30/11/2026 inclusive como límite para asistir a charlas, paneles y networking. No se informa hora de cierre ni se publica una nómina de asistentes confirmados."
     }
   ]
 }

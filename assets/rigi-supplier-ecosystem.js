@@ -37,21 +37,27 @@
       if(new Set(section.metricIds).size!==section.metricIds.length||new Set(section.sourceIds).size!==section.sourceIds.length)throw new Error("Referencias duplicadas dentro de una sección");
       for(const id of section.metricIds){if(!metrics.has(id)||usedMetrics.has(id))throw new Error("Métrica ausente o asignada más de una vez");usedMetrics.add(id);metricSectionSources.set(id,new Set(section.sourceIds));}
       for(const id of section.sourceIds)if(!sources.has(id))throw new Error("Fuente de sección inexistente");
-      if(section.registration||section.registrationUrl){
+      if(section.registration){
         const registration=section.registration;
-        if(!upcoming||!registration||typeof section.registrationUrl!=="string")throw new Error("Registro de inscripción incompleto");
-        if(!isoDate(registration.businessRoundsDeadline)||!isoDate(registration.participantDeadline)||!isoDate(registration.checkedAt))throw new Error("Fechas de inscripción inválidas");
+        if(!upcoming||!isoDate(registration.businessRoundsDeadline)||!isoDate(registration.participantDeadline)||!isoDate(registration.checkedAt))throw new Error("Fechas de inscripción inválidas");
         if(registration.checkedAt>data.updatedAt||registration.checkedAt<section.announcedAt||registration.businessRoundsDeadline>registration.participantDeadline||registration.participantDeadline>section.date)throw new Error("Secuencia de fechas de inscripción inválida");
         for(const field of ["participantScope","note","cutoffTime"])if(typeof registration[field]!=="string"||!registration[field].trim())throw new Error("Falta detalle de inscripción: "+field);
-        let registrationUrl;try{registrationUrl=new URL(section.registrationUrl);}catch(_){throw new Error("URL de inscripción inválida");}
-        if(registrationUrl.protocol!=="https:")throw new Error("La URL de inscripción debe usar HTTPS");
-        if(urls.has(section.registrationUrl))throw new Error("URL de inscripción duplicada");urls.add(section.registrationUrl);
+        if(!sources.has(registration.sourceId)||!section.sourceIds.includes(registration.sourceId))throw new Error("Fuente de estado de inscripción ausente o no vinculada");
       }
       if(section.agenda){
         const agenda=section.agenda,time=/^(?:[01]\d|2[0-3]):[0-5]\d$/;
         if(!upcoming||![agenda.startTime,agenda.endTime,agenda.accreditationStart,agenda.accreditationEnd,agenda.b2bStart,agenda.b2bEnd].every(value=>typeof value==="string"&&time.test(value)))throw new Error("Horario de agenda inválido");
         if(!(agenda.startTime<=agenda.accreditationStart&&agenda.accreditationStart<agenda.accreditationEnd&&agenda.accreditationEnd<=agenda.b2bStart&&agenda.b2bStart<agenda.b2bEnd&&agenda.b2bEnd<=agenda.endTime))throw new Error("Secuencia de agenda inválida");
         if(!isoDate(agenda.checkedAt)||agenda.checkedAt>data.updatedAt||!sources.has(agenda.sourceId)||!section.sourceIds.includes(agenda.sourceId))throw new Error("Fuente o fecha de agenda inválida");
+      }
+      if(section.technicalProgram){
+        const program=section.technicalProgram,time=/^(?:[01]\d|2[0-3]):[0-5]\d$/;
+        if(!upcoming||!isoDate(program.checkedAt)||program.checkedAt>data.updatedAt||program.checkedAt<section.announcedAt||!sources.has(program.sourceId)||!section.sourceIds.includes(program.sourceId)||!Array.isArray(program.items)||!program.items.length)throw new Error("Programa técnico sin fuente, fecha o alcance válido");
+        const sessionIds=new Set();let previousTime="";
+        for(const session of program.items){
+          if(!session||typeof session.id!=="string"||!session.id.trim()||sessionIds.has(session.id)||typeof session.time!=="string"||!time.test(session.time)||session.time<=previousTime||typeof session.title!=="string"||!session.title.trim()||typeof session.presenter!=="string"||!session.presenter.trim())throw new Error("Sesión técnica duplicada, incompleta o fuera de orden");
+          sessionIds.add(session.id);previousTime=session.time;
+        }
       }
     }
     if(usedMetrics.size!==data.metrics.length)throw new Error("Hay métricas sin sección");
@@ -113,6 +119,22 @@
         agendaLink.href=agendaSource.sourceUrl;agendaLink.target="_blank";agendaLink.rel="noopener noreferrer";box.append(agendaLink);
         article.append(box);
       }
+      if(section.technicalProgram){
+        const program=section.technicalProgram,box=element("div","rigi-supplier-program");
+        box.append(element("h5","","Charlas técnicas · programa oficial"));
+        box.append(element("p","rigi-supplier-program-note",program.note));
+        const list=element("ol","rigi-supplier-session-list");
+        program.items.forEach(session=>{
+          const item=element("li","rigi-supplier-session"),time=element("time","rigi-supplier-session-time",session.time),details=element("div","rigi-supplier-session-details");
+          time.dateTime=session.time;
+          details.append(element("strong","",session.title),element("span","",session.presenter));
+          item.append(time,details);list.append(item);
+        });
+        box.append(list);
+        const programSource=sourceMap.get(program.sourceId),programLink=element("a","rigi-supplier-program-link","Ver programa técnico oficial ↗");
+        programLink.href=programSource.sourceUrl;programLink.target="_blank";programLink.rel="noopener noreferrer";box.append(programLink);
+        article.append(box);
+      }
       const grid=element("div","rigi-supplier-metrics");
       section.metricIds.forEach(id=>{
         const metric=metricMap.get(id),card=element("div","rigi-supplier-metric");
@@ -136,12 +158,13 @@
         box.append(element("p","rigi-supplier-registration-note",registration.participantScope));
         box.append(element("p","rigi-supplier-registration-note",registration.note));
         box.append(element("p","rigi-supplier-registration-note",registration.cutoffTime));
-        const registrationLink=element("a","rigi-supplier-registration-link","Consultar portal oficial ↗");
-        registrationLink.href=section.registrationUrl;registrationLink.target="_blank";registrationLink.rel="noopener noreferrer";box.append(registrationLink);
+        const registrationSource=sourceMap.get(registration.sourceId),registrationLink=element("a","rigi-supplier-registration-link","Consultar portal oficial ↗");
+        registrationLink.href=registrationSource.sourceUrl;registrationLink.target="_blank";registrationLink.rel="noopener noreferrer";box.append(registrationLink);
         article.append(box);
       }
       const links=element("div","rigi-supplier-sources");
-      section.sourceIds.forEach(id=>{
+      const inlineSourceIds=new Set([section.agenda?.sourceId,section.registration?.sourceId,section.technicalProgram?.sourceId].filter(Boolean));
+      section.sourceIds.filter(id=>!inlineSourceIds.has(id)).forEach(id=>{
         const source=sourceMap.get(id),link=element("a","",source.sourceName+" ↗");
         link.href=source.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";links.append(link);
         if(source.publishedAt){

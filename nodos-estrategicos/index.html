@@ -94,6 +94,18 @@ footer{background:#061b14;color:#d9e2db;padding:30px 0}.foot{display:flex;justif
 @media(max-width:560px){.rigi-supplier-agenda-grid{grid-template-columns:1fr}}
 @media(max-width:850px){.rigi-supplier-sections{grid-template-columns:1fr}.rigi-supplier-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.rigi-supplier-ecosystem{padding:15px}.rigi-supplier-head{display:block}.rigi-supplier-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rigi-supplier-metric strong{font-size:22px}}
+.rigi-supplier-program{margin-top:14px;padding:15px;background:#f7f8f4;border:1px solid var(--line);border-radius:5px}
+.rigi-supplier-program h5{font:16px Georgia,serif;color:var(--forest);margin:0 0 7px}
+.rigi-supplier-program-note{margin:0 0 12px;color:var(--muted);font-size:10px;line-height:1.55}
+.rigi-supplier-session-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.rigi-supplier-session{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:start;min-width:0;padding:10px;background:#fff;border:1px solid #e5eae3;border-radius:4px}
+.rigi-supplier-session-time{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:4px 6px;background:#e8efe8;border-radius:3px;color:var(--forest);font-size:11px;font-weight:800;font-variant-numeric:tabular-nums}
+.rigi-supplier-session-details{min-width:0}
+.rigi-supplier-session-details strong{display:block;color:var(--forest);font-size:10px;line-height:1.45}
+.rigi-supplier-session-details span{display:block;margin-top:5px;color:var(--muted);font-size:9px;line-height:1.45}
+.rigi-supplier-program-link{display:inline-block;margin-top:11px;color:#82672f;font-size:10px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:650px){.rigi-supplier-session-list{grid-template-columns:1fr}}
+
 </style>
 <style id="home-tools-layout">
 .tool-hub{padding:58px 0;background:#fff}
@@ -309,7 +321,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 </div>
 <div class="rigi-supplier-ecosystem" id="rigi-supplier-ecosystem" aria-label="Ecosistema de proveedores del RIGI">
   <div class="rigi-supplier-head">
-    <div><span class="micro">Cadena de suministro · RIGI · corte documental al 30/11/2026</span><h3>La escala del mercado proveedor y las próximas rondas</h3><p>Indicadores oficiales de la primera Ronda de Negocios RIGI y la convocatoria de la segunda edición. Describen participación y contexto del ecosistema; no constituyen contratos disponibles, adjudicaciones ni demanda garantizada.</p></div>
+    <div><span class="micro">Cadena de suministro · RIGI · corte documental al 01/12/2026</span><h3>La escala del mercado proveedor y las próximas rondas</h3><p>Indicadores oficiales de la primera Ronda de Negocios RIGI y la convocatoria de la segunda edición. Describen participación y contexto del ecosistema; no constituyen contratos disponibles, adjudicaciones ni demanda garantizada.</p></div>
   </div>
   <div class="rigi-supplier-sections" id="rigi-supplier-ecosystem-content" aria-live="polite" aria-busy="true"><div class="empty">Consultando indicadores oficiales del ecosistema proveedor…</div></div>
   <p class="rigi-supplier-caveat">Los proyectos presentados no equivalen a proyectos aprobados. Las cifras de la segunda ronda son anuncios previos, no asistentes confirmados. Las jurisdicciones con proveedores no se desagregan territorialmente en las fuentes consultadas. Los porcentajes y cantidades se reproducen como declaraciones oficiales, sin extrapolaciones propias.</p>
