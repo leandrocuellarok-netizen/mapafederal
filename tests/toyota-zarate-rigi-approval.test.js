@@ -33,7 +33,7 @@ assert.match(record.description, /1\.252\.926\.108/);
 assert.match(record.description, /669\.584\.796/);
 assert.match(record.description, /53%/);
 assert.match(record.description, /30\/09\/2028/);
-assert.match(record.description, /más de USD 1\.300 millones/);
+assert.match(record.description, /superior a USD 1\.300 millones/);
 assert.match(record.description, /No se verificaron inicio físico de obra/);
 assert.match(record.verification.scope, /no se verificaron inicio físico de obra, desembolsos, contratos, adjudicaciones/i);
 assert.equal(record.milestones.length, 2);
