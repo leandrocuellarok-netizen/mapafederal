@@ -455,6 +455,14 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 </div>
 <div class="premium-source" id="arriba-parques-status" role="status" aria-live="polite">Disponibilidad no confirmada: la página oficial no informa fecha de cierre ni saldo presupuestario. El tope de ARS 60.000.000 es el publicado en la página consultada; no se verificó una actualización normativa posterior. No es un subsidio directo a empresas ni una convocatoria abierta de contratación.</div>
 <div class="industrial-case" id="arriba-parques-case" hidden aria-live="polite"></div>
+<section class="industrial-case" id="pba-municipal-industrial-evidence" aria-labelledby="pba-municipal-industrial-evidence-title" hidden aria-live="polite">
+ <div class="industrial-case-heading">
+  <span class="micro">Inteligencia municipal · parques y suelo industrial</span>
+  <h3 id="pba-municipal-industrial-evidence-title">Situaciones territoriales documentadas</h3>
+  <p>Casos respaldados por boletines municipales. La existencia de un parque o de un marco de concesión no implica lotes disponibles ni una convocatoria abierta.</p>
+ </div>
+ <div id="pba-municipal-industrial-evidence-list"></div>
+</section>
 <div id="pba-energy-mining-round" class="pba-event-mount" aria-live="polite" aria-busy="true"><p class="pba-event-loading">Verificando fecha, inscripción y empresas compradoras con fuentes oficiales…</p></div>
 </div>
 <div class="pba-territory-controls pba-territory-steps"><label><span>1. Sección electoral</span><select id="investment-section" aria-label="1. Elegir sección electoral"><option value="all">Elegí una sección electoral</option></select></label><label><span>2. Municipio</span><select id="investment-municipality" aria-label="2. Elegir municipio" disabled><option value="all">Primero elegí una sección</option></select></label><label><span>3. Ciudad o localidad</span><select id="investment-locality" aria-label="3. Elegir ciudad o localidad" disabled><option value="all">Primero elegí un municipio</option></select></label><label><span>Buscar municipio, intendente o fuerza</span><input id="pba-territory-search" type="search" placeholder="Ej. Escobar, intendente, PJ"></label></div>
@@ -1220,6 +1228,29 @@ async function loadPbaSchoolAllocations(){
  }
 }
 
+function renderPbaMunicipalIndustrialEvidence(data){
+ const panel=document.getElementById("pba-municipal-industrial-evidence");
+ const root=document.getElementById("pba-municipal-industrial-evidence-list");
+ if(!panel||!root)return;
+ const records=Array.isArray(data?.municipalEvidence)?data.municipalEvidence:[];
+ if(!records.length){root.innerHTML="";panel.hidden=true;return;}
+ const sourceById=new Map((Array.isArray(data.sources)?data.sources:[]).map(source=>[source.id,source]));
+ const displayDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value||"")?value.slice(8,10)+"/"+value.slice(5,7)+"/"+value.slice(0,4):(value||"No informada");
+ root.innerHTML=records.map(record=>{
+  const facts=(record.facts||[]).map(item=>'<article class="industrial-case-fact"><small>'+escapeHtml(item.label)+'</small><strong>'+escapeHtml(item.value)+'</strong><span>'+escapeHtml(item.detail)+'</span></article>').join("");
+  const limitations=(record.limitations||[]).map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
+  const sources=(record.sourceIds||[]).map(id=>sourceById.get(id)).filter(Boolean).map(source=>{
+   const url=safeUrl(source.url);
+   const label=escapeHtml(source.name||"Fuente municipal");
+   return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>':label;
+  }).join(" · ");
+  const location="Municipio: "+(record.municipality||"No informado")+" · Sección "+(record.electoralSection||"No informada")+" · Distrito "+(record.districtCode||"No informado");
+  const verification=record.verification||{};
+  return '<article class="industrial-case-entry"><div class="industrial-case-heading"><span class="micro">'+escapeHtml(location)+' · Documento: '+escapeHtml(displayDate(record.documentDate))+'</span><h3>'+escapeHtml(record.name||"Registro industrial municipal")+'</h3><p><span class="type">'+escapeHtml(record.statusLabel||record.status||"Estado no informado")+'</span></p><p>'+escapeHtml(record.summary||"Sin descripción documental.")+'</p></div><div class="industrial-case-facts">'+facts+'</div><div class="industrial-case-caveat"><strong>Alcance de verificación ('+escapeHtml(verification.checkedAt||"fecha no informada")+'):</strong> '+escapeHtml(verification.scope||"Alcance no informado.")+'<ul>'+limitations+'</ul><p class="note">Disponibilidad comercial de parcelas: '+escapeHtml(record.availabilityStatus==="not-confirmed"?"no confirmada":"no informada")+'.</p></div><div class="industrial-case-sources">'+sources+'</div></article>';
+ }).join("");
+ panel.hidden=false;
+}
+
 async function loadPbaIndustrialIntelligence(){
  const total=document.getElementById("pba-industrial-total");
  const label=document.getElementById("pba-industrial-label");
@@ -1233,7 +1264,10 @@ async function loadPbaIndustrialIntelligence(){
   const data=await response.json();
   const clusters=data.industrialClusters;
   const program=data.program;
-  if(data.schemaVersion!==1||!clusters||!program||clusters.reportedTotal!==clusters.approvedByDecree+clusters.priorDisposition||!Array.isArray(data.sources))throw new Error("Contrato de inteligencia industrial inválido");
+  if(data.schemaVersion!==2||!clusters||!program||clusters.reportedTotal!==clusters.approvedByDecree+clusters.priorDisposition||!Array.isArray(data.sources)||!Array.isArray(data.municipalEvidence))throw new Error("Contrato de inteligencia industrial inválido");
+  const evidenceIds=data.municipalEvidence.map(item=>item.id);
+  if(new Set(evidenceIds).size!==evidenceIds.length||data.municipalEvidence.some(item=>!["operational","framework-approved"].includes(item.status)||!/^\d{3}$/.test(item.districtCode||"")||!Array.isArray(item.sourceIds)))throw new Error("Catálogo municipal industrial inválido");
+  renderPbaMunicipalIndustrialEvidence(data);
   total.textContent=new Intl.NumberFormat("es-AR").format(clusters.reportedTotal);
   label.textContent=clusters.approvedByDecree+" con decreto y "+clusters.priorDisposition+" con disposición previa · "+clusters.municipalityCount+" municipios";
   const historical=data.historicalComparison;
