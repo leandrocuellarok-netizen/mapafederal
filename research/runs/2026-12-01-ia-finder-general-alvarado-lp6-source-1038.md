@@ -43,7 +43,7 @@ Se actualizó la ficha ya existente:
 ### Fuentes primarias
 
 - [Municipalidad de General Alvarado — segundo llamado LP 06/2026](https://mga.gov.ar/2o-llamado-a-licitacion-publica-no-06-2026/), publicado el 19/11/2026.
-- [Boletín Oficial de la Provincia de Buenos Aires — edición 30366, 20/11/2026, sección oficial, página 79](https://boletinoficial.gba.gob.ar/secciones/14523/descargar#page=79).
+- [Boletín Oficial de la Provincia de Buenos Aires — edición 30366, 20/11/2026, sección oficial, página 78](https://boletinoficial.gba.gob.ar/secciones/14523/descargar#page=78).
 
 La ficha ahora enlaza ambas fuentes y registra la verificación del 01/12/2026. Se aclaró que el presupuesto publicado no es monto adjudicado ni gasto ejecutado.
 
@@ -89,3 +89,9 @@ La ficha ahora enlaza ambas fuentes y registra la verificación del 01/12/2026. 
 ## Alcance de cierre
 
 La mejora aporta una fuente municipal directa, un enlace más preciso al Boletín Oficial y una fecha de verificación actualizada sin inflar el catálogo. La validación funcional local está aprobada; la confirmación de CI y Pages queda pendiente de una consulta de ejecución que no estuvo disponible.
+
+
+## Addendum de precisión del enlace al Boletín Oficial — 10:41 ART
+
+Al revisar el límite entre páginas del PDF completo, se confirmó que el aviso de la LP 6/2026 aparece en la página impresa 78 (líneas 3697–3717); el encabezado de la página 79 comienza inmediatamente después, en la línea 3721. Se corrigieron el ancla del enlace, el nombre de la fuente y la regresión de `#page=79` a `#page=78`. El aviso municipal oficial permanece como fuente complementaria y confirma el mismo cronograma. No cambian monto, fechas, estado, jurisdicción ni cantidad de registros.
+
