@@ -59,9 +59,8 @@ assert.equal(record.milestones[1].reportedAt, "2026-12-01");
 assert.ok(record.milestones[1].description.includes("no inscripción de proveedores"));
 
 const ids = new Set(catalog.opportunities.map(item => item.id));
-const primaryUrls = catalog.opportunities.map(item => item.sourceUrl);
 assert.equal(ids.size, catalog.opportunities.length, "No debe haber IDs duplicados.");
-assert.equal(new Set(primaryUrls).size, primaryUrls.length, "No debe haber URLs principales duplicadas.");
+assert.equal(catalog.opportunities.filter(item => item.sourceUrl === sourceUrl).length, 1, "La fuente primaria de AMBA I debe ser única; otras oportunidades pueden compartir una misma edición oficial.");
 for (const url of [record.sourceUrl, ...record.relatedSources.map(item => item.url), ...record.milestones.map(item => item.sourceUrl)]) {
   assert.match(url, /^https:\/\//);
 }
