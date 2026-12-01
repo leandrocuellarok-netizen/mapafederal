@@ -174,7 +174,7 @@ for (const record of municipalEvidence) {
   assert.ok(["operational","framework-approved"].includes(record.status));
   assert.equal(record.verification.status, "verified");
   assert.equal(record.verification.checkedAt, "2026-12-01");
-  assert.match(record.documentDate, /^\d{4}-\\d{2}-\\d{2}$/);
+  assert.match(record.documentDate, /^\d{4}-\d{2}-\d{2}$/);
   assert.ok(record.documentDate <= data.updatedAt);
   assert.equal(record.availabilityStatus, "not-confirmed");
   assert.deepEqual(
