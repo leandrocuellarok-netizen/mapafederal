@@ -1,10 +1,75 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 133,
+  "opportunityCount": 134,
   "opportunities": [
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-18",
+      "validUntil": "2026-12-14",
+      "sourceName": "Ministerio de Infraestructura y Servicios Públicos PBA — Licitación Pública 57/2026",
+      "sourceUrl": "https://www.minfra.gba.gob.ar/licitacionesV2/bidding/show/1204/",
+      "sourcePublishedAt": "2026-11-18",
+      "id": "alberti-licitacion-57-2026-reacondicionamiento-agua-potable",
+      "name": "Alberti — Licitación Pública 57/2026: reacondicionamiento del sistema de agua potable",
+      "sector": "Agua y saneamiento / infraestructura hídrica / tratamiento de agua potable / obra pública",
+      "jurisdiction": "Provincia de Buenos Aires — Ministerio de Infraestructura y Servicios Públicos",
+      "location": "Localidad y partido de Alberti, Provincia de Buenos Aires — planta potabilizadora de agua de pozo prevista sobre calle Belgrano.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 4668836455.9,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial base de la licitación. La Resolución 293/2026 desglosa partidas adicionales para ampliación e imprevistos, dirección e inspección y reserva legal, que elevan el total presupuestario informado en la resolución a ARS 5.322.473.559,73; el valor aquí mostrado no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Visita de obra programada: 30/11/2026 a las 11:00 (fecha transcurrida; no se verificó acta de visita ni asistentes). Consultas y aclaraciones: hasta 02/12/2026 a las 16:00. Presentación de ofertas: hasta 14/12/2026 a las 16:00. Apertura: 15/12/2026 a las 12:00 mediante PBACONTRATACIONES. Pliego gratuito. Plazo previsto: 540 días corridos desde el Acta de Inicio. Anticipo financiero previsto: 5% del monto contractual, sujeto a garantía.",
+      "description": "Licitación Pública 57/2026 (proceso 1003-0019-LPU26, expediente EX-2025-20223062-GDEBA-DPTLMIYSPGP) para el reacondicionamiento del sistema de agua potable de Alberti. La documentación técnica define la construcción de una planta potabilizadora de agua de pozo sobre calle Belgrano, operada por el municipio, con producción mínima prevista de 200 m³/h. El presupuesto oficial base es ARS 4.668.836.455,90 y el plazo previsto es de 540 días corridos. La ficha ministerial informa el estado “Con Fecha (Apertura)” y la convocatoria continúa en etapa de presentación de ofertas. No acredita adjudicación, contrato firmado ni ejecución física.",
+      "territorialRelevance": "Oportunidad de contratación provincial para empresas de obra civil, plantas de tratamiento, ingeniería sanitaria, bombeo, equipamiento electromecánico, instrumentación, tuberías y servicios asociados. La obra se localiza en Alberti, sección electoral Cuarta, y la planta será operada por el municipio. La elegibilidad, los requisitos técnicos y las garantías dependen del pliego oficial; no se presume que proveedores indirectos puedan contratar ni que existan subcontratos disponibles.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Consultado el 01/12/2026. La ficha oficial del Ministerio identifica la Licitación Pública 57/2026, proceso 1003-0019-LPU26, expediente, municipio, estado “Con Fecha (Apertura)”, apertura, presupuesto base, plazo de obra, pliego gratuito, visita programada para el 30/11, cierre de aclaraciones el 02/12 y Circular Modificatoria N.º 1 aprobada por Disposición 151/2026. El aviso del Boletín Oficial PBA edición 30364 (18/11/2026) confirma presentación de ofertas hasta el 14/12/2026 a las 16:00, apertura el 15/12/2026 a las 12:00, anticipo previsto del 5% y plazo de 540 días. La Resolución 293/2026 documenta el objeto de la planta potabilizadora de agua de pozo en calle Belgrano y la producción mínima prevista de 200 m³/h. No se verificaron acta o asistentes de visita, consultas respondidas, oferentes, adjudicación, contrato ni avance físico."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Cuarta"
+        ],
+        "municipalities": [
+          "Alberti"
+        ],
+        "sectionNumbers": [
+          4
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Boletín Oficial PBA — aviso de Licitación Pública 1003-0019-LPU26 (edición 30364, página 66)",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14517/descargar#page=66",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "status": "Aviso de licitación publicado el 18/11/2026",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Publica el presupuesto oficial base, el límite para presentar ofertas, la apertura, el anticipo financiero previsto, el plazo de obra y el canal electrónico de contratación."
+          }
+        },
+        {
+          "label": "SINDMA — Resolución 293/2026, autorización y alcance técnico",
+          "url": "https://normas.gba.gob.ar/ar-b/resolucion/2026/293/635674",
+          "sourceName": "Subsecretaría de Recursos Hídricos — Ministerio de Infraestructura y Servicios Públicos de la Provincia de Buenos Aires",
+          "status": "Llamado autorizado el 02/11/2026; publicación oficial 13/11/2026",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Autoriza la licitación e identifica la construcción de una planta potabilizadora de agua de pozo sobre calle Belgrano, su operación municipal, producción mínima prevista de 200 m³/h, presupuesto base y plazo."
+          }
+        }
+      ]
+    },
     {
       "recordType": "tender",
       "scope": "provincial",
