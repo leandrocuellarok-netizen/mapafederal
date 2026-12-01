@@ -10,7 +10,7 @@ const expected = [{"id":"avellaneda-licitacion-127-2026-instalacion-termomecanic
 
 assert.equal(catalog.schemaVersion,1);
 assert.equal(catalog.updatedAt,"2026-12-01");
-assert.equal(catalog.opportunityCount,150);
+assert.equal(catalog.opportunityCount,151);
 assert.equal(catalog.opportunityCount,catalog.opportunities.length);
 const ids=catalog.opportunities.map(item=>item.id);
 assert.equal(new Set(ids).size,ids.length,"Hay IDs duplicados en el catálogo PBA.");
@@ -82,4 +82,4 @@ assert.match(eoi.name,/expresión de interés/i);
 assert.match(eoi.amount.basis,/consultoría/i);
 assert.match(eoi.description,/no es una licitación para ejecutar las obras/i);
 assert.equal(eoi.scope,"provincial");
-console.log("BOPBA 30371: 14 nuevas oportunidades municipales/provinciales; 150 IDs únicos, 135 municipios, filtros, exportación, fechas explícitas y trazabilidad validados.");
+console.log("BOPBA 30371: 14 nuevas oportunidades municipales/provinciales; 151 IDs únicos, 135 municipios, filtros, exportación, fechas explícitas y trazabilidad validados.");
