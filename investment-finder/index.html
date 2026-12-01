@@ -1235,7 +1235,7 @@ function renderPbaMunicipalIndustrialEvidence(data){
  const records=Array.isArray(data?.municipalEvidence)?data.municipalEvidence:[];
  if(!records.length){root.innerHTML="";panel.hidden=true;return;}
  const sourceById=new Map((Array.isArray(data.sources)?data.sources:[]).map(source=>[source.id,source]));
- const displayDate=value=>/^\d{4}-\\d{2}-\\d{2}$/.test(value||"")?value.slice(8,10)+"/"+value.slice(5,7)+"/"+value.slice(0,4):(value||"No informada");
+ const displayDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value||"")?value.slice(8,10)+"/"+value.slice(5,7)+"/"+value.slice(0,4):(value||"No informada");
  root.innerHTML=records.map(record=>{
   const facts=(record.facts||[]).map(item=>'<article class="industrial-case-fact"><small>'+escapeHtml(item.label)+'</small><strong>'+escapeHtml(item.value)+'</strong><span>'+escapeHtml(item.detail)+'</span></article>').join("");
   const limitations=(record.limitations||[]).map(item=>"<li>"+escapeHtml(item)+"</li>").join("");
