@@ -3078,6 +3078,80 @@
       }
     },
     {
+      "id": "san-matias-pipeline-gasoducto-tratayen-san-antonio-oeste-rigi-2026",
+      "name": "San Matías Pipeline — gasoducto dedicado Tratayén–San Antonio Oeste para exportación de GNL",
+      "recordType": "investment_project",
+      "scope": "national",
+      "sector": "Petróleo y gas / transporte de gas natural / gasoducto dedicado / GNL / infraestructura de exportación",
+      "jurisdiction": null,
+      "jurisdictionLabel": "Neuquén · Río Negro",
+      "location": "Desde el Predio Cabecera Tratayén (Neuquén) hasta San Antonio Oeste y el Golfo San Matías (Río Negro); el Gobierno de Río Negro informó una traza de 472 km, con 443,5 km en Río Negro y 28,5 km en Neuquén, y una planta compresora en la zona de Allen.",
+      "stage": "under_construction",
+      "stageLabel": "En construcción · soldaduras documentadas por el Gobierno de Río Negro (06/11/2026)",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 1300000000,
+        "currency": "USD",
+        "basis": "Inversión total declarada por San Matías Pipeline S.A. en el plan aprobado por la Resolución 873/2026; no equivale a desembolsos ejecutados, activos computables totales ni capital abierto a terceros."
+      },
+      "validFrom": "2026-06-26",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la República Argentina — Ministerio de Economía, Resolución 873/2026 (Primera Sección, edición 35.938)",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/343613/20260626",
+      "sourcePublishedAt": "2026-06-26",
+      "period": "Adhesión al RIGI: 01/06/2026; resolución sancionada el 25/06/2026 y publicada el 26/06/2026. El plan aprobado declara inicio de construcción el 30/06/2026, operación estimada el 01/05/2028 y fecha límite para alcanzar el monto mínimo de inversión el 31/05/2027. Activos computables previstos: USD 454 millones durante el primer año y USD 501 millones durante el segundo, contados desde la notificación. La Resolución 873/2026 describe aproximadamente 480 km y 27 millones de m³/día; el Gobierno de Río Negro informó el 06/11/2026 una traza de 472 km (443,5 km en Río Negro y 28,5 km en Neuquén) y capacidad de 27,7 millones de m³/día. Se conservan ambas mediciones con su fecha y fuente, sin homogeneizarlas.",
+      "description": "La Resolución 873/2026 aprobó la adhesión al RIGI de San Matías Pipeline S.A. (SMP SA), vehículo de proyecto único del “Gasoducto dedicado para la Exportación de Gas Natural”, en el subsector Transporte y Almacenamiento. El plan aprobado contempla un ducto dedicado de aproximadamente 480 km y 36 pulgadas, con capacidad de 27 millones de m³/día desde Tratayén (Neuquén) hasta San Antonio Oeste (Río Negro), para abastecer instalaciones de licuefacción destinadas a exportar GNL. Incluye una nueva planta compresora de 60.000 HP y la repotenciación de la existente en San Antonio Oeste. SMP declaró una inversión total de USD 1.300 millones y activos computables previstos de USD 454 millones en el primer año y USD 501 millones en el segundo. El plan de desarrollo de proveedores locales compromete un mínimo del 20% de la inversión para bienes y obras durante construcción y operación; no representa compras ya ejecutadas ni contratos garantizados. El Gobierno de Río Negro informó el 05/10/2026 el traslado de caños y las primeras excavaciones, y el 06/11/2026 el inicio de soldaduras automáticas cerca de Chelforó. En esa última actualización informó 170 trabajadores rionegrinos activos y 92 empresas provinciales contratadas. También reportó una traza de 472 km (443,5 km en Río Negro y 28,5 km en Neuquén) y capacidad de 27,7 millones de m³/día, valores que se muestran separados de los 480 km y 27 millones de m³/día del plan aprobado. Este registro corresponde a SMP SA y a la Resolución 873/2026; no debe confundirse ni sumarse automáticamente con el proyecto Argentina LNG de MIDCO ARLNG I SA y UPCO ARLNG I SA, aprobado por la Resolución 2027/2026. No se verificó una convocatoria abierta de proveedores.",
+      "territorialRelevance": "Corredor interprovincial Neuquén–Río Negro que vincula la producción de Vaca Muerta con la costa atlántica y las terminales flotantes de GNL. La logística de caños pasó por el Puerto de San Antonio Este; el Gobierno de Río Negro informó 170 trabajadores rionegrinos activos y 92 empresas provinciales contratadas al 06/11/2026. Es evidencia de participación local ya reportada, no una convocatoria vigente. El compromiso mínimo del 20% de proveedores locales corresponde al plan aprobado y no acredita adjudicaciones, compras ejecutadas ni elegibilidad automática de nuevos proveedores.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "scope": "Se cotejó el texto completo de la Resolución 873/2026 del Boletín Oficial (26/06/2026): aprobación RIGI y plan de SMP SA; sector y subsector; trazado de aproximadamente 480 km, diámetro de 36 pulgadas, capacidad de 27 millones de m³/día, compresora de 60.000 HP y repotenciación de la instalación existente; inversión total declarada de USD 1.300 millones; activos computables previstos de USD 454 millones y USD 501 millones durante los dos primeros años; inicio de construcción declarado para el 30/06/2026, operación estimada el 01/05/2028, plazo mínimo de inversión hasta el 31/05/2027 y compromiso de proveedores locales de al menos 20% para bienes y obras. Se contrastaron las actualizaciones oficiales del Gobierno de Río Negro del 05/10/2026 y 06/11/2026, que documentan traslado de caños, excavaciones, soldaduras automáticas, 170 trabajadores rionegrinos activos y 92 empresas provinciales contratadas. La actualización del 06/11 informa 472 km y 27,7 millones de m³/día, distintos de los valores del plan original; se preservan ambos registros por fecha y fuente. No se verificaron desembolsos completos, avance físico independiente posterior al 06/11, cierre financiero, contratos individuales, adjudicaciones, compras ejecutadas ni convocatoria abierta o inscripción vigente de proveedores."
+      },
+      "relatedSources": [
+        {
+          "label": "Gobierno de Río Negro — Soldaduras del gasoducto, 170 trabajadores y 92 empresas provinciales (06/11/2026)",
+          "url": "https://gobierno.rionegro.gov.ar/articulo/62718/weretilneck-recorrio-con-sesa-el-frente-de-soldadura-del-gasoducto-san-matias-pipeline"
+        },
+        {
+          "label": "Gobierno de Río Negro — Traslado de caños y primeras excavaciones (05/10/2026)",
+          "url": "https://rionegro.gov.ar/articulo/61941/san-matias-pipeline-inicia-el-traslado-de-canos-y-las-excavaciones"
+        },
+        {
+          "label": "Secretaría de Ambiente de Neuquén — Evaluación de impacto ambiental, tramo provincial (08/04/2026)",
+          "url": "https://ambiente.neuquen.gov.ar/anelo-fue-sede-de-una-audiencia-publica-por-un-proyecto-de-gasoducto/"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-06-26",
+          "reportedAt": "2026-06-26",
+          "status": "rigi_approved",
+          "title": "Adhesión al RIGI y plan de inversión aprobados",
+          "description": "La Resolución 873/2026 aprobó la adhesión de SMP SA al RIGI y el plan para construir el gasoducto dedicado Tratayén–San Antonio Oeste.",
+          "sourceLabel": "Boletín Oficial — Resolución 873/2026",
+          "sourceUrl": "https://www.argentina.gob.ar/normativa/nacional/norma-427059"
+        },
+        {
+          "date": "2026-10-05",
+          "reportedAt": "2026-10-05",
+          "status": "excavation_started",
+          "title": "Traslado de caños y primeras excavaciones",
+          "description": "El Gobierno de Río Negro informó el inicio del traslado terrestre de caños desde San Antonio Este hacia la traza y las primeras excavaciones vinculadas al tendido.",
+          "sourceLabel": "Gobierno de Río Negro — San Matías Pipeline inicia el traslado de caños y las excavaciones",
+          "sourceUrl": "https://rionegro.gov.ar/articulo/61941/san-matias-pipeline-inicia-el-traslado-de-canos-y-las-excavaciones"
+        },
+        {
+          "date": "2026-11-06",
+          "reportedAt": "2026-11-06",
+          "status": "welding_started",
+          "title": "Soldaduras automáticas iniciadas; 170 trabajadores y 92 empresas locales reportados",
+          "description": "El Gobierno de Río Negro informó el inicio de soldaduras automáticas cerca de Chelforó y reportó 170 trabajadores rionegrinos activos y 92 empresas provinciales contratadas al momento de la recorrida.",
+          "sourceLabel": "Gobierno de Río Negro — Weretilneck recorrió el frente de soldadura del gasoducto San Matías Pipeline",
+          "sourceUrl": "https://gobierno.rionegro.gov.ar/articulo/62718/weretilneck-recorrio-con-sesa-el-frente-de-soldadura-del-gasoducto-san-matias-pipeline"
+        }
+      ]
+    },
+    {
       "id": "hospital-cuenca-alta-licitacion-088-2026-transductores-clearvue-550",
       "name": "Hospital Cuenca Alta SAMIC — LP 088/2026: transductores para ecógrafo Clearvue 550",
       "recordType": "tender",
