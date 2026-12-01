@@ -99,7 +99,7 @@ assert.equal(table.rows[0][column("URL de la fuente")], sourceUrl);
 assert.equal(table.rows[0][column("Fecha de verificación")], "2026-12-01");
 for (const url of expectedSources) assert.ok(table.rows[0][column("Fuentes complementarias")].includes(url));
 
-const module = manifest.modules.find(item => item.id === "investment-finder");
-assert.ok(module.currentCapability.includes("416R-6190-2026"));
-assert.ok(module.nextStep.includes("Bahía Blanca"));
+const finderModule = manifest.modules.find(item => item.id === "investment-finder");
+assert.ok(finderModule.currentCapability.includes("416R-6190-2026"));
+assert.ok(finderModule.nextStep.includes("Bahía Blanca"));
 console.log("IA Finder Bahía Blanca LP 416R-6190-2026: fuentes municipales y provinciales, cronograma, capacidad mínima, clasificación Sexta, filtros y exportación verificados.");
