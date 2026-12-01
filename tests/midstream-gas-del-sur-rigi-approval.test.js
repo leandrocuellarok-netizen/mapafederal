@@ -9,7 +9,7 @@ const id = "midstream-gas-del-sur-polyduto-tratayen-bahia-blanca-rigi-2026";
 const record = catalog.opportunities.find(item => item.id === id);
 
 assert.ok(record, "Debe incorporarse el proyecto interprovincial de Midstream de Gas del Sur.");
-assert.equal(catalog.opportunities.length, 184);
+assert.equal(catalog.opportunities.length, 185);
 assert.equal(catalog.opportunities.filter(item => item.id === id).length, 1);
 assert.equal(catalog.opportunities.filter(item => item.sourceUrl === record.sourceUrl).length, 1);
 assert.equal(record.recordType, "investment_project");
@@ -67,7 +67,7 @@ assert.equal(filter([record], { ...filters, stage: "under_construction" }).lengt
 assert.equal(filter([record], { ...filters, stage: "approved" }).length, 0);
 assert.equal(filter([record], { ...filters, query: "Bahía Blanca" }).length, 1);
 
-assert.ok(page.includes('id="investment-total-count">184</strong>'));
+assert.ok(page.includes('id="investment-total-count">185</strong>'));
 assert.ok(page.includes('const jurisdiction=opportunity.jurisdictionLabel||(opportunity.scope==="national"?"Nacional":(opportunity.jurisdiction||""));'));
 assert.ok(page.includes('const jurisdictions=[...new Set(investmentOpportunities.map(item=>item.jurisdictionLabel||(item.scope==="national"?"Nacional":item.jurisdiction)).filter(Boolean))]'));
 assert.ok(page.includes('<div><strong>Localización</strong><span>'));

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "note": "Catálogo documental. Los estados de disponibilidad se mantienen desconocidos cuando la fuente no confirma apertura o ejecución. No constituye una recomendación de inversión. El estado open se reserva para llamados cuyo cronograma oficial de consulta/venta y apertura todavía no venció; unknown indica dudas de elegibilidad o vigencia; closed indica que pasó la fecha de apertura. Los presupuestos oficiales no equivalen a adjudicaciones ni a gasto ejecutado. Los proyectos adheridos al RIGI se describen con su etapa material y estado normativo; la aprobación no implica desembolso, capital abierto a terceros ni contratación garantizada.",
   "opportunities": [
     {
@@ -4893,6 +4893,37 @@
         "status": "verified",
         "checkedAt": "2026-11-30",
         "scope": "Se revisó el texto íntegro de la Resolución 1854/2026 del Boletín Oficial, publicada el 27/10/2026. Se verificaron titular, proyecto, localización en Catamarca, sector minero, aprobación de adhesión RIGI, fecha de adhesión 30/09/2026, inversión en activos computables de USD 3.310.574.165, inversión total declarada de USD 6.393.631.995, cronograma estimado de construcción y operación, vida útil, producción media anual proyectada y plan de proveedores con 54% local declarado. El porcentaje de proveedores corresponde a una previsión del plan, no a compras efectivas. No se verificaron decisión final de inversión, desembolsos, avance de obra, producción, contratos ni adjudicaciones."
+      }
+    },
+    {
+      "id": "diablillos-pacific-rim-gold-silver-rigi-2026",
+      "name": "Diablillos — proyecto de oro y plata de Pacific Rim aprobado bajo RIGI",
+      "recordType": "investment_project",
+      "scope": "national",
+      "sector": "Minería / oro y plata / planta de procesamiento / infraestructura minera",
+      "jurisdiction": null,
+      "jurisdictionLabel": "Salta · Catamarca",
+      "location": "Zona limítrofe entre Salta y Catamarca; departamentos de Los Andes (Salta) y Antofagasta de la Sierra (Catamarca).",
+      "stage": "approved",
+      "stageLabel": "Aprobado por RIGI · cronograma de obra declarado desde julio de 2026; avance físico no verificado",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 481700000,
+        "currency": "USD",
+        "basis": "Inversión total en activos computables declarada en el plan aprobado por la Resolución 562/2026; no equivale a desembolsos ejecutados ni a capital abierto a terceros."
+      },
+      "validFrom": "2026-05-11",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la República Argentina — Ministerio de Economía, Resolución 562/2026 (Primera Sección)",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/341756/20260511",
+      "sourcePublishedAt": "2026-05-11",
+      "period": "Adhesión al RIGI: 26/02/2026. Resolución 562/2026 sancionada el 07/05/2026 y publicada el 11/05/2026. El plan aprobado estima construcción desde julio de 2026 y operación desde julio de 2029. Inversión total declarada en activos computables: USD 481.700.000. Activos computables iniciales previstos para los dos primeros años: USD 98.500.000 y USD 253.900.000 (total USD 352.400.000). El plan declara que el 55% del monto destinado a proveedores, bienes y obras de infraestructura durante construcción y operación correspondería a proveedores locales; es una previsión del plan, no compras ni contratos ejecutados. Fecha límite declarada para alcanzar la inversión mínima: 30/11/2027. Las fechas y porcentajes son datos del plan aprobado, no certificaciones de avance.",
+      "description": "Proyecto Único Diablillos de Pacific Rim Mining Corporation Argentina S.A., para la factibilidad, desarrollo, ejecución y operación de un yacimiento de oro y plata integrado por 15 concesiones mineras contiguas y superpuestas en la zona limítrofe entre Salta y Catamarca. La Resolución 562/2026 aprueba la adhesión al RIGI y el plan de inversión, que incluye una planta de procesamiento con capacidad nominal de 3.150.000 toneladas por año, caminos de acceso e infraestructura de agua y energía. El plan declara USD 481.700.000 en activos computables y una participación prevista del 55% de proveedores locales sobre el monto destinado a proveedores, bienes y obras de infraestructura durante construcción y operación. El 55% no acredita compras, contratos ni adjudicaciones. El cronograma presentado prevé construcción desde julio de 2026 y operación desde julio de 2029; no se verificó avance físico, producción ni operación.",
+      "territorialRelevance": "Proyecto RIGI de alcance nacional y localización interprovincial en la Puna, entre los departamentos Los Andes (Salta) y Antofagasta de la Sierra (Catamarca). Puede ser relevante para ingeniería, construcción, procesamiento de minerales, logística de altura, caminos, abastecimiento de agua y energía, mantenimiento y servicios mineros. La previsión de 55% de proveedores locales pertenece al plan aprobado y no identifica empresas contratadas ni constituye una convocatoria vigente.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Se verificó el texto completo de la Resolución 562/2026 del Boletín Oficial, sancionada el 07/05/2026 y publicada el 11/05/2026: aprobación de adhesión RIGI de Pacific Rim Mining Corporation Argentina S.A. para el Proyecto Único Diablillos; fecha de adhesión 26/02/2026; ubicación limítrofe entre Salta y Catamarca, departamentos Los Andes y Antofagasta de la Sierra; 15 concesiones mineras contiguas y superpuestas; planta de procesamiento nominal de 3.150.000 toneladas por año; inversión total declarada en activos computables de USD 481.700.000; activos computables iniciales previstos de USD 98.500.000 y USD 253.900.000 durante los dos primeros años; cronograma estimado de construcción desde julio de 2026 y operación desde julio de 2029; previsión de 55% de proveedores locales sobre el monto destinado a proveedores, bienes y obras de infraestructura; fecha límite declarada para alcanzar la inversión mínima 30/11/2027. No se verificaron inicio físico de obras, desembolsos, contratos o adjudicaciones a proveedores, compras ejecutadas, producción ni operación. La aprobación refiere a la adhesión normativa al RIGI, no a ejecución física ni a disponibilidad comercial para terceros."
       }
     },
     {

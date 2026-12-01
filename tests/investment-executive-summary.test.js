@@ -8,9 +8,9 @@ const page = fs.readFileSync("nodos-estrategicos/index.html", "utf8");
 const translations = fs.readFileSync("assets/i18n.js", "utf8");
 
 assert.equal(catalog.schemaVersion, 2);
-assert.equal(catalog.updatedAt, "2026-11-30");
-assert.equal(catalog.opportunities.length, 184);
-assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 184, "El resumen debe partir de IDs únicos.");
+assert.equal(catalog.updatedAt, "2026-12-01");
+assert.equal(catalog.opportunities.length, 185);
+assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 185, "El resumen debe partir de IDs únicos.");
 
 const buildStart = page.indexOf("function buildInvestmentExecutiveSummary(records){");
 const buildEnd = page.indexOf("\nfunction renderInvestmentExecutiveSummary", buildStart);
@@ -18,18 +18,18 @@ assert.ok(buildStart >= 0 && buildEnd > buildStart, "Falta el cálculo del resum
 const build = vm.runInNewContext("(" + page.slice(buildStart, buildEnd) + ")");
 const summary = build(catalog.opportunities);
 
-assert.equal(summary.total, 184);
-assert.equal(build([...catalog.opportunities, catalog.opportunities[0]]).total, 184, "Un ID repetido no debe inflar el resumen.");
+assert.equal(summary.total, 185);
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]]).total, 185, "Un ID repetido no debe inflar el resumen.");
 assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   announced: 159,
-  approved: 4,
+  approved: 5,
   under_construction: 10,
   operational: 2
 });
 assert.equal(summary.otherStages, 9);
 assert.deepEqual(JSON.parse(JSON.stringify(summary.availability)), {
   open: 113,
-  unknown: 61,
+  unknown: 62,
   closed: 10,
   expired: 0
 });
@@ -66,7 +66,7 @@ render();
 
 const rendered = nodes.get("investment-executive-grid").innerHTML;
 for (const fragment of [
-  "Registros en catálogo", "184", "Anunciados", "159", "Aprobados", "4",
+  "Registros en catálogo", "185", "Anunciados", "159", "Aprobados", "5",
   "En construcción", "10", "En operación", "2", "Otras etapas", "9"
 ]) assert.ok(rendered.includes(fragment), "El resumen no muestra: " + fragment);
 const availabilityHtml = nodes.get("investment-executive-availability").innerHTML;
