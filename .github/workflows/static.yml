@@ -2044,6 +2044,9 @@ jobs:
       - name: Test SerCA energy reserve capacity program
         run: node tests/serca-energy-reserve-program.test.js
 
+      - name: Test AMBA I transmission concession and public hearing provenance
+        run: node tests/amba-i-transmission-project.test.js
+
   deploy:
     needs: validate
     environment:
