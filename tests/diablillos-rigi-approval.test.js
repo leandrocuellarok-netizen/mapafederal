@@ -51,7 +51,7 @@ assert.match(record.description, /55% no acredita compras, contratos ni adjudica
 assert.match(record.description, /no se verificó avance físico/);
 assert.match(record.territorialRelevance, /Los Andes \(Salta\)/);
 assert.match(record.territorialRelevance, /Antofagasta de la Sierra \(Catamarca\)/);
-assert.match(record.territorialRelevance, /no constituye una convocatoria vigente/);
+assert.match(record.territorialRelevance, /ni constituye una convocatoria vigente/);
 assert.match(record.verification.scope, /No se verificaron inicio físico de obras, desembolsos/);
 assert.match(record.verification.scope, /no a ejecución física ni a disponibilidad comercial/);
 
