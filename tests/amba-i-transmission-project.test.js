@@ -15,8 +15,8 @@ const record = catalog.opportunities.find(item => item.id === id);
 assert.ok(record, "Debe incorporarse AMBA I como proyecto de infraestructura de transmisión.");
 assert.equal(catalog.schemaVersion, 2);
 assert.equal(catalog.updatedAt, "2026-12-01");
-assert.equal(catalog.opportunities.length, 186);
-assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 186);
+assert.equal(catalog.opportunities.length, 187);
+assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 187);
 assert.equal(catalog.opportunities.filter(item => item.id === id).length, 1);
 assert.equal(catalog.opportunities.filter(item => item.sourceUrl === sourceUrl).length, 1);
 assert.equal(record.recordType, "investment_project");
@@ -105,16 +105,16 @@ const summaryEnd = page.indexOf("\nfunction renderInvestmentExecutiveSummary", s
 assert.ok(summaryStart >= 0 && summaryEnd > summaryStart);
 const buildSummary = vm.runInNewContext("(" + page.slice(summaryStart, summaryEnd) + ")");
 const summary = buildSummary(catalog.opportunities, catalog.updatedAt);
-assert.equal(summary.total, 186);
+assert.equal(summary.total, 187);
 assert.equal(summary.stages.announced, 160);
 assert.equal(summary.stages.approved, 5);
-assert.equal(summary.availability.unknown, 63);
+assert.equal(summary.availability.unknown, 64);
 assert.equal(summary.availability.open, 112);
 assert.equal(summary.availability.closed, 11);
 assert.equal(summary.deadlineElapsed, 14);
 assert.equal(summary.deadlineElapsedUnknown, 4);
 
-assert.ok(page.includes('id="investment-total-count">186</strong>'));
+assert.ok(page.includes('id="investment-total-count">187</strong>'));
 assert.ok(page.includes('document.getElementById("investment-total-count").textContent=investmentOpportunities.length'));
 const inlineScripts = [...page.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
   .filter(match => !/application\/ld\+json/.test(match[1]) && !/src=/.test(match[1]))

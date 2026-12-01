@@ -14,10 +14,10 @@ const record = catalog.opportunities.find(item => item.id === id);
 assert.ok(record, "Debe incorporarse Diablillos como proyecto RIGI interprovincial.");
 assert.equal(catalog.schemaVersion, 2);
 assert.equal(catalog.updatedAt, "2026-12-01");
-assert.equal(catalog.opportunities.length, 186);
+assert.equal(catalog.opportunities.length, 187);
 assert.equal(catalog.opportunities.filter(item => item.id === id).length, 1);
 assert.equal(catalog.opportunities.filter(item => item.sourceUrl === sourceUrl).length, 1);
-assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 186);
+assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 187);
 assert.equal(record.recordType, "investment_project");
 assert.equal(record.scope, "national");
 assert.equal(record.jurisdiction, null, "El proyecto no debe atribuirse a una sola provincia.");
@@ -94,7 +94,7 @@ const inline = [...page.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
   .map(match => match[2]);
 for (const code of inline) new Function(code);
 
-assert.ok(page.includes('id="investment-total-count">186</strong>'));
+assert.ok(page.includes('id="investment-total-count">187</strong>'));
 assert.ok(page.includes('document.getElementById("investment-total-count").textContent=investmentOpportunities.length'));
 
 console.log("Diablillos: aprobación RIGI, inversión declarada, jurisdicción interprovincial, cronograma, proveedores locales, filtros y exportación trazable validados.");

@@ -4,6 +4,77 @@
   "note": "Catálogo documental. Los estados de disponibilidad se mantienen desconocidos cuando la fuente no confirma apertura o ejecución. No constituye una recomendación de inversión. El estado open se reserva para llamados cuyo cronograma oficial de consulta/venta y apertura todavía no venció; unknown indica dudas de elegibilidad o vigencia; closed indica que pasó la fecha de apertura. Los presupuestos oficiales no equivalen a adjudicaciones ni a gasto ejecutado. Los proyectos adheridos al RIGI se describen con su etapa material y estado normativo; la aprobación no implica desembolso, capital abierto a terceros ni contratación garantizada.",
   "opportunities": [
     {
+      "id": "epec-psfv-villa-maria-arroyo-cabral-3mw-2026",
+      "name": "EPEC — Parque Solar Fotovoltaico Villa María (relocalizado en Arroyo Cabral, 3 MW)",
+      "recordType": "investment_project",
+      "scope": "provincial",
+      "sector": "Energía renovable / generación solar fotovoltaica / infraestructura eléctrica / conexión al SADI",
+      "jurisdiction": "Córdoba",
+      "jurisdictionLabel": "Córdoba · General San Martín",
+      "location": "Arroyo Cabral, departamento General San Martín, provincia de Córdoba; conexión prevista a la red de 33 kV de la Estación Transformadora Villa María.",
+      "stage": "under_evaluation",
+      "stageLabel": "Solicitud de acceso en evaluación; factibilidad técnica informada y plazo de oposición pendiente",
+      "opportunityStatus": "unknown",
+      "amount": null,
+      "validFrom": null,
+      "validUntil": null,
+      "sourceName": "ENReGE — Resolución RESFC-2026-996-APN-DIRECTORIO#ENREGE, solicitud de acceso del PSFV Villa María de 3 MW",
+      "sourceUrl": "https://www.argentina.gob.ar/sites/default/files/2026/11/996.-_rs-2026-114860887-apn-directorio_enrege.pdf",
+      "sourcePublishedAt": "2026-11-30",
+      "period": "Solicitud inicial presentada por EPEC el 23/08/2023; relocalización a Arroyo Cabral informada el 14/01/2026; ingreso como Agente Generador del MEM autorizado por Resolución SE 204/2026 del 11/08/2026; solicitud de acceso publicitada por ENReGE el 30/11/2026. La resolución ordena cinco días hábiles de publicación y luego cinco días hábiles para oposiciones o proyectos alternativos desde la última publicación. No se calcula fecha de cierre porque no se verificó la última publicación en ENReGE y CAMMESA.",
+      "description": "La Resolución RESFC-2026-996-APN-DIRECTORIO#ENREGE dio a publicidad la solicitud de acceso a la capacidad de transporte existente para el Parque Solar Fotovoltaico Villa María, de 3 MW, perteneciente a EPEC S.A.U. El proyecto fue relocalizado a Arroyo Cabral, a unos 28 km del emplazamiento original, y se vincularía al SADI mediante una línea de 33 kV desde la Estación Transformadora Villa María, con EPEC Distribuidor como Prestador Adicional de la Función Técnica de Transporte. La Resolución SE 204/2026 del 11/08/2026 había autorizado el ingreso de EPEC S.A.U. como agente generador del MEM. EPEC Distribuidor y CAMMESA informaron factibilidad técnica, sujeta a requisitos de potencia reactiva, control automático de tensión, medición, operación y protecciones. La resolución del ENReGE no concede inmediatamente el acceso: ordena publicitar la solicitud durante cinco días hábiles en los portales de ENReGE y CAMMESA; desde la última publicación corre otro plazo de cinco días hábiles para proyectos alternativos u oposiciones. Si no se presentan oposiciones fundadas o una alternativa superadora, el acceso se considera otorgado. Al 01/12/2026 no se verificó la última publicación ni el vencimiento de ese plazo. No se publica monto de inversión, cronograma de construcción, contratación de proveedores ni puesta en servicio.",
+      "territorialRelevance": "El registro documenta un proyecto solar de 3 MW en Arroyo Cabral, Córdoba, y su conexión prevista a 33 kV en la ET Villa María. La ingeniería citada permite identificar rubros potencialmente relacionados con conexión eléctrica, control de tensión, protecciones, medición, cableado, montaje y obras auxiliares. La resolución no constituye una contratación ni una convocatoria de proveedores; no se publican monto, cronograma de obra ni compras asociadas. La utilidad territorial es identificar un hito regulatorio y una posible cadena técnica, no afirmar demanda comercial confirmada.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Se revisó el texto completo de seis páginas de la Resolución RESFC-2026-996-APN-DIRECTORIO#ENREGE y la nota oficial de ENReGE publicada el 30/11/2026. Se comprobaron titular EPEC S.A.U., potencia de 3 MW, relocalización a Arroyo Cabral (aproximadamente 28 km de la ubicación original), conexión prevista a 33 kV desde la ET Villa María y condición de EPEC Distribuidor como PAFTT. La resolución cita la autorización de ingreso como Agente Generador del MEM por Resolución SE 204/2026 del 11/08/2026 y las opiniones técnicas de EPEC Distribuidor y CAMMESA, sujetas a requisitos técnicos. La solicitud de acceso solo fue publicitada por cinco días hábiles en ENReGE y CAMMESA; el plazo de cinco días hábiles para oposiciones comienza después de la última publicación. No se verificaron la última publicación, el vencimiento del plazo, una resolución posterior que confirme el acceso, inicio de obra, habilitación comercial, monto de inversión, licitaciones de proveedores ni contratos."
+      },
+      "relatedSources": [
+        {
+          "label": "ENReGE — Resolución 996/2026: difusión oficial de la solicitud de acceso (30/11/2026)",
+          "url": "https://www.argentina.gob.ar/noticias/resolucion-enrege-no-9962026-solicitud-de-acceso-la-capacidad-de-transporte-de-energia"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2023-08-23",
+          "reportedAt": "2026-11-30",
+          "status": "access_request_submitted",
+          "title": "EPEC presentó la solicitud inicial de acceso",
+          "description": "La resolución cita una nota de EPEC del 23/08/2023 para vincular el parque al sistema de transporte. La solicitud se formuló para el emplazamiento original en el predio de la Central Térmica Villa María.",
+          "sourceLabel": "ENReGE — Resolución RESFC-2026-996-APN-DIRECTORIO#ENREGE",
+          "sourceUrl": "https://www.argentina.gob.ar/sites/default/files/2026/11/996.-_rs-2026-114860887-apn-directorio_enrege.pdf"
+        },
+        {
+          "date": "2026-01-14",
+          "reportedAt": "2026-11-30",
+          "status": "site_relocation_reported",
+          "title": "Relocalización del proyecto a Arroyo Cabral",
+          "description": "EPEC informó el 14/01/2026 que el parque sería emplazado en Arroyo Cabral, a aproximadamente 28 km del sitio original, y conectado a una línea de 33 kV de EPEC Distribuidor.",
+          "sourceLabel": "ENReGE — Resolución RESFC-2026-996-APN-DIRECTORIO#ENREGE",
+          "sourceUrl": "https://www.argentina.gob.ar/sites/default/files/2026/11/996.-_rs-2026-114860887-apn-directorio_enrege.pdf"
+        },
+        {
+          "date": "2026-08-11",
+          "reportedAt": "2026-11-30",
+          "status": "mem_generator_admission_authorized",
+          "title": "Ingreso como agente generador del MEM autorizado",
+          "description": "La resolución cita la Resolución SE 204/2026, del 11/08/2026, que autorizó a EPEC S.A.U. a ingresar como agente generador del MEM para el PSFV Villa María de 3 MW, relocalizado en Arroyo Cabral.",
+          "sourceLabel": "ENReGE — Resolución RESFC-2026-996-APN-DIRECTORIO#ENREGE",
+          "sourceUrl": "https://www.argentina.gob.ar/sites/default/files/2026/11/996.-_rs-2026-114860887-apn-directorio_enrege.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "reportedAt": "2026-11-30",
+          "status": "access_request_publicized",
+          "title": "ENReGE dio publicidad a la solicitud de acceso",
+          "description": "La resolución ordena publicar la solicitud durante cinco días hábiles administrativos en ENReGE y CAMMESA. Desde la última publicación corre un plazo de cinco días hábiles para oposiciones o proyectos alternativos. El acceso se considera otorgado si no se presentan objeciones fundadas o una alternativa superadora; al 01/12/2026 no se verificó la última publicación ni el vencimiento del plazo.",
+          "sourceLabel": "ENReGE — Resolución RESFC-2026-996-APN-DIRECTORIO#ENREGE",
+          "sourceUrl": "https://www.argentina.gob.ar/sites/default/files/2026/11/996.-_rs-2026-114860887-apn-directorio_enrege.pdf"
+        }
+      ]
+    },
+    {
       "id": "serca-reserva-confiabilidad-adicional-2026",
       "name": "SerCA — Servicio de Reserva de Confiabilidad Adicional para nueva potencia firme",
       "recordType": "public_program",
