@@ -1743,6 +1743,9 @@ jobs:
       - name: Test IA Finder Bahía Blanca Sendero Parque Independencia tender
         run: node tests/pba-bahia-blanca-sendero-parque.test.js
 
+      - name: Test IA Finder Daireaux public-works tender
+        run: node tests/pba-daireaux-repaving-tender.test.js
+
       - name: Test IA Finder OPISU Salliqueló sports facility tender and bidder eligibility
         run: node tests/pba-salliquelo-opisu-polideportivo.test.js
 

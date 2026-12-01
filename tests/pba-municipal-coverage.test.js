@@ -213,12 +213,12 @@ const buildCoverage = vm.runInNewContext("(" + html.slice(start, end) + ")");
 const result = buildCoverage(territories, catalog.opportunities);
 
 assert.equal(result.municipalityCount, 135);
-assert.equal(result.coveredMunicipalityCount, 43);
-assert.equal(result.unrecordedMunicipalityCount, 92);
-assert.equal(result.anyLocatedMunicipalityCount, 58);
+assert.equal(result.coveredMunicipalityCount, 44);
+assert.equal(result.unrecordedMunicipalityCount, 91);
+assert.equal(result.anyLocatedMunicipalityCount, 59);
 assert.equal(result.provincialOnlyMunicipalityCount, 15);
 assert.equal(result.unlocatedMunicipalityCount, 77);
-assert.equal(result.municipalRecordCount, 121);
+assert.equal(result.municipalRecordCount, 122);
 assert.deepEqual(
   result.sections.map(item => [item.name, item.covered, item.located, item.provincialOnly, item.total]),
   [
@@ -227,7 +227,7 @@ assert.deepEqual(
     ["Tercera", 10, 12, 2, 19],
     ["Cuarta", 3, 6, 3, 19],
     ["Quinta", 5, 9, 4, 27],
-    ["Sexta", 5, 6, 1, 22],
+    ["Sexta", 6, 7, 1, 22],
     ["Séptima", 2, 2, 0, 8],
     ["Octava / Capital", 1, 1, 0, 1]
   ]
@@ -268,7 +268,7 @@ const renderCoverage = vm.runInNewContext("(" + html.slice(renderStart, renderEn
   escapeHtml: value => String(value ?? "").replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character])
 });
 renderCoverage();
-assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes("58 / 135"));
+assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes("59 / 135"));
 assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">15</strong>"));
 assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">77</strong>"));
 assert.ok(coverageNodes.get("pba-coverage-grid").innerHTML.includes("71% con ubicación total (17 / 24)"));
