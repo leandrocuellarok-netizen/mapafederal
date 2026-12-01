@@ -1,18 +1,24 @@
 # IA Finder Bs. As. — Códigos oficiales de distrito y trazabilidad electoral
 
-- Fecha y hora ART: 2026-12-01 00:01 (hora de inicio de la revisión; cierre y SHA se completarán tras el workflow).
-- Sección: `investment-finder/` exclusivamente.
+- Fecha y hora ART: 2026-12-01 00:01–00:12.
+- Sección intervenida: `investment-finder/`; no se modificó `nodos-estrategicos/`.
 - HEAD inspeccionado antes de escribir: `eeabab32148c0735fb61cd4b08c5e679eb9f3557`.
-- Foco: incorporar el código oficial de distrito en las 135 fichas municipales y mostrar las fuentes electorales en la ficha y el panel de trazabilidad.
-- Cobertura: 135/135 municipios; 8 secciones; 135 códigos únicos; sin cambios en nombres de intendentes ni signos políticos.
+- HEAD de `main` antes de esta actualización de bitácora: `28b9058292748e79def776c1ab97935c7cf17396`.
+- Foco: incorporar el código oficial de distrito en las 135 fichas municipales y mostrar las fuentes electorales en cada ficha y en el panel de trazabilidad.
+- Cobertura validada: 135/135 municipios; 8 secciones; 135 códigos de distrito únicos. Distribución: Primera 24, Segunda 15, Tercera 19, Cuarta 19, Quinta 27, Sexta 22, Séptima 8, Octava/Capital 1.
+- Controles nominales: Moreno 079/Primera; Escobar 035/Primera; La Plata 063/Capital. No se modificaron intendencias, signos políticos ni período de gobierno; intendente y signo político siguen pendientes de verificación independiente.
 - Fuentes primarias:
-  - Boletín Oficial PBA, edición del 07/04/2025, tabla de secciones electorales, páginas impresas 52–55: https://boletinoficial.gba.gob.ar/secciones/13404/ver#page=55
-  - Junta Electoral PBA, resolución de aprobación del escrutinio definitivo 2025, firmada el 26/09/2025: https://www.juntaelectoral.gba.gov.ar/docs/resolucion-aprueba-escrutinio-2025.pdf
+  - Boletín Oficial PBA, edición 07/04/2025, tabla oficial de códigos y secciones, páginas impresas 52–55: https://boletinoficial.gba.gob.ar/secciones/13404/ver#page=55
+  - Junta Electoral PBA, resolución de aprobación del escrutinio definitivo provincial 2025, firmada el 26/09/2025: https://www.juntaelectoral.gba.gov.ar/docs/resolucion-aprueba-escrutinio-2025.pdf
   - Datos Abiertos PBA / IDEBA / IGN, ficha de secciones electorales: https://catalogo.datos.gba.gob.ar/dataset/secciones-electorales
-- Registros: 135 fichas enriquecidas con `districtCode` y `electoralSourceIds`; no se agregaron oportunidades ni se alteraron conteos.
-- Archivos: `data/pba-territories.json`, `investment-finder/index.html`, `tests/pba-municipal-coverage.test.js`.
-- Pruebas previstas: códigos 001–135 únicos; correspondencia nombre-código; distribución por sección (24/15/19/19/27/22/8/1); Moreno 079/Primera; Escobar 035/Primera; La Plata 063/Capital; enlaces HTTPS y `noopener noreferrer`; renderizado de ficha; sanitización existente; compilación de JavaScript inline; pruebas de cobertura municipal, filtros y exportación existentes.
-- Brecha: el recurso CSV IDEBA/IGN indica actualización en noviembre de 2026 (último cambio 04/11/2026), pero la descarga no estuvo disponible para cotejo fila por fila. La clasificación se verificó con la tabla oficial BOP 2025 y el escrutinio definitivo 2025; no se afirma auditoría del CSV 2026. Intendencias y signos políticos siguen pendientes de verificación independiente.
-- SHA de cambios: pendiente de integración.
-- Workflow / job de Pages: pendiente de ejecución en `main`.
-- Pages: no se afirma despliegue hasta comprobar el job y la página publicada.
+- Registros: 135 fichas enriquecidas con `districtCode` y `electoralSourceIds`; cinco URLs de fuente únicas; no se agregaron oportunidades ni se alteraron conteos.
+- Archivos modificados: `data/pba-territories.json`, `investment-finder/index.html`, `tests/pba-municipal-coverage.test.js`, esta bitácora.
+- Pull requests: [#106](https://github.com/leandrocuellarok-netizen/mapafederal/pull/106) integró datos, interfaz y test; [#107](https://github.com/leandrocuellarok-netizen/mapafederal/pull/107) corrigió una referencia a fuentes antes de inicializarlas.
+- Validación: la primera ejecución `46566445905` falló por `ReferenceError` en el orden de inicialización del test. Se corrigió de forma acotada en PR #107. La ejecución posterior `46566564941` finalizó con `validate=success` y `deploy=success`; pasó la prueba de filtros territoriales, cobertura municipal, códigos y secciones, además de las pruebas existentes del workflow.
+- SHA funcional (PR #106): `02085848f924dedba4899b7cb3b7c5b53a49d96d`.
+- SHA de corrección de test y `main` previo a esta actualización (PR #107): `28b9058292748e79def776c1ab97935c7cf17396`.
+- Workflow: `.github/workflows/static.yml`, “Deploy static content to Pages”, [run 46566564941](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46566564941). Jobs `validate` y `deploy`: ambos exitosos.
+- GitHub Pages: el job `Deploy to GitHub Pages` concluyó correctamente. La consulta HTTP independiente del HTML servido no estuvo disponible desde esta ejecución; por eso no se certifica el contenido público servido de forma independiente.
+- Brechas: el CSV IDEBA/IGN se anuncia actualizado en noviembre de 2026 (último cambio 04/11/2026), pero su descarga no estuvo disponible para cotejo fila por fila. La clasificación se documenta con la tabla oficial BOP 2025 y el escrutinio definitivo 2025; no se afirma auditoría del CSV 2026. Intendencias y signos políticos siguen pendientes de fuentes municipales independientes.
+- Automatización anterior del mapa nacional: permanece pausada; no se reanudó ni se alteró su alcance.
+- Nota operativa: esta actualización de bitácora es documental y generará una nueva ejecución automática de Pages; su estado se inspecciona por separado.
