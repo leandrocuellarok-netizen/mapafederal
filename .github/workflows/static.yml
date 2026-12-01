@@ -223,6 +223,8 @@ jobs:
         run: |
           node --check assets/rigi-supplier-ecosystem.js
           node tests/rigi-supplier-ecosystem.test.js
+      - name: Test Invertí executive portfolio summary
+        run: node tests/investment-executive-summary.test.js
       - name: Test national October 2026 trade pulse
         run: node tests/ica-national-pulse-2026.test.js
 
