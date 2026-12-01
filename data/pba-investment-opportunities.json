@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-01",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 150,
+  "opportunityCount": 151,
   "opportunities": [
     {
       "recordType": "tender",
@@ -6616,6 +6616,80 @@
           4
         ]
       }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-24",
+      "validUntil": null,
+      "sourceName": "Municipalidad de Bahía Blanca — Compras a realizar, detalle oficial del suministro 6190/2026",
+      "sourceUrl": "https://www.bahia.gob.ar/compras/data/sum/2026/6190/",
+      "sourcePublishedAt": "2026-11-25",
+      "id": "bahia-blanca-licitacion-416r-6190-2026-sendero-parque-independencia",
+      "name": "Bahía Blanca — LP 416R-6190-2026: ejecución del Sendero Parque Independencia",
+      "sector": "Obra pública / espacio público / infraestructura recreativa",
+      "jurisdiction": "Partido de Bahía Blanca, Provincia de Buenos Aires",
+      "location": "Parque Independencia, Partido de Bahía Blanca, Provincia de Buenos Aires.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 151434000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado para la obra. No equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura: 10/12/2026 a las 09:30 en la Secretaría de Obras y Servicios Públicos, Alsina 65, Bahía Blanca. Plazo de obra: 45 días corridos. Contratación por ajuste alzado sin precio tope, sin redeterminación de precios. Anticipo financiero previsto: 20% del monto contractual. Capacidad de contratación mínima: ARS 283.938.750. El portal municipal no informa una fecha límite de recepción de ofertas separada del acto de apertura; no se infiere. La Municipalidad advierte que los pliegos y anexos visibles en línea son solo de lectura y carecen de validez legal; para participar debe solicitarse la documentación correspondiente al Departamento de Compras.",
+      "description": "Licitación Pública N.º 416R-6190-2026 para ejecutar la obra “Sendero Parque Independencia”. El detalle municipal identifica la dependencia de Proyectos y Obras y un costo total de ARS 151.434.000,00. El aviso oficial fija un plazo de 45 días corridos, contratación por ajuste alzado sin precio tope, anticipo financiero del 20% y ausencia de redeterminación de precios. La documentación visible en línea no tiene validez legal sin firma del Jefe de Compras; la documentación válida para participar debe solicitarse al Departamento de Compras. No se afirma adjudicación ni ejecución.",
+      "territorialRelevance": "Oportunidad para empresas constructoras y contratistas de obra pública con capacidad de contratación igual o superior a ARS 283.938.750. El aviso no desagrega rubros técnicos, lotes independientes ni subcontratos disponibles; esos extremos requieren el pliego válido. La obra se localiza en Bahía Blanca, sección electoral Sexta.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Verificado el 01/12/2026 en el detalle oficial municipal del suministro 6190/2026, el listado municipal de próximas compras y el Boletín Oficial bonaerense, edición 30368, sección oficial, página impresa 40. Se comprobaron identificación LP 416R-6190-2026, objeto, dependencia, presupuesto ARS 151.434.000,00, apertura 10/12/2026 a las 09:30, plazo 45 días, ajuste alzado sin precio tope, anticipo 20%, ausencia de redeterminación y capacidad mínima ARS 283.938.750. La página municipal advierte que los anexos visibles no tienen validez legal y que debe solicitarse documentación válida en el Departamento de Compras. No se publica una fecha separada de recepción de ofertas; no se infiere. La clasificación territorial se contrastó con el escrutinio definitivo 2025 de la Junta Electoral: distrito 007, Bahía Blanca, Sección Sexta. No se verificaron oferentes, adjudicación, contrato ni ejecución física."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Sexta"
+        ],
+        "municipalities": [
+          "Bahía Blanca"
+        ],
+        "sectionNumbers": [
+          6
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Boletín Oficial PBA — aviso de Licitación Pública 416R-6190-2026, edición 30368, página impresa 40",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14528/descargar#page=40",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "status": "Aviso oficial publicado 24 y 25/11/2026",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Confirma el llamado LP 416R-6190-2026, objeto Sendero Parque Independencia, presupuesto oficial ARS 151.434.000, apertura 10/12/2026 a las 09:30, valor del pliego ARS 151.434 y capacidad de contratación mínima ARS 283.938.750."
+          }
+        },
+        {
+          "label": "Municipalidad de Bahía Blanca — listado oficial de próximas compras",
+          "url": "https://www.bahia.gob.ar/compras1/a_realizar.php?opc=L",
+          "sourceName": "Municipalidad de Bahía Blanca — Departamento de Compras",
+          "status": "Listado municipal vigente de licitaciones próximas",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Incluye el suministro 6190/2026 en las próximas licitaciones públicas, con dependencia Proyectos y Obras, monto ARS 151.434.000 y apertura 10/12/2026 a las 09:30. El portal advierte que los documentos en línea son solo de lectura y que debe solicitarse documentación válida para participar."
+          }
+        },
+        {
+          "label": "Junta Electoral PBA — escrutinio definitivo 2025, distrito 007 Bahía Blanca",
+          "url": "https://www.juntaelectoral.gba.gov.ar/escrutinio-definitivo-2025/concejales_distri/2025007.pdf#page=1",
+          "sourceName": "Junta Electoral de la Provincia de Buenos Aires",
+          "status": "Escrutinio definitivo 2025 — clasificación territorial",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Identifica distrito 007 — Bahía Blanca — Sección Sexta. Se utiliza exclusivamente para clasificar la jurisdicción electoral; no se infieren autoridades municipales ni signo político."
+          }
+        }
+      ]
     }
   ]
 }

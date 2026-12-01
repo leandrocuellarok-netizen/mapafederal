@@ -1441,6 +1441,7 @@ jobs:
           municipal_jurisdictions = {
               "Partido de Almirante Brown, Provincia de Buenos Aires",
               "Partido de Avellaneda, Provincia de Buenos Aires",
+              "Partido de Bahía Blanca, Provincia de Buenos Aires",
               "Partido de Berazategui, Provincia de Buenos Aires",
               "Partido de Escobar, Provincia de Buenos Aires",
               "Partido de Esteban Echeverría, Provincia de Buenos Aires",
@@ -1738,6 +1739,9 @@ jobs:
         run: node tests/pba-berisso-digital-tender.test.js
       - name: Test IA Finder General Alvarado coastal public-works tender
         run: node tests/pba-general-alvarado-lp6-2026.test.js
+
+      - name: Test IA Finder Bahía Blanca Sendero Parque Independencia tender
+        run: node tests/pba-bahia-blanca-sendero-parque.test.js
 
       - name: Test IA Finder OPISU Salliqueló sports facility tender and bidder eligibility
         run: node tests/pba-salliquelo-opisu-polideportivo.test.js

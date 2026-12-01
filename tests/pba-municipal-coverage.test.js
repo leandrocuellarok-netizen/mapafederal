@@ -213,12 +213,12 @@ const buildCoverage = vm.runInNewContext("(" + html.slice(start, end) + ")");
 const result = buildCoverage(territories, catalog.opportunities);
 
 assert.equal(result.municipalityCount, 135);
-assert.equal(result.coveredMunicipalityCount, 42);
-assert.equal(result.unrecordedMunicipalityCount, 93);
+assert.equal(result.coveredMunicipalityCount, 43);
+assert.equal(result.unrecordedMunicipalityCount, 92);
 assert.equal(result.anyLocatedMunicipalityCount, 58);
-assert.equal(result.provincialOnlyMunicipalityCount, 16);
+assert.equal(result.provincialOnlyMunicipalityCount, 15);
 assert.equal(result.unlocatedMunicipalityCount, 77);
-assert.equal(result.municipalRecordCount, 118);
+assert.equal(result.municipalRecordCount, 119);
 assert.deepEqual(
   result.sections.map(item => [item.name, item.covered, item.located, item.provincialOnly, item.total]),
   [
@@ -227,14 +227,14 @@ assert.deepEqual(
     ["Tercera", 10, 12, 2, 19],
     ["Cuarta", 3, 6, 3, 19],
     ["Quinta", 5, 9, 4, 27],
-    ["Sexta", 4, 6, 2, 22],
+    ["Sexta", 5, 6, 1, 22],
     ["Séptima", 2, 2, 0, 8],
     ["Octava / Capital", 1, 1, 0, 1]
   ]
 );
-assert.equal(result.sections.reduce((sum, item) => sum + item.covered, 0), 42);
+assert.equal(result.sections.reduce((sum, item) => sum + item.covered, 0), 43);
 assert.equal(result.sections.reduce((sum, item) => sum + item.located, 0), 58);
-assert.equal(result.sections.reduce((sum, item) => sum + item.provincialOnly, 0), 16);
+assert.equal(result.sections.reduce((sum, item) => sum + item.provincialOnly, 0), 15);
 assert.equal(result.sections.reduce((sum, item) => sum + item.unlocated, 0), 77);
 assert.equal(result.sections.reduce((sum, item) => sum + item.total, 0), 135);
 
