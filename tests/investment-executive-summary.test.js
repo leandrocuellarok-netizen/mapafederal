@@ -43,8 +43,9 @@ for (const marker of [
   "investment-executive-availability",
   "renderInvestmentExecutiveSummary();",
   "aria-live=\"polite\"",
-  "@media(max-width:850px){.investment-executive-grid",
-  "@media(max-width:560px){.investment-executive-grid"
+  "@media(max-width:850px){.investment-executive-head{display:block}",
+  "@media(max-width:560px){.investment-executive{padding:13px}",
+  ".investment-executive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}"
 ]) assert.ok(page.includes(marker), "Falta integración responsive/accesible: " + marker);
 
 const renderStart = page.indexOf("function renderInvestmentExecutiveSummary(){");
