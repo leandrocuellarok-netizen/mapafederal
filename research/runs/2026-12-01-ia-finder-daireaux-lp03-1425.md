@@ -5,7 +5,7 @@
 - Sección Invertí en Argentina (`nodos-estrategicos/`): inspeccionada; sin modificaciones.
 - Repositorio: `leandrocuellarok-netizen/mapafederal`.
 - HEAD inicial auditado: `7ad6ecc5565503277d473388bd1ca1115070b7d6`.
-- Estado de workflow y Pages: pendiente de la integración; se completará con el identificador exacto de Actions y el resultado del job de Pages.
+- Workflow inicial `46704668754`: `validate` falló en la prueba de cobertura porque Daireaux pasa de municipio sin registros localizados a municipio con registro municipal; el conteo correcto de municipios sin localización es 76, no 77. Se corrigieron la aserción y el resumen. El job `deploy` no se ejecutó en esta primera corrida. El workflow de corrección y Pages se documentará tras la integración.
 
 ## Hallazgo y registro
 
@@ -37,7 +37,7 @@ Se incorpora una oportunidad municipal nueva, no presente en el catálogo PBA ni
 - Municipios sin registros de alcance municipal: 91.
 - Municipios con registros territorialmente localizados de cualquier alcance: 59.
 - Municipios con registros provinciales exclusivamente: 15.
-- Municipios sin localización territorial: 77.
+- Municipios sin localización territorial: 76.
 - Registros municipales: 122.
 - Sección Sexta: 6 municipios con registros municipales; 7 con registros localizados de cualquier alcance; 1 con registros provinciales exclusivamente.
 
