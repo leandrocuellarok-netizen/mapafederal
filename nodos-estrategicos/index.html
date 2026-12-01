@@ -348,7 +348,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <section class="export-complexes" id="export-complexes" aria-label="Complejos exportadores nacionales del INDEC, primer semestre de 2026" aria-busy="true">
   <div class="export-complexes-head">
     <div><span class="micro">INDEC · comercio exterior · corte nacional</span><h3>37 complejos exportadores. Una lectura sectorial.</h3><p>Valores, variaciones y concentración de destinos para el primer semestre de 2026. La participación de los diez principales es la publicada por el INDEC; las restantes se estiman sobre montos redondeados y se marcan con ≈.</p></div>
-    <div class="export-complexes-links"><a id="export-complexes-report" href="https://www.indec.gob.ar/indec/web/Nivel3-Tema-3-2" target="_blank" rel="noopener noreferrer">Informe INDEC ↗</a><a id="export-complexes-tables" href="https://www.indec.gob.ar/ftp/cuadros/economia/complejos_cuadros_26_08_26.xls" target="_blank" rel="noopener noreferrer">Cuadros XLS ↗</a></div>
+    <div class="export-complexes-links"><a id="export-complexes-report" href="https://biblioteca.indec.gob.ar/bases/minde/complejos_08_26.pdf" target="_blank" rel="noopener noreferrer">PDF del informe ↗</a><a id="export-complexes-tables" href="https://www.indec.gob.ar/ftp/cuadros/economia/complejos_cuadros_26_08_26.xls" target="_blank" rel="noopener noreferrer">Cuadros XLS ↗</a><a id="export-complexes-index" href="https://www.indec.gob.ar/indec/web/Nivel3-Tema-3-2" target="_blank" rel="noopener noreferrer">Comercio exterior INDEC ↗</a></div>
   </div>
   <div class="export-complexes-kpis" id="export-complexes-kpis" aria-live="polite">
     <article class="export-complexes-kpi"><span>Exportaciones de bienes</span><strong>Cargando…</strong><small>Primer semestre de 2026</small></article>
@@ -504,7 +504,8 @@ async function loadExportComplexes(){
       ["Diez principales",number(data.topTenSharePct)+"%","Del total exportado"],
       ["Variación interanual","+"+number(data.totalExportsYearOnYearPct)+"%","Exportaciones de bienes"]
     ].map(item=>'<article class="export-complexes-kpi"><span>'+escapeHtml(item[0])+'</span><strong>'+escapeHtml(item[1])+'</strong><small>'+escapeHtml(item[2])+'</small></article>').join("");
-    report.href=safeUrl(data.sourcePageUrl);
+    report.href=safeUrl(data.sourceUrl);
+    document.getElementById("export-complexes-index").href=safeUrl(data.sourcePageUrl);
     tables.href=safeUrl(data.tablesUrl);
     const render=()=>{
       const filtered=api.filterComplexes(data.complexes,{query:search.value,group:group.value,sort:sort.value});
@@ -529,7 +530,7 @@ async function loadExportComplexes(){
       downloadCsv("mapa-federal-complejos-exportadores-2026-s1.csv",table.headers,table.rows,"export-complexes-export-status");
     });
     render();
-    aggregates.textContent="Categorías agregadas fuera de los 37 complejos numerados: "+data.supplementaryCategories.map(item=>item.name+" (US$ "+integer(item.exportUsdMillions)+" M)").join("; ")+". Se conservan separadas y no se suman al conteo de complejos.";
+    aggregates.textContent="El INDEC informa otros complejos por US$ "+integer(data.otherComplexesUsdMillions)+" M y resto de exportaciones por US$ "+integer(data.restOfExportsUsdMillions)+" M. Categorías agregadas fuera de los 37 complejos numerados: "+data.supplementaryCategories.map(item=>item.name+" (US$ "+integer(item.exportUsdMillions)+" M)").join("; ")+". Se conservan separadas y no se suman al conteo de complejos.";
     note.textContent=data.publisher+" · Publicado: "+data.published+" · Verificado: "+data.verification.checkedAt+". Datos provisorios. La participación marcada con ≈ se calcula sobre el total nacional a partir de montos redondeados. "+data.limitations[2];
     root.setAttribute("aria-busy","false");
   }catch(error){

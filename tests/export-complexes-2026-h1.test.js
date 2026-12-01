@@ -18,7 +18,7 @@ const lithium = api.filterComplexes(data.complexes,{query:"litio"});
 assert.equal(lithium.length,1);
 assert.equal(lithium[0].id,"litio");
 assert.equal(api.filterComplexes(data.complexes,{group:"Hortícola"}).length,4);
-assert.equal(api.filterComplexes(data.complexes,{sort:"growth"})[0].id,"litio");
+assert.equal(api.filterComplexes(data.complexes,{sort:"growth"})[0].id,"porotos");
 assert.equal(api.filterComplexes(data.complexes,{sort:"decline"})[0].id,"avicola");
 
 const table = api.toExportTable(data,data.complexes);
@@ -43,7 +43,7 @@ assert.ok(csv.includes("' +SUM(A1:A2)"));
 assert.ok(csv.includes("'-2"));
 
 const html = fs.readFileSync("nodos-estrategicos/index.html","utf8");
-for(const id of ["export-complexes","export-complexes-search","export-complexes-group","export-complexes-sort","export-complexes-body","export-complexes-csv","export-complexes-note"])assert.ok(html.includes('id="'+id+'"'),"Falta control de complejos: "+id);
+for(const id of ["export-complexes","export-complexes-search","export-complexes-group","export-complexes-sort","export-complexes-body","export-complexes-csv","export-complexes-note","export-complexes-index"])assert.ok(html.includes('id="'+id+'"'),"Falta control de complejos: "+id);
 assert.ok(html.includes('../assets/export-complexes.js'));
 assert.ok(html.includes('../data/export-complexes-2026-h1.json'));
 assert.ok(html.includes("loadExportComplexes();"));
