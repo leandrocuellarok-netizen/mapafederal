@@ -166,7 +166,7 @@ const allTerritorialMunicipalities = territories.sections.flatMap(section => sec
 assert.equal(new Set(allTerritorialMunicipalities.map(item => item.districtCode)).size, 135);
 for (const municipality of allTerritorialMunicipalities) {
   assert.equal(municipality.districtCode, expectedDistrictCodes.get(municipality.name), "Código de distrito incorrecto para " + municipality.name);
-  assert.deepEqual(municipality.electoralSourceIds, [bopSectionSource.id, juntaResultsSource.id]);
+  assert.deepEqual(municipality.electoralSourceIds, ["bop-13404-secciones-electorales-2025", "junta-electoral-escrutinio-definitivo-2025"]);
   assert.match(municipality.districtCode, /^\d{3}$/);
 }
 const expectedCodesBySection = {
