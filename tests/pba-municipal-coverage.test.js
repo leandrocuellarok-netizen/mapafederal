@@ -316,7 +316,7 @@ assert.ok(territoryRoot.innerHTML.includes("Junta Electoral PBA"));
 assert.ok(territoryRoot.innerHTML.includes('rel="noopener noreferrer"'));
 assert.ok(territoryRoot.innerHTML.includes("Pendiente de verificación"));
 
-assert.ok(html.includes("Los municipios sin registros deben leerse como brecha del catálogo"));
+assert.ok(html.includes("La ausencia de registros es una brecha documental y no demuestra ausencia de actividad, licitaciones o inversión."));
 assert.ok(html.includes("https://catalogo.datos.gba.gob.ar/dataset/parques-industriales"));
 
 const inline = [...html.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
