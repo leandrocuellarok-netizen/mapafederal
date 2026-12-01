@@ -1733,6 +1733,8 @@ jobs:
 
       - name: Test IA Finder San Isidro concrete supply tender
         run: node tests/pba-san-isidro-concrete-tender.test.js
+      - name: Test IA Finder Alberti potable-water public-works tender
+        run: node tests/pba-alberti-water-tender.test.js
 
       - name: Test IA Finder industrial intelligence and Arriba Parques
         run: node tests/pba-industrial-intelligence.test.js
