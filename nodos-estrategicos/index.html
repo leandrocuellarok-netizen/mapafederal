@@ -243,6 +243,33 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 @media(max-width:850px){.ica-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ica-breakdown{grid-template-columns:1fr}.ica-pulse-head{display:block}.ica-pulse-head>a{display:inline-block;margin-top:10px}}
 @media(max-width:560px){.ica-pulse{padding:13px}.ica-kpi{padding:11px}.ica-kpi strong{font-size:21px}.ica-import-uses{grid-template-columns:1fr}.ica-import-use{align-items:flex-start}.ica-import-use b{font-size:15px}}
 </style>
+<style id="export-complexes-2026">
+.export-complexes{background:#F4F6F2;border:1px solid var(--line);border-radius:7px;padding:18px;margin:0 0 18px}
+.export-complexes-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:14px}
+.export-complexes-head h3{font:22px Georgia,serif;color:var(--forest);margin:7px 0}
+.export-complexes-head p{font-size:11px;line-height:1.65;color:var(--muted);margin:0;max-width:760px}
+.export-complexes-links{display:flex;flex-wrap:wrap;gap:12px;flex:0 0 auto}
+.export-complexes-links a{color:#82652f;font-size:10px;text-decoration:underline;text-underline-offset:3px}
+.export-complexes-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:14px 0}
+.export-complexes-kpi{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:5px;padding:13px;min-width:0}
+.export-complexes-kpi span{display:block;color:#738078;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.export-complexes-kpi strong{display:block;color:var(--forest);font:24px Georgia,serif;font-variant-numeric:tabular-nums;margin:7px 0 3px}
+.export-complexes-kpi small{display:block;color:var(--muted);font-size:10px;line-height:1.45}
+.export-complexes-toolbar{display:grid;grid-template-columns:minmax(200px,1.5fr) minmax(150px,1fr) minmax(150px,1fr) auto;gap:9px;align-items:center;margin:16px 0 8px}
+.export-complexes-toolbar input,.export-complexes-toolbar select{min-width:0;width:100%;border:1px solid var(--line);padding:10px 11px;background:#fff;border-radius:4px;font-size:11px;color:var(--ink)}
+.export-complexes-count{font-size:10px;color:var(--muted);margin:9px 0}
+.export-complexes-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:5px}
+.export-complexes-table{width:100%;min-width:920px;border-collapse:collapse;font-size:10px}
+.export-complexes-table th{padding:10px 11px;text-align:left;background:#e9eee8;color:var(--forest);font-size:9px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.export-complexes-table td{padding:10px 11px;border-top:1px solid #e8ece7;color:var(--ink);line-height:1.45}
+.export-complexes-table td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.export-complexes-table td:first-child{font-weight:600;color:var(--forest)}
+.export-complexes-table .muted{color:var(--muted);font-weight:400}
+.export-complexes-note{margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.65}
+.export-complexes-aggregates{margin-top:10px;padding:10px 12px;background:#fff;border-left:3px solid var(--gold);font-size:10px;line-height:1.6;color:var(--muted)}
+@media(max-width:850px){.export-complexes-head{display:block}.export-complexes-links{margin-top:10px}.export-complexes-toolbar{grid-template-columns:1fr 1fr}.export-complexes-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.export-complexes{padding:13px}.export-complexes-toolbar{grid-template-columns:1fr}.export-complexes-kpi{padding:11px}.export-complexes-kpi strong{font-size:21px}}
+</style>
 </head>
 <body data-page="estrategicos">
 <header><div class="wrap nav"><a class="brand" href="../"><img class="brandmark" src="../assets/mapa-federal.svg" alt="" width="38" height="38" decoding="async"><span>MAPA FEDERAL</span></a><nav class="navlinks"><a href="/mapafederal/foco-escobar/">Foco Escobar</a><a href="/mapafederal/radar-norte/">Radar Norte</a><a href="/mapafederal/investment-finder/">IA Finder Bs. As.</a><a href="/mapafederal/nodos-estrategicos/">Invertí en Argentina</a></nav><a class="nav-cta" href="/mapafederal/#explorador">Explorar Argentina ↗</a><label class="language-switch" for="language-select"><span class="sr-only">Language</span><select id="language-select" aria-label="Seleccionar idioma"><option value="es">ES</option><option value="en">EN</option></select></label></div></header>
@@ -318,6 +345,34 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
   </div>
   <div id="provincial-opex-content" aria-live="polite" aria-busy="true"><div class="empty">Cargando las 24 jurisdicciones del OPEX…</div></div>
 </div>
+<section class="export-complexes" id="export-complexes" aria-label="Complejos exportadores nacionales del INDEC, primer semestre de 2026" aria-busy="true">
+  <div class="export-complexes-head">
+    <div><span class="micro">INDEC · comercio exterior · corte nacional</span><h3>37 complejos exportadores. Una lectura sectorial.</h3><p>Valores, variaciones y concentración de destinos para el primer semestre de 2026. La participación de los diez principales es la publicada por el INDEC; las restantes se estiman sobre montos redondeados y se marcan con ≈.</p></div>
+    <div class="export-complexes-links"><a id="export-complexes-report" href="https://www.indec.gob.ar/indec/web/Nivel3-Tema-3-2" target="_blank" rel="noopener noreferrer">Informe INDEC ↗</a><a id="export-complexes-tables" href="https://www.indec.gob.ar/ftp/cuadros/economia/complejos_cuadros_26_08_26.xls" target="_blank" rel="noopener noreferrer">Cuadros XLS ↗</a></div>
+  </div>
+  <div class="export-complexes-kpis" id="export-complexes-kpis" aria-live="polite">
+    <article class="export-complexes-kpi"><span>Exportaciones de bienes</span><strong>Cargando…</strong><small>Primer semestre de 2026</small></article>
+    <article class="export-complexes-kpi"><span>Cobertura de complejos</span><strong>Cargando…</strong><small>Participación sobre el total</small></article>
+    <article class="export-complexes-kpi"><span>Diez principales</span><strong>Cargando…</strong><small>Participación sobre el total</small></article>
+    <article class="export-complexes-kpi"><span>Variación interanual</span><strong>Cargando…</strong><small>Exportaciones de bienes</small></article>
+  </div>
+  <div class="export-complexes-toolbar">
+    <input id="export-complexes-search" type="search" placeholder="Buscar complejo o cadena" aria-label="Buscar complejo exportador">
+    <select id="export-complexes-group" aria-label="Filtrar complejos por agrupación"><option value="all">Todas las agrupaciones</option></select>
+    <select id="export-complexes-sort" aria-label="Ordenar complejos"><option value="value">Mayor valor exportado</option><option value="growth">Mayor crecimiento interanual</option><option value="decline">Mayor caída interanual</option></select>
+    <button type="button" class="export-btn" id="export-complexes-csv">Exportar complejos CSV</button>
+  </div>
+  <div class="export-complexes-count" id="export-complexes-count" aria-live="polite">37 complejos documentados</div>
+  <div class="export-complexes-table-wrap">
+    <table class="export-complexes-table">
+      <thead><tr><th>Complejo</th><th>Agrupación</th><th>Exportaciones · USD M</th><th>Variación interanual</th><th>Participación</th><th>IHH destinos</th><th>Países destino</th></tr></thead>
+      <tbody id="export-complexes-body"><tr><td colspan="7">Cargando el catálogo de complejos exportadores…</td></tr></tbody>
+    </table>
+  </div>
+  <div class="export-complexes-aggregates" id="export-complexes-aggregates">Cargando categorías agregadas del informe…</div>
+  <p class="export-complexes-note" id="export-complexes-note">Los datos de 2026 son provisorios. Este informe es nacional y no permite atribuir automáticamente cada complejo a una provincia. El IHH se acerca a 1 cuando los destinos están más concentrados; se muestra aquí para los diez principales, según el cuadro 2.</p>
+  <p class="export-complexes-note" id="export-complexes-export-status" role="status" aria-live="polite"></p>
+</section>
 <div class="profile-comparison" aria-label="Comparador de jurisdicciones">
   <div class="profile-comparison-head"><span class="micro">Federal Reports · Comparación homogénea</span><strong>Compará dos jurisdicciones</strong><p>Compará exportaciones, variación interanual y participación nacional usando el mismo conjunto estadístico OPEX. La comparación es descriptiva y no constituye una recomendación de inversión.</p></div>
   <div class="profile-comparison-controls">
@@ -334,6 +389,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="../assets/i18n.js" defer></script>
 <script src="../assets/profile-comparison.js"></script>
+<script src="../assets/export-complexes.js"></script>
 <script>
 let points=[];
 const colors={"Ciudad":"#C7A35B","Puerto":"#337D68","Aeropuerto":"#547FA5","Paso fronterizo":"#547FA5","Logística":"#337D68","Industria":"#9D7040","Turismo":"#9D7040"};
@@ -420,6 +476,70 @@ async function loadRegionalOpex(){
     root.setAttribute("aria-busy","false");
   }
 }
+async function loadExportComplexes(){
+  const root=document.getElementById("export-complexes");
+  const body=document.getElementById("export-complexes-body");
+  const note=document.getElementById("export-complexes-note");
+  const count=document.getElementById("export-complexes-count");
+  const report=document.getElementById("export-complexes-report");
+  const tables=document.getElementById("export-complexes-tables");
+  const aggregates=document.getElementById("export-complexes-aggregates");
+  try{
+    const response=await fetch("../data/export-complexes-2026-h1.json",{cache:"no-store"});
+    if(!response.ok)throw new Error("No se pudo cargar el catálogo de complejos exportadores.");
+    const data=await response.json();
+    const api=window.MapaFederalExportComplexes;
+    if(!api)throw new Error("No está disponible el validador de complejos exportadores.");
+    api.validateCatalog(data);
+    const search=document.getElementById("export-complexes-search");
+    const group=document.getElementById("export-complexes-group");
+    const sort=document.getElementById("export-complexes-sort");
+    const exportButton=document.getElementById("export-complexes-csv");
+    const number=value=>new Intl.NumberFormat("es-AR",{minimumFractionDigits:1,maximumFractionDigits:1}).format(value);
+    const groups=[...new Set(data.complexes.map(item=>item.sectorGroup))].sort((a,b)=>a.localeCompare(b,"es"));
+    group.innerHTML='<option value="all">Todas las agrupaciones</option>'+groups.map(value=>'<option value="'+escapeHtml(value)+'">'+escapeHtml(value)+'</option>').join("");
+    document.getElementById("export-complexes-kpis").innerHTML=[
+      ["Exportaciones de bienes","US$ "+integer(data.totalExportsUsdMillions)+" M","Primer semestre de 2026"],
+      ["Cobertura de complejos",number(data.complexesSharePct)+"%","Del total exportado"],
+      ["Diez principales",number(data.topTenSharePct)+"%","Del total exportado"],
+      ["Variación interanual","+"+number(data.totalExportsYearOnYearPct)+"%","Exportaciones de bienes"]
+    ].map(item=>'<article class="export-complexes-kpi"><span>'+escapeHtml(item[0])+'</span><strong>'+escapeHtml(item[1])+'</strong><small>'+escapeHtml(item[2])+'</small></article>').join("");
+    report.href=safeUrl(data.sourcePageUrl);
+    tables.href=safeUrl(data.tablesUrl);
+    const render=()=>{
+      const filtered=api.filterComplexes(data.complexes,{query:search.value,group:group.value,sort:sort.value});
+      count.textContent=filtered.length+" de "+data.complexes.length+" complejos";
+      body.innerHTML=filtered.map(item=>{
+        const published=Number.isFinite(item.sharePctPublished);
+        const share=published?number(item.sharePctPublished)+"%":"≈"+number(item.exportUsdMillions/data.totalExportsUsdMillions*100)+"%";
+        const shareTitle=published?"Participación publicada por INDEC":"Participación calculada sobre montos redondeados; no publicada en el cuadro resumido.";
+        const variation=(item.yearOnYearPct>=0?"+":"")+number(item.yearOnYearPct)+"%";
+        const hhi=Number.isFinite(item.hhi)?number(item.hhi):"—";
+        const destinations=Number.isInteger(item.destinationCount)?String(item.destinationCount):"—";
+        const hhiTitle=Number.isFinite(item.hhi)?"IHH de destinos publicado en el cuadro 2; un valor más cercano a 1 indica mayor concentración.":"Métrica no incorporada en el cuadro resumido de los diez principales.";
+        return '<tr><td>'+escapeHtml(item.name)+'</td><td>'+escapeHtml(item.sectorGroup)+'</td><td class="num">US$ '+integer(item.exportUsdMillions)+'</td><td class="num">'+variation+'</td><td class="num" title="'+escapeHtml(shareTitle)+'">'+share+'</td><td class="num" title="'+escapeHtml(hhiTitle)+'">'+hhi+'</td><td class="num">'+destinations+'</td></tr>';
+      }).join("")||'<tr><td colspan="7">No se encontraron complejos con esos filtros.</td></tr>';
+    };
+    search.addEventListener("input",render);
+    group.addEventListener("change",render);
+    sort.addEventListener("change",render);
+    exportButton.addEventListener("click",()=>{
+      const filtered=api.filterComplexes(data.complexes,{query:search.value,group:group.value,sort:sort.value});
+      const table=api.toExportTable(data,filtered);
+      downloadCsv("mapa-federal-complejos-exportadores-2026-s1.csv",table.headers,table.rows,"export-complexes-export-status");
+    });
+    render();
+    aggregates.textContent="Categorías agregadas fuera de los 37 complejos numerados: "+data.supplementaryCategories.map(item=>item.name+" (US$ "+integer(item.exportUsdMillions)+" M)").join("; ")+". Se conservan separadas y no se suman al conteo de complejos.";
+    note.textContent=data.publisher+" · Publicado: "+data.published+" · Verificado: "+data.verification.checkedAt+". Datos provisorios. La participación marcada con ≈ se calcula sobre el total nacional a partir de montos redondeados. "+data.limitations[2];
+    root.setAttribute("aria-busy","false");
+  }catch(error){
+    body.innerHTML='<tr><td colspan="7">No se pudo validar el catálogo. Consultá el informe oficial del INDEC.</td></tr>';
+    count.textContent="Catálogo no disponible";
+    note.textContent="La tabla no se muestra porque falló la validación de datos, fechas o fuentes.";
+    root.setAttribute("aria-busy","false");
+  }
+}
+
 async function loadRigiRegulatoryUpdates(){
   const root=document.getElementById("rigi-regulatory");
   const grid=document.getElementById("rigi-regulatory-grid");
@@ -856,6 +976,7 @@ loadPoints();
 loadNews();
 loadProfiles();
 loadRegionalOpex();
+loadExportComplexes();
 loadRigiRegulatoryUpdates();
 loadIcaNationalPulse();
 loadInvestmentFinder();
