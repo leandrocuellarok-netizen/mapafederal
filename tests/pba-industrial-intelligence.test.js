@@ -174,7 +174,7 @@ for (const record of municipalEvidence) {
   assert.ok(["operational","framework-approved"].includes(record.status));
   assert.equal(record.verification.status, "verified");
   assert.equal(record.verification.checkedAt, "2026-12-01");
-  assert.match(record.documentDate, /^\\d{4}-\\d{2}-\\d{2}$/);
+  assert.match(record.documentDate, /^\d{4}-\\d{2}-\\d{2}$/);
   assert.ok(record.documentDate <= data.updatedAt);
   assert.equal(record.availabilityStatus, "not-confirmed");
   assert.deepEqual(
@@ -219,7 +219,7 @@ assert.ok(rendererStart >= 0 && rendererEnd > rendererStart, "Falta el renderiza
 const evidenceListRoot = {innerHTML:""};
 const evidencePanel = {hidden:true};
 const renderEvidence = vm.runInNewContext("(" + html.slice(rendererStart, rendererEnd) + ")", {
-  document: {getElementById(id) => id === "pba-municipal-industrial-evidence" ? evidencePanel : id === "pba-municipal-industrial-evidence-list" ? evidenceListRoot : null},
+  document: {getElementById: id => id === "pba-municipal-industrial-evidence" ? evidencePanel : id === "pba-municipal-industrial-evidence-list" ? evidenceListRoot : null},
   escapeHtml: value => String(value ?? "").replace(/[&<>"']/g, character => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[character]),
   safeUrl: value => { try { const url = new URL(value); return url.protocol === "https:" ? url.href : "#"; } catch { return "#"; } }
 });
