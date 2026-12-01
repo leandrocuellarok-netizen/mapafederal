@@ -215,27 +215,67 @@ const result = buildCoverage(territories, catalog.opportunities);
 assert.equal(result.municipalityCount, 135);
 assert.equal(result.coveredMunicipalityCount, 37);
 assert.equal(result.unrecordedMunicipalityCount, 98);
+assert.equal(result.anyLocatedMunicipalityCount, 53);
+assert.equal(result.provincialOnlyMunicipalityCount, 16);
+assert.equal(result.unlocatedMunicipalityCount, 82);
 assert.equal(result.municipalRecordCount, 105);
 assert.deepEqual(
-  result.sections.map(item => [item.name, item.covered, item.total]),
+  result.sections.map(item => [item.name, item.covered, item.located, item.provincialOnly, item.total]),
   [
-    ["Primera", 13, 24],
-    ["Segunda", 3, 15],
-    ["Tercera", 9, 19],
-    ["Cuarta", 2, 19],
-    ["Quinta", 4, 27],
-    ["Sexta", 3, 22],
-    ["Séptima", 2, 8],
-    ["Octava / Capital", 1, 1]
+    ["Primera", 13, 16, 3, 24],
+    ["Segunda", 3, 5, 2, 15],
+    ["Tercera", 9, 11, 2, 19],
+    ["Cuarta", 2, 5, 3, 19],
+    ["Quinta", 4, 8, 4, 27],
+    ["Sexta", 3, 5, 2, 22],
+    ["Séptima", 2, 2, 0, 8],
+    ["Octava / Capital", 1, 1, 0, 1]
   ]
 );
 assert.equal(result.sections.reduce((sum, item) => sum + item.covered, 0), 37);
+assert.equal(result.sections.reduce((sum, item) => sum + item.located, 0), 53);
+assert.equal(result.sections.reduce((sum, item) => sum + item.provincialOnly, 0), 16);
+assert.equal(result.sections.reduce((sum, item) => sum + item.unlocated, 0), 82);
 assert.equal(result.sections.reduce((sum, item) => sum + item.total, 0), 135);
 
 for (const id of ["pba-coverage", "pba-coverage-title", "pba-coverage-cut", "pba-coverage-kpis", "pba-coverage-grid", "pba-coverage-note"]) {
   assert.ok(html.includes('id="' + id + '"'), "Falta el elemento de cobertura: " + id);
 }
 assert.ok(html.includes("renderPbaCoverage();"));
+assert.ok(html.includes("Cobertura municipal y territorial de oportunidades"));
+assert.ok(html.includes("Municipios con registros territorialmente localizados, de cualquier alcance"));
+assert.ok(html.includes("Municipios adicionales con registros provinciales localizados"));
+assert.ok(html.includes("grid-template-columns:repeat(4,minmax(0,1fr))"));
+assert.ok(html.includes("@media(max-width:850px){.pba-coverage-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}"));
+
+const coverageNodes = new Map([
+  ["pba-coverage", {}],
+  ["pba-coverage-kpis", { innerHTML: "" }],
+  ["pba-coverage-grid", { innerHTML: "" }],
+  ["pba-coverage-note", { innerHTML: "" }],
+  ["pba-coverage-cut", { textContent: "" }]
+]);
+const renderStart = html.indexOf("function renderPbaCoverage(){");
+const renderEnd = html.indexOf("\nfunction ", renderStart + 10);
+assert.ok(renderStart >= 0 && renderEnd > renderStart, "Falta el renderizador de cobertura territorial.");
+const renderCoverage = vm.runInNewContext("(" + html.slice(renderStart, renderEnd) + ")", {
+  document: { getElementById: id => coverageNodes.get(id) || null },
+  buildPbaMunicipalCoverage: buildCoverage,
+  pbaTerritoryData: territories,
+  investmentLoadError: false,
+  investmentOpportunities: catalog.opportunities,
+  investmentMetadata: catalog,
+  escapeHtml: value => String(value ?? "").replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character])
+});
+renderCoverage();
+assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes("53 / 135"));
+assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">16</strong>"));
+assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">82</strong>"));
+assert.ok(coverageNodes.get("pba-coverage-grid").innerHTML.includes("67% con ubicación total (16 / 24)"));
+assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes("16 municipios adicionales"));
+assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes("brecha documental"));
+assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes('rel="noopener noreferrer"'));
+
 assert.ok(html.includes('id="pba-territory-provenance"'));
 assert.ok(html.includes("renderPbaTerritoryProvenance(td);"));
 const provenanceStart = html.indexOf("function renderPbaTerritoryProvenance(data){");
@@ -328,4 +368,4 @@ const exported = toExportTable(chivilcoyRecords, catalog);
 assert.equal(exported.rows.length, 2);
 assert.ok(exported.headers.includes("URL de la fuente"));
 
-console.log("IA Finder: cobertura municipal y nuevas licitaciones oficiales de Chivilcoy, filtros y exportación validados.");
+console.log("IA Finder: cobertura municipal y territorial, brechas provinciales, filtros y exportación validados.");

@@ -58,7 +58,7 @@ footer{background:#061b14;color:#d9e2db;padding:30px 0}.foot{display:flex;justif
 .pba-coverage-head h3{margin:7px 0 6px;color:var(--forest);font:23px/1.2 Georgia,serif}
 .pba-coverage-head p{max-width:720px;margin:0;color:var(--muted);font-size:11px;line-height:1.6}
 .pba-coverage-cut{flex:0 0 auto;padding:7px 10px;border:1px solid #d8e0d7;border-radius:30px;color:#627167;background:#fff;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
-.pba-coverage-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.pba-coverage-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}@media(max-width:850px){.pba-coverage-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pba-coverage-kpi{min-width:0;padding:14px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:5px}
 .pba-coverage-kpi strong{display:block;color:var(--forest);font:25px Georgia,serif;font-variant-numeric:tabular-nums}
 .pba-coverage-kpi span{display:block;margin-top:5px;color:var(--muted);font-size:10px;line-height:1.45}
@@ -469,7 +469,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 <div id="pba-territory-list" class="pba-territory-list" aria-live="polite"><div class="investment-empty">Elegí una sección electoral para comenzar. Después seleccioná un municipio y una ciudad o localidad.</div></div>
 <div id="pba-territory-provenance" class="pba-territory-provenance" aria-label="Fuentes de clasificación electoral" aria-live="polite"></div>
 <div class="pba-coverage" id="pba-coverage" aria-labelledby="pba-coverage-title">
-<div class="pba-coverage-head"><div><span class="micro">Calidad del dato · cobertura documental</span><h3 id="pba-coverage-title">Cobertura municipal de oportunidades</h3><p>Medición del catálogo publicado, no del universo completo de actividad económica ni de contrataciones de cada municipio.</p></div><span class="pba-coverage-cut" id="pba-coverage-cut">Corte no disponible</span></div>
+<div class="pba-coverage-head"><div><span class="micro">Calidad del dato · cobertura documental</span><h3 id="pba-coverage-title">Cobertura municipal y territorial de oportunidades</h3><p>El panel separa las contrataciones de alcance municipal de los proyectos provinciales con una localización municipal explícita. Mide el catálogo publicado, no el universo completo de actividad económica.</p></div><span class="pba-coverage-cut" id="pba-coverage-cut">Corte no disponible</span></div>
 <div class="pba-coverage-kpis" id="pba-coverage-kpis" aria-live="polite"></div>
 <div class="pba-coverage-grid" id="pba-coverage-grid"></div>
 <p class="pba-coverage-note" id="pba-coverage-note"></p>
@@ -948,25 +948,52 @@ function buildPbaMunicipalCoverage(territories,opportunities){
    if(municipality&&municipality.name)municipalityToSection.set(municipality.name,section.name);
   }
  }
- const municipalRecords=(Array.isArray(opportunities)?opportunities:[]).filter(item=>item&&item.scope==="municipal");
+ const records=(Array.isArray(opportunities)?opportunities:[]).filter(Boolean);
+ const municipalRecords=records.filter(item=>item.scope==="municipal");
  const covered=new Set();
+ const located=new Set();
+ const provincialLocated=new Set();
  const coveredBySection=new Map(sections.map(section=>[section.name,new Set()]));
- for(const opportunity of municipalRecords){
+ const locatedBySection=new Map(sections.map(section=>[section.name,new Set()]));
+ for(const opportunity of records){
   const names=[...new Set((opportunity.territorialClassification?.municipalities||[]).filter(name=>municipalityToSection.has(name)))];
   for(const name of names){
-   covered.add(name);
-   coveredBySection.get(municipalityToSection.get(name)).add(name);
+   const sectionName=municipalityToSection.get(name);
+   located.add(name);
+   locatedBySection.get(sectionName).add(name);
+   if(opportunity.scope==="municipal"){
+    covered.add(name);
+    coveredBySection.get(sectionName).add(name);
+   }
+   if(opportunity.scope==="provincial")provincialLocated.add(name);
   }
  }
+ const provincialOnly=new Set([...provincialLocated].filter(name=>!covered.has(name)));
  return {
   municipalityCount:municipalityToSection.size,
   coveredMunicipalityCount:covered.size,
+  anyLocatedMunicipalityCount:located.size,
+  provincialOnlyMunicipalityCount:provincialOnly.size,
   unrecordedMunicipalityCount:Math.max(0,municipalityToSection.size-covered.size),
+  unlocatedMunicipalityCount:Math.max(0,municipalityToSection.size-located.size),
   municipalRecordCount:new Set(municipalRecords.map(item=>item.id).filter(Boolean)).size,
   sections:sections.map(section=>{
    const total=(section.municipalities||[]).length;
    const coveredCount=coveredBySection.get(section.name)?.size||0;
-   return {name:section.name,label:section.label||section.name,total,covered:coveredCount,uncovered:total-coveredCount,coveragePct:total?Math.round(coveredCount/total*100):0};
+   const locatedCount=locatedBySection.get(section.name)?.size||0;
+   const provincialOnlyCount=[...provincialOnly].filter(name=>municipalityToSection.get(name)===section.name).length;
+   return {
+    name:section.name,
+    label:section.label||section.name,
+    total,
+    covered:coveredCount,
+    located:locatedCount,
+    provincialOnly:provincialOnlyCount,
+    uncovered:total-coveredCount,
+    unlocated:total-locatedCount,
+    coveragePct:total?Math.round(coveredCount/total*100):0,
+    locatedCoveragePct:total?Math.round(locatedCount/total*100):0
+   };
   })
  };
 }
@@ -989,12 +1016,13 @@ function renderPbaCoverage(){
  cut.textContent="Corte del catálogo · "+(investmentMetadata?.updatedAt||"No informado");
  summary.innerHTML=
   '<article class="pba-coverage-kpi"><strong>'+format(coverage.coveredMunicipalityCount)+' / '+format(coverage.municipalityCount)+'</strong><span>Municipios con al menos un registro de alcance municipal</span></article>'+
-  '<article class="pba-coverage-kpi"><strong>'+format(coverage.unrecordedMunicipalityCount)+'</strong><span>Municipios sin registro municipal en este catálogo; no equivale a ausencia de actividad u oportunidades</span></article>'+
-  '<article class="pba-coverage-kpi"><strong>'+format(coverage.municipalRecordCount)+'</strong><span>Registros únicos clasificados con alcance municipal</span></article>';
+  '<article class="pba-coverage-kpi"><strong>'+format(coverage.anyLocatedMunicipalityCount)+' / '+format(coverage.municipalityCount)+'</strong><span>Municipios con registros territorialmente localizados, de cualquier alcance</span></article>'+
+  '<article class="pba-coverage-kpi"><strong>'+format(coverage.provincialOnlyMunicipalityCount)+'</strong><span>Municipios adicionales con registros provinciales localizados y sin registro municipal</span></article>'+
+  '<article class="pba-coverage-kpi"><strong>'+format(coverage.unlocatedMunicipalityCount)+'</strong><span>Municipios sin registro territorial localizado en este catálogo; no equivale a ausencia de actividad u oportunidades</span></article>';
  grid.innerHTML=coverage.sections.map(section=>
-  '<article class="pba-coverage-section"><div class="pba-coverage-section-head"><strong>'+escapeHtml(section.label)+'</strong><span>'+format(section.covered)+' / '+format(section.total)+'</span></div><progress max="'+section.total+'" value="'+section.covered+'" aria-label="'+escapeHtml(section.label)+': '+section.covered+' de '+section.total+' municipios con registros"></progress><small>'+section.coveragePct+'% de cobertura documental</small></article>'
+  '<article class="pba-coverage-section"><div class="pba-coverage-section-head"><strong>'+escapeHtml(section.label)+'</strong><span>'+format(section.covered)+' / '+format(section.total)+'</span></div><progress max="'+section.total+'" value="'+section.covered+'" aria-label="'+escapeHtml(section.label)+': '+section.covered+' de '+section.total+' municipios con registros de alcance municipal"></progress><small>'+section.coveragePct+'% con alcance municipal · '+section.locatedCoveragePct+'% con ubicación total ('+format(section.located)+' / '+format(section.total)+'); '+format(section.provincialOnly)+' solo provincial</small></article>'
  ).join("");
- note.innerHTML='Cobertura calculada exclusivamente con registros cuyo alcance es municipal; los registros provinciales no se imputan a municipios. Los municipios sin registros deben leerse como brecha del catálogo, no como ausencia de actividad, licitaciones o inversión. El padrón nominal de agrupamientos industriales permanece pendiente: el recurso oficial actualizado a mayo de 2026 no ofreció vista previa utilizable en la consulta. <a href="https://catalogo.datos.gba.gob.ar/dataset/parques-industriales" target="_blank" rel="noopener noreferrer">Consultar catálogo oficial de agrupamientos industriales ↗</a>';
+ note.innerHTML='El corte distingue alcance de contratación y ubicación territorial: '+format(coverage.coveredMunicipalityCount)+' municipios tienen registros de alcance municipal; '+format(coverage.provincialOnlyMunicipalityCount)+' municipios adicionales tienen registros de alcance provincial localizados. En total, '+format(coverage.anyLocatedMunicipalityCount)+' de '+format(coverage.municipalityCount)+' municipios cuentan con al menos una ubicación explícita; '+format(coverage.unlocatedMunicipalityCount)+' no tienen registros territorialmente localizados en este catálogo. Los '+format(coverage.municipalRecordCount)+' registros municipales son procedimientos o programas, no municipios. La ausencia de registros es una brecha documental y no demuestra ausencia de actividad, licitaciones o inversión. El padrón nominal de agrupamientos industriales permanece pendiente: el recurso oficial actualizado a mayo de 2026 no ofreció vista previa utilizable en la consulta. <a href="https://catalogo.datos.gba.gob.ar/dataset/parques-industriales" target="_blank" rel="noopener noreferrer">Consultar catálogo oficial de agrupamientos industriales ↗</a>';
 }
 function renderPbaTerritoryProvenance(data){
  const root=document.getElementById("pba-territory-provenance");
