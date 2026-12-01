@@ -66,7 +66,7 @@ render();
 
 const rendered = nodes.get("investment-executive-grid").innerHTML;
 for (const fragment of [
-  "Registros en catálogo", "186", "Anunciados", "159", "Aprobados", "5",
+  "Registros en catálogo", "186", "Anunciados", "160", "Aprobados", "5",
   "En construcción", "10", "En operación", "2", "Otras etapas", "9"
 ]) assert.ok(rendered.includes(fragment), "El resumen no muestra: " + fragment);
 const availabilityHtml = nodes.get("investment-executive-availability").innerHTML;
