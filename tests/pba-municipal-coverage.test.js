@@ -218,7 +218,7 @@ assert.equal(result.unrecordedMunicipalityCount, 92);
 assert.equal(result.anyLocatedMunicipalityCount, 58);
 assert.equal(result.provincialOnlyMunicipalityCount, 15);
 assert.equal(result.unlocatedMunicipalityCount, 77);
-assert.equal(result.municipalRecordCount, 119);
+assert.equal(result.municipalRecordCount, 121);
 assert.deepEqual(
   result.sections.map(item => [item.name, item.covered, item.located, item.provincialOnly, item.total]),
   [
