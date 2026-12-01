@@ -1993,6 +1993,9 @@ jobs:
       - name: Test Argentina LNG RIGI approval record
         run: node tests/argentina-lng-rigi-approval.test.js
 
+      - name: Test Toyota Zárate RIGI approval and supplier plan
+        run: node tests/toyota-zarate-rigi-approval.test.js
+
       - name: Test Agua Rica RIGI approval record
         run: node tests/agua-rica-rigi-approval.test.js
 
