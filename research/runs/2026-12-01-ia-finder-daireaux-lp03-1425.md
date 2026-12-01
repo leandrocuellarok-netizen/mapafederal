@@ -5,7 +5,7 @@
 - Sección Invertí en Argentina (`nodos-estrategicos/`): inspeccionada; sin modificaciones.
 - Repositorio: `leandrocuellarok-netizen/mapafederal`.
 - HEAD inicial auditado: `7ad6ecc5565503277d473388bd1ca1115070b7d6`.
-- Workflow inicial `46704668754`: `validate` falló en la prueba de cobertura porque Daireaux pasa de municipio sin registros localizados a municipio con registro municipal; el conteo correcto de municipios sin localización es 76, no 77. Se corrigieron la aserción y el resumen. El job `deploy` no se ejecutó en esta primera corrida. El workflow de corrección y Pages se documentará tras la integración.
+- Workflow `46704668754`: `validate` detectó que el conteo de municipios sin localización debía bajar de 77 a 76; no se ejecutó `deploy`. Workflow de corrección `46704902592`: volvió a detectar tres aserciones agregadas heredadas (sumas de municipios cubiertos, localizados y sin localización) que aún esperaban los totales anteriores. Se alinean ahora con 44, 59 y 76, respectivamente; el job `deploy` tampoco se ejecutó en esa corrida. El resultado final de validación y Pages se documentará tras la integración.
 
 ## Hallazgo y registro
 
