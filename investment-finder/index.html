@@ -105,7 +105,7 @@ footer{background:#061b14;color:#d9e2db;padding:30px 0}.foot{display:flex;justif
 .pba-coverage-note a{color:#82652f;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.pba-coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.pba-coverage{padding:15px}.pba-coverage-head{display:block}.pba-coverage-cut{display:inline-block;margin-top:10px}.pba-coverage-kpis,.pba-coverage-grid{grid-template-columns:1fr}}
-.pba-selected-card{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;padding:18px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px}.pba-selected-card h3{font:22px Georgia,serif;color:var(--forest);margin:0 0 9px}.pba-selected-card p{font-size:11px;line-height:1.65;color:var(--muted);margin:5px 0}.pba-selected-card strong{color:var(--forest)}.pba-selected-card .pba-locality-note{grid-column:1/-1;padding-top:10px;border-top:1px solid var(--line)}.pba-source-note{font-size:10px;color:var(--muted);margin:8px 0}.pba-opportunities-head{margin-top:48px}@media(max-width:900px){.pba-territory-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.pba-territory-controls,.pba-selected-card{grid-template-columns:1fr}}
+.pba-selected-card{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;padding:18px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px}.pba-selected-card h3{font:22px Georgia,serif;color:var(--forest);margin:0 0 9px}.pba-selected-card p{font-size:11px;line-height:1.65;color:var(--muted);margin:5px 0}.pba-selected-card strong{color:var(--forest)}.pba-selected-card .pba-locality-note{grid-column:1/-1;padding-top:10px;border-top:1px solid var(--line)}.pba-source-note{font-size:10px;color:var(--muted);margin:8px 0}.pba-territory-provenance{display:grid;gap:12px;margin:12px 0 20px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px}.pba-territory-provenance>strong{font:18px Georgia,serif;color:var(--forest)}.pba-provenance-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pba-provenance-item{min-width:0;display:grid;gap:4px}.pba-provenance-item a{color:#82652f;font-size:10px;font-weight:650;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.pba-provenance-item span,.pba-provenance-item small{color:var(--muted);font-size:10px;line-height:1.55}@media(max-width:560px){.pba-territory-provenance{padding:14px}.pba-provenance-list{grid-template-columns:1fr}}.pba-opportunities-head{margin-top:48px}@media(max-width:900px){.pba-territory-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.pba-territory-controls,.pba-selected-card{grid-template-columns:1fr}}
 .industrial-case{margin-top:14px;padding:20px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:7px;box-shadow:0 12px 35px #092d2010}
 .industrial-case-entry{padding:0 0 22px;margin:0 0 22px;border-bottom:1px solid var(--line)}
 .industrial-case-entry:last-child{padding-bottom:0;margin-bottom:0;border-bottom:0}
@@ -459,6 +459,7 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 </div>
 <div class="pba-territory-controls pba-territory-steps"><label><span>1. Sección electoral</span><select id="investment-section" aria-label="1. Elegir sección electoral"><option value="all">Elegí una sección electoral</option></select></label><label><span>2. Municipio</span><select id="investment-municipality" aria-label="2. Elegir municipio" disabled><option value="all">Primero elegí una sección</option></select></label><label><span>3. Ciudad o localidad</span><select id="investment-locality" aria-label="3. Elegir ciudad o localidad" disabled><option value="all">Primero elegí un municipio</option></select></label><label><span>Buscar municipio, intendente o fuerza</span><input id="pba-territory-search" type="search" placeholder="Ej. Escobar, intendente, PJ"></label></div>
 <div id="pba-territory-list" class="pba-territory-list" aria-live="polite"><div class="investment-empty">Elegí una sección electoral para comenzar. Después seleccioná un municipio y una ciudad o localidad.</div></div>
+<div id="pba-territory-provenance" class="pba-territory-provenance" aria-label="Fuentes de clasificación electoral" aria-live="polite"></div>
 <div class="pba-coverage" id="pba-coverage" aria-labelledby="pba-coverage-title">
 <div class="pba-coverage-head"><div><span class="micro">Calidad del dato · cobertura documental</span><h3 id="pba-coverage-title">Cobertura municipal de oportunidades</h3><p>Medición del catálogo publicado, no del universo completo de actividad económica ni de contrataciones de cada municipio.</p></div><span class="pba-coverage-cut" id="pba-coverage-cut">Corte no disponible</span></div>
 <div class="pba-coverage-kpis" id="pba-coverage-kpis" aria-live="polite"></div>
@@ -914,7 +915,7 @@ async function loadInvestmentFinder(){
   if(!or.ok||!tr.ok)throw new Error("No se pudo cargar el catálogo PBA");
   const [od,td]=await Promise.all([or.json(),tr.json()]);
   if(od.schemaVersion!==1||!Array.isArray(od.opportunities)||td.municipalityCount!==135||!Array.isArray(td.sections))throw new Error("Contrato PBA inválido");
-  investmentMetadata=od;investmentOpportunities=od.opportunities;pbaTerritoryData=td;renderPbaTerritories();
+  investmentMetadata=od;investmentOpportunities=od.opportunities;pbaTerritoryData=td;renderPbaTerritories();renderPbaTerritoryProvenance(td);
   const sectors=[...new Set(investmentOpportunities.map(x=>x.sector).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
   const stages=[...new Set(investmentOpportunities.map(x=>x.stage).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
   document.getElementById("investment-sector").innerHTML='<option value="all">Todos los sectores</option>'+sectors.map(v=>'<option value="'+escapeHtml(v)+'">'+escapeHtml(v)+'</option>').join("");
@@ -986,6 +987,20 @@ function renderPbaCoverage(){
   '<article class="pba-coverage-section"><div class="pba-coverage-section-head"><strong>'+escapeHtml(section.label)+'</strong><span>'+format(section.covered)+' / '+format(section.total)+'</span></div><progress max="'+section.total+'" value="'+section.covered+'" aria-label="'+escapeHtml(section.label)+': '+section.covered+' de '+section.total+' municipios con registros"></progress><small>'+section.coveragePct+'% de cobertura documental</small></article>'
  ).join("");
  note.innerHTML='Cobertura calculada exclusivamente con registros cuyo alcance es municipal; los registros provinciales no se imputan a municipios. Los municipios sin registros deben leerse como brecha del catálogo, no como ausencia de actividad, licitaciones o inversión. El padrón nominal de agrupamientos industriales permanece pendiente: el recurso oficial actualizado a mayo de 2026 no ofreció vista previa utilizable en la consulta. <a href="https://catalogo.datos.gba.gob.ar/dataset/parques-industriales" target="_blank" rel="noopener noreferrer">Consultar catálogo oficial de agrupamientos industriales ↗</a>';
+}
+function renderPbaTerritoryProvenance(data){
+ const root=document.getElementById("pba-territory-provenance");
+ if(!root)return;
+ const sources=Array.isArray(data?.sources)?data.sources:[];
+ const cards=sources.map(source=>{
+  const url=safeUrl(source.url);
+  const label=escapeHtml(source.name||"Fuente institucional");
+  const link=url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>':label;
+  const metadata=[source.publisher,source.releaseLabel,source.resourceUpdatedAt?"Actualización del recurso: "+source.resourceUpdatedAt:null,source.checkedAt?"Consulta: "+source.checkedAt:null].filter(Boolean).join(" · ");
+  const note=source.verificationScope?'<small>'+escapeHtml(source.verificationScope)+'</small>':"";
+  return '<article class="pba-provenance-item">'+link+(metadata?'<span>'+escapeHtml(metadata)+'</span>':"")+note+'</article>';
+ }).join("");
+ root.innerHTML='<strong>Fuentes y trazabilidad de la clasificación electoral</strong><div class="pba-provenance-list">'+(cards||'<p class="pba-source-note">Fuentes no disponibles.</p>')+'</div>';
 }
 function renderPbaTerritories(){
  const root=document.getElementById("pba-territory-list");

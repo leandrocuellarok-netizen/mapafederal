@@ -10,6 +10,24 @@ assert.equal(territories.sections.length, 8);
 assert.equal(catalog.opportunityCount, catalog.opportunities.length);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, catalog.opportunities.length);
 
+const firstSection = territories.sections.find(section => section.name === "Primera");
+const thirdSection = territories.sections.find(section => section.name === "Tercera");
+const moreno = firstSection?.municipalities.find(item => item.name === "Moreno");
+assert.ok(moreno, "Moreno debe estar clasificado en la Primera Sección Electoral.");
+assert.equal(moreno.intendantName, null, "No completar intendencia sin fuente municipal verificada.");
+assert.equal(moreno.politicalSign, null, "No completar signo político sin fuente municipal verificada.");
+assert.ok(!thirdSection?.municipalities.some(item => item.name === "Moreno"), "Moreno no debe figurar en la Tercera Sección.");
+assert.equal(new Set(territories.sections.flatMap(section => section.municipalities.map(item => item.name))).size, 135);
+assert.equal(new Set(territories.sources.map(source => source.url)).size, territories.sources.length);
+const idebaSource = territories.sources.find(source => source.url === "https://catalogo.datos.gba.gob.ar/dataset/secciones-electorales");
+assert.ok(idebaSource, "Falta el recurso oficial de secciones electorales de IDEBA/IGN.");
+assert.equal(idebaSource.publisher, "IDEBA / IGN");
+assert.equal(idebaSource.resourceUpdatedAt, "2026-11-04");
+assert.equal(idebaSource.checkedAt, "2026-11-30");
+assert.match(idebaSource.verificationScope, /no se modificó la asignación nominal/i);
+assert.ok(territories.sources.some(source => source.url === "https://www.juntaelectoral.gba.gov.ar/mapa-provincia-bsas.php"));
+
+
 const start = html.indexOf("function buildPbaMunicipalCoverage(");
 const end = html.indexOf("\nfunction renderPbaCoverage", start);
 assert.ok(start >= 0 && end > start, "Falta la función de cobertura municipal.");
@@ -40,6 +58,25 @@ for (const id of ["pba-coverage", "pba-coverage-title", "pba-coverage-cut", "pba
   assert.ok(html.includes('id="' + id + '"'), "Falta el elemento de cobertura: " + id);
 }
 assert.ok(html.includes("renderPbaCoverage();"));
+assert.ok(html.includes('id="pba-territory-provenance"'));
+assert.ok(html.includes("renderPbaTerritoryProvenance(td);"));
+const provenanceStart = html.indexOf("function renderPbaTerritoryProvenance(data){");
+const provenanceEnd = html.indexOf("\nfunction renderPbaTerritories", provenanceStart);
+assert.ok(provenanceStart >= 0 && provenanceEnd > provenanceStart, "Falta el renderizador de fuentes electorales.");
+const provenanceRoot = { innerHTML: "" };
+const renderProvenance = vm.runInNewContext("(" + html.slice(provenanceStart, provenanceEnd) + ")", {
+  document: { getElementById: id => id === "pba-territory-provenance" ? provenanceRoot : null },
+  safeUrl: value => { try { const url = new URL(value); return url.protocol === "https:" ? url.href : "#"; } catch { return "#"; } },
+  escapeHtml: value => String(value ?? "").replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character])
+});
+renderProvenance(territories);
+assert.ok(provenanceRoot.innerHTML.includes("Junta Electoral PBA"));
+assert.ok(provenanceRoot.innerHTML.includes("IDEBA / IGN"));
+assert.ok(provenanceRoot.innerHTML.includes("2026-11-04"));
+assert.ok(provenanceRoot.innerHTML.includes('rel="noopener noreferrer"'));
+renderProvenance({ sources: [{ name: "<img src=x>", url: "javascript:alert(1)", checkedAt: "2026-11-30" }] });
+assert.ok(!provenanceRoot.innerHTML.includes("<img"));
+assert.ok(!provenanceRoot.innerHTML.includes("javascript:"));
 assert.ok(html.includes("Los municipios sin registros deben leerse como brecha del catálogo"));
 assert.ok(html.includes("https://catalogo.datos.gba.gob.ar/dataset/parques-industriales"));
 
