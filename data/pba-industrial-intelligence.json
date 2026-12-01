@@ -32,7 +32,7 @@
     "sourceId": "catalogo-agrupamientos-industriales",
     "resourceSourceId": "csv-agrupamientos-industriales",
     "previewStatus": "unavailable",
-    "note": "El catálogo CKAN mantiene el recurso CSV actualizado al 20/05/2026. En la consulta del 01/12/2026, la vista previa oficial indicó que no estaba disponible; no se importaron registros nominales ni se asignaron agrupamientos a municipios a partir de ese archivo.",
+    "note": "El catálogo CKAN mantiene el recurso CSV actualizado al 20/05/2026. En la consulta del 01/12/2026, la vista previa oficial indicó que no estaba disponible; no se importaron registros individuales ni se asignaron agrupamientos a municipios a partir de ese archivo.",
     "checkedAt": "2026-12-01"
   },
   "program": {
