@@ -11,9 +11,9 @@ const id = "berisso-licitacion-1003-0017-lpu26-estaciones-bombeo-operacion-mante
 const record = catalog.opportunities.find(item => item.id === id);
 
 assert.equal(catalog.schemaVersion, 1);
-assert.equal(catalog.updatedAt, "2026-11-30");
+assert.equal(catalog.updatedAt, "2026-12-01");
 assert.equal(catalog.opportunityCount, catalog.opportunities.length);
-assert.equal(catalog.opportunityCount, 133);
+assert.equal(catalog.opportunityCount, 134);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, catalog.opportunities.length);
 assert.ok(record, "Falta la licitación digital de Berisso.");
 assert.ok(!(master.opportunities || []).some(item => item.id === id || JSON.stringify(item).includes("1003-0017-LPU26")), "El proceso ya existe en el catálogo maestro.");

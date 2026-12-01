@@ -4,7 +4,7 @@ const territories = require("../data/pba-territories.json");
 
 const source = "https://boletinoficial.gba.gob.ar/secciones/14533/ver";
 const checkedAt = "2026-11-29";
-const catalogUpdatedAt = "2026-11-30";
+const catalogUpdatedAt = "2026-12-01";
 const expectedExisting = {
   "opisu-licitacion-publica-1-2027-espacio-polideportivo-salliquelo": {
     scope: "provincial", jurisdiction: "Buenos Aires", municipality: "Salliqueló",
@@ -51,7 +51,7 @@ const expectedNew = [
 ];
 
 assert.equal(catalog.updatedAt, catalogUpdatedAt);
-assert.equal(catalog.opportunityCount, 133);
+assert.equal(catalog.opportunityCount, 134);
 assert.equal(catalog.opportunityCount, catalog.opportunities.length);
 const ids = catalog.opportunities.map(item => item.id);
 assert.equal(new Set(ids).size, ids.length, "Hay IDs duplicados en el catálogo PBA.");
