@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-01",
   "jurisdiction": "Provincia de Buenos Aires",
   "industrialClusters": {
     "reportedTotal": 202,
@@ -10,7 +10,7 @@
     "interiorSharePct": 60,
     "ambaSharePct": 40,
     "sourceId": "arriba-parques-programa",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
     "publishedAt": null,
     "scope": "La página oficial del Programa Arriba Parques informa estos valores, pero no fecha el corte estadístico ni ofrece en esa sección un padrón nominal por municipio. Se muestran como cifras publicadas por la Provincia, no como conteo independiente."
   },
@@ -32,8 +32,8 @@
     "sourceId": "catalogo-agrupamientos-industriales",
     "resourceSourceId": "csv-agrupamientos-industriales",
     "previewStatus": "unavailable",
-    "note": "El catálogo declara actualización al 20/05/2026. La vista previa del CSV no estuvo disponible en la consulta del 30/11/2026; no se importaron registros individuales ni se asignaron agrupamientos a municipios a partir de ese recurso.",
-    "checkedAt": "2026-11-30"
+    "note": "El catálogo CKAN mantiene el recurso CSV actualizado al 20/05/2026. En la consulta del 01/12/2026, la vista previa oficial indicó que no estaba disponible; no se importaron registros nominales ni se asignaron agrupamientos a municipios a partir de ese archivo.",
+    "checkedAt": "2026-12-01"
   },
   "program": {
     "id": "arriba-parques",
@@ -41,7 +41,7 @@
     "scope": "provincial",
     "availabilityStatus": "unknown",
     "publishedAt": null,
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
     "sourceId": "arriba-parques-programa",
     "mapSourceId": "mapa-agrupamientos-pba",
     "validFrom": null,
@@ -94,7 +94,7 @@
       "name": "Ministerio de Producción PBA — Programa Arriba Parques",
       "url": "https://www.gba.gob.ar/produccion/programa_arriba_parques",
       "publishedAt": null,
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "note": "La página consultada no informa fecha de actualización estadística ni fecha de publicación del programa."
     },
     {
@@ -102,7 +102,7 @@
       "name": "Datos Abiertos PBA — Agrupamientos Industriales",
       "url": "https://catalogo.datos.gba.gob.ar/dataset/parques-industriales",
       "lastModifiedAt": "2026-05-20",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "note": "Dataset de agrupamientos industriales aprobados por decreto; frecuencia anual y licencia CC BY 4.0."
     },
     {
@@ -110,7 +110,7 @@
       "name": "Datos Abiertos PBA — Recurso CSV de agrupamientos aprobados por decreto",
       "url": "https://catalogo.datos.gba.gob.ar/dataset/348dddc1-9578-4fad-9349-6b8bb72630dc/resource/0945236f-6aea-4ff3-8899-41c347c2b0f9/download/agrupamientos-industriales-aprobados-por-decreto-2026.csv",
       "lastModifiedAt": "2026-05-20",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "previewStatus": "unavailable",
       "note": "La vista previa del CSV continúa no disponible; la descarga directa no pudo recuperarse para inspeccionar el contenido en la consulta del 30/11/2026. No se importaron registros individuales."
     },
@@ -185,6 +185,25 @@
       "publishedAt": "2024-09-13",
       "checkedAt": "2026-11-30",
       "note": "El texto original identifica el convenio firmado el 03/11/2022, el ANR de hasta ARS 20.860.000, la rendición del primer desembolso de ARS 14.602.000 y la autorización para efectuar el segundo pago de ARS 6.258.000. No acredita la transferencia efectiva de la segunda etapa ni el cierre de obra."
+    },
+    {
+      "id": "sibom-san-vicente-ordenanza-5580-2026",
+      "name": "SIBOM — Municipalidad de San Vicente, Ordenanza 5580/2026",
+      "url": "https://sibom.slyt.gba.gob.ar/bulletins/14967/contents/2387987",
+      "publishedAt": null,
+      "documentDate": "2026-04-16",
+      "promulgatedAt": "2026-04-20",
+      "checkedAt": "2026-12-01",
+      "note": "La ordenanza describe al Parque Industrial Privado San Vicente como actualmente en funcionamiento y aprueba un convenio de cesión/compensación de equipamiento industrial. Los actos de transferencia y afectación dominial quedan sujetos a su instrumentación; la fuente no informa lotes disponibles ni cantidad de empresas."
+    },
+    {
+      "id": "sibom-general-belgrano-ordenanza-64-2026",
+      "name": "SIBOM — Municipalidad de General Belgrano, Ordenanza 64/2026",
+      "url": "https://sibom.slyt.gba.gob.ar/bulletins/16125/contents/2474459",
+      "publishedAt": null,
+      "documentDate": "2026-10-21",
+      "checkedAt": "2026-12-01",
+      "note": "La ordenanza autoriza concesiones onerosas de parcelas del SIPLA mediante convocatoria pública. El propio texto indica trámites pendientes de mensura, cesión de calles internas y certificación de infraestructura; no publica fecha de convocatoria, canon ni parcelas disponibles."
     }
   ],
   "documentedCases": [
@@ -383,6 +402,95 @@
         "checkedAt": "2026-11-30",
         "scope": "La ficha verifica el convenio de 2022, su objeto, el monto provincial previsto, la presentación de la rendición del primer desembolso y la autorización administrativa del segundo pago, según la Resolución 343/2024 y su texto original. No verifica la transferencia efectiva del segundo tramo, la inspección, la terminación de las obras, el cierre administrativo, el estado actual de conservación u operación, empresas radicadas, lotes disponibles ni empleo generado."
       }
+    }
+  ],
+  "municipalEvidence": [
+    {
+      "id": "san-vicente-industrial-park-operating-2026",
+      "recordType": "industrial_site",
+      "name": "Parque Industrial Privado San Vicente",
+      "municipality": "San Vicente",
+      "districtCode": "109",
+      "electoralSection": "Tercera",
+      "documentDate": "2026-04-16",
+      "promulgatedAt": "2026-04-20",
+      "status": "operational",
+      "statusLabel": "En funcionamiento según la Ordenanza 5580/2026",
+      "availabilityStatus": "not-confirmed",
+      "summary": "La Ordenanza municipal 5580/2026 describe el emprendimiento como un parque industrial privado en funcionamiento y aprueba un convenio de cesión de equipamiento industrial entre la firma desarrolladora y el Municipio.",
+      "facts": [
+        {
+          "label": "Estado documentado",
+          "value": "En funcionamiento",
+          "detail": "La norma municipal utiliza esa descripción al tratar el convenio urbanístico."
+        },
+        {
+          "label": "Plano de subdivisión",
+          "value": "100-96-2015",
+          "detail": "Plano citado por la ordenanza para identificar la primera etapa del desarrollo."
+        },
+        {
+          "label": "Equipamiento industrial",
+          "value": "Cesión y compensación aprobadas",
+          "detail": "La ordenanza aprueba una operatoria de suelo para equipamiento industrial; no acredita que todas las transferencias registrales ya se hayan completado."
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Se verificó el texto de la Ordenanza 5580/2026, sancionada el 16/04/2026 y promulgada mediante Decreto 906 el 20/04/2026. La norma califica al parque como en funcionamiento y aprueba el convenio; no se verificaron ocupación actual, empresas radicadas, lotes vacantes, servicios disponibles ni capacidad productiva."
+      },
+      "limitations": [
+        "La condición de funcionamiento surge de la descripción contenida en la ordenanza; no equivale a una auditoría física realizada el 01/12/2026.",
+        "La fuente no informa cantidad de empresas, superficie total del parque, parcelas disponibles, precios, servicios actuales ni capacidad de conexión.",
+        "Las afectaciones e incorporaciones al dominio municipal previstas en los artículos 6 y 7 quedan operativas una vez transferida la propiedad plena; no se presume que ese trámite ya se haya completado."
+      ],
+      "sourceIds": [
+        "sibom-san-vicente-ordenanza-5580-2026"
+      ]
+    },
+    {
+      "id": "general-belgrano-sipla-concession-framework-2026",
+      "recordType": "industrial_land_framework",
+      "name": "Sector Industrial Planificado (SIPLA) — régimen de concesión de uso",
+      "municipality": "General Belgrano",
+      "districtCode": "042",
+      "electoralSection": "Quinta",
+      "documentDate": "2026-10-21",
+      "status": "framework-approved",
+      "statusLabel": "Marco regulatorio aprobado; convocatoria y disponibilidad de parcelas no confirmadas",
+      "availabilityStatus": "not-confirmed",
+      "summary": "La Ordenanza 64/2026 autoriza concesiones onerosas de parcelas del SIPLA para proyectos productivos seleccionados mediante convocatoria pública. El texto reconoce que aún deben completarse trámites de mensura, cesión de calles internas y certificación de obras de infraestructura antes de la escrituración y venta definitiva.",
+      "facts": [
+        {
+          "label": "Plazo de concesión",
+          "value": "Hasta 15 años",
+          "detail": "Artículo 2; la concesión de uso no transfiere el dominio."
+        },
+        {
+          "label": "Mecanismo de selección",
+          "value": "Convocatoria pública",
+          "detail": "Artículo 7; las bases deben informar parcelas, superficies, actividades admitidas, canon, criterios de evaluación y cronograma."
+        },
+        {
+          "label": "Bonificación de canon",
+          "value": "10% por nuevo empleo local registrado",
+          "detail": "Artículo 4; sujeta a residencia efectiva, registración y mantenimiento del vínculo laboral, con acumulación máxima del 50% del canon."
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Se verificó el texto de la Ordenanza 64/2026 del Municipio de General Belgrano, fechado el 21/10/2026. Se registra como marco regulatorio aprobado, no como convocatoria abierta ni como disponibilidad de suelo comprobada."
+      },
+      "limitations": [
+        "La ordenanza no publica fecha de convocatoria, parcelas disponibles, superficies ofrecidas ni canon; exige que esos datos integren las bases antes de cada llamado.",
+        "El texto reconoce trámites pendientes de mensura, cesión de calles internas y certificación de infraestructura; no se presenta el SIPLA como plenamente habilitado ni listo para escrituración.",
+        "La bonificación del canon depende de condiciones laborales y de residencia, y de la reglamentación aplicable; no es una exención tributaria automática."
+      ],
+      "sourceIds": [
+        "sibom-general-belgrano-ordenanza-64-2026"
+      ]
     }
   ]
 }

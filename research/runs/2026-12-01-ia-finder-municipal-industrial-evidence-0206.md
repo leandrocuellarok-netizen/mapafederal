@@ -1,0 +1,27 @@
+# IA Finder Bs. As. — evidencia municipal de parques y suelo industrial
+
+- Inicio de ejecución: 2026-12-01 02:06 ART.
+- Sección principal: `investment-finder/`; se preservó `nodos-estrategicos/` sin cambios.
+- Repositorio: `leandrocuellarok-netizen/mapafederal`.
+- HEAD de `main` inspeccionado antes de escribir: `a09cb2a8c0ce8da44417b6859c60b9625efc796f`.
+- Últimos commits revisados: `a09cb2a` (bitácora INDEC), `e11c1f2` (panel de complejos exportadores), `14addba` (catálogo INDEC) y `8925d42` (códigos distritales IA Finder).
+- Esquema previo: `data/pba-industrial-intelligence.json`, versión 1; 12 fuentes y 3 casos específicos de Arriba Parques. Se elevó a versión 2 para separar evidencia municipal de sitios/regímenes industriales de los casos de subsidios Arriba Parques.
+- Cobertura nueva: 2 registros municipales, con IDs únicos, distrito electoral y sección contrastados contra `data/pba-territories.json`. No se altera el total provincial de agrupamientos (202) ni el catálogo de oportunidades (133).
+- Registro 1: Parque Industrial Privado San Vicente. Ordenanza 5580/2026 (16/04/2026), promulgada por Decreto 906 (20/04/2026). La norma lo describe como en funcionamiento y aprueba un convenio de cesión/compensación de equipamiento industrial. Se advierte que la transferencia dominial debe instrumentarse y que no se conocen lotes vacantes, empresas, superficie total ni servicios actuales.
+- Registro 2: SIPLA de General Belgrano. Ordenanza 64/2026 (21/10/2026): autoriza concesiones onerosas de hasta 15 años por convocatoria pública, con bonificaciones de canon condicionadas a empleo local registrado. El texto identifica trámites pendientes de mensura, calles internas e infraestructura; no se afirma convocatoria abierta ni suelo disponible.
+- Clasificación territorial: San Vicente, distrito 109, Tercera Sección; General Belgrano, distrito 042, Quinta Sección. Ambos cruces se verifican contra el catálogo electoral ya existente, sin alterar sus registros.
+- Fuentes primarias consultadas el 01/12/2026:
+  - SIBOM San Vicente, Ordenanza 5580/2026: https://sibom.slyt.gba.gob.ar/bulletins/14967/contents/2387987
+  - SIBOM General Belgrano, Ordenanza 64/2026: https://sibom.slyt.gba.gob.ar/bulletins/16125/contents/2474459
+  - Ministerio de Producción PBA, Arriba Parques (revisión del corte provincial 202/95/107): https://www.gba.gob.ar/produccion/programa_arriba_parques
+  - Datos Abiertos PBA, Agrupamientos Industriales: https://catalogo.datos.gba.gob.ar/dataset/parques-industriales
+- Catálogo abierto: el portal mantiene el recurso CSV actualizado al 20/05/2026, pero su vista previa oficial informa que no está disponible. No se importaron filas ni se distribuyeron parques entre municipios a partir del CSV.
+- Archivos funcionales modificados: `data/pba-industrial-intelligence.json`, `investment-finder/index.html`, `tests/pba-industrial-intelligence.test.js`.
+- Archivos ajenos: ninguno. No se modificaron `nodos-estrategicos/`, el directorio de municipios ni otros módulos.
+- Pruebas añadidas: esquema v2; IDs/URLs de fuentes únicos; fechas ISO; estados permitidos; referencias de fuente; coherencia de código/sección electoral; disponibilidad no confirmada; renderizado responsive; escape HTML y rechazo de URLs no HTTPS.
+- Validación local previa: pendiente de CI de GitHub Actions tras integrar el PR.
+- SHA funcional: pendiente de merge.
+- Workflow exacto: `.github/workflows/static.yml`, `Deploy static content to Pages`; run y jobs pendientes.
+- GitHub Pages: la última ejecución inspeccionada fue `46575549829`, con jobs `validate=success` y `deploy=success` para HEAD anterior. La consulta HTTP independiente de la URL publicada no estuvo disponible; no se afirma verificación del HTML servido.
+- Brechas: no hay padrón nominal completo de los 202 agrupamientos ni evidencia suficiente para asignar parques a los otros municipios. No se infiere disponibilidad comercial de suelo, cantidad de empresas, empleo ni servicios. El estado operativo de San Vicente se atribuye al texto de la ordenanza, no a inspección física actual.
+- Automatización anterior del mapa nacional: permanece pausada, sin reanudación ni cambios de alcance.
