@@ -16,7 +16,7 @@ const record = catalog.opportunities.find(item => item.id === id);
 assert.equal(catalog.schemaVersion, 1);
 assert.equal(catalog.updatedAt, "2026-12-01");
 assert.equal(catalog.opportunityCount, catalog.opportunities.length);
-assert.equal(catalog.opportunities.length, 153);
+assert.equal(catalog.opportunities.length, 154);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, catalog.opportunities.length);
 assert.ok(record, "Falta la LP 6/2026 (segundo llamado) de General Alvarado.");
 assert.equal(master.opportunities.filter(item => item.id === id).length, 1, "El proceso debe conservar un único ID en el catálogo maestro.");

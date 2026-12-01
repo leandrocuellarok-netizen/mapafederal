@@ -44,7 +44,7 @@ const fixtures = [
 const records = fixtures.map(item => catalog.opportunities.find(record => record.id === item.id));
 assert.equal(catalog.schemaVersion, 1);
 assert.equal(catalog.updatedAt, "2026-12-01");
-assert.equal(catalog.opportunityCount, 153);
+assert.equal(catalog.opportunityCount, 154);
 assert.equal(catalog.opportunityCount, catalog.opportunities.length);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, catalog.opportunities.length);
 assert.ok(records.every(Boolean), "Deben existir las tres licitaciones municipales de Bahía Blanca.");

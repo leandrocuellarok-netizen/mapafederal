@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-01",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 153,
+  "opportunityCount": 154,
   "opportunities": [
     {
       "recordType": "tender",
@@ -6795,6 +6795,70 @@
           "verification": {
             "checkedAt": "2026-12-01",
             "scope": "Confirma la licitación para intervención de reductores de velocidad, etapa 2, presupuesto oficial ARS 184.786.545,66, apertura 10/12/2026 a las 10:30, plazo 60 días, sistema por unidad de medida, sin anticipo ni redeterminación, capacidad mínima ARS 338.775.333,71 y requisito de Categoría IV — Pavimentos."
+          }
+        }
+      ]
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-24",
+      "validUntil": "2026-12-16",
+      "sourceName": "Municipalidad de Daireaux — edicto oficial de Licitación Pública 03/2026",
+      "sourceUrl": "https://daireaux.gob.ar/wp-content/uploads/2026/11/REPAVIMENTACION-AVENIDA-JULIO-ARGENTINO-ROCA.pdf",
+      "sourcePublishedAt": "2026-11-26",
+      "id": "daireaux-licitacion-03-2026-repavimentacion-avenida-julio-argentino-roca",
+      "name": "Daireaux — LP 03/2026: repavimentación de avenida Julio Argentino Roca",
+      "sector": "Obra pública / infraestructura vial / repavimentación",
+      "jurisdiction": "Partido de Daireaux, Provincia de Buenos Aires",
+      "location": "Avenida Julio Argentino Roca, ciudad de Daireaux, Partido de Daireaux, Provincia de Buenos Aires.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 412117600,
+        "currency": "ARS",
+        "basis": "Presupuesto estimado publicado en el edicto municipal; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Presentación de ofertas hasta el 16/12/2026 a las 11:00 en la Oficina de Compras y Suministros de la Municipalidad de Daireaux, Palacio Municipal, calle Levalle 150. Apertura el mismo día y hora en el despacho de la Intendencia, Levalle 150. Presupuesto estimado: ARS 412.117.600. Pliego sin costo; puede solicitarse en la Municipalidad de 08:00 a 13:00. Las consultas corresponden a adquirentes del pliego o personas autorizadas; las circulares se emiten conforme a las fechas previstas en los pliegos.",
+      "description": "Licitación Pública 03/2026 para contratar la ejecución de la obra de repavimentación de la avenida Julio Argentino Roca, para la Secretaría de Obras Públicas y Servicios Públicos de Daireaux. Expediente 4022-18.255/2026. El edicto municipal publica un presupuesto estimado de ARS 412.117.600, pliego sin costo y presentación/apertura de ofertas el 16/12/2026 a las 11:00. No se afirma adjudicación ni ejecución.",
+      "territorialRelevance": "Demanda pública localizada de infraestructura vial, relevante para contratistas de repavimentación y proveedores de insumos y equipos viales. La elegibilidad, experiencia, maquinaria, cantidades y especificaciones deben verificarse en el pliego completo. No se infieren lotes, subcontratos ni proveedores adjudicatarios.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Verificado el 01/12/2026 en el edicto PDF publicado por la Municipalidad de Daireaux y en el Boletín Oficial PBA, edición 30369 del 26/11/2026, páginas impresas 134-135. Se cotejaron objeto, expediente, presupuesto estimado, pliego sin costo, sede y horario de consulta, presentación de ofertas y apertura del 16/12/2026 a las 11:00. La Junta Electoral PBA, escrutinio definitivo 2025, confirma distrito 032 — Daireaux — Sección Sexta y se utiliza exclusivamente para clasificación territorial. El edicto no detalla tramo, cantidades, requisitos técnicos ni capacidad mínima; no se revisaron pliegos completos, oferentes, adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Sexta"
+        ],
+        "municipalities": [
+          "Daireaux"
+        ],
+        "sectionNumbers": [
+          6
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Boletín Oficial PBA — edición 30369, aviso de Licitación Pública 03/2026, páginas impresas 134-135",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14530/ver#page=135",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "status": "Publicación oficial del 26/11/2026",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Confirma el llamado municipal para repavimentación de avenida Julio Argentino Roca, presupuesto estimado ARS 412.117.600, pliego sin costo y recepción/apertura de ofertas el 16/12/2026 a las 11:00."
+          }
+        },
+        {
+          "label": "Junta Electoral PBA — escrutinio definitivo 2025, distrito 032",
+          "url": "https://www.juntaelectoral.gba.gov.ar/escrutinio-definitivo-2025/concejales_distri/2025032.pdf#page=1",
+          "sourceName": "Junta Electoral de la Provincia de Buenos Aires",
+          "status": "Escrutinio definitivo 2025 — clasificación territorial",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Identifica el distrito 032 — Daireaux — Sección Sexta. Se utiliza solo para clasificar la jurisdicción electoral; no se infieren autoridades municipales ni signo político."
           }
         }
       ]
