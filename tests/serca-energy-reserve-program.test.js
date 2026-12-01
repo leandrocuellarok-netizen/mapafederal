@@ -13,8 +13,8 @@ const record = catalog.opportunities.find(item => item.id === id);
 
 assert.ok(record, "Debe incorporarse el procedimiento SerCA como programa nacional.");
 assert.equal(catalog.schemaVersion, 2);
-assert.equal(catalog.updatedAt, "2026-11-30");
-assert.equal(catalog.opportunities.length, 184);
+assert.equal(catalog.updatedAt, "2026-12-01");
+assert.equal(catalog.opportunities.length, 185);
 assert.equal(catalog.opportunities.filter(item => item.id === id).length, 1);
 assert.equal(catalog.opportunities.filter(item => item.sourceUrl === sourceUrl).length, 1);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, catalog.opportunities.length);
@@ -80,7 +80,7 @@ assert.equal(table.rows[0][col("Fecha de publicación de la fuente")], "2026-11-
 assert.equal(table.rows[0][col("URL de la fuente")], sourceUrl);
 assert.equal(table.rows[0][col("Fecha de verificación")], "2026-11-30");
 
-assert.ok(page.includes('id="investment-total-count">184</strong>'));
+assert.ok(page.includes('id="investment-total-count">185</strong>'));
 assert.ok(page.includes('document.getElementById("investment-total-count").textContent=investmentOpportunities.length'));
 const inline = [...page.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
   .filter(match => !/application\/ld\+json/.test(match[1]) && !/src=/.test(match[1]))
