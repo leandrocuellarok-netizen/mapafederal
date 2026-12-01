@@ -49,3 +49,10 @@ Se inspeccionaron el catálogo JSON v2, el resumen y su prueba, la ficha Argenti
 - El indicador resume fechas límite del catálogo; no reemplaza el control individual de cada pliego.
 - IA Finder no fue modificado.
 - La automatización pausada del mapa nacional permanece sin cambios.
+
+
+## Addendum de CI — 11:06 ART
+
+El primer workflow del commit funcional `63af4f1a385cf556f9a2515babcaadb4a318baaf` (run [46663489190](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46663489190)) detectó una regresión del test: el extractor de la prueba seguía buscando la firma anterior de un solo parámetro, mientras que la función ahora recibe también la fecha de corte. El fallo ocurrió antes de ejecutar las aserciones de los nuevos conteos; la prueba funcional aislada confirmó 186 IDs únicos, 14 plazos transcurridos y 4 estados posteriores no confirmados.
+
+Se corrigió únicamente el ancla del test para reconocer `buildInvestmentExecutiveSummary(records,asOf)`. No se cambió la lógica de producción ni el catálogo. La nueva ejecución de `validate` y `deploy` queda pendiente de este commit correctivo.

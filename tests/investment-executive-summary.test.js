@@ -12,7 +12,7 @@ assert.equal(catalog.updatedAt, "2026-12-01");
 assert.equal(catalog.opportunities.length, 186);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 186, "El resumen debe partir de IDs únicos.");
 
-const buildStart = page.indexOf("function buildInvestmentExecutiveSummary(records){");
+const buildStart = page.indexOf("function buildInvestmentExecutiveSummary(records,asOf){");
 const buildEnd = page.indexOf("\nfunction renderInvestmentExecutiveSummary", buildStart);
 assert.ok(buildStart >= 0 && buildEnd > buildStart, "Falta el cálculo del resumen ejecutivo.");
 const build = vm.runInNewContext("(" + page.slice(buildStart, buildEnd) + ")");
