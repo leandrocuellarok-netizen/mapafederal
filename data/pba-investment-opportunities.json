@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-01",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 151,
+  "opportunityCount": 153,
   "opportunities": [
     {
       "recordType": "tender",
@@ -6687,6 +6687,114 @@
           "verification": {
             "checkedAt": "2026-12-01",
             "scope": "Identifica distrito 007 — Bahía Blanca — Sección Sexta. Se utiliza exclusivamente para clasificar la jurisdicción electoral; no se infieren autoridades municipales ni signo político."
+          }
+        }
+      ]
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-24",
+      "validUntil": null,
+      "sourceName": "Municipalidad de Bahía Blanca — detalle oficial del suministro 5346/2026",
+      "sourceUrl": "https://www.bahia.gob.ar/compras/data/sum/2026/5346/",
+      "sourcePublishedAt": "2026-11-25",
+      "id": "bahia-blanca-licitacion-417r-5346-2026-repavimentacion-17-mayo-carlos-gardel",
+      "name": "Bahía Blanca — LP 417R-5346-2026: repavimentación de calle 17 de Mayo y Carlos Gardel",
+      "sector": "Obra pública / infraestructura vial / pavimentación",
+      "jurisdiction": "Partido de Bahía Blanca, Provincia de Buenos Aires",
+      "location": "Calle 17 de Mayo y Carlos Gardel, acceso a los barrios Villa Nocito y Vista Alegre, Partido de Bahía Blanca, Provincia de Buenos Aires.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 877402184.7,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado para la obra; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura: 10/12/2026 a las 10:00 en el Despacho de la Secretaría de Obras y Servicios Públicos, Alsina 65, Bahía Blanca. Plazo de obra: 150 días corridos. Sistema de contratación: unidad de medida y precios unitarios. Sin anticipo financiero ni redeterminación de precios. Capacidad de contratación mínima: ARS 1.389.220.125,78. Se exige inscripción en el Registro de Proveedores como Contratista de Obra y en el Registro Municipal de Licitadores de Obras Públicas, Categoría IV — Pavimentos; el requisito debe cumplirse antes de la firma del contrato. El portal municipal no informa una fecha límite de recepción de ofertas separada del acto de apertura; no se infiere. Los documentos anexos en línea son solo de lectura y carecen de validez legal; para participar debe solicitarse documentación válida al Departamento de Compras.",
+      "description": "Licitación Pública N.º 417R-5346-2026 para la repavimentación de calle 17 de Mayo y Carlos Gardel, vía de ingreso a los barrios Villa Nocito y Vista Alegre. El detalle municipal publica un presupuesto de ARS 877.402.184,70 y un plazo de 150 días corridos. El sistema es por unidad de medida y precios unitarios, sin anticipo financiero ni redeterminación. El llamado exige Registro de Proveedores como Contratista de Obra, Registro Municipal de Licitadores de Obras Públicas, Categoría IV — Pavimentos, y capacidad mínima de ARS 1.389.220.125,78. La documentación en línea es solo de lectura y no tiene validez legal; para participar debe solicitarse el pliego válido al Departamento de Compras. No se afirma adjudicación ni ejecución.",
+      "territorialRelevance": "Oportunidad dirigida a contratistas viales con inscripción en los registros municipales y capacidad mínima de ARS 1.389.220.125,78. La Categoría IV — Pavimentos es un requisito expreso; no se infieren subcontratos ni elegibilidad de proveedores indirectos. Localización: acceso a Villa Nocito y Vista Alegre, Bahía Blanca, Sección Sexta.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Verificado el 01/12/2026 en el detalle municipal del suministro 5346/2026, el listado oficial de próximas compras y el Boletín Oficial PBA, edición 30368, página impresa 39. Se comprobaron objeto, dependencia Vialidad, presupuesto ARS 877.402.184,70, apertura 10/12/2026 a las 10:00, plazo 150 días, unidad de medida y precios unitarios, ausencia de anticipo y redeterminación, capacidad mínima ARS 1.389.220.125,78 y requisitos de registro/categoría IV — Pavimentos. El portal municipal indica que los anexos en línea carecen de validez legal y que debe solicitarse documentación válida. No se publica una fecha separada de recepción de ofertas; no se infiere. Clasificación territorial: distrito 007, Bahía Blanca, Sección Sexta. No se verificaron oferentes, adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Sexta"
+        ],
+        "municipalities": [
+          "Bahía Blanca"
+        ],
+        "sectionNumbers": [
+          6
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Boletín Oficial PBA — aviso de Licitación Pública 417R-5346-2026, edición 30368, página impresa 39",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14528/descargar#page=40",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "status": "Aviso oficial publicado 24 y 25/11/2026",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Confirma la licitación para repavimentación de calle 17 de Mayo y Carlos Gardel, presupuesto oficial ARS 877.402.184,70, apertura 10/12/2026 a las 10:00, plazo 150 días, sistema por unidad de medida y precios unitarios, sin anticipo ni redeterminación, capacidad mínima ARS 1.389.220.125,78 y requisito de Categoría IV — Pavimentos."
+          }
+        }
+      ]
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-24",
+      "validUntil": null,
+      "sourceName": "Municipalidad de Bahía Blanca — detalle oficial del suministro 5541/2026",
+      "sourceUrl": "https://www.bahia.gob.ar/compras/data/sum/2026/5541/",
+      "sourcePublishedAt": "2026-11-25",
+      "id": "bahia-blanca-licitacion-417r-5541-2026-reductores-velocidad-etapa-2",
+      "name": "Bahía Blanca — LP 417R-5541-2026: intervención de reductores de velocidad, etapa 2",
+      "sector": "Obra pública / seguridad vial / infraestructura urbana",
+      "jurisdiction": "Partido de Bahía Blanca, Provincia de Buenos Aires",
+      "location": "Ciudad de Bahía Blanca, Partido de Bahía Blanca, Provincia de Buenos Aires.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 184786545.66,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado para la obra; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura: 10/12/2026 a las 10:30 en el Despacho de la Secretaría de Obras y Servicios Públicos, Alsina 65, Bahía Blanca. Plazo de obra: 60 días corridos. Sistema de contratación: unidad de medida. Sin anticipo financiero ni redeterminación de precios. Capacidad de contratación mínima: ARS 338.775.333,71. Se exige inscripción en el Registro de Proveedores como Contratista de Obra y en el Registro Municipal de Licitadores de Obras Públicas, Categoría IV — Pavimentos; el requisito debe cumplirse antes de la firma del contrato. El portal municipal no informa una fecha límite de recepción de ofertas separada del acto de apertura; no se infiere. Los documentos anexos en línea son solo de lectura y carecen de validez legal; para participar debe solicitarse documentación válida al Departamento de Compras.",
+      "description": "Licitación Pública N.º 417R-5541-2026 para la intervención de reductores de velocidad en Bahía Blanca, etapa 2. El detalle municipal publica un presupuesto de ARS 184.786.545,66 y un plazo de 60 días corridos. El sistema es por unidad de medida, sin anticipo financiero ni redeterminación. El llamado exige Registro de Proveedores como Contratista de Obra, Registro Municipal de Licitadores de Obras Públicas, Categoría IV — Pavimentos, y capacidad mínima de ARS 338.775.333,71. La documentación en línea es solo de lectura y no tiene validez legal; para participar debe solicitarse el pliego válido al Departamento de Compras. No se afirma adjudicación ni ejecución.",
+      "territorialRelevance": "Oportunidad para contratistas de obra vial y seguridad urbana con inscripción en los registros municipales, Categoría IV — Pavimentos y capacidad mínima de ARS 338.775.333,71. No se infieren subcontratos ni elegibilidad de proveedores indirectos. Localización: ciudad de Bahía Blanca, Sección Sexta.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Verificado el 01/12/2026 en el detalle municipal del suministro 5541/2026, el listado oficial de próximas compras y el Boletín Oficial PBA, edición 30368, página impresa 40. Se comprobaron objeto, dependencia Vialidad, presupuesto ARS 184.786.545,66, apertura 10/12/2026 a las 10:30, plazo 60 días, sistema por unidad de medida, ausencia de anticipo y redeterminación, capacidad mínima ARS 338.775.333,71 y requisitos de registro/Categoría IV — Pavimentos. El portal municipal indica que los anexos en línea carecen de validez legal y que debe solicitarse documentación válida. No se publica una fecha separada de recepción de ofertas; no se infiere. Clasificación territorial: distrito 007, Bahía Blanca, Sección Sexta. No se verificaron oferentes, adjudicación, contrato ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Sexta"
+        ],
+        "municipalities": [
+          "Bahía Blanca"
+        ],
+        "sectionNumbers": [
+          6
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Boletín Oficial PBA — aviso de Licitación Pública 417R-5541-2026, edición 30368, página impresa 40",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14528/descargar#page=41",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "status": "Aviso oficial publicado 24 y 25/11/2026",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Confirma la licitación para intervención de reductores de velocidad, etapa 2, presupuesto oficial ARS 184.786.545,66, apertura 10/12/2026 a las 10:30, plazo 60 días, sistema por unidad de medida, sin anticipo ni redeterminación, capacidad mínima ARS 338.775.333,71 y requisito de Categoría IV — Pavimentos."
           }
         }
       ]
