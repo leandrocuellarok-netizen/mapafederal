@@ -62,8 +62,8 @@ assert.match(data.sources.find(item=>item.id==="second-round-technical-program-2
 assert.match(data.sources.find(item=>item.id==="second-round-registration-status-2026-12-01").scope,/inscripción de proveedores y compradores está cerrada/i);
 assert.match(event.registration.note,/ese plazo ya transcurrió/i);
 assert.match(event.description,/56 grandes compañías compradoras, 2.800 empresas y PyMEs proveedoras y 120 mesas/i);
-assert.match(oldBuyers.note,/antecedente del anuncio inicial/i);
-assert.match(oldSuppliers.note,/antecedente del anuncio inicial/i);
+assert.match(data.metrics.find(item=>item.id==="second-round-buyers-announced").note,/antecedente del anuncio inicial/i);
+assert.match(data.metrics.find(item=>item.id==="second-round-suppliers-announced").note,/antecedente del anuncio inicial/i);
 const latestSource=data.sources.find(item=>item.id==="second-round-update-2026-12-01");
 assert.equal(latestSource.sourceUrl,"https://www.argentina.gob.ar/noticias/mas-de-dos-mil-proveedores-y-56-grandes-companias-de-petroleo-gas-y-energia-se-reuniran-en");
 assert.equal(latestSource.publishedAt,"2026-12-01");
