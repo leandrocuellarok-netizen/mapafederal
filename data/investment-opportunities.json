@@ -5410,6 +5410,63 @@
         "scope": "Reconsulta documental el 30/11/2026 a las 19:00 ART en el aviso oficial del Boletín Oficial de la República Argentina. Se revalidaron organismo, Hospital Naval Buenos Aires, objeto, plataforma COMPR.AR y presentación de ofertas y apertura electrónica previstas para el 30/11/2026 a las 10:00. El plazo ya venció; el estado closed se refiere exclusivamente a la presentación de ofertas. No se obtuvo el acta electrónica ni se verificaron ofertas, adjudicación, contrato o ejecución."
       },
       "relatedSources": []
+    },
+    {
+      "id": "amba-i-transmision-electrica-concesion-2026",
+      "name": "Ampliación de transmisión eléctrica AMBA I — concesión de obra pública",
+      "recordType": "investment_project",
+      "scope": "national",
+      "sector": "Energía eléctrica / transmisión de alta tensión / infraestructura de transporte",
+      "jurisdiction": null,
+      "jurisdictionLabel": "Buenos Aires · AMBA",
+      "location": "Sistema de transporte eléctrico del AMBA y área Buenos Aires; ET Plomer, ET Ezeiza, ET General Rodríguez, ET 25 de Mayo, EM Atucha, ET Zappalorto, ET Pantanosa, ET Luján y ET Mercedes, según los tramos y etapas definidos en la Resolución 971/2026.",
+      "stage": "announced",
+      "stageLabel": "Prioridad declarada · tarifa COP calculada · audiencia pública convocada; llamado y adjudicación no verificados",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 798653187,
+        "currency": "USD",
+        "basis": "CAPEX de referencia adoptado por ENReGE para calcular la Tarifa COP máxima; incluye supervisión de la transportista y excluye la adquisición anticipada de equipamientos y el aporte financiero adicional de USD 55.000.000. No es monto adjudicado, desembolsado ni costo total del proyecto; no debe confundirse con la Tarifa COP máxima."
+      },
+      "validFrom": "2026-11-20",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la República Argentina — ENReGE, Resolución 971/2026 (Primera Sección, edición 36.037)",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350615/20261120",
+      "sourcePublishedAt": "2026-11-20",
+      "period": "Resolución 971/2026 sancionada el 19/11/2026 y publicada el 20/11/2026. Registro de participantes de la audiencia: 01/12/2026 00:00 a 13/12/2026 23:59; audiencia pública digital: 16/12/2026 a las 10:00. Inicio del proyecto considerado en el cálculo: agosto de 2027. Construcción estimada: 52 meses, en 10 lotes y dos etapas. Habilitación comercial prevista para la etapa 1: 01/03/2031. La licitación se identifica como Licitación Pública Nacional e Internacional de Etapa Múltiple N.º 34-0003-LPU26; el llamado, el pliego y la adjudicación no se verificaron.",
+      "description": "La Resolución 971/2026 del ENReGE, publicada el 20/11/2026, aprueba el cálculo de la Tarifa COP máxima para la Ampliación AMBA I y la Tarifa TI de referencia para operación y mantenimiento, y convoca a audiencia pública. El CAPEX de referencia usado para calcular la tarifa asciende a USD 798.653.187: incluye supervisión de la transportista y excluye la adquisición anticipada de equipamientos y un aporte financiero adicional de USD 55.000.000. La Tarifa COP máxima resultante es USD 1.666.783.563 sin IVA; es una remuneración calculada, no el CAPEX ni el monto adjudicado. La Tarifa TI anual de referencia es ARS 33.727.151.987 a valores de noviembre de 2026, no inversión inicial. El proyecto contempla 10 lotes en dos etapas y 52 meses estimados de construcción; el cálculo considera su inicio en agosto de 2027 y prevé la habilitación comercial de la etapa 1 para el 01/03/2031. La resolución identifica la Licitación Pública Nacional e Internacional de Etapa Múltiple N.º 34-0003-LPU26, pero dispone que la tarifa definitiva se informe en el proceso licitatorio después de la audiencia y la aprobación de la Secretaría de Energía. No se verificaron llamado con pliego, adjudicación, contrato, inicio físico, desembolsos ni convocatoria de proveedores. La audiencia pública será el 16/12/2026 a las 10:00; el Registro de Participantes está habilitado del 01/12 al 13/12. Esa inscripción es para la audiencia, no para proveedores.",
+      "territorialRelevance": "La infraestructura se localiza en el corredor de transmisión del AMBA y el área Buenos Aires. La resolución describe la ET Plomer 500/220/132 kV, vínculos con Atucha, Ezeiza, General Rodríguez, 25 de Mayo, Zappalorto, Pantanosa, Luján y Mercedes, y líneas de 500, 220 y 132 kV. Las especificaciones permiten identificar demanda potencial en transformadores, interruptores, seccionadores, cables y conductores, estructuras, compensación reactiva y STATCOM, protección y control, telecomunicaciones, obra civil, montaje, ensayos, logística y seguros. Es una lectura de rubros derivada de la ingeniería publicada, no una convocatoria ni una adjudicación. La inscripción abierta hasta el 13/12 es para el Registro de Participantes de la audiencia, no para proveedores.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "Se cotejó el texto de la Resolución 971/2026 en Argentina.gob.ar y su publicación en el Boletín Oficial del 20/11/2026. Se verificaron el CAPEX de referencia de USD 798.653.187, sus exclusiones y el aporte adicional de USD 55.000.000; la Tarifa COP máxima de USD 1.666.783.563 sin IVA y la Tarifa TI de referencia de ARS 33.727.151.987 a valores de noviembre de 2026; los 10 lotes, dos etapas y 52 meses estimados; la audiencia del 16/12 y el registro del 01/12 al 13/12; y la identificación de la Licitación Pública Nacional e Internacional de Etapa Múltiple N.º 34-0003-LPU26. No se verificaron llamado publicado, pliego, adjudicación, contrato, inicio físico, desembolsos ni convocatoria de proveedores. La Tarifa COP máxima y la Tarifa TI se mantienen separadas del CAPEX. La resolución usa el RIGI en los supuestos fiscales del cálculo, pero no es una resolución de adhesión del proyecto al régimen."
+      },
+      "relatedSources": [
+        {
+          "label": "Argentina.gob.ar — texto completo de la Resolución 971/2026",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432434/texto"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-20",
+          "reportedAt": "2026-11-20",
+          "status": "tariff_calculation_approved_and_hearing_called",
+          "title": "Resolución 971/2026 publicada",
+          "description": "ENReGE aprueba el cálculo de la Tarifa COP máxima y de la Tarifa TI de referencia para AMBA I y convoca audiencia pública. La aprobación de tarifas no equivale a adjudicación ni a inicio de obra.",
+          "sourceLabel": "Boletín Oficial — Resolución 971/2026",
+          "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350615/20261120"
+        },
+        {
+          "date": "2026-12-16",
+          "reportedAt": "2026-12-01",
+          "status": "public_hearing_scheduled",
+          "title": "Audiencia pública digital sobre AMBA I",
+          "description": "Audiencia fijada para el 16/12/2026 a las 10:00. El Registro de Participantes está habilitado del 01/12/2026 00:00 al 13/12/2026 23:59. Es participación en audiencia, no inscripción de proveedores ni licitación.",
+          "sourceLabel": "Argentina.gob.ar — Resolución 971/2026, artículos 3 a 14",
+          "sourceUrl": "https://www.argentina.gob.ar/normativa/nacional/norma-432434/texto"
+        }
+      ]
     }
   ]
 }
