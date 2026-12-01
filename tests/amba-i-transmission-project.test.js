@@ -49,6 +49,8 @@ assert.match(record.period, /13\/12\/2026/);
 assert.match(record.period, /16\/12\/2026/);
 assert.match(record.period, /01\/03\/2031/);
 assert.match(record.period, /52 meses/);
+assert.match(record.period, /84 meses por lote/);
+assert.match(record.description, /84 meses por lote/);
 assert.ok(record.territorialRelevance.includes("ET Plomer"));
 assert.ok(record.territorialRelevance.includes("no una convocatoria ni una adjudicación"));
 assert.equal(record.relatedSources.length, 1);
