@@ -201,20 +201,6 @@
     },
     "exportRubros": [
       {
-        "id": "pp",
-        "label": "Productos primarios",
-        "monthly": {
-          "valuePct": 22.3,
-          "pricePct": 13,
-          "quantityPct": 8.2
-        },
-        "yearToDate": {
-          "valuePct": 15.4,
-          "pricePct": 2.6,
-          "quantityPct": 12.5
-        }
-      },
-      {
         "id": "moa",
         "label": "Manufacturas de origen agropecuario",
         "monthly": {
@@ -226,6 +212,20 @@
           "valuePct": 14.9,
           "pricePct": 11.6,
           "quantityPct": 2.9
+        }
+      },
+      {
+        "id": "pp",
+        "label": "Productos primarios",
+        "monthly": {
+          "valuePct": 22.3,
+          "pricePct": 13,
+          "quantityPct": 8.2
+        },
+        "yearToDate": {
+          "valuePct": 15.4,
+          "pricePct": 2.6,
+          "quantityPct": 12.5
         }
       },
       {
