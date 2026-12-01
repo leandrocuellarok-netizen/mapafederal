@@ -226,6 +226,11 @@ jobs:
       - name: Test national October 2026 trade pulse
         run: node tests/ica-national-pulse-2026.test.js
 
+      - name: Test INDEC export complexes first semester 2026
+        run: |
+          node --check assets/export-complexes.js
+          node tests/export-complexes-2026-h1.test.js
+
       - name: Test scalable strategic node directory
         run: |
           python - <<'PY'
