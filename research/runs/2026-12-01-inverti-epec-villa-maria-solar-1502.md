@@ -45,11 +45,15 @@ La resolución ordena publicar la solicitud durante cinco días hábiles en ENRe
 
 ## Validación, SHA y publicación
 
-- JSON, esquema, IDs, URLs, jurisdicción, fechas, estados, filtros y exportación CSV: pendientes del workflow final.
-- Workflow exacto: `.github/workflows/static.yml`, job `validate` seguido por `deploy` (Pages depende de validate).
-- SHA funcional de `main`: pendiente de integración.
-- Run ID y resultados de jobs: pendientes.
-- GitHub Pages: pendiente; no se declara publicado hasta confirmar el job `deploy` y revisar la URL publicada.
+- Validación general de `.github/workflows/static.yml`: `validate=success` (69 pasos completados, sin fallos).
+- Prueba específica `tests/epec-villa-maria-solar-project.test.js`: aprobada; comprobó 3 MW, relocalización, etapa regulatoria, filtro por provincia/etapa, CSV, fuentes, fechas y ausencia de monto publicado.
+- Pruebas de resumen ejecutivo, RIGI, AMBA I, OPEX, nodos, filtros, JavaScript y seguridad CSV: aprobadas.
+- Catálogo final: 187 oportunidades, 187 IDs únicos. Resumen: 160 anunciadas, 5 aprobadas, 10 en construcción, 2 operativas y 10 en otras etapas; disponibilidad: 112 abiertas, 64 no confirmadas y 11 cerradas. Las fechas límite transcurridas se mantienen separadas: 14, de las cuales 4 no tienen resultado posterior confirmado.
+- PR [#151](https://github.com/leandrocuellarok-netizen/mapafederal/pull/151): integrado por squash.
+- SHA funcional de `main`: `6a2e080d7b4e80d72f713b28c44dac63c1a69b18`.
+- Workflow exacto: `.github/workflows/static.yml` (blob `ba0fc6c1a2e76d833b5db0517fee7c9619f98d62`).
+- Workflow [46711577921](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46711577921): job `validate` (success; 69 pasos) y job `deploy` (success).
+- GitHub Pages: el paso oficial `Deploy to GitHub Pages` terminó en `success`. La URL de la subpágina no pudo recuperarse mediante verificación HTTP independiente; por eso se informa el resultado oficial del job, no una comprobación visual/HTTP del HTML servido.
 
 ## Brechas explícitas
 
