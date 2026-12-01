@@ -996,12 +996,15 @@ function renderPbaTerritoryProvenance(data){
   const url=safeUrl(source.url);
   const label=escapeHtml(source.name||"Fuente institucional");
   const link=url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>':label;
-  const metadata=[source.publisher,source.releaseLabel,source.resourceUpdatedAt?"Actualización del recurso: "+source.resourceUpdatedAt:null,source.checkedAt?"Consulta: "+source.checkedAt:null].filter(Boolean).join(" · ");
+  const metadata=[source.publisher,source.publishedAt?"Publicación: "+source.publishedAt:null,source.releaseLabel,source.resourceUpdatedAt?"Actualización del recurso: "+source.resourceUpdatedAt:null,source.checkedAt?"Consulta: "+source.checkedAt:null].filter(Boolean).join(" · ");
   const note=source.verificationScope?'<small>'+escapeHtml(source.verificationScope)+'</small>':"";
   return '<article class="pba-provenance-item">'+link+(metadata?'<span>'+escapeHtml(metadata)+'</span>':"")+note+'</article>';
  }).join("");
- root.innerHTML='<strong>Fuentes y trazabilidad de la clasificación electoral</strong><div class="pba-provenance-list">'+(cards||'<p class="pba-source-note">Fuentes no disponibles.</p>')+'</div>';
+ const classificationNote=data?.electoralClassification?.scope?'<p class="pba-source-note">'+escapeHtml(data.electoralClassification.scope)+'</p>':"";
+ root.innerHTML='<strong>Fuentes y trazabilidad de la clasificación electoral</strong>'+classificationNote+'<div class="pba-provenance-list">'+(cards||'<p class="pba-source-note">Fuentes no disponibles.</p>')+'</div>';
 }
+
+
 function renderPbaTerritories(){
  const root=document.getElementById("pba-territory-list");
  const section=document.getElementById("investment-section").value;
@@ -1012,38 +1015,21 @@ function renderPbaTerritories(){
  const selectedSection=pbaTerritoryData.sections.find(item=>item.name===section);
  const selectedMunicipality=selectedSection?.municipalities.find(item=>item.name===municipality);
  if(!selectedMunicipality){root.innerHTML='<div class="investment-empty">Paso 2: elegí un municipio de '+escapeHtml(selectedSection?.label||"la sección seleccionada")+'.</div>';return;}
+ const classification=pbaTerritoryData.electoralClassification||{};
+ const checkedAt=classification.checkedAt?classification.checkedAt.split("-").reverse().join("/"):"";
+ const verificationText=classification.status==="verified"?"Verificada el "+escapeHtml(checkedAt)+" con fuentes oficiales de 2025.":"Pendiente de verificación.";
+ const sourcesById=new Map((pbaTerritoryData.sources||[]).filter(source=>source.id).map(source=>[source.id,source]));
+ const sourceLinks=(selectedMunicipality.electoralSourceIds||[]).map(id=>sourcesById.get(id)).filter(Boolean).map(source=>{
+  const url=safeUrl(source.url);
+  const label=escapeHtml(source.shortLabel||source.name||"Fuente oficial");
+  return url!=="#"?'<a href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+label+'</a>':label;
+ }).join(" · ");
  const localityText=locality==="all"?"Elegí una ciudad o localidad para profundizar la consulta.":"Localidad seleccionada: "+escapeHtml(locality)+".";
- root.innerHTML='<article class="pba-selected-card"><div><span class="micro">'+escapeHtml(selectedSection.label)+'</span><h3>'+escapeHtml(selectedMunicipality.name)+'</h3><p><strong>Intendencia:</strong> '+(selectedMunicipality.intendantName?escapeHtml(selectedMunicipality.intendantName):"Pendiente de verificación")+'</p><p><strong>Signo político:</strong> '+(selectedMunicipality.politicalSign?escapeHtml(selectedMunicipality.politicalSign):"Pendiente de verificación")+'</p></div><div><p><strong>Ámbito territorial</strong></p><p>Provincia de Buenos Aires · '+escapeHtml(selectedSection.label)+'</p><p><strong>Desagregación</strong></p><p>'+localityText+'</p></div><p class="pba-locality-note">Las localidades se consultan mediante Georef, servicio oficial de normalización territorial basado en fuentes como INDEC e IGN. La denominación censal puede diferir de barrios o subdivisiones informales.</p></article>';
+ const districtCode=selectedMunicipality.districtCode?escapeHtml(selectedMunicipality.districtCode):"Pendiente de asignación";
+ root.innerHTML='<article class="pba-selected-card"><div><span class="micro">'+escapeHtml(selectedSection.label)+'</span><h3>'+escapeHtml(selectedMunicipality.name)+'</h3><p><strong>Código de distrito:</strong> '+districtCode+'</p><p><strong>Intendencia:</strong> '+(selectedMunicipality.intendantName?escapeHtml(selectedMunicipality.intendantName):"Pendiente de verificación")+'</p><p><strong>Signo político:</strong> '+(selectedMunicipality.politicalSign?escapeHtml(selectedMunicipality.politicalSign):"Pendiente de verificación")+'</p></div><div><p><strong>Ámbito territorial</strong></p><p>Provincia de Buenos Aires · '+escapeHtml(selectedSection.label)+'</p><p><strong>Clasificación electoral</strong></p><p>'+verificationText+'</p><p><strong>Fuentes oficiales</strong></p><p>'+(sourceLinks||"Pendientes de vinculación")+'</p><p><strong>Desagregación</strong></p><p>'+localityText+'</p></div><p class="pba-locality-note">La clasificación de distrito y sección se documenta con el Boletín Oficial PBA y el escrutinio definitivo 2025. La descarga del CSV IDEBA/IGN actualizado en noviembre de 2026 sigue pendiente de cotejo. Las localidades se consultan mediante Georef, servicio oficial de normalización territorial basado en fuentes como INDEC e IGN; la denominación censal puede diferir de barrios o subdivisiones informales.</p></article>';
 }
-async function loadPbaLocalities(municipality){
- const select=document.getElementById("investment-locality");
- const request=++pbaLocalityRequest;
- select.disabled=true;
- select.innerHTML='<option value="all">Cargando localidades…</option>';
- if(!municipality||municipality==="all"){select.innerHTML='<option value="all">Primero elegí un municipio</option>';renderPbaTerritories();return;}
- try{
-  const url=new URL("https://apis.datos.gob.ar/georef/api/v2.0/localidades");
-  url.searchParams.set("provincia","Buenos Aires");
-  url.searchParams.set("municipio",municipality);
-  url.searchParams.set("max","5000");
-  url.searchParams.set("campos","estandar");
-  const response=await fetch(url.toString(),{headers:{Accept:"application/json"}});
-  if(!response.ok)throw new Error("Georef no respondió correctamente");
-  const data=await response.json();
-  if(request!==pbaLocalityRequest)return;
-  const names=[...new Set((data.localidades||[]).map(item=>item.nombre).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
-  select.innerHTML='<option value="all">Elegí una ciudad o localidad</option>'+names.map(name=>'<option value="'+escapeHtml(name)+'">'+escapeHtml(name)+'</option>').join("");
-  if(!names.length){select.innerHTML='<option value="all">Sin localidades registradas</option>';}
-  select.disabled=names.length===0;
- }catch(error){
-  if(request!==pbaLocalityRequest)return;
-  select.innerHTML='<option value="all">No se pudieron cargar las localidades</option>';
-  select.disabled=true;
-  const root=document.getElementById("pba-territory-list");
-  root.innerHTML+='<p class="pba-source-note">No se pudo consultar Georef en este momento. La selección de sección y municipio sigue disponible; probá nuevamente más tarde.</p>';
- }
- renderPbaTerritories();
-}
+
+
 function filterPbaTerritories(){
  const section=document.getElementById("investment-section").value;
  const municipality=document.getElementById("investment-municipality").value;
