@@ -3851,25 +3851,57 @@
       "sector": "Automotriz / movilidad electrificada / manufactura / proveedores industriales",
       "jurisdiction": "Buenos Aires",
       "location": "Zárate, Provincia de Buenos Aires",
-      "stage": "announced",
+      "stage": "approved",
       "opportunityStatus": "unknown",
       "amount": {
-        "value": 1300000000,
+        "value": 1252926108,
         "currency": "USD",
-        "basis": "Inversión anunciada de más de USD 1.300 millones; el monto corresponde al proyecto y no es capital disponible para terceros."
+        "basis": "Activos computables declarados en el plan aprobado por Resolución 1848/2026; no equivale al monto total anunciado por Presidencia (> USD 1.300 millones), a desembolsos ejecutados ni a capital disponible para terceros."
       },
-      "validFrom": "2026-11-16",
+      "validFrom": "2026-10-22",
       "validUntil": null,
-      "sourceName": "Presidencia de la Nación — Argentina.gob.ar",
-      "sourceUrl": "https://www.argentina.gob.ar/noticias/toyota-anuncio-una-inversion-de-mas-de-usd-1300-millones-para-construir-una-nueva-planta-en",
-      "sourcePublishedAt": "2026-11-16",
-      "period": "Proyecto anunciado el 16/11/2026; inicio de operación previsto para 2030.",
-      "description": "Toyota presentó un proyecto de inversión de más de USD 1.300 millones para construir una nueva planta en Zárate, Provincia de Buenos Aires, en el marco del RIGI. La planta se destinaría a vehículos electrificados y comenzaría a operar en 2030 con la producción de la pick-up híbrida Tacoma. La fuente oficial señala que el proyecto impulsaría proveedores locales y regionales. No se publicaron contratos de abastecimiento ni un calendario de obra detallado; tampoco se verificó aprobación definitiva del proyecto dentro del RIGI.",
+      "sourceName": "Boletín Oficial de la República Argentina — Ministerio de Economía, Resolución 1848/2026",
+      "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349428/20261022",
+      "sourcePublishedAt": "2026-10-22",
+      "period": "Adhesión al RIGI: 29/09/2026. Resolución 1848/2026 dictada el 21/10 y publicada el 22/10/2026. Operación prevista para 2030 según el anuncio oficial del 16/11/2026; no es una fecha de puesta en marcha verificada.",
+      "description": "La Resolución 1848/2026 aprobó la adhesión al RIGI de la ampliación del complejo Toyota en Ruta Nacional 12, km 81, Zárate: una tercera planta para fabricar vehículos electrificados, inicialmente una pick-up híbrida eléctrica no enchufable (full HEV), con posibilidad futura de una versión SUV. El plan aprobado declara USD 1.252.926.108 en activos computables. También estima USD 669.584.796 para desarrollo de proveedores locales en obra y equipos in-house, equivalentes al 53% de los activos computables; es una previsión del plan, no compras ni contratos ejecutados. Para los dos primeros años prevé USD 19.500.000 y USD 147.753.031 en activos computables, y fija el 30/09/2028 como fecha límite para alcanzar el monto mínimo de inversión. Presidencia comunicó por separado un monto de proyecto superior a USD 1.300 millones y una operación prevista para 2030: esa cifra de anuncio tiene una base distinta de los activos computables consignados en la resolución. No se verificaron inicio físico de obra, desembolsos, adjudicaciones ni contratos de abastecimiento.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-24",
-        "scope": "Verificado el anuncio oficial, monto superior a USD 1.300 millones, localización en Zárate, destino productivo y fecha prevista de operación 2030. No se verificó aprobación definitiva del RIGI, inicio de obra, volumen de empleo ni adjudicación de contratos a proveedores."
-      }
+        "checkedAt": "2026-11-30",
+        "scope": "Se cotejó el texto completo de la Resolución 1848/2026 del Boletín Oficial: aprobación de la adhesión al RIGI, fecha de adhesión 29/09/2026, localización en Zárate, tercera planta para vehículos electrificados, activos computables declarados por USD 1.252.926.108, plan estimado de USD 669.584.796 para proveedores locales en obra y equipos in-house (53%), cronograma inicial y fecha límite 30/09/2028. Se contrastó el anuncio oficial de Presidencia del 16/11/2026, que informa un proyecto superior a USD 1.300 millones y operación prevista para 2030. No se verificaron inicio físico de obra, desembolsos, contratos, adjudicaciones, proveedores seleccionados, compras ejecutadas ni una convocatoria abierta."
+      },
+      "stageLabel": "Aprobado por RIGI; ejecución física no verificada",
+      "territorialRelevance": "La ampliación se localiza en el complejo industrial de Zárate, sobre la RN 12. El plan RIGI estima una participación relevante de desarrollo de proveedores locales para obra y equipos in-house, pero no identifica proveedores adjudicados ni abre una convocatoria de compras. La cifra del 53% es una previsión aprobada, no gasto ejecutado ni demanda contratada.",
+      "milestones": [
+        {
+          "date": "2026-10-22",
+          "reportedAt": "2026-11-30",
+          "status": "rigi_approved",
+          "title": "Adhesión al RIGI aprobada",
+          "description": "La Resolución 1848/2026 aprobó el plan de inversión de la tercera planta de vehículos electrificados en Zárate. La fecha de adhesión reconocida por la resolución es 29/09/2026; la aprobación no acredita inicio físico de obra ni operación.",
+          "sourceUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349428/20261022",
+          "sourceLabel": "Boletín Oficial — Resolución 1848/2026"
+        },
+        {
+          "date": "2026-11-16",
+          "reportedAt": "2026-11-30",
+          "status": "public_announcement",
+          "title": "Presidencia comunicó el proyecto y su horizonte operativo",
+          "description": "El anuncio oficial informó una inversión superior a USD 1.300 millones y operación prevista para 2030. Esta cifra comunicada tiene una base distinta de los activos computables de la resolución.",
+          "sourceUrl": "https://www.argentina.gob.ar/noticias/toyota-anuncio-una-inversion-de-mas-de-usd-1300-millones-para-construir-una-nueva-planta-en",
+          "sourceLabel": "Argentina.gob.ar — anuncio oficial de Toyota"
+        }
+      ],
+      "relatedSources": [
+        {
+          "label": "Argentina.gob.ar — Toyota anunció una inversión superior a USD 1.300 millones y operación prevista para 2030 (16/11/2026)",
+          "url": "https://www.argentina.gob.ar/noticias/toyota-anuncio-una-inversion-de-mas-de-usd-1300-millones-para-construir-una-nueva-planta-en"
+        },
+        {
+          "label": "Argentina.gob.ar — Resumen oficial de la Resolución 1848/2026",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431504"
+        }
+      ]
     },
     {
       "id": "escobar-feria-familia-segunda-etapa-2026",
