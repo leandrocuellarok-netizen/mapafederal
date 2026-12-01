@@ -50,11 +50,12 @@ assert.ok(page.includes("const relatedSources=Array.isArray(opportunity.relatedS
 const filterStart = page.indexOf("function filterInvestmentOpportunities(records,filters){");
 const filterEnd = page.indexOf("\nfunction investmentStageLabel", filterStart);
 assert.ok(filterStart >= 0 && filterEnd > filterStart, "Debe existir el filtro federal de oportunidades.");
-const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es").trim();
+const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es").trim();
 const filter = vm.runInNewContext("(" + page.slice(filterStart, filterEnd) + ")", { normalizeText });
 const baseFilters = { query: "", scope: "all", sector: "all", jurisdiction: "all", stage: "approved", status: "all" };
 assert.deepEqual(Array.from(filter([record], baseFilters)).map(item => item.id), [record.id]);
 assert.deepEqual(Array.from(filter([record], { ...baseFilters, status: "unknown" })).map(item => item.id), [record.id]);
+assert.deepEqual(Array.from(filter([record], { ...baseFilters, query: "Zárate" })).map(item => item.id), [record.id]);
 
 const { toExportTable } = require("../assets/investment-export.js");
 const table = toExportTable([record], catalog);
