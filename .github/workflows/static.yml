@@ -1570,10 +1570,10 @@ jobs:
           assert 'document.getElementById("investment-total-count").textContent=investmentOpportunities.length' in federal_page, "El conteo de oportunidades debe actualizarse desde el catálogo cargado"
           presidente_peron_tender = next((item for item in opportunities if item["id"] == "presidente-peron-licitacion-14-2026-recoleccion-residuos"), None)
           assert presidente_peron_tender is not None and presidente_peron_tender["validUntil"] == "2026-11-26" and presidente_peron_tender["opportunityStatus"] == "unknown" and presidente_peron_tender["verification"]["status"] == "outdated", "La licitación vencida de Presidente Perón no debe seguir marcada como oportunidad abierta"
-           route11_tender = next((item for item in opportunities if item["id"] == "buenos-aires-direccion-vialidad-lpi-1-2026-bid-autovia-ruta-11-mar-de-ajo-pinamar"), None)
-           assert route11_tender is not None and route11_tender["opportunityStatus"] == "closed" and route11_tender["validUntil"] == "2026-12-01", "La recepción de ofertas de Ruta 11 cerró el 01/12/2026 a las 10:00"
-           assert route11_tender["sourcePublishedAt"] == "2026-11-27" and route11_tender["verification"]["checkedAt"] == "2026-12-01", "Ruta 11 debe usar la prórroga oficial más reciente y verificación del cierre"
-           assert "10:00" in route11_tender["period"] and "10:30" in route11_tender["period"] and "no se verificaron acta de apertura" in route11_tender["verification"]["scope"].lower(), "Ruta 11 debe distinguir recepción cerrada de apertura y resultado no verificados"
+          route11_tender = next((item for item in opportunities if item["id"] == "buenos-aires-direccion-vialidad-lpi-1-2026-bid-autovia-ruta-11-mar-de-ajo-pinamar"), None)
+          assert route11_tender is not None and route11_tender["opportunityStatus"] == "closed" and route11_tender["validUntil"] == "2026-12-01", "La recepción de ofertas de Ruta 11 cerró el 01/12/2026 a las 10:00"
+          assert route11_tender["sourcePublishedAt"] == "2026-11-27" and route11_tender["verification"]["checkedAt"] == "2026-12-01", "Ruta 11 debe usar la prórroga oficial más reciente y verificación del cierre"
+          assert "10:00" in route11_tender["period"] and "10:30" in route11_tender["period"] and "no se verificaron acta de apertura" in route11_tender["verification"]["scope"].lower(), "Ruta 11 debe distinguir recepción cerrada de apertura y resultado no verificados"
 
           # Fixture sintético: valida el contrato sin publicar una oportunidad real.
           sample_opportunity = {
