@@ -1999,6 +1999,9 @@ jobs:
       - name: Test Buenos Aires Official Gazette edition 30371 municipal procurement
         run: node tests/pba-bopba-30371-municipal-procurement.test.js
 
+      - name: Test IA Finder BOPBA 30371 expanded procurement and BID consultancy
+        run: node tests/pba-bopba-30371-expansion.test.js
+
       - name: Test Argentina Official Gazette opportunities and November 30 tender closures
         run: node tests/boletin-36039-procurement.test.js
 

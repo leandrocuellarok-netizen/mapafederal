@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-01",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 136,
+  "opportunityCount": 150,
   "opportunities": [
     {
       "recordType": "tender",
@@ -88,6 +88,643 @@
           3
         ]
       }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Avellaneda",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=90",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "avellaneda-licitacion-127-2026-instalacion-termomecanica-centro-convenciones",
+      "name": "Avellaneda — LP 127/2026: instalación termomecánica para el salón de eventos del Centro de Convenciones Municipal",
+      "sector": "Infraestructura edilicia / climatización / instalaciones termomecánicas / obra pública",
+      "jurisdiction": "Partido de Avellaneda, Provincia de Buenos Aires",
+      "location": "Centro de Convenciones Municipal, Partido de Avellaneda; el aviso no consigna el domicilio de la intervención. Consulta y adquisición de pliegos en Güemes 835, 2.º piso, Avellaneda.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 1395616586,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 29/12/2026 a las 10:00. Presupuesto oficial ARS 1.395.616.586,00; valor del pliego ARS 697.808,92. Consulta y adquisición en Jefatura de Compras y Suministros, Güemes 835, 2.º piso, Avellaneda, de 08:00 a 15:30. Decreto 5352/2026 (20/11/2026); expediente EX-2026-00423384-MUNIAVEBA-DGA#SP. El aviso no publica una fecha separada de recepción de ofertas.",
+      "description": "Licitación Pública municipal 127/2026 para ejecutar tareas de instalación termomecánica en el salón de eventos del Centro de Convenciones Municipal de Avellaneda. El presupuesto oficial publicado es ARS 1.395.616.586,00 y el valor del pliego ARS 697.808,92.",
+      "territorialRelevance": "Puede interesar a empresas de climatización, HVAC, instalaciones termomecánicas, ingeniería de edificios, montaje y mantenimiento. El aviso no detalla equipos ni especificaciones técnicas; deben revisarse los pliegos. No se presume adjudicación ni subcontratación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 89. Se verificaron objeto, jurisdicción, presupuesto, valor del pliego, dependencia compradora, horario de consulta, apertura, Decreto 5352/2026 y expediente. No se publica una fecha separada de cierre de recepción; no se verificaron pliego técnico, oferentes, adjudicación ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Avellaneda"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de La Matanza",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=91",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "la-matanza-licitacion-153-2026-viajes-micros-combis",
+      "name": "La Matanza — LP 153/2026: contratación de viajes en micros y combis para Deporte y Recreación",
+      "sector": "Transporte de pasajeros / servicios logísticos / movilidad municipal",
+      "jurisdiction": "Partido de La Matanza, Provincia de Buenos Aires",
+      "location": "Partido de La Matanza; contratación de viajes en micros y combis para la Secretaría de Deporte y Recreación. El aviso no individualiza recorridos, destinos ni cantidades de servicios.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 5389800000,
+        "currency": "ARS",
+        "basis": "Presupuesto publicado en el aviso; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 14/12/2026 a las 13:30. Presupuesto publicado ARS 5.389.800.000,00; valor del pliego ARS 5.389.800. Solicitud de pliegos en Dirección de Compras, domicilio transcripto en el aviso como “Amalfitano 3050”, 2.º piso, San Justo, de 08:00 a 14:00, mediante ofertasllamados@lamatanza.gov.ar. Sitio de consultas: www.lamatanza.gov.ar. Expediente 8110/INT/2026. El aviso no informa por separado el cierre de recepción de ofertas.",
+      "description": "Licitación Pública municipal 153/2026 de la Secretaría de Deporte y Recreación de La Matanza para contratar viajes en micros y combis. El presupuesto publicado asciende a ARS 5.389.800.000,00 y el valor del pliego a ARS 5.389.800.",
+      "territorialRelevance": "Puede interesar a empresas de transporte de pasajeros, operadores de micros y combis, logística de traslados y prestadores con capacidad para cubrir servicios municipales. El aviso no detalla recorridos, frecuencias, flota mínima ni requisitos; deben verificarse en el pliego. La dirección de Compras se conserva tal como aparece impresa, sin corregirla por inferencia.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 91. Se verificaron objeto, área solicitante, presupuesto, valor del pliego, horario y dirección de solicitud, correo, apertura y expediente. Se conserva “Amalfitano 3050” tal como figura en el aviso; no se validó independientemente el domicilio. No se publica fecha separada de cierre de ofertas ni se verificaron pliegos, adjudicación o prestación."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "La Matanza"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Lanús",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=91",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "lanus-licitacion-47-2026-remodelacion-casa-abrigo",
+      "name": "Lanús — LP 47/2026: remodelación de Casa de Abrigo y construcción de una nueva planta alta",
+      "sector": "Construcción / infraestructura social / equipamiento edilicio",
+      "jurisdiction": "Partido de Lanús, Provincia de Buenos Aires",
+      "location": "Inmueble de Casa de Abrigo, Partido de Lanús; el aviso no consigna el domicilio del establecimiento. Presentación y apertura en Hipólito Yrigoyen 3863, 3.º piso, Lanús.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 331392150,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado, con mes base julio de 2026; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 28/12/2026 a las 10:00. Presupuesto oficial ARS 331.392.150, correspondiente al mes base julio de 2026; valor del pliego ARS 100.000. Consulta y adquisición de pliegos del 14/12 al 23/12/2026 en Dirección General de Compras, Hipólito Yrigoyen 3863, 3.º piso, Lanús. Decreto 3425/2026; Solicitud de Pedido 3-801-318/2026. El aviso no publica una fecha separada de cierre de recepción de ofertas.",
+      "description": "Licitación Pública municipal 47/2026 para remodelar la Casa de Abrigo, construir una nueva planta alta y poner en valor integralmente el inmueble, con el objetivo declarado de ampliar y optimizar instalaciones y mejorar habitabilidad, funcionalidad y seguridad edilicia.",
+      "territorialRelevance": "Puede interesar a constructoras, empresas de instalaciones, carpinterías, mantenimiento edilicio y proveedores de materiales para infraestructura social. El aviso no identifica la dirección del inmueble ni publica especificaciones completas; deben consultarse los pliegos. No se presume adjudicación ni subcontratación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 91. Se verificaron objeto, presupuesto y mes base, valor y ventana de adquisición del pliego, domicilio de presentación, apertura, decreto y solicitud de pedido. No se publica una fecha separada de cierre de ofertas ni la dirección del inmueble; no se verificaron pliego técnico, adjudicación o ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Lanús"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Lanús",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=91",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "lanus-licitacion-49-2026-puesta-valor-centros-barriales-marco-avellaneda",
+      "name": "Lanús — LP 49/2026: puesta en valor de Centros Barriales Marco Avellaneda",
+      "sector": "Espacio público / urbanismo / equipamiento y parquización",
+      "jurisdiction": "Partido de Lanús, Provincia de Buenos Aires",
+      "location": "Centros Barriales: Marco Avellaneda, Partido de Lanús; el aviso no detalla el domicilio de cada intervención. Presentación y apertura en Hipólito Yrigoyen 3863, 3.º piso, Lanús.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 389945620.17,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado, con mes base julio de 2026; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 28/12/2026 a las 11:00. Presupuesto oficial ARS 389.945.620,17, correspondiente al mes base julio de 2026; valor del pliego ARS 100.000. Consulta y adquisición de pliegos del 14/12 al 23/12/2026 en Dirección General de Compras, Hipólito Yrigoyen 3863, 3.º piso, Lanús. Decreto 3562/2026; Solicitud de Pedido 3-501-123/2026. El aviso no publica una fecha separada de cierre de recepción de ofertas.",
+      "description": "Licitación Pública municipal 49/2026 para la puesta en valor de los Centros Barriales Marco Avellaneda, con incorporación de equipamiento, nueva iluminación y parquización. El presupuesto oficial publicado es ARS 389.945.620,17 a valores de julio de 2026.",
+      "territorialRelevance": "Puede interesar a empresas de obras urbanas, iluminación, parquización, mobiliario y equipamiento de espacios comunitarios. El aviso no individualiza cada sitio ni las cantidades de equipamiento; deben verificarse en los pliegos. No se presume adjudicación ni subcontratación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 91. Se verificaron objeto, presupuesto y mes base, valor y ventana de adquisición del pliego, domicilio de presentación, apertura, decreto y solicitud de pedido. No se publica fecha separada de cierre de ofertas ni el detalle de cada sitio; no se verificaron pliegos técnicos, adjudicación o ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Lanús"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-11",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Patagones",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=92",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "patagones-licitacion-15-2026-edificio-ees-5-bahia-san-blas",
+      "name": "Patagones — LP 15/2026: ejecución del edificio de la Escuela de Educación Secundaria N.º 5 en Bahía San Blas",
+      "sector": "Construcción / infraestructura educativa",
+      "jurisdiction": "Partido de Patagones, Provincia de Buenos Aires",
+      "location": "Escuela de Educación Secundaria N.º 5, Bahía San Blas, Partido de Patagones; apertura en Delegación Municipal de Bahía San Blas, calle 4 y 29.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 1032780342.16,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Presentación de ofertas hasta 11/12/2026 a las 08:30; apertura 11/12/2026 a las 11:00 en Delegación Municipal de Bahía San Blas, calle 4 y 29. Presupuesto oficial ARS 1.032.780.342,16; valor del pliego ARS 150.000. Pliegos en Dirección de Compras, Comodoro Rivadavia 193, Carmen de Patagones. Decreto Municipal 2613/26; expediente 4084-2187/26.",
+      "description": "Licitación Pública municipal 15/2026 para ejecutar el edificio de la Escuela de Educación Secundaria N.º 5 en Bahía San Blas, partido de Patagones. El presupuesto oficial publicado asciende a ARS 1.032.780.342,16 y el pliego cuesta ARS 150.000.",
+      "territorialRelevance": "Puede interesar a constructoras y proveedores de obra escolar, instalaciones, estructuras, carpinterías y materiales. El aviso identifica la localidad y el establecimiento, pero no permite evaluar por sí solo la totalidad de requisitos técnicos, garantías o capacidad exigida; consultar el pliego. No se verificó adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 92. Se verificaron objeto, establecimiento y localidad, fecha y hora límite de ofertas, apertura, presupuesto, valor del pliego, oficinas, decreto y expediente. La fecha de cierre se consigna porque el aviso fija expresamente la recepción hasta las 08:30 del 11/12/2026. No se verificaron oferentes, adjudicación ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Sexta"
+        ],
+        "municipalities": [
+          "Patagones"
+        ],
+        "sectionNumbers": [
+          6
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Pilar",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=92",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "pilar-licitacion-52-2026-infraestructura-conectividad-camaras",
+      "name": "Pilar — LP 52/2026: adquisición de infraestructura y conectividad para cámaras de seguridad",
+      "sector": "Seguridad electrónica / videovigilancia / conectividad / infraestructura tecnológica",
+      "jurisdiction": "Partido de Pilar, Provincia de Buenos Aires",
+      "location": "Partido de Pilar; adquisición solicitada por la Secretaría de Seguridad. Compra y apertura en Dirección de Compras municipal, Rivadavia 660, Pilar.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 574029282,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 23/12/2026 a las 13:00. Presupuesto oficial ARS 574.029.282,00; valor del pliego ARS 574.030,00. Compra y apertura en Municipalidad del Pilar, Dirección de Compras, Rivadavia 660. Decreto 1447/2026; expediente 1111/26. El aviso no publica una fecha separada de recepción de ofertas.",
+      "description": "Licitación Pública municipal 52/2026 para adquirir infraestructura y conectividad de cámaras, a pedido de la Secretaría de Seguridad del Municipio de Pilar. El presupuesto oficial publicado es ARS 574.029.282,00.",
+      "territorialRelevance": "Puede interesar a integradores de videovigilancia, redes, conectividad, infraestructura tecnológica, instalación y mantenimiento. El aviso no detalla cantidad, tecnología, compatibilidades ni alcance territorial de los equipos; deben verificarse en los pliegos. No se presume adjudicación ni subcontratación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 92. Se verificaron objeto, área solicitante, presupuesto, valor del pliego, lugar de compra y apertura, fecha de apertura, decreto y expediente. No se publica una fecha separada de recepción de ofertas ni se revisaron especificaciones técnicas, adjudicación o ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "Pilar"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-11",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Quilmes",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=92",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "quilmes-licitacion-61-2026-modulos-alimenticios",
+      "name": "Quilmes — LP 61/2026: adquisición de módulos alimenticios",
+      "sector": "Alimentos / abastecimiento institucional / logística de distribución",
+      "jurisdiction": "Partido de Quilmes, Provincia de Buenos Aires",
+      "location": "Municipio de Quilmes; retiro de pliegos y apertura en Dirección General de Licitaciones, Alberdi 500, 2.º piso, Quilmes.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 362500000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Pliegos disponibles desde 27/11/2026; retiro o descarga hasta 10/12/2026; recepción de ofertas hasta 11/12/2026; apertura 14/12/2026 a las 10:00 en Secretaría de Hacienda, Alberdi 500, 2.º piso, Quilmes. Presupuesto oficial ARS 362.500.000,00; valor del pliego ARS 2.000.000,00. Consultas hasta 48 horas antes de la apertura.",
+      "description": "Licitación Pública municipal 61/2026 para la adquisición de módulos alimenticios por la Municipalidad de Quilmes. El presupuesto oficial publicado es ARS 362.500.000,00. El aviso fija fechas específicas para disponibilidad de pliegos, recepción de ofertas y apertura.",
+      "territorialRelevance": "Puede interesar a productores, distribuidores mayoristas, empresas de alimentos, logística, almacenamiento y armado de módulos. El aviso no detalla composición, cantidades, condiciones de entrega ni habilitaciones requeridas; deben verificarse en el pliego. No se presume adjudicación ni contratación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 92. Se verificaron objeto, presupuesto, valor del pliego, disponibilidad y retiro, fecha límite de ofertas, apertura, domicilio y plazo de consultas. Se añadió el portal municipal de contrataciones como acceso complementario; no se verificó el pliego específico ni la adjudicación."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Quilmes"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Contrataciones — Municipalidad de Quilmes",
+          "sourceName": "Municipalidad de Quilmes",
+          "url": "https://quilmes.gov.ar/servicios/contrataciones.php"
+        }
+      ]
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de San Miguel",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=93",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "san-miguel-licitacion-54-2026-control-instalaciones-gas-escuelas",
+      "name": "San Miguel — LP 54/2026: control y puesta a punto de instalaciones de gas y artefactos en escuelas",
+      "sector": "Infraestructura educativa / instalaciones de gas / mantenimiento",
+      "jurisdiction": "Partido de San Miguel, Provincia de Buenos Aires",
+      "location": "Escuelas del distrito de San Miguel; el aviso no individualiza establecimientos ni direcciones.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 205420950,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 18/12/2026 a las 11:30. Presupuesto oficial ARS 205.420.950,00; valor del pliego ARS 225.963,05. Visualización de pliegos 09/12–11/12/2026 en msm.gov.ar, sección Gobierno Abierto > Pliegos; adquisición de originales 14/12–16/12/2026 de 09:00 a 13:00 en Dirección de Compras, Belgrano 1342, 2.º piso, San Miguel, o mediante CBU solicitado a compras@msm.gov.ar. Expediente 21589/26. El aviso no publica fecha separada de recepción de ofertas.",
+      "description": "Licitación Pública municipal 54/2026 para el control y puesta a punto anual de instalaciones de gas y artefactos en escuelas del distrito de San Miguel, bajo la Secretaría de Educación y Trabajo. Presupuesto oficial publicado: ARS 205.420.950,00.",
+      "territorialRelevance": "Puede interesar a empresas habilitadas de instalaciones de gas, mantenimiento, inspección, seguridad de instalaciones y servicios técnicos para edificios educativos. El aviso no individualiza escuelas, equipos ni requisitos profesionales; deben verificarse en el pliego. No se presume adjudicación ni subcontratación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 92. Se verificaron objeto, área municipal, presupuesto, valor del pliego, ventanas de visualización y adquisición, horario, dirección, correo, apertura y expediente. Se añadió el portal oficial de Gobierno Abierto como acceso complementario; no se revisó el pliego específico ni se verificaron oferentes o adjudicación."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "San Miguel"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Gobierno Abierto — Pliegos municipales",
+          "sourceName": "Municipalidad de San Miguel",
+          "url": "https://www.msm.gov.ar/areas-gobierno/gobierno-abierto/"
+        }
+      ]
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de San Miguel",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=93",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "san-miguel-licitacion-56-2026-obra-hidraulica-salerno",
+      "name": "San Miguel — LP 56/2026: Obra Hidráulica Salerno",
+      "sector": "Obra hidráulica / drenaje urbano / infraestructura hídrica",
+      "jurisdiction": "Partido de San Miguel, Provincia de Buenos Aires",
+      "location": "Obra Hidráulica Salerno, Partido de San Miguel; el aviso no detalla el punto exacto de intervención.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 300102280,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 18/12/2026 a las 09:30. Presupuesto oficial ARS 300.102.280,00; valor del pliego ARS 330.112,51. Visualización de pliegos 09/12–11/12/2026 en msm.gov.ar, sección Gobierno Abierto > Pliegos; adquisición de originales 14/12–16/12/2026 de 09:00 a 13:00 en Dirección de Compras, Belgrano 1342, 2.º piso, San Miguel, o mediante CBU solicitado a compras@msm.gov.ar. Expediente 21620/26. El aviso no publica fecha separada de recepción de ofertas.",
+      "description": "Licitación Pública municipal 56/2026 para la Obra Hidráulica Salerno, dependiente de la Secretaría de Obras y Espacio Público de San Miguel. El presupuesto oficial publicado es ARS 300.102.280,00.",
+      "territorialRelevance": "Puede interesar a empresas de obras hidráulicas, drenaje urbano, movimiento de suelos, conductos, hormigón y equipamiento. El aviso no precisa el punto de obra ni los componentes técnicos; deben revisarse los pliegos. No se presume adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 93. Se verificaron objeto, área municipal, presupuesto, valor del pliego, ventanas de visualización y adquisición, horario, dirección, correo, apertura y expediente. Se añadió el portal oficial de Gobierno Abierto como acceso complementario; no se revisó el pliego específico ni se verificaron oferentes o adjudicación."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Primera"
+        ],
+        "municipalities": [
+          "San Miguel"
+        ],
+        "sectionNumbers": [
+          1
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Gobierno Abierto — Pliegos municipales",
+          "sourceName": "Municipalidad de San Miguel",
+          "url": "https://www.msm.gov.ar/areas-gobierno/gobierno-abierto/"
+        }
+      ]
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": "2026-12-17",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de San Vicente",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=93",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "san-vicente-licitacion-19-2026-escuela-secundaria-13-etapa-1",
+      "name": "San Vicente — LP 19/2026: primera etapa de la Escuela Secundaria N.º 13",
+      "sector": "Construcción / infraestructura educativa",
+      "jurisdiction": "Partido de San Vicente, Provincia de Buenos Aires",
+      "location": "Escuela Secundaria N.º 13, primera etapa, Partido de San Vicente; el aviso no consigna domicilio de obra. Consulta y adquisición en dependencias municipales de San Vicente.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 751517966.24,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Recepción de ofertas hasta 17/12/2026 a las 10:00; apertura 17/12/2026 a las 11:00 en Sarmiento 39, San Vicente. Presupuesto oficial ARS 751.517.966,24; garantía de oferta 5 % del presupuesto; valor del pliego ARS 1.500.000. Consulta de pliegos 09/12–15/12/2026 en Subsecretaría de Obras Públicas e Infraestructura; adquisición 09/12–15/12/2026 en Dirección de Compras. Expediente 4108-I-21206-2026-00.",
+      "description": "Licitación Pública municipal 19/2026 para la primera etapa de la Escuela Secundaria N.º 13 de San Vicente. El presupuesto oficial publicado asciende a ARS 751.517.966,24; la garantía de oferta se fija en el 5 % del presupuesto y el valor del pliego en ARS 1.500.000.",
+      "territorialRelevance": "Puede interesar a constructoras, empresas de infraestructura educativa, instalaciones, estructuras y proveedores de materiales. El aviso no consigna domicilio del establecimiento ni el detalle técnico completo; deben revisarse los pliegos. No se verificaron oferentes, adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 93. Se verificaron objeto, presupuesto, garantía, valor y ventanas del pliego, fecha límite de recepción, apertura, domicilios y expediente. La fecha de cierre se consigna porque el aviso fija expresamente recepción hasta las 10:00 del 17/12/2026. No se verificaron oferentes, adjudicación ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "San Vicente"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ente Municipal de Servicios Urbanos de General Pueyrredón",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=91",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "general-pueyrredon-emsur-licitacion-3-2026-vigilancia-cementerio-loma",
+      "name": "General Pueyrredón — EMSUR, LP 3/2026: servicio de vigilancia del Cementerio Loma",
+      "sector": "Servicios de seguridad privada / vigilancia / servicios urbanos",
+      "jurisdiction": "Municipio de General Pueyrredón, Provincia de Buenos Aires",
+      "location": "Cementerio Loma, Partido de General Pueyrredón; informes y retiro de pliegos en EMSUR, Rosales 10.189, Mar del Plata.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 266645280,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 15/12/2026 a las 11:00. Presupuesto oficial ARS 266.645.280; garantía de oferta ARS 2.666.453. Informes y retiro de pliegos en Oficina de Compras de EMSUR, Rosales 10.189, Mar del Plata, de lunes a viernes de 08:30 a 14:15; descarga desde el portal municipal de licitaciones. El aviso no informa valor del pliego ni fecha separada de recepción de ofertas.",
+      "description": "Licitación Pública EMSUR 3/2026 para contratar el servicio de vigilancia del Cementerio Loma, en el Partido de General Pueyrredón. El presupuesto oficial publicado es ARS 266.645.280 y la garantía de oferta ARS 2.666.453.",
+      "territorialRelevance": "Puede interesar a prestadores habilitados de vigilancia y seguridad privada, supervisión, control de accesos y servicios auxiliares. El aviso no informa dotación, turnos ni condiciones técnicas; deben consultarse los pliegos. No se presume adjudicación ni contratación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 90. Se verificaron objeto, organismo licitante, presupuesto, garantía, fecha de apertura, dirección y horario de retiro de pliegos. Se añadió el portal municipal de licitaciones mencionado en el aviso; no se verificó el pliego específico, el valor del pliego, el cierre de ofertas, adjudicación o ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Quinta"
+        ],
+        "municipalities": [
+          "General Pueyrredón"
+        ],
+        "sectionNumbers": [
+          5
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Licitaciones municipales",
+          "sourceName": "Municipalidad de General Pueyrredón — EMSUR",
+          "url": "https://www.mardelplata.gob.ar/licitaciones"
+        }
+      ]
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-14",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de General Villegas",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=102",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "general-villegas-licitacion-7-2026-energia-electrica-chacra-172-etapa-1",
+      "name": "General Villegas — LP 7/2026: mano de obra, maquinaria, materiales y provisión de energía eléctrica, primera etapa",
+      "sector": "Infraestructura energética / provisión de energía eléctrica / obra y equipamiento",
+      "jurisdiction": "Partido de General Villegas, Provincia de Buenos Aires",
+      "location": "Circunscripción II, Sección B, Chacra 172, Parcelas 1, 2 y 3, General Villegas, Provincia de Buenos Aires.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 940000000,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al monto efectivamente ejecutado."
+      },
+      "period": "Recepción de ofertas hasta 14/12/2026 a las 10:30; apertura 14/12/2026 a las 11:00 en Palacio Municipal, Pringles 351, General Villegas. Presupuesto oficial ARS 940.000.000; valor del pliego ARS 940.000. Pliegos, consultas e inspección 27/11–10/12/2026 de 07:00 a 12:00 en Oficina de Compras, Pringles 351. Plazo de ejecución 150 días.",
+      "description": "Licitación Pública municipal 7/2026 para la adquisición de mano de obra, maquinarias y materiales y la provisión de energía eléctrica en Circunscripción II, Sección B, Chacra 172, Parcelas 1, 2 y 3 de General Villegas, primera etapa. Presupuesto oficial publicado: ARS 940.000.000; plazo de ejecución: 150 días.",
+      "territorialRelevance": "Puede interesar a empresas de instalaciones eléctricas, contratistas de infraestructura, proveedores de materiales, maquinaria y servicios técnicos. El aviso identifica la localización catastral y el plazo, pero no permite inferir potencia, trazado ni alcance técnico completo; deben consultarse pliegos e inspección. No se verificó adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 102. Se verificaron objeto, localización catastral, presupuesto, valor del pliego, fechas y horarios de consulta, inspección, recepción y apertura, domicilio y plazo de ejecución. La fecha de cierre se consigna porque el aviso fija recepción hasta las 10:30 del 14/12/2026. No se verificaron oferentes, adjudicación ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Cuarta"
+        ],
+        "municipalities": [
+          "General Villegas"
+        ],
+        "sectionNumbers": [
+          4
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Villarino",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=94",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "villarino-licitacion-11-2026-gimnasio-deportivo",
+      "name": "Villarino — LP 11/2026: construcción de un gimnasio deportivo en Médanos",
+      "sector": "Construcción / infraestructura deportiva",
+      "jurisdiction": "Partido de Villarino, Provincia de Buenos Aires",
+      "location": "Gimnasio Deportivo, Médanos, Partido de Villarino; consulta y venta del pliego en Municipalidad de Villarino, Oficina de Recaudación, Moreno 41, Médanos. Presentación y apertura en Oficina de Obras Públicas, Moreno 41.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 836984877.5,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 22/12/2026 a las 11:00 en Oficina de Obras Públicas, Moreno 41, Médanos. Presupuesto oficial ARS 836.984.877,50; costo del pliego ARS 836.984. Venta del pliego en Oficina de Recaudación municipal, Moreno 41, Médanos. Consultas en Secretaría de Obras, teléfono 02927-432201, internos 136/165. Expediente Electrónico Municipal 2026/00204026. El aviso no publica una fecha separada de recepción de ofertas.",
+      "description": "Licitación Pública municipal 11/2026 para construir un gimnasio deportivo en Médanos, Partido de Villarino. El presupuesto oficial publicado es ARS 836.984.877,50 y el costo del pliego ARS 836.984.",
+      "territorialRelevance": "Puede interesar a constructoras, empresas de infraestructura deportiva, estructuras, instalaciones, equipamiento y proveedores de materiales. El aviso no detalla dimensiones, programa funcional ni requisitos técnicos; deben revisarse los pliegos. No se presume adjudicación ni ejecución.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 94. Se verificaron objeto, localidad, presupuesto, costo del pliego, lugares de consulta y apertura, horario, teléfono y expediente. No se publica una fecha separada de cierre de ofertas ni se verificaron pliegos técnicos, adjudicación o ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Sexta"
+        ],
+        "municipalities": [
+          "Villarino"
+        ],
+        "sectionNumbers": [
+          6
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "provincial",
+      "stage": "announced",
+      "stageLabel": "Llamado publicado",
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-15",
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Ministerio de Infraestructura y Servicios Públicos / BID 4427/OC-AR",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=96",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "pba-bid-4427-consultoria-plan-director-arroyo-don-mario",
+      "name": "La Matanza — BID 4427/OC-AR: expresión de interés para el Plan Director de Desagües Pluviales de la Cuenca del Arroyo Don Mario",
+      "sector": "Consultoría / ingeniería hidráulica / drenaje pluvial / estudios ambientales, sociales y económicos",
+      "jurisdiction": "Provincia de Buenos Aires — Ministerio de Infraestructura y Servicios Públicos",
+      "location": "Cuenca del Arroyo Don Mario, localizada íntegramente en jurisdicción del Partido de La Matanza, Provincia de Buenos Aires.",
+      "opportunityStatus": "open",
+      "amount": {
+        "value": 1288092410.53,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial estimado de los servicios de consultoría, impuestos incluidos, a valores de julio de 2026; no es el presupuesto de las obras hidráulicas que el plan pueda definir."
+      },
+      "period": "Llamado a expresiones de interés con fecha límite 15/12/2026 a las 12:00. Servicio de consultoría con plazo de ejecución efectiva de 360 días corridos. Presupuesto oficial estimado ARS 1.288.092.410,53, impuestos incluidos, a valores de julio de 2026. Selección conforme a las políticas BID GN-2350-9 para conformar una lista corta; no es una licitación para ejecutar las obras hidráulicas futuras.",
+      "description": "Llamado a expresiones de interés del Ministerio de Infraestructura bonaerense para contratar servicios de consultoría destinados a elaborar el Plan Director de Desagües Pluviales de la Cuenca del Arroyo Don Mario, localizada íntegramente en La Matanza. Incluye estudios técnicos, hidráulicos, ambientales, sociales y económicos; plazo efectivo de 360 días. Presupuesto oficial estimado de la consultoría: ARS 1.288.092.410,53, impuestos incluidos, a valores de julio de 2026.",
+      "territorialRelevance": "Oportunidad para firmas consultoras y equipos profesionales con experiencia en ingeniería hidráulica, drenaje urbano, hidrología, ambiente, ciencias sociales, economía, planificación y gestión del riesgo de inundación. El llamado busca integrar una lista corta de consultores bajo políticas BID; no es un contrato de construcción ni una convocatoria para ejecutar obras físicas. La elegibilidad y antecedentes deben revisarse en los términos de referencia.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, páginas impresas 95–96, y Resolución 339-SSRHMIYSPGP. Se verificaron jurisdicción de la cuenca, objeto de consultoría, préstamo BID 4427/OC-AR, presupuesto estimado con impuestos y mes base, plazo de 360 días, fecha y hora límite de expresiones de interés y reglas de lista corta. Se añadió el portal ministerial indicado en el aviso. No se revisó de forma integral el anexo de términos de referencia ni se verificaron expresiones recibidas, lista corta, adjudicación o ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "La Matanza"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      },
+      "relatedSources": [
+        {
+          "label": "Licitaciones en curso de bienes y servicios",
+          "sourceName": "Ministerio de Infraestructura y Servicios Públicos de la Provincia de Buenos Aires",
+          "url": "https://www.gba.gob.ar/infraestructura/licitaciones_en_curso_de_bienes_y_servicios"
+        }
+      ]
     },
     {
       "recordType": "tender",
