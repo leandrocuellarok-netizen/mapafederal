@@ -13,7 +13,7 @@ assert.equal(catalog.opportunities.filter(item => item.id === agua.id).length, 1
 assert.equal(catalog.opportunities.filter(item => item.sourceUrl === agua.sourceUrl).length, 1);
 assert.equal(catalog.schemaVersion, 2);
 assert.equal(catalog.updatedAt, "2026-11-30");
-assert.equal(catalog.opportunities.length, 183);
+assert.equal(catalog.opportunities.length, 184);
 
 const ids = catalog.opportunities.map(item => item.id);
 assert.equal(new Set(ids).size, ids.length, "El catálogo no debe duplicar IDs.");
