@@ -3,8 +3,92 @@
   "updatedAt": "2026-12-01",
   "sourceCatalog": "data/investment-opportunities.json",
   "note": "Catálogo filtrado para Provincia de Buenos Aires. Se excluyen registros nacionales sin localización bonaerense y registros de otras provincias. La asignación municipal depende de la localización explícita de la fuente. Las fechas de cierre no publicadas se mantienen sin inferir y se reflejan como disponibilidad no confirmada.",
-  "opportunityCount": 134,
+  "opportunityCount": 136,
   "opportunities": [
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-24",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de La Matanza, Secretaría de Economía y Hacienda / Secretaría de Obras Públicas",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=90",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "la-matanza-licitacion-147-2026-jardin-983-ampliacion-aula",
+      "name": "La Matanza — LP 147/2026: ampliación de aula y dependencia en el Jardín de Infantes N.º 983",
+      "sector": "Construcción / infraestructura educativa / obra pública",
+      "jurisdiction": "Partido de La Matanza, Provincia de Buenos Aires",
+      "location": "Rafael Castillo, Partido de La Matanza, Provincia de Buenos Aires — Jardín de Infantes N.º 983; pliegos en Dirección de Compras, Almafuerte 3050, 2.º piso, San Justo.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 254087643.14,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Apertura 11/12/2026 a las 10:00. Presupuesto oficial ARS 254.087.643,14; valor del pliego ARS 255.000. El pliego puede retirarse hasta siete días hábiles antes de la apertura. El aviso no informa por separado la fecha límite de presentación de ofertas.",
+      "description": "Licitación Pública municipal 147/2026 para trabajos en establecimientos educativos provinciales: ampliación de un aula y una dependencia en el Jardín de Infantes N.º 983, Rafael Castillo. El presupuesto oficial publicado es ARS 254.087.643,14 y el valor del pliego es ARS 255.000.",
+      "territorialRelevance": "Puede interesar a constructoras, contratistas de obra escolar, empresas de instalaciones y proveedores de materiales. El aviso no detalla rubros ni requisitos técnicos y no acredita adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 87. Se verificaron objeto, establecimiento y localidad, apertura, presupuesto oficial, valor del pliego y regla de adquisición hasta siete días hábiles previos. El aviso no informa por separado el cierre de recepción de ofertas; no se revisaron pliegos técnicos, adjudicación ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "La Matanza"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
+    {
+      "recordType": "tender",
+      "scope": "municipal",
+      "stage": "announced",
+      "validFrom": "2026-11-27",
+      "validUntil": null,
+      "sourceName": "Boletín Oficial de la Provincia de Buenos Aires — Municipalidad de Almirante Brown",
+      "sourceUrl": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=92",
+      "sourcePublishedAt": "2026-11-30",
+      "id": "almirante-brown-licitacion-58-2026-mantenimiento-alarmas-perifoneo",
+      "name": "Almirante Brown — LP 58/2026: mantenimiento de alarmas con sirena de perifoneo y flash estroboscópico",
+      "sector": "Tecnología / seguridad pública / alarmas / mantenimiento",
+      "jurisdiction": "Partido de Almirante Brown, Provincia de Buenos Aires",
+      "location": "Adrogué, Partido de Almirante Brown, Provincia de Buenos Aires — Dirección General de Compras y Contrataciones, Rosales 1312, 3.º piso.",
+      "opportunityStatus": "unknown",
+      "amount": {
+        "value": 555403920,
+        "currency": "ARS",
+        "basis": "Presupuesto oficial publicado hasta la suma de ARS 555.403.920,00; no equivale al monto adjudicado ni al gasto ejecutado."
+      },
+      "period": "Retiro de pliegos hasta el 14/12/2026 a las 13:30. Apertura 17/12/2026 a las 10:00 en Rosales 1312, 3.º piso, Adrogué. Valor del pliego ARS 555.403,92. El aviso no informa por separado la fecha límite de presentación de ofertas.",
+      "description": "Licitación Pública municipal 58/2026 para contratar el servicio de mantenimiento y soporte de alarmas con sirena de perifoneo y flash estroboscópico. El presupuesto oficial se publica hasta ARS 555.403.920,00 y el valor del pliego es ARS 555.403,92.",
+      "territorialRelevance": "Puede interesar a empresas de integración y mantenimiento de alarmas, sirenas, señalización de emergencia y sistemas de aviso. La elegibilidad y las especificaciones técnicas dependen del pliego; no se presume subcontratación ni adjudicación.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 89. Se verificaron objeto, jurisdicción, presupuesto máximo publicado, fecha límite de retiro de pliegos, valor del pliego y apertura. El aviso no informa por separado el cierre de ofertas; no se revisaron pliegos técnicos, adjudicación ni ejecución."
+      },
+      "territorialClassification": {
+        "province": "Buenos Aires",
+        "level": "municipal",
+        "sections": [
+          "Tercera"
+        ],
+        "municipalities": [
+          "Almirante Brown"
+        ],
+        "sectionNumbers": [
+          3
+        ]
+      }
+    },
     {
       "recordType": "tender",
       "scope": "provincial",
@@ -723,13 +807,13 @@
         "currency": "ARS",
         "basis": "Presupuesto oficial publicado; no equivale al monto adjudicado ni al gasto ejecutado."
       },
-      "period": "Apertura 09/12/2026 a las 11:00. Pliego en Dirección de Compras, Almafuerte 3050, 2.º piso, San Justo; consultas por correo. El plazo de consulta y adquisición se fija hasta siete días hábiles antes de la apertura, pero el extracto no detalla el límite de presentación de ofertas.",
+      "period": "Apertura 09/12/2026 a las 11:00. Presupuesto oficial ARS 945.803.538,05; valor del pliego ARS 946.000. El pliego puede retirarse hasta siete días hábiles antes de la apertura. El aviso no informa por separado la fecha límite de presentación de ofertas.",
       "description": "Licitación Pública 146/2026 para puesta en valor y ampliación de un edificio destinado a salud y espacios comunitarios en Villa Luzuriaga. Presupuesto oficial ARS 945.803.538,05.",
       "territorialRelevance": "Oportunidad para empresas de construcción, arquitectura, instalaciones sanitarias y equipamiento de espacios de salud y uso comunitario.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "BOPBA edición 30368, sección oficial, página 43. Se verificaron objeto, localización, presupuesto, apertura y condiciones de consulta/adquisición del pliego. Como el extracto no explicita el cierre de recepción de ofertas, se conserva estado unknown."
+        "checkedAt": "2026-12-01",
+        "scope": "BOPBA edición 30371 (30/11/2026), sección oficial, página impresa 87, cotejada con el aviso inicial de la edición 30368. Se verificaron objeto, localización, apertura, presupuesto oficial, valor del pliego y regla de adquisición hasta siete días hábiles previos. El aviso no informa por separado el cierre de recepción de ofertas; no se revisaron pliegos técnicos, adjudicación ni ejecución."
       },
       "territorialClassification": {
         "province": "Buenos Aires",
@@ -743,7 +827,19 @@
         "sectionNumbers": [
           3
         ]
-      }
+      },
+      "relatedSources": [
+        {
+          "label": "BOPBA edición 30371 — reiteración de la LP 146/2026, página impresa 87",
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14536/descargar#page=90",
+          "sourceName": "Boletín Oficial de la Provincia de Buenos Aires",
+          "status": "Reiteración / consulta actualizada al 30/11/2026",
+          "verification": {
+            "checkedAt": "2026-12-01",
+            "scope": "Reitera el objeto, presupuesto, apertura, valor del pliego y regla de adquisición del aviso inicial."
+          }
+        }
+      ]
     },
     {
       "recordType": "tender",

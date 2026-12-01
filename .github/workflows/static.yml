@@ -1994,6 +1994,9 @@ jobs:
       - name: Test Buenos Aires Official Gazette edition 30370 opportunities
         run: node tests/pba-boletin-14533-procurement.test.js
 
+      - name: Test Buenos Aires Official Gazette edition 30371 municipal procurement
+        run: node tests/pba-bopba-30371-municipal-procurement.test.js
+
       - name: Test Argentina Official Gazette opportunities and November 30 tender closures
         run: node tests/boletin-36039-procurement.test.js
 
