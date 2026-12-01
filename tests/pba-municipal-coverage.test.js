@@ -232,10 +232,10 @@ assert.deepEqual(
     ["Octava / Capital", 1, 1, 0, 1]
   ]
 );
-assert.equal(result.sections.reduce((sum, item) => sum + item.covered, 0), 43);
-assert.equal(result.sections.reduce((sum, item) => sum + item.located, 0), 58);
+assert.equal(result.sections.reduce((sum, item) => sum + item.covered, 0), 44);
+assert.equal(result.sections.reduce((sum, item) => sum + item.located, 0), 59);
 assert.equal(result.sections.reduce((sum, item) => sum + item.provincialOnly, 0), 15);
-assert.equal(result.sections.reduce((sum, item) => sum + item.unlocated, 0), 77);
+assert.equal(result.sections.reduce((sum, item) => sum + item.unlocated, 0), 76);
 assert.equal(result.sections.reduce((sum, item) => sum + item.total, 0), 135);
 
 for (const id of ["pba-coverage", "pba-coverage-title", "pba-coverage-cut", "pba-coverage-kpis", "pba-coverage-grid", "pba-coverage-note"]) {
