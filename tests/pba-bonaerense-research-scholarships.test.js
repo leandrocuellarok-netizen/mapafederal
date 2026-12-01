@@ -9,7 +9,7 @@ const id = "cic-becas-bonaerenses-investigacion-bbi27-2026";
 const item = catalog.opportunities.find(record => record.id === id);
 assert.ok(item, "Falta la convocatoria BBI27.");
 assert.equal(catalog.updatedAt, "2026-12-01");
-assert.equal(catalog.opportunityCount, 134);
+assert.equal(catalog.opportunityCount, 136);
 assert.equal(catalog.opportunityCount, catalog.opportunities.length);
 assert.equal(new Set(catalog.opportunities.map(record => record.id)).size, catalog.opportunities.length);
 assert.equal(catalog.opportunities.filter(record => record.sourceUrl === item.sourceUrl).length, 1);
