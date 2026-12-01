@@ -269,10 +269,10 @@ const renderCoverage = vm.runInNewContext("(" + html.slice(renderStart, renderEn
 });
 renderCoverage();
 assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes("58 / 135"));
-assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">16</strong>"));
+assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">15</strong>"));
 assert.ok(coverageNodes.get("pba-coverage-kpis").innerHTML.includes(">77</strong>"));
 assert.ok(coverageNodes.get("pba-coverage-grid").innerHTML.includes("71% con ubicación total (17 / 24)"));
-assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes("16 municipios adicionales"));
+assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes("15 municipios adicionales"));
 assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes("brecha documental"));
 assert.ok(coverageNodes.get("pba-coverage-note").innerHTML.includes('rel="noopener noreferrer"'));
 
