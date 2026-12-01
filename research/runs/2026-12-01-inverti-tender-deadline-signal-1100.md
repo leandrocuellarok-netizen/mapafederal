@@ -63,3 +63,20 @@ Se corrigió únicamente el ancla del test para reconocer `buildInvestmentExecut
 La segunda ejecución, run [46663684376](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46663684376), superó el test del resumen ejecutivo y las validaciones anteriores, pero detectó otro extractor con la firma antigua en `tests/amba-i-transmission-project.test.js`. Ese test del panel AMBA I también leía el resumen ejecutivo desde el HTML y debía recibir el corte `catalog.updatedAt`.
 
 Se actualizó su ancla y se añadieron aserciones de los indicadores derivados (14 plazos transcurridos; 4 con estado posterior no confirmado). No se modificó el registro AMBA I ni el catálogo de inversiones. La repetición completa de `static.yml` queda pendiente del commit correctivo.
+
+
+## Cierre de ejecución — 11:08 ART
+
+- PR [#137](https://github.com/leandrocuellarok-netizen/mapafederal/pull/137): integrado.
+- Commit funcional integrado: `63af4f1a385cf556f9a2515babcaadb4a318baaf`.
+- Correcciones de compatibilidad de pruebas: `6efa750282ea6da8e1cf35884fe96fc12da8fec3` y `b38ef8a44d4a0cc8ce50ae07da0312359be990ba`.
+- HEAD de `main` al cierre funcional: `b38ef8a44d4a0cc8ce50ae07da0312359be990ba`.
+- Workflow exacto: `.github/workflows/static.yml`, run [46663882244](https://github.com/leandrocuellarok-netizen/mapafederal/actions/runs/46663882244).
+- Job `validate`: success. Pasaron la prueba del resumen ejecutivo, la prueba AMBA I que reutiliza ese resumen, las validaciones JSON/HTML/JavaScript y el resto de la batería del workflow.
+- Job `deploy`: success. El paso oficial `Deploy to GitHub Pages` terminó correctamente.
+- Verificación externa: el HTML de la subpágina no pudo recuperarse desde el verificador web ni desde la red del entorno; por eso queda sin comprobación HTTP independiente. El estado confirmado es el éxito del deployment de GitHub Pages.
+- Conteos finales sin inflación: 186 oportunidades únicas; 14 fechas límite de licitación transcurridas; 4 con estado posterior no confirmado.
+- Los primeros dos runs fallaron por extractores de pruebas que conservaban la firma anterior de la función; ambos se corrigieron y el tercer run completó validate y deploy con éxito.
+- No se modificó IA Finder ni se alteró la automatización pausada del mapa nacional.
+
+La próxima ejecución alterna el foco principal a IA Finder Bs. As.
