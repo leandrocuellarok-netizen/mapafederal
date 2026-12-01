@@ -974,8 +974,8 @@ function buildInvestmentExecutiveSummary(records,asOf){
   const items=[...unique.values()];
   const stages={announced:0,approved:0,under_construction:0,operational:0};
   const availability={open:0,unknown:0,closed:0,expired:0};
-  const cutoff=typeof asOf==="string"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(asOf)?asOf:null;
-  const elapsedTenderDeadlines=cutoff?items.filter(record=>record.recordType==="tender"&&typeof record.validUntil==="string"&&/^\\d{4}-\\d{2}-\\d{2}$/.test(record.validUntil)&&record.validUntil<cutoff):[];
+  const cutoff=typeof asOf==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(asOf)?asOf:null;
+  const elapsedTenderDeadlines=cutoff?items.filter(record=>record.recordType==="tender"&&typeof record.validUntil==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(record.validUntil)&&record.validUntil<cutoff):[];
   items.forEach(record=>{
     if(Object.prototype.hasOwnProperty.call(stages,record.stage))stages[record.stage]+=1;
     if(Object.prototype.hasOwnProperty.call(availability,record.opportunityStatus))availability[record.opportunityStatus]+=1;
