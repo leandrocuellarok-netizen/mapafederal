@@ -73,7 +73,7 @@ for (const value of urls) {
 const filterStart = html.indexOf("function filterInvestmentOpportunities(records,filters){");
 const filterEnd = html.indexOf("\nfunction investmentStageLabel", filterStart);
 assert.ok(filterStart >= 0 && filterEnd > filterStart, "Falta el filtro reutilizable de IA Finder.");
-const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es").trim();
+const normalizeText = value => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es").trim();
 const filter = vm.runInNewContext("(" + html.slice(filterStart, filterEnd) + ")", { normalizeText });
 const base = {
   query: "",
