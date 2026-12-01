@@ -3,7 +3,7 @@
   "title": "Pulso del comercio exterior argentino",
   "period": "Octubre de 2026",
   "published": "2026-11-19",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "publisher": "INDEC",
   "scope": "national",
   "dataStatus": "estimated",
@@ -13,7 +13,8 @@
   "interactiveUrl": "https://www.indec.gob.ar/ftp/ica_digital/ica_d_11_262BEEC7410A/",
   "sourcePages": [
     3,
-    4
+    4,
+    9
   ],
   "methodology": "Cifras estimadas de comercio exterior de bienes. Los valores se expresan en millones de USD corrientes; las variaciones son interanuales. El acumulado compara enero-octubre de 2026 con igual período de 2025.",
   "monthly": {
@@ -154,12 +155,208 @@
   ],
   "verification": {
     "status": "verified",
-    "checkedAt": "2026-11-30",
-    "scope": "Se cotejaron el resumen ejecutivo y los cuadros del informe técnico de octubre de 2026 del INDEC: exportaciones, importaciones, saldo, acumulados enero-octubre, grandes rubros, usos económicos y cinco socios principales. El informe presenta cifras estimadas y provisorias. Este corte nacional no atribuye exportaciones a provincias ni reemplaza el OPEX semestral o anual. Los totales pueden diferir por redondeo."
+    "checkedAt": "2026-12-01",
+    "scope": "Se cotejaron el resumen ejecutivo y los cuadros del informe técnico de octubre de 2026 del INDEC: exportaciones, importaciones, saldo, acumulados enero-octubre, grandes rubros, usos económicos, cinco socios principales y Cuadro 5 (p. 9), con índices de valor, precio y cantidad. El informe presenta cifras estimadas y provisorias. Este corte nacional no atribuye exportaciones a provincias ni reemplaza el OPEX semestral o anual. Los índices no son sumables ni equivalen a rentabilidad; para Resto de importaciones no se publican índices de precio y cantidad. Los totales pueden diferir por redondeo."
   },
   "notes": [
     "Los datos de 2026 están identificados como provisorios en el informe.",
     "Los totales de rubros y usos económicos pueden diferir en una unidad por redondeo.",
-    "El ICA es nacional; no se deben imputar estos valores a provincias. Para origen provincial corresponde consultar OPEX."
-  ]
+    "El ICA es nacional; no se deben imputar estos valores a provincias. Para origen provincial corresponde consultar OPEX.",
+    "El Cuadro 5 del informe de octubre de 2026 descompone las variaciones interanuales de los índices de valor, precio y cantidad. No deben sumarse ni interpretarse como márgenes o rentabilidad.",
+    "Para Resto de importaciones, el INDEC no informa índices de precio y cantidad en el Cuadro 5; se conservan como null y se muestran como no publicados."
+  ],
+  "priceQuantity": {
+    "sourceTable": "Cuadro 5",
+    "sourcePage": 9,
+    "basis": "Variación interanual de índices de valor, precio y cantidad. Son medidas independientes: no deben sumarse para reconstruir el valor nominal ni interpretarse como márgenes o rentabilidad.",
+    "periods": {
+      "monthly": {
+        "label": "Octubre de 2026",
+        "exports": {
+          "valuePct": 26.4,
+          "pricePct": 19.7,
+          "quantityPct": 5.6
+        },
+        "imports": {
+          "valuePct": -6.7,
+          "pricePct": 12.8,
+          "quantityPct": -17.3
+        },
+        "termsOfTradePricePct": 6.1
+      },
+      "yearToDate": {
+        "label": "Enero-octubre de 2026",
+        "exports": {
+          "valuePct": 22.1,
+          "pricePct": 12.2,
+          "quantityPct": 8.9
+        },
+        "imports": {
+          "valuePct": -2.9,
+          "pricePct": 8.6,
+          "quantityPct": -10.6
+        },
+        "termsOfTradePricePct": 3.3
+      }
+    },
+    "exportRubros": [
+      {
+        "id": "pp",
+        "label": "Productos primarios",
+        "monthly": {
+          "valuePct": 22.3,
+          "pricePct": 13,
+          "quantityPct": 8.2
+        },
+        "yearToDate": {
+          "valuePct": 15.4,
+          "pricePct": 2.6,
+          "quantityPct": 12.5
+        }
+      },
+      {
+        "id": "moa",
+        "label": "Manufacturas de origen agropecuario",
+        "monthly": {
+          "valuePct": 18.8,
+          "pricePct": 17.7,
+          "quantityPct": 0.9
+        },
+        "yearToDate": {
+          "valuePct": 14.9,
+          "pricePct": 11.6,
+          "quantityPct": 2.9
+        }
+      },
+      {
+        "id": "moi",
+        "label": "Manufacturas de origen industrial",
+        "monthly": {
+          "valuePct": 13.1,
+          "pricePct": 11,
+          "quantityPct": 1.9
+        },
+        "yearToDate": {
+          "valuePct": 21.8,
+          "pricePct": 15.6,
+          "quantityPct": 5.3
+        }
+      },
+      {
+        "id": "cye",
+        "label": "Combustibles y energía",
+        "monthly": {
+          "valuePct": 93.9,
+          "pricePct": 56.2,
+          "quantityPct": 24.8
+        },
+        "yearToDate": {
+          "valuePct": 57.2,
+          "pricePct": 22.4,
+          "quantityPct": 28.4
+        }
+      }
+    ],
+    "importUses": [
+      {
+        "id": "capital",
+        "label": "Bienes de capital",
+        "monthly": {
+          "valuePct": 2.9,
+          "pricePct": 15.8,
+          "quantityPct": -11.2
+        },
+        "yearToDate": {
+          "valuePct": -5.6,
+          "pricePct": 9.4,
+          "quantityPct": -13.6
+        }
+      },
+      {
+        "id": "intermediate",
+        "label": "Bienes intermedios",
+        "monthly": {
+          "valuePct": 1.9,
+          "pricePct": 10.5,
+          "quantityPct": -7.9
+        },
+        "yearToDate": {
+          "valuePct": 5.1,
+          "pricePct": 6.9,
+          "quantityPct": -1.7
+        }
+      },
+      {
+        "id": "fuels",
+        "label": "Combustibles y lubricantes",
+        "monthly": {
+          "valuePct": -33.2,
+          "pricePct": 0.7,
+          "quantityPct": -34
+        },
+        "yearToDate": {
+          "valuePct": 8,
+          "pricePct": 26,
+          "quantityPct": -14.3
+        }
+      },
+      {
+        "id": "parts",
+        "label": "Piezas y accesorios para bienes de capital",
+        "monthly": {
+          "valuePct": -17.3,
+          "pricePct": 14.6,
+          "quantityPct": -27.7
+        },
+        "yearToDate": {
+          "valuePct": -17.5,
+          "pricePct": 11.8,
+          "quantityPct": -26.2
+        }
+      },
+      {
+        "id": "consumer",
+        "label": "Bienes de consumo",
+        "monthly": {
+          "valuePct": -11.3,
+          "pricePct": 16.5,
+          "quantityPct": -23.5
+        },
+        "yearToDate": {
+          "valuePct": -2,
+          "pricePct": 3.8,
+          "quantityPct": -5.6
+        }
+      },
+      {
+        "id": "vehicles",
+        "label": "Vehículos automotores de pasajeros",
+        "monthly": {
+          "valuePct": -24.2,
+          "pricePct": -3.4,
+          "quantityPct": -21.5
+        },
+        "yearToDate": {
+          "valuePct": -7.4,
+          "pricePct": -11.2,
+          "quantityPct": 4.2
+        }
+      },
+      {
+        "id": "other",
+        "label": "Resto de importaciones (1)",
+        "monthly": {
+          "valuePct": 11.4,
+          "pricePct": null,
+          "quantityPct": null
+        },
+        "yearToDate": {
+          "valuePct": 48.8,
+          "pricePct": null,
+          "quantityPct": null
+        }
+      }
+    ],
+    "note": "En el rubro Resto de importaciones, el Cuadro 5 no informa índices de precio ni cantidad. No se imputan valores."
+  }
 }
