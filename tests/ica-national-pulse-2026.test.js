@@ -13,7 +13,7 @@ assert.equal(data.schemaVersion, 1);
 assert.equal(data.title, "Pulso del comercio exterior argentino");
 assert.equal(data.period, "Octubre de 2026");
 assert.equal(data.published, "2026-11-19");
-assert.equal(data.updatedAt, "2026-11-30");
+assert.equal(data.updatedAt, "2026-12-01");
 assert.equal(data.publisher, "INDEC");
 assert.equal(data.scope, "national");
 assert.equal(data.dataStatus, "estimated");
@@ -87,7 +87,7 @@ assert.equal(rest.monthly.pricePct, null);
 assert.equal(rest.monthly.quantityPct, null);
 assert.equal(rest.yearToDate.pricePct, null);
 assert.equal(rest.yearToDate.quantityPct, null);
-assert.ok(pq.note.includes("no se imputan"));
+assert.ok(pq.note.includes("No se imputan valores"));
 
 for (const item of [...data.exportRubros, ...data.importUses]) {
   assert.ok(item.label && Number.isFinite(item.valueUsdMillions) && item.valueUsdMillions >= 0);
