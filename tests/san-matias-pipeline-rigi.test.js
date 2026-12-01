@@ -39,7 +39,7 @@ assert.equal(record.sourcePublishedAt, "2026-06-26");
 assert.equal(record.verification.status, "verified");
 assert.equal(record.verification.checkedAt, "2026-11-30");
 
-assert.match(record.period, /adhesión al RIGI: 01\/06\/2026/);
+assert.match(record.period, /Adhesión al RIGI: 01\/06\/2026/);
 assert.match(record.period, /30\/06\/2026/);
 assert.match(record.period, /01\/05\/2028/);
 assert.match(record.period, /USD 454 millones/);
@@ -112,7 +112,7 @@ assert.equal(table.rows[0][col("Fecha de verificación")], "2026-11-30");
 
 assert.ok(page.includes('id="investment-total-count">184</strong>'));
 assert.ok(page.includes('document.getElementById("investment-total-count").textContent=investmentOpportunities.length'));
-assert.ok(page.includes("const jurisdiction=opportunity.jurisdictionLabel||(opportunity.scope===\"national\"?\"Nacional\":(opportunity.jurisdiction||\"No informada\"));"));
+assert.ok(page.includes('const jurisdiction=opportunity.jurisdictionLabel||(opportunity.scope==="national"?"Nacional":(opportunity.jurisdiction||""));'));
 const inline = [...page.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)]
   .filter(match => !/application\/ld\+json/.test(match[1]) && !/src=/.test(match[1]))
   .map(match => match[2]);
