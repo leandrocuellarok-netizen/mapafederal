@@ -240,7 +240,8 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 .ica-import-use small{display:block;color:var(--muted);font-size:9px;margin-top:3px}
 .ica-import-use b{color:var(--forest);font:16px Georgia,serif;white-space:nowrap}
 .ica-pulse-note{margin:12px 0 0;color:var(--muted);font-size:10px;line-height:1.65}
-@media(max-width:850px){.ica-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ica-breakdown{grid-template-columns:1fr}.ica-pulse-head{display:block}.ica-pulse-head>a{display:inline-block;margin-top:10px}}
+.ica-pq-panel{margin-top:10px}.ica-pq-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:12px}.ica-pq-head p{margin:5px 0 0;color:var(--muted);font-size:10px;line-height:1.55;max-width:760px}.ica-pq-toggle{display:flex;gap:5px;flex-wrap:wrap;flex:0 0 auto}.ica-pq-toggle button{border:1px solid var(--line);background:#fff;color:#58675e;border-radius:24px;padding:7px 10px;font-size:10px;cursor:pointer}.ica-pq-toggle button[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:#fff}.ica-pq-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.ica-pq-card{background:#f6f7f3;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:5px;padding:12px;min-width:0}.ica-pq-card>span{display:block;color:#738078;font-size:9px;letter-spacing:.08em;text-transform:uppercase}.ica-pq-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:9px}.ica-pq-values div{min-width:0}.ica-pq-values small{display:block;color:var(--muted);font-size:9px}.ica-pq-values strong,.ica-pq-card>strong{display:block;color:var(--forest);font:18px Georgia,serif;font-variant-numeric:tabular-nums;margin-top:3px}.ica-pq-card>small{display:block;color:var(--muted);font-size:9px;line-height:1.45;margin-top:5px}.ica-pq-table{min-width:470px}.ica-pq-table td:not(:first-child){font-variant-numeric:tabular-nums}.ica-pq-note{margin:9px 0 0;color:var(--muted);font-size:9px;line-height:1.55}
+@media(max-width:850px){.ica-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ica-breakdown{grid-template-columns:1fr}.ica-pulse-head{display:block}.ica-pulse-head>a{display:inline-block;margin-top:10px}.ica-pq-head{display:block}.ica-pq-toggle{margin-top:10px}.ica-pq-summary{grid-template-columns:1fr}}
 @media(max-width:560px){.ica-pulse{padding:13px}.ica-kpi{padding:11px}.ica-kpi strong{font-size:21px}.ica-import-uses{grid-template-columns:1fr}.ica-import-use{align-items:flex-start}.ica-import-use b{font-size:15px}}
 </style>
 <style id="export-complexes-2026">
@@ -324,6 +325,12 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
     <section class="ica-subpanel" aria-label="Principales socios comerciales"><h4>Principales socios comerciales</h4><p class="ica-table-unit">Millones de USD</p><div class="ica-table-wrap"><table class="ica-table"><thead><tr><th>Socio</th><th>Export.</th><th>Import.</th><th>Saldo</th></tr></thead><tbody id="ica-partners"><tr><td colspan="4">Cargando socios…</td></tr></tbody></table></div></section>
   </div>
   <section class="ica-subpanel" aria-label="Importaciones por uso económico"><h4>Importaciones por uso económico</h4><div class="ica-import-uses" id="ica-import-uses" aria-live="polite"><div class="empty">Cargando usos económicos…</div></div></section>
+  <section class="ica-subpanel ica-pq-panel" id="ica-price-quantity" aria-label="Descomposición de variaciones de valor, precio y cantidad" aria-busy="true">
+    <div class="ica-pq-head"><div><h4>Valor, precios y cantidades</h4><p>Descomposición de las variaciones interanuales de los índices del INDEC. Permite distinguir cambios de valor, precios y cantidades sin atribuirlos a una provincia.</p></div><div class="ica-pq-toggle" id="ica-pq-toggle" role="group" aria-label="Período de comparación"><button type="button" data-ica-pq-period="monthly" aria-pressed="true">Octubre</button><button type="button" data-ica-pq-period="yearToDate" aria-pressed="false">Enero-octubre</button></div></div>
+    <div class="ica-pq-summary" id="ica-pq-summary" aria-live="polite"><div class="empty">Cargando descomposición de índices…</div></div>
+    <div class="ica-breakdown"><section class="ica-subpanel" aria-label="Índices de exportaciones por rubro"><h4>Rubros exportadores</h4><div class="ica-table-wrap"><table class="ica-table ica-pq-table"><thead><tr><th>Rubro</th><th>Valor</th><th>Precios</th><th>Cantidades</th></tr></thead><tbody id="ica-pq-export-rows"><tr><td colspan="4">Cargando índices…</td></tr></tbody></table></div></section><section class="ica-subpanel" aria-label="Índices de importaciones por uso económico"><h4>Usos de importación</h4><div class="ica-table-wrap"><table class="ica-table ica-pq-table"><thead><tr><th>Uso económico</th><th>Valor</th><th>Precios</th><th>Cantidades</th></tr></thead><tbody id="ica-pq-import-rows"><tr><td colspan="4">Cargando índices…</td></tr></tbody></table></div></section></div>
+    <p class="ica-pq-note" id="ica-pq-note">Fuente: INDEC, Cuadro 5, p. 9. Cifras estimadas y provisorias.</p>
+  </section>
   <p class="ica-pulse-note" id="ica-pulse-note">Cargando fuente, período, verificación y límites estadísticos.</p>
 </div>
 <div class="poi-tools"><p id="poi-count">Puntos seleccionados</p><input id="poi-search" placeholder="Filtrar por nombre o provincia" aria-label="Buscar en el directorio"><select id="poi-province" aria-label="Filtrar directorio por provincia"><option value="Todas">Todas las provincias</option></select><select id="poi-type" aria-label="Filtrar directorio por categoría"><option value="Todos">Todas las categorías</option></select><button type="button" id="export-nodes" class="export-btn">Exportar nodos CSV</button><span id="nodes-export-status" class="micro" role="status" aria-live="polite"></span></div><div class="province-card" id="province-card" aria-live="polite">Elegí una provincia para consultar la cobertura de nodos registrada en el catálogo. Esta ficha no reemplaza un informe territorial integral.</div><div style="overflow-x:auto"><table class="poi-table"><thead><tr><th>Ubicación</th><th>Provincia</th><th>Tipo</th><th>Referencia</th></tr></thead><tbody id="poi-body"></tbody></table></div><nav class="poi-pagination" aria-label="Paginación del directorio de nodos"><button type="button" id="poi-prev" disabled>← Anterior</button><span class="poi-page-status" id="poi-page-status" role="status" aria-live="polite">Página 1</span><button type="button" id="poi-next" disabled>Siguiente →</button></nav></div></section>
@@ -583,12 +590,22 @@ async function loadIcaNationalPulse(){
   const rubros=document.getElementById("ica-rubros");
   const partners=document.getElementById("ica-partners");
   const imports=document.getElementById("ica-import-uses");
+  const priceQuantityRoot=document.getElementById("ica-price-quantity");
+  const priceQuantitySummary=document.getElementById("ica-pq-summary");
+  const priceQuantityExports=document.getElementById("ica-pq-export-rows");
+  const priceQuantityImports=document.getElementById("ica-pq-import-rows");
+  const priceQuantityNote=document.getElementById("ica-pq-note");
   const note=document.getElementById("ica-pulse-note");
   const source=document.getElementById("ica-source");
   try{
     const response=await fetch("../data/ica-national-pulse-2026.json",{cache:"no-store"});
     if(!response.ok)throw new Error("No se pudo cargar el pulso nacional del ICA");
     const data=await response.json();
+    const priceQuantity=data.priceQuantity;
+    if(!priceQuantity||priceQuantity.sourceTable!=="Cuadro 5"||priceQuantity.sourcePage!==9||!Array.isArray(priceQuantity.exportRubros)||priceQuantity.exportRubros.length!==4||!Array.isArray(priceQuantity.importUses)||priceQuantity.importUses.length!==7)throw new Error("Descomposición de índices incompleta");
+    const validIndex=value=>value===null||(typeof value==="number"&&Number.isFinite(value));
+    for(const key of ["monthly","yearToDate"]){const period=priceQuantity.periods?.[key];if(!period||!period.exports||!period.imports)throw new Error("Período de índices incompleto");for(const group of [period.exports,period.imports])for(const field of ["valuePct","pricePct","quantityPct"])if(!Number.isFinite(group[field]))throw new Error("Indicador agregado de índices inválido");if(!Number.isFinite(period.termsOfTradePricePct))throw new Error("Términos del intercambio inválidos");}
+    for(const [items,expected] of [[priceQuantity.exportRubros,data.exportRubros],[priceQuantity.importUses,data.importUses]]){const ids=new Set();if(items.map(item=>item.id).join("|")!==expected.map(item=>item.id).join("|"))throw new Error("Los IDs de la descomposición no coinciden con el catálogo ICA");for(const item of items){if(!item||!item.id||ids.has(item.id)||!item.label)throw new Error("ID duplicado en la descomposición");ids.add(item.id);for(const key of ["monthly","yearToDate"]){const values=item[key];if(!values||!Number.isFinite(values.valuePct)||!validIndex(values.pricePct)||!validIndex(values.quantityPct))throw new Error("Fila de índices inválida");if(item.id!=="other"&&(!Number.isFinite(values.pricePct)||!Number.isFinite(values.quantityPct)))throw new Error("Faltan índices publicados");if(item.id==="other"&&(values.pricePct!==null||values.quantityPct!==null))throw new Error("No deben imputarse índices no publicados");}}}
     const validDate=value=>typeof value==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&new Date(value+"T00:00:00Z").toISOString().slice(0,10)===value;
     if(data.schemaVersion!==1||data.scope!=="national"||data.dataStatus!=="estimated"||data.publisher!=="INDEC")throw new Error("Contrato del ICA inválido");
     if(!validDate(data.published)||!validDate(data.updatedAt)||data.verification?.status!=="verified"||data.verification.checkedAt!==data.updatedAt)throw new Error("Fechas o verificación del ICA inválidas");
@@ -630,7 +647,16 @@ async function loadIcaNationalPulse(){
       const balancePrefix=item.balanceUsdMillions<0?"−":item.balanceUsdMillions>0?"+":"";
       return '<tr><td>'+escapeHtml(item.label)+'</td><td>'+integer(item.exportsUsdMillions)+'</td><td>'+integer(item.importsUsdMillions)+'</td><td class="'+balanceClass+'">'+balancePrefix+integer(Math.abs(item.balanceUsdMillions))+'</td></tr>';
     }).join("");
-    imports.innerHTML=data.importUses.map(item=>'<article class="ica-import-use"><div><strong>'+escapeHtml(item.label)+'</strong><small>'+decimal(item.sharePct)+'% · '+pct(item.yearOnYearPct)+' · <span>interanual</span></small></div><b>'+money(item.valueUsdMillions)+'</b></article>').join("");
+    imports.innerHTML=data.importUses.map(item=>'<article class="ica-import-use"><div><strong>'+escapeHtml(item.label)+'</strong><small>'+decimal(item.sharePct)+'% · '+pct(item.yearOnYearPct)+'% · <span>interanual</span></small></div><b>'+money(item.valueUsdMillions)+'</b></article>').join("");
+    const indexPct=value=>value===null?"No publicado":pct(value);
+    const indexSummary=(label,metrics)=>'<article class="ica-pq-card"><span>'+escapeHtml(label)+'</span><div class="ica-pq-values"><div><small>Valor</small><strong>'+indexPct(metrics.valuePct)+'</strong></div><div><small>Precios</small><strong>'+indexPct(metrics.pricePct)+'</strong></div><div><small>Cantidades</small><strong>'+indexPct(metrics.quantityPct)+'</strong></div></div></article>';
+    const renderIndexRows=(items,key)=>items.map(item=>{const values=item[key];return '<tr><td>'+escapeHtml(item.label)+'</td><td>'+indexPct(values.valuePct)+'</td><td>'+indexPct(values.pricePct)+'</td><td>'+indexPct(values.quantityPct)+'</td></tr>';}).join("");
+    const renderPriceQuantity=key=>{const period=priceQuantity.periods[key];priceQuantitySummary.innerHTML=indexSummary("Exportaciones",period.exports)+indexSummary("Importaciones",period.imports)+'<article class="ica-pq-card"><span>Términos del intercambio</span><strong>'+pct(period.termsOfTradePricePct)+'</strong><small>Variación del índice de precios</small></article>';priceQuantityExports.innerHTML=renderIndexRows(priceQuantity.exportRubros,key);priceQuantityImports.innerHTML=renderIndexRows(priceQuantity.importUses,key);priceQuantityNote.textContent="Fuente: INDEC, "+priceQuantity.sourceTable+", p. "+priceQuantity.sourcePage+". "+period.label+". "+priceQuantity.basis+" "+priceQuantity.note;};
+    const periodButtons=[...document.querySelectorAll("#ica-pq-toggle [data-ica-pq-period]")];
+    const selectPriceQuantityPeriod=key=>{renderPriceQuantity(key);periodButtons.forEach(button=>{const active=button.dataset.icaPqPeriod===key;button.classList.toggle("active",active);button.setAttribute("aria-pressed",String(active));});};
+    periodButtons.forEach(button=>button.addEventListener("click",()=>selectPriceQuantityPeriod(button.dataset.icaPqPeriod)));
+    selectPriceQuantityPeriod("monthly");
+    priceQuantityRoot.setAttribute("aria-busy","false");
     source.href=sourceUrl;
     note.innerHTML='<span>'+escapeHtml(data.publisher)+'</span> · <span>Publicado:</span> '+escapeHtml(data.published)+' · <span>Verificado:</span> '+escapeHtml(data.verification.checkedAt)+'. '+escapeHtml(data.verification.scope)+' <a href="'+escapeHtml(interactiveUrl)+'" target="_blank" rel="noopener noreferrer">Serie interactiva ↗</a>';
     root.setAttribute("aria-busy","false");
@@ -639,6 +665,11 @@ async function loadIcaNationalPulse(){
     rubros.innerHTML='<div class="empty">No se pudo validar la composición exportadora.</div>';
     partners.innerHTML='<tr><td colspan="4">No se pudieron validar los socios comerciales.</td></tr>';
     imports.innerHTML='<div class="empty">No se pudieron validar los usos económicos.</div>';
+    priceQuantitySummary.innerHTML='<div class="empty">No se pudo validar la descomposición de índices.</div>';
+    priceQuantityExports.innerHTML='<tr><td colspan="4">No disponible</td></tr>';
+    priceQuantityImports.innerHTML='<tr><td colspan="4">No disponible</td></tr>';
+    priceQuantityNote.textContent="No se pudo validar la descomposición de índices.";
+    priceQuantityRoot.setAttribute("aria-busy","false");
     note.textContent="No se pudo validar el corte nacional del ICA.";
     root.setAttribute("aria-busy","false");
   }
