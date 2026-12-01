@@ -100,17 +100,19 @@ assert.equal(table.rows[0][column("Fecha de publicación de la fuente")], "2026-
 assert.equal(table.rows[0][column("Fecha de verificación")], "2026-12-01");
 assert.ok(table.rows[0][column("Base del monto")].includes("no debe confundirse"));
 
-const summaryStart = page.indexOf("function buildInvestmentExecutiveSummary(records){");
+const summaryStart = page.indexOf("function buildInvestmentExecutiveSummary(records,asOf){");
 const summaryEnd = page.indexOf("\nfunction renderInvestmentExecutiveSummary", summaryStart);
 assert.ok(summaryStart >= 0 && summaryEnd > summaryStart);
 const buildSummary = vm.runInNewContext("(" + page.slice(summaryStart, summaryEnd) + ")");
-const summary = buildSummary(catalog.opportunities);
+const summary = buildSummary(catalog.opportunities, catalog.updatedAt);
 assert.equal(summary.total, 186);
 assert.equal(summary.stages.announced, 160);
 assert.equal(summary.stages.approved, 5);
 assert.equal(summary.availability.unknown, 63);
 assert.equal(summary.availability.open, 112);
 assert.equal(summary.availability.closed, 11);
+assert.equal(summary.deadlineElapsed, 14);
+assert.equal(summary.deadlineElapsedUnknown, 4);
 
 assert.ok(page.includes('id="investment-total-count">186</strong>'));
 assert.ok(page.includes('document.getElementById("investment-total-count").textContent=investmentOpportunities.length'));
