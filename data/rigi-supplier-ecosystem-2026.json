@@ -46,8 +46,13 @@
       "announcedAt": "2026-11-11",
       "eventStatus": "upcoming",
       "location": "Hipódromo de San Isidro, Provincia de Buenos Aires, Argentina",
-      "description": "La convocatoria oficial anunció 60 empresas compradoras y más de 2.000 proveedoras previstas; no publica una nómina individual ni confirma asistencia efectiva. La agenda consultada el 01/12/2026 confirma sede en el Hipódromo de San Isidro, jornada de 08:00 a 18:00, acreditaciones de 08:00 a 09:30 y reuniones B2B de 10:00 a 18:00. El anuncio del 11/11/2026 informó 14 proyectos RIGI aprobados y otros 13 en evaluación para Oil & Gas y energía; son cifras de ese corte, no un padrón actualizado al 01/12.",
+      "description": "La actualización oficial publicada el 01/12/2026 informa 56 grandes compañías compradoras, 2.800 empresas y PyMEs proveedoras y 120 mesas de negocios y espacios de networking para el encuentro del 02/12 en el Hipódromo de San Isidro. El anuncio inicial del 11/11 había informado 60 compradoras y más de 2.000 proveedoras; esos valores se conservan como antecedente histórico, no se suman ni representan asistentes confirmados. La agenda oficial consultada el 01/12 confirma jornada de 08:00 a 18:00, acreditaciones de 08:00 a 09:30 y reuniones B2B de 10:00 a 18:00. Los 14 proyectos aprobados y 13 en evaluación corresponden al corte comunicado el 11/11/2026, no a un padrón actualizado al 01/12.",
       "metricIds": [
+        "second-round-buyers-update-2026-12-01",
+        "second-round-suppliers-update-2026-12-01",
+        "second-round-business-tables-2026-12-01",
+        "energy-exports-jan-oct-2026",
+        "energy-exports-growth-jan-oct-2026",
         "second-round-buyers-announced",
         "second-round-suppliers-announced",
         "approved-projects-total",
@@ -58,6 +63,7 @@
         "evaluation-energy-investment"
       ],
       "sourceIds": [
+        "second-round-update-2026-12-01",
         "second-round-announcement-2026-11-11",
         "second-round-agenda-2026-12-01",
         "second-round-technical-program-2026-12-01",
@@ -259,20 +265,20 @@
     },
     {
       "id": "second-round-buyers-announced",
-      "label": "Empresas compradoras anunciadas",
+      "label": "Empresas compradoras anunciadas (11/11)",
       "value": 60,
       "unit": "empresas",
       "qualifier": "reported",
-      "note": "El anuncio informa 60 empresas compradoras para el encuentro; no confirma asistencia efectiva ni publica la nómina individual.",
+      "note": "Antecedente del anuncio inicial del 11/11/2026: 60 empresas compradoras previstas. La actualización oficial del 01/12 informa 56; se conserva el dato anterior por trazabilidad, sin sumarlo ni interpretarlo como asistencia.",
       "sourceId": "second-round-announcement-2026-11-11"
     },
     {
       "id": "second-round-suppliers-announced",
-      "label": "Proveedores convocados",
+      "label": "Proveedores convocados (11/11)",
       "value": 2000,
       "unit": "proveedores",
       "qualifier": "more_than",
-      "note": "La fuente anunció más de 2.000 proveedoras de todo el país; no es un registro de inscripciones ni de asistentes confirmados.",
+      "note": "Antecedente del anuncio inicial del 11/11/2026: más de 2.000 proveedoras previstas. La actualización oficial del 01/12 informa 2.800 empresas y PyMEs proveedoras; se conserva el dato anterior por trazabilidad, sin sumarlo ni interpretarlo como asistencia.",
       "sourceId": "second-round-announcement-2026-11-11"
     },
     {
@@ -328,6 +334,51 @@
       "qualifier": "reported",
       "note": "Monto informado el 11/11/2026 para dos proyectos en evaluación; no es inversión aprobada ni desembolsada.",
       "sourceId": "second-round-announcement-2026-11-11"
+    },
+    {
+      "id": "second-round-buyers-update-2026-12-01",
+      "label": "Empresas compradoras informadas (01/12)",
+      "value": 56,
+      "unit": "empresas",
+      "qualifier": "reported",
+      "note": "La actualización oficial del 01/12/2026 informa 56 grandes compañías con proyectos activos y en desarrollo. Es una cifra anunciada para el encuentro; no confirma asistencia efectiva, reuniones realizadas ni contratos.",
+      "sourceId": "second-round-update-2026-12-01"
+    },
+    {
+      "id": "second-round-suppliers-update-2026-12-01",
+      "label": "Empresas y PyMEs proveedoras informadas (01/12)",
+      "value": 2800,
+      "unit": "empresas",
+      "qualifier": "reported",
+      "note": "La comunicación oficial del 01/12/2026 informa 2.800 empresas y PyMEs proveedoras que tendrán oportunidad de vinculación. No equivale a asistentes efectivos, inscripciones validadas ni contratos.",
+      "sourceId": "second-round-update-2026-12-01"
+    },
+    {
+      "id": "second-round-business-tables-2026-12-01",
+      "label": "Mesas de negocios y networking anunciadas",
+      "value": 120,
+      "unit": "mesas",
+      "qualifier": "reported",
+      "note": "La fuente anuncia 120 mesas de negocios y espacios de networking; no acredita que se hayan realizado ni que cada empresa tenga una reunión asignada.",
+      "sourceId": "second-round-update-2026-12-01"
+    },
+    {
+      "id": "energy-exports-jan-oct-2026",
+      "label": "Exportaciones energéticas acumuladas (ene-oct 2026)",
+      "value": 14145,
+      "unit": "millones de USD",
+      "qualifier": "reported",
+      "note": "Valor de exportaciones energéticas comunicado el 01/12/2026 para enero-octubre de 2026. Es flujo comercial bruto, no inversión, utilidad ni desembolso.",
+      "sourceId": "second-round-update-2026-12-01"
+    },
+    {
+      "id": "energy-exports-growth-jan-oct-2026",
+      "label": "Variación interanual de exportaciones energéticas",
+      "value": 57,
+      "unit": "%",
+      "qualifier": "reported",
+      "note": "Variación interanual del valor exportado en energía, según la comunicación oficial del 01/12/2026; no equivale a variación del volumen físico.",
+      "sourceId": "second-round-update-2026-12-01"
     }
   ],
   "sources": [
@@ -389,6 +440,14 @@
       "publicationDateStatus": "not_disclosed",
       "checkedAt": "2026-12-01",
       "scope": "La página oficial consultada el 01/12/2026 indica que la inscripción de proveedores y compradores está cerrada. El anuncio del 11/11/2026 fijó el 30/11/2026 inclusive como límite para asistir a charlas, paneles y networking. No se informa hora de cierre ni se publica una nómina de asistentes confirmados."
+    },
+    {
+      "id": "second-round-update-2026-12-01",
+      "sourceName": "Argentina.gob.ar — Actualización oficial de la Segunda Ronda de Negocios RIGI (01/12/2026)",
+      "sourceUrl": "https://www.argentina.gob.ar/noticias/mas-de-dos-mil-proveedores-y-56-grandes-companias-de-petroleo-gas-y-energia-se-reuniran-en",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-01",
+      "scope": "La comunicación oficial publicada el 01/12/2026 confirma que la Segunda Ronda RIGI se realizará el 02/12/2026 de 08:00 a 18:00 en el Hipódromo de San Isidro. Informa 56 grandes compañías compradoras, 2.800 empresas y PyMEs proveedoras y 120 mesas de negocios y espacios de networking; son cifras anunciadas, no asistencia, reuniones realizadas ni contratos confirmados. También informa exportaciones energéticas por USD 14.145 millones entre enero y octubre de 2026, 57% más interanual; es valor exportado, no inversión ni desembolso."
     }
   ]
 }
