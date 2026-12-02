@@ -947,8 +947,12 @@ function exportVisibleInvestmentOpportunities(){
   filters.asOf=asOf;
   const filtered=filterInvestmentOpportunities(investmentOpportunities,filters);
   if(!filtered.length){status.textContent="No hay resultados para exportar.";return;}
+  const exportRecords=filtered.map(opportunity=>{
+    const hasCatalogueTitle=typeof opportunity.name==="string"&&opportunity.name.trim().length>0;
+    return hasCatalogueTitle?opportunity:{...opportunity,name:"Título no consignado en el registro"};
+  });
   try{
-    const table=window.MapaFederalInvestmentExport.toExportTable(filtered,investmentMetadata);
+    const table=window.MapaFederalInvestmentExport.toExportTable(exportRecords,investmentMetadata);
     table.headers.push("Lectura comercial orientativa (análisis)");
     table.rows=table.rows.map((row,index)=>{
       const reading=filtered[index].territorialRelevance;
