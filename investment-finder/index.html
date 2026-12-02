@@ -1492,4 +1492,22 @@ loadPbaSchoolAllocations();
 loadPbaRpieIntelligence();
 loadModules();
 </script>
+<script>
+(function(){
+ const entries={
+  "Filtrar por estado informado o plazo derivado":"Filter by source-reported status or derived deadline",
+  "Plazo informado transcurrido":"Reported deadline elapsed",
+  "Los estados «Abierta», «Cerrada» y «Disponibilidad no confirmada» reproducen el catálogo. «Plazo informado transcurrido» se calcula con la fecha de vigencia publicada y la fecha local de Buenos Aires; no confirma un cierre administrativo ni disponibilidad actual.":"The “Open”, “Closed” and “Availability unconfirmed” states reproduce the catalogue. “Reported deadline elapsed” is calculated from the published validity date and the local date in Buenos Aires; it does not confirm administrative closure or current availability.",
+  "Calculado con la fecha de Buenos Aires; no confirma cierre administrativo.":"Calculated using the Buenos Aires date; it does not confirm administrative closure."
+ };
+ function register(){
+  const api=window.MapaFederalI18n;
+  if(!api||!api.catalog||!api.catalog.en||typeof api.setLanguage!=="function")return;
+  Object.assign(api.catalog.en,entries);
+  api.setLanguage(api.getLanguage());
+ }
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",register,{once:true});
+ else register();
+})();
+</script>
 </body></html>
