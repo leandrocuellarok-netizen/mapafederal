@@ -811,7 +811,21 @@ document.getElementById("export-nodes").addEventListener("click",exportVisibleNo
 document.getElementById("export-profiles").addEventListener("click",exportVisibleProfiles);
 
 
+function argentinaBusinessDate(){
+ const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+ const values=Object.fromEntries(parts.filter(part=>["year","month","day"].includes(part.type)).map(part=>[part.type,part.value]));
+ return values.year+"-"+values.month+"-"+values.day;
+}
+function isInvestmentIsoDate(value){
+ if(typeof value!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;
+ const parsed=new Date(value+"T00:00:00Z");
+ return !Number.isNaN(parsed.getTime())&&parsed.toISOString().slice(0,10)===value;
+}
+function isInvestmentOpportunityExpired(opportunity,asOf=argentinaBusinessDate()){
+ return isInvestmentIsoDate(opportunity?.validUntil)&&opportunity.validUntil<asOf;
+}
 function filterInvestmentOpportunities(records,filters){
+ const asOf=filters.asOf||argentinaBusinessDate();
  const terms=normalizeText(filters.query||"").split(/\s+/).filter(Boolean);
  return records.filter(opportunity=>{
   const territory=opportunity.territorialClassification||{};
@@ -823,7 +837,7 @@ function filterInvestmentOpportunities(records,filters){
    &&(filters.municipality==="all"||(territory.municipalities||[]).includes(filters.municipality)||territory.level==="province")
    &&(!filters.locality||filters.locality==="all"||normalizeText([opportunity.location,opportunity.name,(territory.localities||[]).join(" ")].join(" ")).includes(normalizeText(filters.locality))||territory.level==="province")
    &&(!filters.stage||filters.stage==="all"||opportunity.stage===filters.stage)
-   &&(filters.status==="all"||opportunity.opportunityStatus===filters.status)
+   &&(filters.status==="all"||(filters.status==="expired"?isInvestmentOpportunityExpired(opportunity,asOf):opportunity.opportunityStatus===filters.status))
    &&((filters.verification||"all")==="all"||opportunity.verification?.status===filters.verification)
    &&terms.every(term=>haystack.includes(term));
  });
@@ -871,6 +885,7 @@ function renderInvestmentFinder(){
     const sectionLabel=(classification.sections||[]).join(", ")||"Alcance provincial";
     const status=investmentStatusLabel(opportunity.opportunityStatus);
     const statusClass=opportunity.opportunityStatus==="unknown"?" unknown":"";
+    const expiryBadge=isInvestmentOpportunityExpired(opportunity)?'<span class="investment-badge" title="Calculado con la fecha de Buenos Aires; no confirma cierre administrativo.">Plazo informado transcurrido</span>':"";
     const verification=opportunity.verification||{};
     const verificationLabel=verification.status==="verified"?"Fuente normativa verificada":verification.status==="outdated"?"Verificación desactualizada":verification.status==="not_verified"?"Fuente no verificada":"Verificación pendiente";
     const stage=opportunity.stageLabel||investmentStageLabel(opportunity.stage);
@@ -893,7 +908,7 @@ function renderInvestmentFinder(){
       ].filter(Boolean).map(value=>'<p>'+escapeHtml(value)+'</p>').join("");
       return '<div class="investment-related-source"><a class="investment-source" href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(source.label||source.sourceName||"Fuente complementaria")+' ↗</a>'+metadata+'</div>';
     }).join(""):"";
-    return '<article class="investment-card"><div class="investment-badges"><span class="investment-badge">'+escapeHtml(scope)+'</span><span class="investment-badge'+statusClass+'">'+escapeHtml(status)+'</span></div><h3>'+escapeHtml(opportunity.name)+'</h3><p>'+escapeHtml(opportunity.description)+'</p><div class="investment-meta"><div><strong>Sector</strong><span>'+escapeHtml(opportunity.sector)+'</span></div><div><strong>Sección electoral</strong><span>'+escapeHtml(sectionLabel)+'</span></div><div><strong>Municipio / jurisdicción</strong><span>'+escapeHtml(jurisdiction)+'</span></div><div><strong>Etapa</strong><span>'+escapeHtml(stage)+'</span></div><div><strong>Monto publicado</strong><span>'+amount+'</span></div><div><strong>Vigencia</strong><span>'+escapeHtml(validity)+'</span></div><div><strong>Publicación de la fuente</strong><span>'+escapeHtml(published)+'</span></div></div><div class="investment-provenance"><p><strong>Fuente:</strong> '+escapeHtml(opportunity.sourceName)+'</p><p><strong>Período:</strong> '+escapeHtml(period)+'</p><p><strong>Verificación:</strong> '+escapeHtml(verificationLabel)+' · '+escapeHtml(checked)+'</p><p><strong>Alcance de la verificación:</strong> '+escapeHtml(verification.scope||"No informado")+'</p>'+sourceLink+(relatedSourcesHtml?'<div class="investment-related-sources"><strong>Fuentes complementarias</strong>'+relatedSourcesHtml+'</div>':"")+'</div></article>';
+    return '<article class="investment-card"><div class="investment-badges"><span class="investment-badge">'+escapeHtml(scope)+'</span><span class="investment-badge'+statusClass+'">'+escapeHtml(status)+'</span>'+expiryBadge+'</div><h3>'+escapeHtml(opportunity.name)+'</h3><p>'+escapeHtml(opportunity.description)+'</p><div class="investment-meta"><div><strong>Sector</strong><span>'+escapeHtml(opportunity.sector)+'</span></div><div><strong>Sección electoral</strong><span>'+escapeHtml(sectionLabel)+'</span></div><div><strong>Municipio / jurisdicción</strong><span>'+escapeHtml(jurisdiction)+'</span></div><div><strong>Etapa</strong><span>'+escapeHtml(stage)+'</span></div><div><strong>Monto publicado</strong><span>'+amount+'</span></div><div><strong>Vigencia</strong><span>'+escapeHtml(validity)+'</span></div><div><strong>Publicación de la fuente</strong><span>'+escapeHtml(published)+'</span></div></div><div class="investment-provenance"><p><strong>Fuente:</strong> '+escapeHtml(opportunity.sourceName)+'</p><p><strong>Período:</strong> '+escapeHtml(period)+'</p><p><strong>Verificación:</strong> '+escapeHtml(verificationLabel)+' · '+escapeHtml(checked)+'</p><p><strong>Alcance de la verificación:</strong> '+escapeHtml(verification.scope||"No informado")+'</p>'+sourceLink+(relatedSourcesHtml?'<div class="investment-related-sources"><strong>Fuentes complementarias</strong>'+relatedSourcesHtml+'</div>':"")+'</div></article>';
   }).join("");
 }
 function exportVisibleInvestmentOpportunities(){
@@ -910,10 +925,22 @@ function exportVisibleInvestmentOpportunities(){
     status:document.getElementById("investment-status").value,
     verification:document.getElementById("investment-verification").value
   };
+  const asOf=argentinaBusinessDate();
+  filters.asOf=asOf;
   const filtered=filterInvestmentOpportunities(investmentOpportunities,filters);
   if(!filtered.length){status.textContent="No hay resultados para exportar.";return;}
   try{
     const table=window.MapaFederalInvestmentExport.toExportTable(filtered,investmentMetadata);
+    table.headers.push("Estado temporal derivado (plazo)","Fecha de corte local (Buenos Aires)");
+    table.rows=table.rows.map((row,index)=>{
+      const opportunity=filtered[index];
+      const deadlineStatus=!isInvestmentIsoDate(opportunity.validUntil)
+        ?(opportunity.validUntil?"Fecha de cierre no interpretable; Pending verification":"Sin fecha de cierre informada")
+        :isInvestmentOpportunityExpired(opportunity,asOf)
+          ?"Plazo informado transcurrido"
+          :"Plazo no transcurrido según fecha publicada";
+      return row.concat(deadlineStatus,asOf);
+    });
     downloadCsv("mapa-federal-oportunidades-filtradas.csv",table.headers,table.rows,"investment-export-status");
   }catch(error){status.textContent=error.message||"No se pudo exportar el catálogo filtrado.";}
 }
