@@ -955,7 +955,6 @@ async function loadPbaLocalities(municipality){
  pbaLocalityController=controller;
  const timeoutId=window.setTimeout(()=>controller.abort(),10000);
  const select=document.getElementById("investment-locality");
- const request=++pbaLocalityRequest;
  select.disabled=true;
  select.value="all";
  select.innerHTML='<option value="all">Cargando localidades oficiales…</option>';
