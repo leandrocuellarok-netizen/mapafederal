@@ -526,9 +526,16 @@ function pointEvidence(p){
   const status=statusLabels[p.status]||"Estado operativo no documentado";
   const hasStatusEvidence=[p.statusSource,p.additionalStatusSource,p.secondaryStatusSource].some(url=>safeUrl(url)!=="#");
   const statusSourceNote=p.status&&!hasStatusEvidence?'<small>Fuente específica del estado no consignada</small>':"";
+  const coordinateSourceAvailable=safeUrl(p.coordinateSource)!=="#";
+  const coordinateSourceStatus=coordinateSourceAvailable
+    ?'<small>Fuente específica de coordenadas consignada; consultar su alcance en el enlace identificado.</small>'
+    :'<small class="poi-review pending" role="note">Pending verification · fuente específica de coordenadas no consignada en el registro. El pin es orientativo; no usar para navegación, medición ni delimitación.</small>';
+  const coordinateScope=typeof p.coordinateQuality==="string"&&p.coordinateQuality.trim()
+    ?'<small>Alcance de coordenadas: '+escapeHtml(p.coordinateQuality)+'</small>'
+    :'<small>Alcance y precisión geométrica: no informados por el registro.</small>';
   const reference=p.sourceRecordId?'<small>Referencia documental: '+escapeHtml(p.sourceRecordId)+'</small>':"";
   const scope=checked&&p.verification.scope?'<small>Alcance de revisión: '+escapeHtml(p.verification.scope)+'</small>':"";
-  return '<div class="poi-evidence">'+sourceLink(p)+'<small>'+escapeHtml(pointPublicationSummary(p))+'</small><small class="poi-review '+(checked?"reviewed":"pending")+'">'+escapeHtml(review)+'</small><small>'+escapeHtml(status)+'</small>'+statusSourceNote+reference+scope+'</div>';
+  return '<div class="poi-evidence">'+sourceLink(p)+'<small>'+escapeHtml(pointPublicationSummary(p))+'</small>'+coordinateSourceStatus+coordinateScope+'<small class="poi-review '+(checked?"reviewed":"pending")+'">'+escapeHtml(review)+'</small><small>'+escapeHtml(status)+'</small>'+statusSourceNote+reference+scope+'</div>';
 }
 const NODE_CSV_HEADERS=["ID del nodo","Nodo","Provincia","Departamento","Localidad","Categoría","Descripción","Latitud","Longitud","Estado consignado","Estado administrativo","Vigencia informada","Calidad de coordenadas","CRS declarado","Transformación de coordenadas","Fuente institucional — nombre","Fuente institucional — URL","Fuente institucional — fecha de publicación","Fuente institucional — nota","Fuente complementaria — nombre","Fuente complementaria — URL","Fuente del estado — nombre","Fuente del estado — URL","Fuente del estado — fecha de publicación","Fuente del estado — nota","Fuente adicional del estado — nombre","Fuente adicional del estado — URL","Fuente adicional del estado — fecha de publicación","Fuente adicional del estado — nota","Fuente secundaria del estado — nombre","Fuente secundaria del estado — URL","Fuente secundaria del estado — fecha de publicación","Fuente de coordenadas — nombre","Fuente de coordenadas — URL","Fuente de coordenadas — fecha de publicación","Fuente de coordenadas — nota","Fuente anterior — nombre","Fuente anterior — URL","Referencia documental del registro","Estado de revisión documental","Última revisión documental","Alcance de revisión documental"];
 function pointCsvRow(p){
@@ -1203,4 +1210,22 @@ loadModules();
 </script>
 <script src="../assets/rigi-supplier-ecosystem.js" defer></script>
 <script src="../assets/opex-provincial-2026.js" defer></script>
+<script>
+(function(){
+ const entries={
+  "Fuente específica de coordenadas consignada; consultar su alcance en el enlace identificado.":"Coordinate-specific source recorded; consult the linked source for its scope.",
+  "Pending verification · fuente específica de coordenadas no consignada en el registro. El pin es orientativo; no usar para navegación, medición ni delimitación.":"Pending verification · the record does not identify a coordinate-specific source. This pin is indicative; do not use it for navigation, measurement or boundary definition.",
+  "Alcance de coordenadas:":"Coordinate scope:",
+  "Alcance y precisión geométrica: no informados por el registro.":"Coordinate scope and geometric accuracy are not reported in the record."
+ };
+ function register(){
+  const api=window.MapaFederalI18n;
+  if(!api||!api.catalog||!api.catalog.en||typeof api.setLanguage!=="function")return;
+  Object.assign(api.catalog.en,entries);
+  api.setLanguage(api.getLanguage());
+ }
+ if(document.readyState==="complete")register();
+ else window.addEventListener("load",register,{once:true});
+})();
+</script>
 </body></html>
