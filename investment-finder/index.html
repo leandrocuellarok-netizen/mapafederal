@@ -1357,6 +1357,7 @@ async function loadPbaIndustrialIntelligence(){
 async function loadModules(){
   const root=document.getElementById("ai-module-grid");
   const note=document.getElementById("ai-roadmap-note");
+  if(!root||!note)return;
   try{
     const response=await fetch("../data/ai-modules.json",{cache:"no-store"});
     if(!response.ok) throw new Error("No se pudo cargar el manifiesto de módulos");
