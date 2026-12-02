@@ -1157,6 +1157,15 @@ document.getElementById("investment-municipality").addEventListener("change",()=
  renderInvestmentFinder();
 });
 document.getElementById("investment-locality").addEventListener("change",()=>{renderPbaTerritories();renderInvestmentFinder();});
+function resetPbaTerritorySearch(message){
+ document.getElementById("investment-section").value="all";
+ document.getElementById("investment-municipality").value="all";
+ document.getElementById("investment-locality").value="all";
+ document.getElementById("investment-locality").disabled=true;
+ filterPbaTerritories();
+ document.getElementById("pba-territory-list").innerHTML='<div class="investment-empty">'+escapeHtml(message)+'</div>';
+ renderInvestmentFinder();
+}
 document.getElementById("pba-territory-search").addEventListener("input",()=>{
  const query=normalizeText(document.getElementById("pba-territory-search").value);
  if(!query){renderPbaTerritories();return;}
@@ -1169,8 +1178,10 @@ document.getElementById("pba-territory-search").addEventListener("input",()=>{
   document.getElementById("investment-locality").value="all";
   renderPbaTerritories();loadPbaLocalities(match.municipality.name);renderInvestmentFinder();
  }else if(matches.length>1){
-  document.getElementById("pba-territory-list").innerHTML='<div class="investment-empty">'+matches.length+' coincidencias. Precisá la búsqueda o elegí la sección y el municipio en los selectores.</div>';
- }else renderPbaTerritories();
+  resetPbaTerritorySearch(matches.length+" coincidencias. Precisá la búsqueda o elegí una sección electoral.");
+ }else{
+  resetPbaTerritorySearch("No se encontraron coincidencias. Probá con otro municipio, intendente o fuerza.");
+ }
 });
 ["investment-search"].forEach(id=>document.getElementById(id).addEventListener("input",renderInvestmentFinder));
 ["investment-sector","investment-scope","investment-stage","investment-status","investment-verification"].forEach(id=>document.getElementById(id).addEventListener("change",renderInvestmentFinder));
