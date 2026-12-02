@@ -1506,8 +1506,8 @@ loadModules();
   Object.assign(api.catalog.en,entries);
   api.setLanguage(api.getLanguage());
  }
- if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",register,{once:true});
- else register();
+ if(document.readyState==="complete")register();
+ else window.addEventListener("load",register,{once:true});
 })();
 </script>
 </body></html>
