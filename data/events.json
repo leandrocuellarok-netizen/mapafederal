@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-03",
   "note": "Catálogo documental de eventos con procedencia y verificación. No es una agenda integrada ni confirma cupos o inscripción. Los registros históricos se conservan como completados. Para la Ronda RIGI del 02/12/2026, la inscripción a reuniones B2B cerró el 16/11; la asistencia a otras actividades se anuncia hasta el 30/11. Para la Ronda de Negocios de Energía y Minería de PBA del 01/12/2026, la inscripción cerró el 13/11; no se presume acceso para nuevas empresas. Se agregó la Ronda de Negocios Escobar 2026 (24/11) como evento completado: fecha y sede contrastadas con PBA; cifras de participación atribuidas a cobertura local, sin inferir negocios cerrados ni cupos. Se agregó la Colonia de Verano 2027 de Escobar como evento futuro confirmado: publicación municipal del 16/11/2026, inscripción general anunciada del 24/11 al 04/12 y actividades del 04/01 al 28/01/2027. El registro es documental; no confirma cupos ni el estado del formulario o de una inscripción individual. Se agregó un registro separado para la temporada de piletas municipales 2027, con los dos períodos y horarios publicados, requisitos de acceso y límites de verificación; no se individualizan sedes ni cupos por pileta. La 2.ª Semana de la Inteligencia Artificial en Argentina (25–27/11/2026, C3, CABA) se incorporó como evento confirmado; al 25/11 está en desarrollo. La ficha no acredita acuerdos, inversiones ni participación individual.",
   "events": [
     {
@@ -66,13 +66,13 @@
       "sourceUrl": "https://www.gba.gob.ar/produccion/noticias/la_provincia_invita_pymes_la_2%C2%B0_ronda_de_negocios_de_energ%C3%ADa_y_miner%C3%ADa",
       "sourcePublishedAt": "2026-11-05",
       "period": "Evento previsto para el 01/12/2026 en el Teatro Argentino de La Plata. La convocatoria informó inscripción gratuita para pymes bonaerenses hasta el 13/11/2026; ese plazo está cerrado al 24/11. La Provincia anunció cerca de 50 empresas compradoras. No se confirma acceso para nuevas firmas.",
-      "status": "confirmed",
+      "status": "completed",
       "description": "Encuentro de vinculación comercial entre pymes proveedoras bonaerenses y empresas compradoras de petróleo, gas, electricidad y minería. La Provincia informó cerca de 50 compradoras confirmadas. El registro sirve como inteligencia de mercado; la inscripción cerró el 13/11/2026 y no se presume disponibilidad de cupos.",
-      "territorialRelevance": "Alta para proveedores bonaerenses de energía y minería; evento provincial en La Plata, con inscripción cerrada y sin acceso de nuevas empresas confirmado.",
+      "territorialRelevance": "Alta para proveedores bonaerenses de energía y minería; evento provincial en La Plata, con inscripción cerrada y sin acceso de nuevas empresas confirmado. La fecha programada ya transcurrió; el estado indica que el período previsto terminó, no que se hayan verificado asistencia, reuniones ni resultados comerciales.",
       "verification": {
         "status": "verified",
-        "checkedAt": "2026-11-24",
-        "scope": "Verificada la publicación oficial del 05/11/2026: fecha, sede, sectores, cantidad aproximada de empresas compradoras y plazo de inscripción. La inscripción cerró el 13/11/2026; no se confirma disponibilidad de cupos ni participación de empresas no inscriptas."
+        "checkedAt": "2026-12-03",
+        "scope": "Verificada la publicación oficial del 05/11/2026: fecha, sede, sectores, cantidad aproximada de empresas compradoras y plazo de inscripción. La inscripción cerró el 13/11/2026; no se confirma disponibilidad de cupos ni participación de empresas no inscriptas. La fecha programada ya transcurrió; no se localizó confirmación documental independiente de la realización efectiva del encuentro."
       }
     },
     {
