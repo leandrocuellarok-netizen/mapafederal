@@ -538,8 +538,11 @@ body[data-page="estrategicos"] .news{background:#edf1eb}
 </div>
 
 <div class="section-head pba-opportunities-head"><div><div class="eyebrow">Oportunidades e inteligencia local</div><h2>Registros económicos y empresariales.</h2></div><p>Contrataciones, obras, proyectos productivos, programas y oportunidades con fuente identificable, jurisdicción, vigencia y estado documental.</p></div>
-<div class="investment-tools"><input id="investment-search" type="search" placeholder="Buscar por nombre, sector o fuente" aria-label="Buscar oportunidades"><select id="investment-sector" aria-label="Filtrar por sector"><option value="all">Todos los sectores</option></select><select id="investment-scope" aria-label="Filtrar por alcance"><option value="all">Todos los alcances</option><option value="provincial">Provincial</option><option value="municipal">Municipal</option></select><select id="investment-stage" aria-label="Filtrar por etapa"><option value="all">Todas las etapas</option></select><select id="investment-status" aria-label="Filtrar por disponibilidad"><option value="all">Todos los estados</option><option value="open">Abierta según fuente</option><option value="unknown">Disponibilidad no confirmada</option><option value="closed">Cerrada</option><option value="expired">Vencida</option></select><select id="investment-verification" aria-label="Filtrar por verificación de fuente"><option value="all">Todas las verificaciones</option><option value="verified">Fuente verificada</option><option value="not_verified">No verificada</option><option value="outdated">Desactualizada</option></select></div>
-<div class="investment-summary"><p class="investment-count"><span id="investment-count" aria-live="polite">0 / 0</span> <span>registros bonaerenses documentados</span></p><button type="button" id="export-investment-results" class="export-btn" disabled>Exportar resultados CSV</button><span id="investment-export-status" role="status" aria-live="polite"></span></div>
+<div class="investment-tools"><input id="investment-search" type="search" placeholder="Buscar por nombre, sector, fuente o ID" aria-label="Buscar oportunidades por nombre, sector, fuente o ID"><select id="investment-sector" aria-label="Filtrar por sector"><option value="all">Todos los sectores</option></select><select id="investment-scope" aria-label="Filtrar por alcance"><option value="all">Todos los alcances</option><option value="provincial">Provincial</option><option value="municipal">Municipal</option></select><select id="investment-stage" aria-label="Filtrar por etapa"><option value="all">Todas las etapas</option></select><select id="investment-status" aria-label="Filtrar por estado informado o plazo derivado" aria-describedby="investment-expiry-note"><option value="all">Todos los estados</option><option value="open">Abierta según fuente</option><option value="unknown">Disponibilidad no confirmada</option><option value="closed">Cerrada</option><option value="expired">Plazo informado transcurrido</option></select><select id="investment-verification" aria-label="Filtrar por verificación de fuente"><option value="all">Todas las verificaciones</option><option value="verified">Fuente verificada</option><option value="not_verified">No verificada</option><option value="outdated">Desactualizada</option></select></div>
+<p class="editorial-note" id="investment-expiry-note" role="note">Los estados «Abierta», «Cerrada» y «Disponibilidad no confirmada» reproducen el catálogo. «Plazo informado transcurrido» se calcula con la fecha de vigencia publicada y la fecha local de Buenos Aires; no confirma un cierre administrativo ni disponibilidad actual.</p>
+<div class="investment-summary"><p class="investment-count"><span id="investment-count" aria-live="polite">0 / 0</span> <span>registros bonaerenses documentados</span></p><p class="investment-count"><span>Lectura comercial orientativa:</span> <span id="investment-relevance-count">— / —</span> <span>· Sin lectura explícita:</span> <span id="investment-relevance-missing">—</span></p><button type="button" id="export-investment-results" class="export-btn" disabled>Exportar resultados CSV</button><span id="investment-export-status" role="status" aria-live="polite"></span></div>
+ <p class="editorial-note" id="investment-title-quality" role="status" aria-live="polite" hidden><strong id="investment-title-missing-count">0</strong> <span>registros del conjunto filtrado no tienen título en el catálogo. Se muestran como “Título no consignado en el registro” con su identificador interno; no se infiere una denominación.</span></p>
+<p class="editorial-note">La lectura comercial orientativa es un análisis editorial del registro, no un dato atribuido a la fuente ni una recomendación de inversión.</p>
 <div class="investment-grid" id="investment-grid" aria-live="polite" aria-busy="true"><div class="empty">Consultando oportunidades documentadas de la Provincia de Buenos Aires.</div></div>
 <p class="editorial-note">El catálogo es documental y de consulta. No ofrece recomendaciones de inversión, evaluación de elegibilidad, gestión de trámites ni confirmación de fondos disponibles. Una fuente verificada no significa que la convocatoria siga abierta, que exista presupuesto disponible o que una empresa sea elegible.</p>
 </div></section>
@@ -811,19 +814,33 @@ document.getElementById("export-nodes").addEventListener("click",exportVisibleNo
 document.getElementById("export-profiles").addEventListener("click",exportVisibleProfiles);
 
 
+function argentinaBusinessDate(){
+ const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+ const values=Object.fromEntries(parts.filter(part=>["year","month","day"].includes(part.type)).map(part=>[part.type,part.value]));
+ return values.year+"-"+values.month+"-"+values.day;
+}
+function isInvestmentIsoDate(value){
+ if(typeof value!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;
+ const parsed=new Date(value+"T00:00:00Z");
+ return !Number.isNaN(parsed.getTime())&&parsed.toISOString().slice(0,10)===value;
+}
+function isInvestmentOpportunityExpired(opportunity,asOf=argentinaBusinessDate()){
+ return isInvestmentIsoDate(opportunity?.validUntil)&&opportunity.validUntil<asOf;
+}
 function filterInvestmentOpportunities(records,filters){
+ const asOf=filters.asOf||argentinaBusinessDate();
  const terms=normalizeText(filters.query||"").split(/\s+/).filter(Boolean);
  return records.filter(opportunity=>{
   const territory=opportunity.territorialClassification||{};
   const relatedSearch=(opportunity.relatedSources||[]).map(source=>[source.label,source.sourceName,source.url].filter(Boolean).join(" ")).join(" ");
-  const haystack=normalizeText([opportunity.name,opportunity.sector,opportunity.jurisdiction,opportunity.location,opportunity.description,opportunity.territorialRelevance,opportunity.period,opportunity.validFrom,opportunity.validUntil,opportunity.sourceName,opportunity.sourceUrl,relatedSearch,opportunity.stage,opportunity.stageLabel,(territory.municipalities||[]).join(" "),(territory.sections||[]).join(" ")].join(" "));
+  const haystack=normalizeText([opportunity.id,opportunity.name,opportunity.sector,opportunity.jurisdiction,opportunity.location,opportunity.description,opportunity.territorialRelevance,opportunity.period,opportunity.validFrom,opportunity.validUntil,opportunity.sourceName,opportunity.sourceUrl,relatedSearch,opportunity.stage,opportunity.stageLabel,(territory.municipalities||[]).join(" "),(territory.sections||[]).join(" ")].join(" "));
   return (filters.scope==="all"||opportunity.scope===filters.scope)
    &&(filters.sector==="all"||opportunity.sector===filters.sector)
    &&(filters.section==="all"||(territory.sections||[]).includes(filters.section)||territory.level==="province")
    &&(filters.municipality==="all"||(territory.municipalities||[]).includes(filters.municipality)||territory.level==="province")
    &&(!filters.locality||filters.locality==="all"||normalizeText([opportunity.location,opportunity.name,(territory.localities||[]).join(" ")].join(" ")).includes(normalizeText(filters.locality))||territory.level==="province")
    &&(!filters.stage||filters.stage==="all"||opportunity.stage===filters.stage)
-   &&(filters.status==="all"||opportunity.opportunityStatus===filters.status)
+   &&(filters.status==="all"||(filters.status==="expired"?isInvestmentOpportunityExpired(opportunity,asOf):opportunity.opportunityStatus===filters.status))
    &&((filters.verification||"all")==="all"||opportunity.verification?.status===filters.verification)
    &&terms.every(term=>haystack.includes(term));
  });
@@ -846,8 +863,12 @@ function investmentStatusLabel(status){
 function renderInvestmentFinder(){
   const root=document.getElementById("investment-grid");
   const count=document.getElementById("investment-count");
+  const relevanceCountElement=document.getElementById("investment-relevance-count");
+  const relevanceMissingElement=document.getElementById("investment-relevance-missing");
+  const titleQualityElement=document.getElementById("investment-title-quality");
+  const titleQualityCountElement=document.getElementById("investment-title-missing-count");
   root.setAttribute("aria-busy","false");
-  if(investmentLoadError){root.innerHTML='<div class="investment-empty">No se pudo cargar el catálogo documental. Revisá data/investment-opportunities.json.</div>';count.textContent="—";document.getElementById("export-investment-results").disabled=true;return;}
+  if(investmentLoadError){root.innerHTML='<div class="investment-empty">No se pudo cargar el catálogo documental. Revisá data/investment-opportunities.json.</div>';count.textContent="—";relevanceCountElement.textContent="— / —";relevanceMissingElement.textContent="—";titleQualityElement.hidden=true;titleQualityCountElement.textContent="—";document.getElementById("export-investment-results").disabled=true;return;}
   const filters={
     query:document.getElementById("investment-search").value,
     sector:document.getElementById("investment-sector").value,
@@ -860,6 +881,12 @@ function renderInvestmentFinder(){
     verification:document.getElementById("investment-verification").value
   };
   const filtered=filterInvestmentOpportunities(investmentOpportunities,filters);
+  const withCommercialReading=filtered.filter(opportunity=>typeof opportunity.territorialRelevance==="string"&&opportunity.territorialRelevance.trim()).length;
+  relevanceCountElement.textContent=withCommercialReading+" / "+filtered.length;
+  relevanceMissingElement.textContent=String(filtered.length-withCommercialReading);
+  const missingTitleCount=filtered.filter(opportunity=>typeof opportunity.name!=="string"||!opportunity.name.trim()).length;
+  titleQualityCountElement.textContent=String(missingTitleCount);
+  titleQualityElement.hidden=missingTitleCount===0;
   document.getElementById("export-investment-results").disabled=filtered.length===0;
   document.getElementById("investment-export-status").textContent="";
   count.textContent=filtered.length+" / "+investmentOpportunities.length;
@@ -867,11 +894,17 @@ function renderInvestmentFinder(){
   root.innerHTML=filtered.map(opportunity=>{
     const scope=opportunity.scope==="national"?"Alcance nacional":opportunity.scope==="municipal"?"Alcance municipal":"Alcance provincial";
     const classification=opportunity.territorialClassification||{};
+    const hasCatalogueTitle=typeof opportunity.name==="string"&&opportunity.name.trim().length>0;
+    const displayTitle=hasCatalogueTitle?opportunity.name.trim():"Título no consignado en el registro";
+    const titleBadge=hasCatalogueTitle?"":'<span class="investment-badge unknown">Título pendiente de verificación</span>';
+    const recordId=!hasCatalogueTitle&&opportunity.id?'<p class="note"><strong>ID del registro:</strong> '+escapeHtml(opportunity.id)+'</p>':"";
     const jurisdiction=(classification.municipalities||[]).join(", ")||(classification.level==="province"?"Provincia de Buenos Aires":opportunity.jurisdiction||"No informada");
     const sectionLabel=(classification.sections||[]).join(", ")||"Alcance provincial";
     const status=investmentStatusLabel(opportunity.opportunityStatus);
     const statusClass=opportunity.opportunityStatus==="unknown"?" unknown":"";
+    const expiryBadge=isInvestmentOpportunityExpired(opportunity)?'<span class="investment-badge" title="Calculado con la fecha de Buenos Aires; no confirma cierre administrativo.">Plazo informado transcurrido</span>':"";
     const verification=opportunity.verification||{};
+    const commercialReading=typeof opportunity.territorialRelevance==="string"&&opportunity.territorialRelevance.trim()?opportunity.territorialRelevance.trim():"No disponible en el registro; no se infiere.";
     const verificationLabel=verification.status==="verified"?"Fuente normativa verificada":verification.status==="outdated"?"Verificación desactualizada":verification.status==="not_verified"?"Fuente no verificada":"Verificación pendiente";
     const stage=opportunity.stageLabel||investmentStageLabel(opportunity.stage);
     const amount=opportunity.amount&&Number.isFinite(opportunity.amount.value)?new Intl.NumberFormat("es-AR",{maximumFractionDigits:2}).format(opportunity.amount.value)+" "+escapeHtml(opportunity.amount.currency||"")+(opportunity.amount.basis?" · "+escapeHtml(opportunity.amount.basis):""):"Monto no informado por la fuente";
@@ -893,7 +926,7 @@ function renderInvestmentFinder(){
       ].filter(Boolean).map(value=>'<p>'+escapeHtml(value)+'</p>').join("");
       return '<div class="investment-related-source"><a class="investment-source" href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(source.label||source.sourceName||"Fuente complementaria")+' ↗</a>'+metadata+'</div>';
     }).join(""):"";
-    return '<article class="investment-card"><div class="investment-badges"><span class="investment-badge">'+escapeHtml(scope)+'</span><span class="investment-badge'+statusClass+'">'+escapeHtml(status)+'</span></div><h3>'+escapeHtml(opportunity.name)+'</h3><p>'+escapeHtml(opportunity.description)+'</p><div class="investment-meta"><div><strong>Sector</strong><span>'+escapeHtml(opportunity.sector)+'</span></div><div><strong>Sección electoral</strong><span>'+escapeHtml(sectionLabel)+'</span></div><div><strong>Municipio / jurisdicción</strong><span>'+escapeHtml(jurisdiction)+'</span></div><div><strong>Etapa</strong><span>'+escapeHtml(stage)+'</span></div><div><strong>Monto publicado</strong><span>'+amount+'</span></div><div><strong>Vigencia</strong><span>'+escapeHtml(validity)+'</span></div><div><strong>Publicación de la fuente</strong><span>'+escapeHtml(published)+'</span></div></div><div class="investment-provenance"><p><strong>Fuente:</strong> '+escapeHtml(opportunity.sourceName)+'</p><p><strong>Período:</strong> '+escapeHtml(period)+'</p><p><strong>Verificación:</strong> '+escapeHtml(verificationLabel)+' · '+escapeHtml(checked)+'</p><p><strong>Alcance de la verificación:</strong> '+escapeHtml(verification.scope||"No informado")+'</p>'+sourceLink+(relatedSourcesHtml?'<div class="investment-related-sources"><strong>Fuentes complementarias</strong>'+relatedSourcesHtml+'</div>':"")+'</div></article>';
+    return '<article class="investment-card"><div class="investment-badges"><span class="investment-badge">'+escapeHtml(scope)+'</span><span class="investment-badge'+statusClass+'">'+escapeHtml(status)+'</span>'+expiryBadge+titleBadge+'</div><h3>'+escapeHtml(displayTitle)+'</h3>'+recordId+'<p>'+escapeHtml(opportunity.description)+'</p><div class="investment-meta"><div><strong>Sector</strong><span>'+escapeHtml(opportunity.sector)+'</span></div><div><strong>Sección electoral</strong><span>'+escapeHtml(sectionLabel)+'</span></div><div><strong>Municipio / jurisdicción</strong><span>'+escapeHtml(jurisdiction)+'</span></div><div><strong>Etapa</strong><span>'+escapeHtml(stage)+'</span></div><div><strong>Monto publicado</strong><span>'+amount+'</span></div><div><strong>Vigencia</strong><span>'+escapeHtml(validity)+'</span></div><div><strong>Publicación de la fuente</strong><span>'+escapeHtml(published)+'</span></div></div><div class="investment-provenance"><p><strong>Lectura comercial orientativa (análisis):</strong> '+escapeHtml(commercialReading)+'</p><p><strong>Fuente:</strong> '+escapeHtml(opportunity.sourceName)+'</p><p><strong>Período:</strong> '+escapeHtml(period)+'</p><p><strong>Verificación:</strong> '+escapeHtml(verificationLabel)+' · '+escapeHtml(checked)+'</p><p><strong>Alcance de la verificación:</strong> '+escapeHtml(verification.scope||"No informado")+'</p>'+sourceLink+(relatedSourcesHtml?'<div class="investment-related-sources"><strong>Fuentes complementarias</strong>'+relatedSourcesHtml+'</div>':"")+'</div></article>';
   }).join("");
 }
 function exportVisibleInvestmentOpportunities(){
@@ -910,10 +943,31 @@ function exportVisibleInvestmentOpportunities(){
     status:document.getElementById("investment-status").value,
     verification:document.getElementById("investment-verification").value
   };
+  const asOf=argentinaBusinessDate();
+  filters.asOf=asOf;
   const filtered=filterInvestmentOpportunities(investmentOpportunities,filters);
   if(!filtered.length){status.textContent="No hay resultados para exportar.";return;}
+  const exportRecords=filtered.map(opportunity=>{
+    const hasCatalogueTitle=typeof opportunity.name==="string"&&opportunity.name.trim().length>0;
+    return hasCatalogueTitle?opportunity:{...opportunity,name:"Título no consignado en el registro"};
+  });
   try{
-    const table=window.MapaFederalInvestmentExport.toExportTable(filtered,investmentMetadata);
+    const table=window.MapaFederalInvestmentExport.toExportTable(exportRecords,investmentMetadata);
+    table.headers.push("Lectura comercial orientativa (análisis)");
+    table.rows=table.rows.map((row,index)=>{
+      const reading=filtered[index].territorialRelevance;
+      return row.concat(typeof reading==="string"&&reading.trim()?reading.trim():"No disponible en el registro; no se infiere.");
+    });
+    table.headers.push("Estado temporal derivado (plazo)","Fecha de corte local (Buenos Aires)");
+    table.rows=table.rows.map((row,index)=>{
+      const opportunity=filtered[index];
+      const deadlineStatus=!isInvestmentIsoDate(opportunity.validUntil)
+        ?(opportunity.validUntil?"Fecha de cierre no interpretable; Pending verification":"Sin fecha de cierre informada")
+        :isInvestmentOpportunityExpired(opportunity,asOf)
+          ?"Plazo informado transcurrido"
+          :"Plazo no transcurrido según fecha publicada";
+      return row.concat(deadlineStatus,asOf);
+    });
     downloadCsv("mapa-federal-oportunidades-filtradas.csv",table.headers,table.rows,"investment-export-status");
   }catch(error){status.textContent=error.message||"No se pudo exportar el catálogo filtrado.";}
 }
@@ -1464,5 +1518,34 @@ loadPbaInnovationFunds();
 loadPbaSchoolAllocations();
 loadPbaRpieIntelligence();
 loadModules();
+</script>
+<script>
+(function(){
+ const entries={
+  "Filtrar por estado informado o plazo derivado":"Filter by source-reported status or derived deadline",
+  "Plazo informado transcurrido":"Reported deadline elapsed",
+  "Los estados «Abierta», «Cerrada» y «Disponibilidad no confirmada» reproducen el catálogo. «Plazo informado transcurrido» se calcula con la fecha de vigencia publicada y la fecha local de Buenos Aires; no confirma un cierre administrativo ni disponibilidad actual.":"The “Open”, “Closed” and “Availability unconfirmed” states reproduce the catalogue. “Reported deadline elapsed” is calculated from the published validity date and the local date in Buenos Aires; it does not confirm administrative closure or current availability.",
+  "Calculado con la fecha de Buenos Aires; no confirma cierre administrativo.":"Calculated using the Buenos Aires date; it does not confirm administrative closure.",
+  "Lectura comercial orientativa:":"Indicative commercial reading:",
+  "· Sin lectura explícita:":"· No explicit reading:",
+  "Lectura comercial orientativa (análisis):":"Indicative commercial reading (analysis):",
+  "No disponible en el registro; no se infiere.":"Not available in the record; no inference is made.",
+  "La lectura comercial orientativa es un análisis editorial del registro, no un dato atribuido a la fuente ni una recomendación de inversión.":"The indicative commercial reading is an editorial analysis of the record, not a source-attributed fact or an investment recommendation.",
+  "Título pendiente de verificación":"Title pending verification",
+  "Título no consignado en el registro":"Title not provided in the record",
+  "ID del registro:":"Record ID:",
+  "registros del conjunto filtrado no tienen título en el catálogo. Se muestran como “Título no consignado en el registro” con su identificador interno; no se infiere una denominación.":"filtered records have no title in the catalogue. They are shown as “Title not provided in the record” with their internal identifier; no title is inferred.",
+  "Buscar por nombre, sector, fuente o ID":"Search by name, sector, source or ID",
+  "Buscar oportunidades por nombre, sector, fuente o ID":"Search opportunities by name, sector, source or ID"
+ };
+ function register(){
+  const api=window.MapaFederalI18n;
+  if(!api||!api.catalog||!api.catalog.en||typeof api.setLanguage!=="function")return;
+  Object.assign(api.catalog.en,entries);
+  api.setLanguage(api.getLanguage());
+ }
+ if(document.readyState==="complete")register();
+ else window.addEventListener("load",register,{once:true});
+})();
 </script>
 </body></html>
