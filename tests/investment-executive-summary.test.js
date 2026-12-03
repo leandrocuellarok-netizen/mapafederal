@@ -8,7 +8,7 @@ const page = fs.readFileSync("nodos-estrategicos/index.html", "utf8");
 const translations = fs.readFileSync("assets/i18n.js", "utf8");
 
 assert.equal(catalog.schemaVersion, 2);
-assert.equal(catalog.updatedAt, "2026-12-01");
+assert.equal(catalog.updatedAt, "2026-12-03");
 assert.equal(catalog.opportunities.length, 187);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 187, "El resumen debe partir de IDs únicos.");
 
@@ -20,7 +20,7 @@ const summary = build(catalog.opportunities, catalog.updatedAt);
 
 assert.equal(summary.total, 187);
 assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).total, 187, "Un ID repetido no debe inflar el resumen.");
-assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 14, "Un ID repetido no debe inflar los plazos transcurridos.");
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 15, "Un ID repetido no debe inflar los plazos transcurridos.");
 assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   announced: 160,
   approved: 5,
@@ -28,16 +28,16 @@ assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   operational: 2
 });
 assert.equal(summary.otherStages, 10);
-assert.equal(summary.deadlineElapsed, 14, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
+assert.equal(summary.deadlineElapsed, 15, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
 assert.equal(summary.deadlineElapsedUnknown, 4, "Cuatro licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
 assert.equal(build(catalog.opportunities).deadlineElapsed, 0, "Sin fecha de corte explícita no se deben inferir vencimientos.");
 const elapsedTenders = catalog.opportunities.filter(item => item.recordType === "tender" && item.validUntil && item.validUntil < catalog.updatedAt);
-assert.equal(elapsedTenders.length, 14);
+assert.equal(elapsedTenders.length, 15);
 assert.equal(elapsedTenders.filter(item => item.opportunityStatus === "unknown").length, 4);
 assert.deepEqual(JSON.parse(JSON.stringify(summary.availability)), {
-  open: 112,
+  open: 111,
   unknown: 64,
-  closed: 11,
+  closed: 12,
   expired: 0
 });
 assert.equal(Object.values(summary.stages).reduce((sum, value) => sum + value, 0) + summary.otherStages, summary.total);
