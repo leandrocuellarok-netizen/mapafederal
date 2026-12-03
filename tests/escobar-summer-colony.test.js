@@ -5,7 +5,14 @@ const catalog = JSON.parse(fs.readFileSync("data/events.json", "utf8"));
 const event = catalog.events.find(item => item.id === "colonia-verano-escobar-2027");
 
 assert.ok(event, "Falta la Colonia de Verano 2027 de Escobar");
-assert.equal(catalog.updatedAt, "2026-11-29");
+assert.match(catalog.updatedAt, /^\d{4}-\d{2}-\d{2}$/, "La fecha de actualización del catálogo debe usar YYYY-MM-DD");
+assert.ok(!Number.isNaN(Date.parse(catalog.updatedAt + "T00:00:00Z")), "La fecha de actualización debe ser válida");
+const latestVerification = catalog.events
+  .map(item => item.verification?.checkedAt)
+  .filter(Boolean)
+  .sort()
+  .at(-1);
+assert.ok(!latestVerification || catalog.updatedAt >= latestVerification, "El catálogo no puede figurar actualizado antes de su verificación más reciente");
 assert.equal(catalog.events.length, 7);
 assert.equal(new Set(catalog.events.map(item => item.id)).size, 7);
 assert.equal(event.name, "Colonia de Verano 2027 — Partido de Escobar");
