@@ -940,6 +940,55 @@ async function loadInvestmentFinder(){
  renderInvestmentFinder();
 }
 let pbaLocalityRequest=0;
+let pbaLocalityController=null;
+function invalidatePbaLocalityRequest(){
+ pbaLocalityRequest++;
+ if(pbaLocalityController){
+  pbaLocalityController.abort();
+  pbaLocalityController=null;
+ }
+}
+async function loadPbaLocalities(municipality){
+ invalidatePbaLocalityRequest();
+ const request=pbaLocalityRequest;
+ const controller=new AbortController();
+ pbaLocalityController=controller;
+ const timeoutId=window.setTimeout(()=>controller.abort(),10000);
+ const select=document.getElementById("investment-locality");
+ select.disabled=true;
+ select.value="all";
+ select.innerHTML='<option value="all">Cargando localidades oficiales…</option>';
+ const params=new URLSearchParams({
+  provincia:"Buenos Aires",
+  gobierno_local:municipality,
+  max:"500",
+  campos:"nombre"
+ });
+ try{
+  const response=await fetch("https://apis.datos.gob.ar/georef/api/v2.0/localidades?"+params.toString(),{cache:"no-store",signal:controller.signal});
+  if(!response.ok)throw new Error("No se pudieron consultar las localidades oficiales.");
+  const data=await response.json();
+  if(request!==pbaLocalityRequest)return;
+  if(!Array.isArray(data.localidades))throw new Error("Respuesta Georef inválida.");
+  const names=[...new Set(data.localidades.map(item=>typeof item?.nombre==="string"?item.nombre.trim():"").filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
+  if(!names.length){
+   select.innerHTML='<option value="all">Sin localidades publicadas por Georef</option>';
+   select.disabled=true;
+   return;
+  }
+  select.innerHTML='<option value="all">Todas las localidades del municipio</option>'+names.map(name=>'<option value="'+escapeHtml(name)+'">'+escapeHtml(name)+'</option>').join("");
+  select.disabled=false;
+ }catch(error){
+  if(request!==pbaLocalityRequest)return;
+  select.innerHTML=controller.signal.aborted
+   ?'<option value="all">Tiempo de espera agotado (Georef)</option>'
+   :'<option value="all">Localidades no disponibles (Georef)</option>';
+  select.disabled=true;
+ }finally{
+  window.clearTimeout(timeoutId);
+  if(pbaLocalityController===controller)pbaLocalityController=null;
+ }
+}
 function buildPbaMunicipalCoverage(territories,opportunities){
  const sections=Array.isArray(territories?.sections)?territories.sections:[];
  const municipalityToSection=new Map();
@@ -1081,6 +1130,7 @@ function filterPbaTerritories(){
   if(municipality!=="all"&&sectionRecord?.municipalities.some(m=>m.name===municipality))document.getElementById("investment-municipality").value=municipality;
  }
  if(section==="all"||municipality==="all"){
+  invalidatePbaLocalityRequest();
   document.getElementById("investment-locality").innerHTML='<option value="all">Primero elegí un municipio</option>';
   document.getElementById("investment-locality").disabled=true;
  }
@@ -1096,6 +1146,7 @@ document.getElementById("investment-section").addEventListener("change",()=>{
 document.getElementById("investment-municipality").addEventListener("change",()=>{
  document.getElementById("investment-locality").value="all";
  if(document.getElementById("investment-municipality").value==="all"){
+  invalidatePbaLocalityRequest();
   document.getElementById("investment-locality").innerHTML='<option value="all">Primero elegí un municipio</option>';
   document.getElementById("investment-locality").disabled=true;
   renderPbaTerritories();
@@ -1106,6 +1157,15 @@ document.getElementById("investment-municipality").addEventListener("change",()=
  renderInvestmentFinder();
 });
 document.getElementById("investment-locality").addEventListener("change",()=>{renderPbaTerritories();renderInvestmentFinder();});
+function resetPbaTerritorySearch(message){
+ document.getElementById("investment-section").value="all";
+ document.getElementById("investment-municipality").value="all";
+ document.getElementById("investment-locality").value="all";
+ document.getElementById("investment-locality").disabled=true;
+ filterPbaTerritories();
+ document.getElementById("pba-territory-list").innerHTML='<div class="investment-empty">'+escapeHtml(message)+'</div>';
+ renderInvestmentFinder();
+}
 document.getElementById("pba-territory-search").addEventListener("input",()=>{
  const query=normalizeText(document.getElementById("pba-territory-search").value);
  if(!query){renderPbaTerritories();return;}
@@ -1115,10 +1175,13 @@ document.getElementById("pba-territory-search").addEventListener("input",()=>{
   document.getElementById("investment-section").value=match.section.name;
   filterPbaTerritories();
   document.getElementById("investment-municipality").value=match.municipality.name;
-  renderPbaTerritories();loadPbaLocalities(match.municipality.name);
+  document.getElementById("investment-locality").value="all";
+  renderPbaTerritories();loadPbaLocalities(match.municipality.name);renderInvestmentFinder();
  }else if(matches.length>1){
-  document.getElementById("pba-territory-list").innerHTML='<div class="investment-empty">'+matches.length+' coincidencias. Precisá la búsqueda o elegí la sección y el municipio en los selectores.</div>';
- }else renderPbaTerritories();
+  resetPbaTerritorySearch(matches.length+" coincidencias. Precisá la búsqueda o elegí una sección electoral.");
+ }else{
+  resetPbaTerritorySearch("No se encontraron coincidencias. Probá con otro municipio, intendente o fuerza.");
+ }
 });
 ["investment-search"].forEach(id=>document.getElementById(id).addEventListener("input",renderInvestmentFinder));
 ["investment-sector","investment-scope","investment-stage","investment-status","investment-verification"].forEach(id=>document.getElementById(id).addEventListener("change",renderInvestmentFinder));
