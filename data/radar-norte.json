@@ -1,42 +1,67 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25",
-  "scope": "Información territorial de los municipios incluidos en Radar Norte. Cada registro debe identificar su jurisdicción y contar con una fuente consultable; se distingue entre anuncios, licitaciones, obras ejecutadas y resultados.",
+  "updatedAt": "2026-12-03",
+  "scope": "Información territorial del AMBA Norte y Oeste. Los partidos se organizan en categorías funcionales que pueden superponerse; Nordelta se registra como unidad territorial diferenciada dentro del municipio de Tigre. Las noticias incluyen jurisdicción, fecha, fuente directa y estado de verificación.",
   "groups": [
     {
       "id": "urban",
-      "name": "Norte urbano consolidado",
+      "name": "Urbano consolidado",
       "jurisdictions": [
         "Vicente López",
         "San Isidro",
-        "San Fernando"
+        "San Fernando",
+        "Morón",
+        "Ituzaingó",
+        "Hurlingham",
+        "Tres de Febrero"
       ]
     },
     {
       "id": "residential",
-      "name": "Norte residencial y turístico",
+      "name": "Residencial y turístico",
       "jurisdictions": [
         "Tigre",
-        "Nordelta"
+        "Nordelta",
+        "Moreno",
+        "Merlo",
+        "Ituzaingó"
       ],
-      "note": "Nordelta se analiza por separado, dentro del municipio de Tigre."
+      "note": "Nordelta se analiza como unidad territorial diferenciada dentro del municipio de Tigre."
     },
     {
       "id": "industrial",
-      "name": "Norte industrial y logístico",
+      "name": "Industrial y logístico",
       "jurisdictions": [
         "Pilar",
-        "Escobar"
+        "Escobar",
+        "Moreno",
+        "General Rodríguez",
+        "La Matanza",
+        "Tres de Febrero"
       ]
     },
     {
       "id": "metro",
-      "name": "Norte metropolitano y comercial",
+      "name": "Metropolitano y comercial",
       "jurisdictions": [
         "General San Martín",
         "Malvinas Argentinas",
         "San Miguel",
-        "José C. Paz"
+        "José C. Paz",
+        "Morón",
+        "Merlo",
+        "La Matanza"
+      ]
+    },
+    {
+      "id": "expansion",
+      "name": "Expansión urbana y territorial",
+      "jurisdictions": [
+        "Moreno",
+        "General Rodríguez",
+        "Marcos Paz",
+        "Merlo",
+        "Pilar"
       ]
     }
   ],
@@ -50,7 +75,7 @@
       "url": "https://www.zonanortediario.com.ar/24/11/2026/mas-de-270-empresas-y-entidades-participaron-de-una-nueva-ronda-de-negocios-en-escobar/",
       "period": "Evento realizado el 24/11/2026. La agenda oficial de PBA confirma fecha y sede; la cobertura local aporta las cifras de participación, que no se localizaron en un comunicado oficial de resultados al corte.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -68,7 +93,8 @@
           "label": "Portal de Rondas de Negocios PBA — ficha del evento Escobar 2026",
           "url": "https://rondadenegocios.mp.gba.gob.ar/"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-boletinoficial-gba-gob-ar-secciones-14526-ver",
@@ -79,7 +105,7 @@
       "url": "https://boletinoficial.gba.gob.ar/secciones/14526/ver",
       "period": "Aviso de cinco días; el ejemplar fechado 24/11/2026 consigna «nov. 20 v. nov. 27». No se verificó el cierre de la operación.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -88,7 +114,8 @@
       "geographyEvidence": [
         "Las Orquideas1643, Belén de Escobar, partido de Escobar, Provincia de Buenos Aires (transcripción literal del aviso; grafía y espaciado no normalizados)"
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-eldiadeescobar-com-ar-maschwitz-marcho-contra-la-instalacion-de-una-planta-de-baterias-de-litio",
@@ -99,7 +126,7 @@
       "url": "https://eldiadeescobar.com.ar/maschwitz-marcho-contra-la-instalacion-de-una-planta-de-baterias-de-litio/",
       "period": "Movilización vecinal realizada el 21/11/2026; cobertura publicada por El Día de Escobar el 22/11 y por Redacción Norte el 24/11. No se informa una decisión administrativa posterior.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -117,7 +144,8 @@
           "label": "Redacción Norte — cobertura complementaria de la movilización (24/11/2026)",
           "url": "https://www.redaccionnorte.com.ar/maschwitz-se-movilizo-contra-la-instalacion-de-la-planta-de-baterias-de-litio-cientos-de-vecinos-exigieron-su-reubicacion/"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-poderlocal-com-ar-2026-11-20-escobar-las-tasas-municipales-de-2027-aumentaran-64-por-encima-de-la-inflacion",
@@ -128,7 +156,7 @@
       "url": "https://poderlocal.com.ar/2026/11/20/escobar-las-tasas-municipales-de-2027-aumentaran-64-por-encima-de-la-inflacion/",
       "period": "Ejercicio fiscal 2027; aprobación en HCD informada el 16/11/2026 y Asamblea prevista para el 27/11/2026.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -146,7 +174,8 @@
           "label": "Municipalidad de Escobar — proyecto de Presupuesto 2027",
           "url": "https://www.escobar.gob.ar/noticias/presupuesto-2027-con-la-supresion-de-otros-52-tributos-ariel-sujarchuk/"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-boletinoficial-gba-gob-ar-secciones-14520-ver",
@@ -157,7 +186,7 @@
       "url": "https://boletinoficial.gba.gob.ar/secciones/14520/ver",
       "period": "Convocatorias publicadas el 19/11/2026; cronogramas de diciembre de 2026.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -166,7 +195,8 @@
       "geographyEvidence": [
         "Municipalidad de Escobar; aperturas en Belén de Escobar y contratación para el Partido de Escobar."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-eldiadeescobar-com-ar-una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis",
@@ -177,7 +207,7 @@
       "url": "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
       "period": "Situación informada el 18/11/2026; recontrastada con publicaciones de El Cronista (23/11) e iProfesional (24/11).",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -195,7 +225,8 @@
           "label": "iProfesional — cobertura del 24/11/2026",
           "url": "https://www.iprofesional.com/actualidad/469574-reconocida-marca-de-alfajores-cerro-cinco-locales-y-una-fabrica"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-www-escobar-gob-ar-noticias-sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e",
@@ -206,7 +237,7 @@
       "url": "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/",
       "period": "Visita institucional y descripción de la planta publicadas el 16/11/2026; el dato de empleo corresponde a lo informado por el Municipio en esa fecha.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -220,7 +251,8 @@
           "label": "LA NACION — inauguración de la planta de Ecosan en Loma Verde, 18/04/2025",
           "url": "https://www.lanacion.com.ar/economia/negocios/ecosan-inaugura-una-nueva-planta-para-triplicar-la-produccion-nid18042025/"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-boletinoficial-gba-gob-ar-secciones-14505-ver",
@@ -231,7 +263,7 @@
       "url": "https://boletinoficial.gba.gob.ar/secciones/14505/ver",
       "period": "Convocatorias publicadas el 12/11/2026; aperturas previstas para 19 y 30/11/2026.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -240,7 +272,8 @@
       "geographyEvidence": [
         "Municipalidad de Escobar; contrataciones con sede en Belén de Escobar e Ingeniero Maschwitz."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-www-escobar-gob-ar-noticias-garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ",
@@ -251,7 +284,7 @@
       "url": "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
       "period": "Traslado proyectado para 2027; sin cronograma exacto publicado.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -260,7 +293,8 @@
       "geographyEvidence": [
         "Garín, Partido de Escobar, Provincia de Buenos Aires"
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-www-lanacion-com-ar-propiedades-la-zona-que-promete-un-boom-se-construyen-cuatro-paseos-comerciales-a-cielo-abierto-que-cambiaran-la-nid26102026",
@@ -271,7 +305,7 @@
       "url": "https://www.lanacion.com.ar/propiedades/la-zona-que-promete-un-boom-se-construyen-cuatro-paseos-comerciales-a-cielo-abierto-que-cambiaran-la-nid26102026/",
       "period": "Publicación del 29/10/2026; El Cronista actualizó información de QUO y Paseo del Haras el 13/11/2026. Los estados operativos posteriores no fueron verificados.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -285,7 +319,8 @@
           "label": "El Cronista — QUO y Paseo del Haras, 13/11/2026",
           "url": "https://www.cronista.com/negocios/llegan-dos-nuevos-shoppings-a-una-de-las-zonas-estrella-del-gba-y-ponen-la-mira-en-la-costa-atlantica/"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-www-escobar-gob-ar-noticias-mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola",
@@ -296,7 +331,7 @@
       "url": "https://www.escobar.gob.ar/noticias/mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola/",
       "period": "Inauguración 28/10/2026; expansión prevista hasta 2028.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -305,7 +340,8 @@
       "geographyEvidence": [
         "La fuente municipal ubica el centro de almacenamiento en el Partido de Escobar, Provincia de Buenos Aires."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-www-escobar-gob-ar-noticias-en-el-dia-de-la-industria-se-anunciaron-nuevas-inversiones-en-escobar",
@@ -316,7 +352,7 @@
       "url": "https://www.escobar.gob.ar/noticias/en-el-dia-de-la-industria-se-anunciaron-nuevas-inversiones-en-escobar/",
       "period": "Anuncios del 03/09/2026; estados de ejecución posteriores no consignados en esta fuente.",
       "jurisdiction": "Escobar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-24",
@@ -325,7 +361,8 @@
       "geographyEvidence": [
         "Proyectos empresariales anunciados para el Partido de Escobar; Biogénesis Bagó menciona expresamente su establecimiento de Garín."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-san-fernando-2026-11-20-renovacion-escuelas",
@@ -336,7 +373,7 @@
       "url": "https://www.redaccionnorte.com.ar/san-fernando-preve-invertir-3-870-millones-en-la-renovacion-de-cuatro-establecimientos-educativos/",
       "period": "Licitaciones publicadas el 19/11/2026; apertura prevista para el 14/12/2026.",
       "jurisdiction": "San Fernando",
-      "category": "Norte urbano consolidado",
+      "category": "Urbano consolidado",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -345,7 +382,8 @@
       "geographyEvidence": [
         "Cuatro establecimientos educativos del partido de San Fernando, Provincia de Buenos Aires."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-tigre-2026-11-25-tigre-tiene-talento",
@@ -356,7 +394,7 @@
       "url": "https://www.infoban.com.ar/25/11/2026/se-celebro-la-final-del-certamen-municipal-tigre-tiene-talento-una-propuesta-para-mostrar-las-destrezas-artisticas/",
       "period": "Evento realizado y cobertura publicada el 25/11/2026.",
       "jurisdiction": "Tigre",
-      "category": "Norte residencial y turístico",
+      "category": "Residencial y turístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -370,7 +408,8 @@
           "label": "Municipio de Tigre — archivo de novedades",
           "url": "https://www.tigre.gob.ar/novedades"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-san-miguel-2026-11-06-hospital-larcade-guardias",
@@ -381,7 +420,7 @@
       "url": "https://municipiosar.com/buenos-aires/san-miguel/mejoras-en-el-hospital-larcade-de-san-miguel-nuevo-edificio-de-guardias",
       "period": "Avance de obra informado el 06/11/2026.",
       "jurisdiction": "San Miguel",
-      "category": "Norte metropolitano y comercial",
+      "category": "Metropolitano y comercial",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -395,7 +434,8 @@
           "label": "Municipalidad de San Miguel — prensa",
           "url": "https://www.msm.gov.ar/prensa/"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-san-isidro-2026-11-05-incentivos-inversion",
@@ -406,7 +446,7 @@
       "url": "https://www.infoban.com.ar/05/11/2026/san-isidro-aprobo-un-regimen-de-incentivos-a-la-inversion-y-regulo-los-vehiculos-gastronomicos/",
       "period": "Ordenanzas aprobadas en la 17.ª Sesión Ordinaria de 2026.",
       "jurisdiction": "San Isidro",
-      "category": "Norte urbano consolidado",
+      "category": "Urbano consolidado",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -415,7 +455,8 @@
       "geographyEvidence": [
         "Partido de San Isidro, Provincia de Buenos Aires; área delimitada para el desarrollo tecnológico e industrial según la cobertura."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-jose-c-paz-2026-11-24-centro-ninez",
@@ -426,7 +467,7 @@
       "url": "https://noticiasgba.com.ar/jose-c-paz-abrio-un-cuarto-centro-para-la-primera-infancia-el-primero-con-doble-jornada/",
       "period": "Inauguración informada el 23/11/2026; nota publicada el 24/11/2026.",
       "jurisdiction": "José C. Paz",
-      "category": "Norte metropolitano y comercial",
+      "category": "Metropolitano y comercial",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -435,7 +476,8 @@
       "geographyEvidence": [
         "Barrio Rincón de Tortuguitas, partido de José C. Paz, Provincia de Buenos Aires."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-malvinas-argentinas-2026-11-22-desafio-urbano",
@@ -446,7 +488,7 @@
       "url": "https://noticiasgba.com.ar/malvinas-argentinas-hizo-el-primer-desafio-urbano-con-mas-de-300-inscriptos-y-cupos-agotados/",
       "period": "Actividad realizada en noviembre de 2026; cobertura publicada el 22/11/2026.",
       "jurisdiction": "Malvinas Argentinas",
-      "category": "Norte metropolitano y comercial",
+      "category": "Metropolitano y comercial",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -455,7 +497,8 @@
       "geographyEvidence": [
         "Entorno del Palacio Municipal, Los Polvorines, partido de Malvinas Argentinas, Provincia de Buenos Aires."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-general-san-martin-2026-11-19-licitacion-desagues",
@@ -466,7 +509,7 @@
       "url": "https://www.minfra.gba.gob.ar/licitacionesV2/bidding/show/1208/",
       "period": "Licitación 61/2026; apertura prevista para el 22/12/2026 a las 14:00.",
       "jurisdiction": "General San Martín",
-      "category": "Norte metropolitano y comercial",
+      "category": "Metropolitano y comercial",
       "verification": {
         "status": "verified",
         "checkedAt": "2026-11-25",
@@ -480,7 +523,8 @@
           "label": "Boletín Oficial de la Provincia de Buenos Aires — publicación de la licitación",
           "url": "https://boletinoficial.gba.gob.ar/secciones/14528/descargar"
         }
-      ]
+      ],
+      "region": "Norte"
     },
     {
       "id": "news-pilar-2026-11-18-licitacion-viandas",
@@ -491,7 +535,7 @@
       "url": "https://www.redaccionnorte.com.ar/pilar-preve-destinar-mas-de-21-418-millones-a-la-compra-de-viandas-para-hospitales-y-dependencias-municipales-durante-2027/",
       "period": "Licitación Pública 55/2026; apertura prevista para el 21/12/2026.",
       "jurisdiction": "Pilar",
-      "category": "Norte industrial y logístico",
+      "category": "Industrial y logístico",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -500,7 +544,8 @@
       "geographyEvidence": [
         "Hospitales, centros de rehabilitación y dependencias municipales del partido de Pilar, Provincia de Buenos Aires."
       ],
-      "relatedSources": []
+      "relatedSources": [],
+      "region": "Norte"
     },
     {
       "id": "news-vicente-lopez-2026-11-19-camaras-patrullas",
@@ -511,7 +556,7 @@
       "url": "https://www.pagina12.com.ar/2026/11/19/vicente-lopez-instalo-nuevas-camaras-en-todas-sus-patrullas-para-monitorear-en-tiempo-real-los-operativos-de-seguridad/",
       "period": "Sistema presentado el 19/11/2026.",
       "jurisdiction": "Vicente López",
-      "category": "Norte urbano consolidado",
+      "category": "Urbano consolidado",
       "verification": {
         "status": "editorial_reviewed",
         "checkedAt": "2026-11-25",
@@ -525,7 +570,218 @@
           "label": "Noticias Argentinas — cobertura del sistema",
           "url": "https://noticiasargentinas.com/politica/vicente-lopez-instalo-80-camaras-en-sus-patrullas-para-monitorear-operativos-en-vivo_a6affa39509bc92d20f3d7024?output=amp"
         }
-      ]
+      ],
+      "region": "Norte"
+    },
+    {
+      "id": "oeste-moreno-obras-educativas-2026-12-01",
+      "title": "Moreno: continúan obras de ampliación y reparación en escuelas y jardines",
+      "date": "2026-12-01",
+      "summary": "La cobertura describe nuevas aulas, ampliaciones y reparaciones en establecimientos de Cuartel V, Paso del Rey y otros barrios. La nota menciona, entre otros trabajos, la Secundaria 73 y la Secundaria 85.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/moreno-siguen-las-obras-en-escuelas-y-jardines-del-distrito",
+      "period": "Obras informadas el 01/12/2026; alcance y avance físico pendientes de contraste documental.",
+      "jurisdiction": "Moreno",
+      "category": "Expansión urbana y territorial",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Cuartel V y Paso del Rey, partido de Moreno, Provincia de Buenos Aires"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-moreno-unm-avia-innova-campo-2026-11-30",
+      "title": "Moreno: la UNM obtiene el segundo puesto en Innova Campo con un desarrollo de IA para producción avícola",
+      "date": "2026-11-30",
+      "summary": "El proyecto UNM-AvIA combina análisis de sonidos y mediciones ambientales para buscar señales tempranas de enfermedades o estrés en aves. El reconocimiento corresponde a Innova Campo 2026.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/moreno-la-unm-logra-el-segundo-puesto-en-innova-campo",
+      "period": "Resultado del certamen informado el 30/11/2026; desempeño del prototipo no auditado independientemente.",
+      "jurisdiction": "Moreno",
+      "category": "Industrial y logístico",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Universidad Nacional de Moreno, partido de Moreno, Provincia de Buenos Aires"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-moreno-licitacion-transporte-2026-11-30",
+      "title": "Moreno: tres empresas presentaron ofertas para operar servicios de colectivos comunales",
+      "date": "2026-11-30",
+      "summary": "La Perlita, Azul SATA y Metropol presentaron propuestas para tres zonas del distrito. La evaluación y aprobación institucional todavía deben completarse; no equivale a una adjudicación.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/moreno-tres-empresas-ofertan-por-el-servicio-de-colectivos",
+      "period": "Ofertas abiertas el 27/11/2026; adjudicación pendiente según la nota.",
+      "jurisdiction": "Moreno",
+      "category": "Metropolitano y comercial",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Partido de Moreno, Provincia de Buenos Aires; zonas 2, 3 y 4 del esquema comunal"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-merlo-ruta-40-2026-12-01",
+      "title": "Merlo: avanza la ampliación del segundo tramo de la Ruta Provincial 40",
+      "date": "2026-12-01",
+      "summary": "La intervención comprende 14,5 kilómetros entre Merlo y Marcos Paz. La cobertura describe trabajos de suelo y pavimento para una nueva calzada y menciona tareas sobre la Ruta 1003.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/merlo-avanza-la-ampliacion-del-segundo-tramo-de-la-ruta-40",
+      "period": "Avance de obra informado el 01/12/2026; porcentajes de ejecución no informados en el resumen consultado.",
+      "jurisdiction": "Merlo",
+      "category": "Expansión urbana y territorial",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Ruta Provincial 40, entre avenida del Bicentenario (Merlo) y calle San Juan (Marcos Paz)"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-ituzaingo-mercado-fijo-ofertas-2026-12-01",
+      "title": "Ituzaingó: el Mercado Bonaerense Fijo actualiza su lista semanal de ofertas",
+      "date": "2026-12-01",
+      "summary": "La sede de Caaguazú 2283 reúne propuestas de carnes, almacén, lácteos, verduras y panificados. La publicación detalla precios y cantidades promocionales para la semana.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/el-mercado-fijo-de-ituzaingo-renueva-sus-ofertas-de-la-semana",
+      "period": "Lista semanal publicada el 01/12/2026; precios sujetos a vigencia y disponibilidad.",
+      "jurisdiction": "Ituzaingó",
+      "category": "Metropolitano y comercial",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Caaguazú 2283, Ituzaingó Sur, partido de Ituzaingó"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-ituzaingo-linea-504-cambio-operador-2026-12-01",
+      "title": "Ituzaingó: la Línea 216 anunció que dejará de operar los ramales de la línea comunal 504",
+      "date": "2026-12-01",
+      "summary": "La empresa informó su salida de los ramales Norte y Sur desde el 1 de diciembre. La cobertura señala que el esquema de reemplazo de recorridos seguía pendiente al momento de publicación.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/ituzaingo-la-216-anuncia-su-salida-de-la-linea-504",
+      "period": "Cambio de operador informado para el 01/12/2026; continuidad y prestador sustituto pendientes de confirmación.",
+      "jurisdiction": "Ituzaingó",
+      "category": "Urbano consolidado",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Partido de Ituzaingó; ramales Norte y Sur de la línea comunal 504"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-hurlingham-conexion-gorriti-valencia-2026-11-30",
+      "title": "Hurlingham: avanza la conexión vial entre Gorriti y Valencia en William Morris",
+      "date": "2026-11-30",
+      "summary": "La obra busca conectar el Camino del Buen Ayre con la avenida Gobernador Vergara. La nota describe unos 950 metros de traza, nueva calzada de hormigón y paradas de colectivos previstas.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/hurlingham-avanza-la-conexion-entre-gorriti-y-valencia",
+      "period": "Obra en ejecución informada el 30/11/2026; plazo y porcentaje de avance no consignados.",
+      "jurisdiction": "Hurlingham",
+      "category": "Urbano consolidado",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "William C. Morris, entre calles Juana Manuela Gorriti y Valencia, partido de Hurlingham"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-moron-fabrica-new-bag-pymes-2026-11-30",
+      "title": "Morón: autoridades recorrieron la fábrica New Bag y analizaron la situación de las PyMEs",
+      "date": "2026-11-30",
+      "summary": "La visita reunió a autoridades municipales y provinciales con representantes de la empresa. La agenda abordó empleo, costos y dificultades operativas de las pequeñas y medianas industrias.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/moron-ghi-y-espinoza-recorren-la-fabrica-new-bag",
+      "period": "Visita institucional informada el 30/11/2026; no se publican indicadores de producción o empleo.",
+      "jurisdiction": "Morón",
+      "category": "Industrial y logístico",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Planta de New Bag, partido de Morón, Provincia de Buenos Aires"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-moron-exencion-tasas-comercios-25-mayo-2026-11-30",
+      "title": "Morón: el Concejo aprobó una exención de tasas para comercios afectados por obras en 25 de Mayo",
+      "date": "2026-11-30",
+      "summary": "La aprobación legislativa contempla comercios de la calle 25 de Mayo y sectores cercanos. La aplicación concreta queda sujeta al texto definitivo y a su instrumentación.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/moron-aprueba-eximir-tasas-por-las-obras-de-25-de-mayo",
+      "period": "Aprobación en el Concejo informada el 30/11/2026; alcance normativo definitivo pendiente de revisión.",
+      "jurisdiction": "Morón",
+      "category": "Metropolitano y comercial",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Corredor de la calle 25 de Mayo y calles cercanas, centro de Morón"
+      ],
+      "relatedSources": []
+    },
+    {
+      "id": "oeste-hurlingham-unahur-augm-2026-11-30",
+      "title": "Hurlingham: la UNAHUR recibió a autoridades universitarias de siete países",
+      "date": "2026-11-30",
+      "summary": "La Universidad Nacional de Hurlingham fue sede de una reunión de la Asociación de Universidades Grupo Montevideo. La cobertura anticipó alrededor de 50 autoridades de instituciones de América del Sur.",
+      "source": "La Realidad Oeste",
+      "url": "https://larealidadoeste.com/nota/hurlingham-la-unahur-recibe-a-autoridades-de-siete-paises",
+      "period": "Encuentro previsto para el 30/11 y 01/12/2026; asistencia final pendiente de confirmación.",
+      "jurisdiction": "Hurlingham",
+      "category": "Urbano consolidado",
+      "region": "Oeste",
+      "verification": {
+        "status": "pending_verification",
+        "checkedAt": "2026-12-03",
+        "scope": "Registro incorporado a partir de la nota enlazada de La Realidad Oeste. Se revisó el contenido editorial y su atribución territorial; queda pendiente el contraste con la fuente primaria municipal, provincial o institucional. No se interpreta como resultado definitivo ni como inversión comprometida."
+      },
+      "geographyEvidence": [
+        "Universidad Nacional de Hurlingham (UNAHUR), partido de Hurlingham"
+      ],
+      "relatedSources": []
     }
   ]
 }
