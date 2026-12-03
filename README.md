@@ -1,4 +1,4 @@
-# Mapa Federal
+# Argentina Potencia
 
 **Inteligencia territorial para empresarios y ejecutivos.**
 
@@ -231,7 +231,7 @@ Fuentes primarias: [Municipalidad de Escobar — Escobar, tierra de inversiones]
 
 ## Arquitectura
 
-- `index.html`: presentación general de Mapa Federal y acceso a herramientas independientes.
+- `index.html`: presentación general de Argentina Potencia y acceso a herramientas independientes.
 - `foco-escobar/index.html`: observatorio territorial independiente del Partido de Escobar.
 - `assets/foco-escobar.js`: renderizado de los datos territoriales, económicos, de servicios, transparencia y movilidad de Escobar.
 - `data/strategic-nodes.json`: catálogo geográfico.

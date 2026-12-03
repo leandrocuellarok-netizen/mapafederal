@@ -1,10 +1,10 @@
-# VILANOVA AI SOLUTIONS × MAPA FEDERAL
+# VILANOVA AI SOLUTIONS × ARGENTINA POTENCIA
 ## Enterprise intelligence architecture — internal master specification
 Version 1.0 | 2026-11-24
 Status: architecture blueprint; not a claim that every capability is operational.
 
 ## Strategic purpose
-Mapa Federal is the public territorial, economic and market intelligence platform. Vilanova AI Solutions is its enterprise-facing service layer for market intelligence, personalized business intelligence, strategic marketing and predictive business intelligence. The objective is to turn public, licensed and client-authorized information into traceable knowledge, decision support and commercial recommendations.
+Argentina Potencia is the public territorial, economic and market intelligence platform. Vilanova AI Solutions is its enterprise-facing service layer for market intelligence, personalized business intelligence, strategic marketing and predictive business intelligence. The objective is to turn public, licensed and client-authorized information into traceable knowledge, decision support and commercial recommendations.
 Working global product concept: Global Business Intelligence Engine (GBIE).
 Positioning: “Know the market. Understand the competition. Anticipate the future.”
 Spanish default, English-ready. Industry-agnostic, modular, multi-country and multi-sector.
@@ -55,7 +55,7 @@ Validation: temporal train/validation/test split, rolling-origin backtesting, na
 Weak evidence means “insufficient data” or qualitative scenarios, not fabricated probabilities. Separate observation, interpretation, inference and forecast.
 
 ## Public product roles
-### Mapa Federal home
+### Argentina Potencia home
 Public territorial/economic discovery: map, provincial profiles, public information, source-attributed catalogues and compact access to specialized tools. Explain enterprise services without exposing client data or sensitive IP.
 ### Radar IA
 Public: attributed business, economic, regulatory and technology signals; sector themes, timelines, publication/retrieval dates; distinguish news, structured data, interpretation and forecasts.
@@ -72,7 +72,7 @@ Personalized BI: onboarding, dedicated client profile, monitoring priorities, fr
 Predictive BI: premium analytical project/subscription with defined targets, horizon, validation and decision brief.
 All products share core infrastructure but have distinct client journeys and deliverables.
 Custom reports and ad-hoc analysis are not enabled as unrestricted generation in public UI. Available as commissioned service after scope, source, method and review. No public “generate anything” prompt interface.
-Vilanova AI Solutions is the commercial service identity; Mapa Federal remains the public platform.
+Vilanova AI Solutions is the commercial service identity; Argentina Potencia remains the public platform.
 
 ## Privacy, security, legal and ethical rules
 Use public, licensed or client-authorized sources. Respect privacy law, data protection, copyright, terms, rate limits and access controls. No private-account scraping or bypasses. No sensitive personal data or discriminatory targeting.

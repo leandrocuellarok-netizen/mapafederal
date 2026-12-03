@@ -14,7 +14,7 @@ El archivo recibido contiene el repositorio `google-gemini/gemini-skills`, distr
 - `gemini-live-api-dev`: experiencias bidireccionales de audio/video en tiempo real.
 - `gemini-omni-flash-api`: generación y edición audiovisual.
 
-Para el primer asistente de Mapa Federal solo es relevante `gemini-api-dev`. Las otras skills añaden complejidad sin resolver la necesidad inicial.
+Para el primer asistente de Argentina Potencia solo es relevante `gemini-api-dev`. Las otras skills añaden complejidad sin resolver la necesidad inicial.
 
 ## Advertencia de compatibilidad
 
@@ -53,7 +53,7 @@ La cuota gratuita de Gemini depende del modelo, región, disponibilidad y límit
 
 ## Identificadores estables para noticias
 
-Cada registro de `data/news.json` debe incluir un `id` interno y determinista: `news-` seguido del host, la ruta y la consulta de la URL canónica de la fuente, normalizados a minúsculas y separados por guiones. La canonicalización elimina fragmentos y puertos HTTPS predeterminados. El identificador no es un ID asignado por el medio: sirve para enlazar fragmentos y validar citas dentro de Mapa Federal. Si cambia la URL de origen, debe recalcularse el ID y actualizarse cualquier referencia dependiente. CI comprueba que el ID coincida con la URL y que no haya duplicados.
+Cada registro de `data/news.json` debe incluir un `id` interno y determinista: `news-` seguido del host, la ruta y la consulta de la URL canónica de la fuente, normalizados a minúsculas y separados por guiones. La canonicalización elimina fragmentos y puertos HTTPS predeterminados. El identificador no es un ID asignado por el medio: sirve para enlazar fragmentos y validar citas dentro de Argentina Potencia. Si cambia la URL de origen, debe recalcularse el ID y actualizarse cualquier referencia dependiente. CI comprueba que el ID coincida con la URL y que no haya duplicados.
 
 ## Flujo de respuesta
 
@@ -82,7 +82,7 @@ No completar campos faltantes por inferencia. No confundir fecha de publicación
 
 ## Privacidad y retención
 
-La guía de Gemini indica que las interacciones pueden almacenarse por defecto. Revisar los parámetros de almacenamiento y retención del endpoint elegido y las condiciones del nivel gratuito. Para consultas de Mapa Federal, evitar enviar datos personales; configurar almacenamiento mínimo cuando la API y el flujo lo permitan.
+La guía de Gemini indica que las interacciones pueden almacenarse por defecto. Revisar los parámetros de almacenamiento y retención del endpoint elegido y las condiciones del nivel gratuito. Para consultas de Argentina Potencia, evitar enviar datos personales; configurar almacenamiento mínimo cuando la API y el flujo lo permitan.
 
 ## Criterios de aceptación para habilitar el piloto
 
