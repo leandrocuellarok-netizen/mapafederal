@@ -83,7 +83,7 @@ for (const fragment of [
   "11", "Cerradas", "0", "Vencidas", "19", "Plazos de licitación transcurridos", "6", "sin estado posterior confirmado"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
 assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-03");
-assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-01");
+assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-03");
 assert.equal(nodes.get("investment-executive-grid").attributes["aria-busy"], "false");
 assert.ok(page.includes("IDs únicos del catálogo; no representan montos invertidos ni contratos disponibles."));
 
