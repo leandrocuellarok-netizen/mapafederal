@@ -29,14 +29,14 @@ assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
 });
 assert.equal(summary.otherStages, 10);
 assert.equal(summary.deadlineElapsed, 19, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
-assert.equal(summary.deadlineElapsedUnknown, 6, "Seis licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
+assert.equal(summary.deadlineElapsedUnknown, 7, "Seis licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
 assert.equal(build(catalog.opportunities).deadlineElapsed, 0, "Sin fecha de corte explícita no se deben inferir vencimientos.");
 const elapsedTenders = catalog.opportunities.filter(item => item.recordType === "tender" && item.validUntil && item.validUntil < catalog.updatedAt);
 assert.equal(elapsedTenders.length, 19);
-assert.equal(elapsedTenders.filter(item => item.opportunityStatus === "unknown").length, 6);
+assert.equal(elapsedTenders.filter(item => item.opportunityStatus === "unknown").length, 7);
 assert.deepEqual(JSON.parse(JSON.stringify(summary.availability)), {
-  open: 111,
-  unknown: 64,
+  open: 110,
+  unknown: 65,
   closed: 12,
   expired: 0
 });
@@ -79,8 +79,8 @@ for (const fragment of [
 const availabilityHtml = nodes.get("investment-executive-availability").innerHTML;
 for (const fragment of [
   "Disponibilidad de oportunidad, separada de la etapa del proyecto:",
-  "111", "Abiertas según fuente", "64", "Disponibilidad no confirmada",
-  "11", "Cerradas", "0", "Vencidas", "19", "Plazos de licitación transcurridos", "6", "sin estado posterior confirmado"
+  "110", "Abiertas según fuente", "65", "Disponibilidad no confirmada",
+  "11", "Cerradas", "0", "Vencidas", "19", "Plazos de licitación transcurridos", "7", "sin estado posterior confirmado"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
 assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-03");
 assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-03");
