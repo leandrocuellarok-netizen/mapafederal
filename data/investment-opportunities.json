@@ -5452,15 +5452,15 @@
       "sector": "Infraestructura hídrica / agua potable / cañerías y accesorios",
       "jurisdiction": "Municipalidad de Laguna Paiva, Provincia de Santa Fe",
       "location": "Laguna Paiva, Departamento La Capital, Provincia de Santa Fe, Argentina — tramo entre el predio de bombeo y la cisterna de reserva.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "unknown",
       "amount": null,
       "period": "Pliego gratuito en la web municipal, sección Trámites / Licitaciones y Concursos. Presentación de ofertas hasta el 01/12/2026 a las 10:00; apertura el 01/12/2026 a las 11:00 en Av. San Martín 1173, Laguna Paiva. El aviso no publica presupuesto.",
       "description": "Licitación Pública 2/2026 para adquirir caños y accesorios destinados al recambio de la cañería de agua potable que conecta el predio de bombeo con la cisterna de reserva de Laguna Paiva. Las especificaciones técnicas completas se encuentran en el pliego municipal, disponible gratuitamente según el aviso.",
       "territorialRelevance": "Oportunidad municipal para proveedores de cañerías, accesorios y suministros de infraestructura de agua potable. Se localiza en Laguna Paiva, Provincia de Santa Fe; no corresponde al Partido de Escobar.",
       "verification": {
-        "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Se abrió el aviso individual del Boletín Oficial publicado el 25/11/2026. Se verificaron objeto, jurisdicción municipal, pliego gratuito, domicilio de presentación, vencimiento de ofertas 01/12/2026 10:00 y apertura 11:00. No se publica presupuesto; no se infieren cantidades ni monto de inversión."
+        "status": "outdated",
+        "checkedAt": "2026-12-03",
+        "scope": "Se abrió el aviso individual del Boletín Oficial publicado el 25/11/2026. Se verificaron objeto, jurisdicción municipal, pliego gratuito, domicilio de presentación, vencimiento de ofertas 01/12/2026 10:00 y apertura 11:00. No se publica presupuesto; no se infieren cantidades ni monto de inversión. El plazo de presentación y apertura informado (01/12/2026) ya transcurrió. Se cambia la disponibilidad a no confirmada; no se verificó acta de apertura, adjudicación, ofertas recibidas ni resultado del procedimiento."
       },
       "relatedSources": []
     },
