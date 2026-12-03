@@ -2851,15 +2851,15 @@
       "sector": "Alimentos / abastecimiento / distribución de frescos",
       "jurisdiction": null,
       "location": "Comando Brigada Mecanizada X; puntos de entrega no individualizados en el aviso.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego desde el 24/11; consultas hasta el 26/11/2026 a las 09:00; ofertas y apertura el 02/12/2026 a las 07:30 por COMPR.AR.",
       "description": "Adquisición de productos frescos para febrero, marzo, abril y mayo de 2027, Licitación Pública 0812/2026, UOC 84/40, expediente EX-2026-104824723-APN-CBMX#EA. Sin presupuesto publicado.",
       "territorialRelevance": "Oportunidad para proveedores de alimentos frescos y logística de abastecimiento; confirmar composición de productos y destinos en el pliego.",
       "verification": {
-        "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Aviso oficial consultado en Boletín Oficial de la República Argentina — Tercera Sección, edición 36.039, publicado el 25/11/2026. Se verificaron organismo, objeto, fechas de consultas, presentación y apertura indicadas. No se revisó el pliego técnico completo; no se infieren presupuesto, elegibilidad de un proveedor, adjudicación ni ejecución cuando el aviso no los publica."
+        "status": "outdated",
+        "checkedAt": "2026-12-03",
+        "scope": "Aviso oficial consultado en Boletín Oficial de la República Argentina — Tercera Sección, edición 36.039, publicado el 25/11/2026. Se verificaron organismo, objeto, fechas de consultas, presentación y apertura indicadas. No se revisó el pliego técnico completo; no se infieren presupuesto, elegibilidad de un proveedor, adjudicación ni ejecución cuando el aviso no los publica. La fecha de presentación y apertura indicada en el aviso (02/12/2026) ya transcurrió. Se marca como cerrada por vencimiento del cronograma; no se verificaron acta de apertura, adjudicación, ofertas recibidas ni resultado del procedimiento."
       },
       "relatedSources": []
     },
