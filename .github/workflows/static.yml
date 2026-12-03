@@ -258,7 +258,7 @@ jobs:
           assert html.count("./assets/MAPA-FEDERAL-PNG.png") >= 2, "El logo PNG debe aparecer en navegación y portada"
           assert nodes_html.count("../assets/mapa-federal.svg") >= 2, "La sección Invertí en Argentina debe conservar su logo SVG"
           for page in (html, nodes_html):
-              assert "Silueta de Argentina en verde y ocre" in page
+              assert "Silueta de Argentina en carmesí y ocre" in page
               assert "aspect-ratio:auto" in page, "El logo vertical no debe forzarse a formato cuadrado"
           print("Logo PNG de portada validado; logo SVG de Invertí en Argentina conservado.")
           PY
