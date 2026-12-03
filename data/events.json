@@ -42,12 +42,12 @@
       "sourceName": "Ministerio de Economía — Argentina.gob.ar",
       "sourceUrl": "https://www.argentina.gob.ar/noticias/ya-esta-abierta-la-inscripcion-para-la-segunda-ronda-de-negocios-rigi-con-foco-en",
       "sourcePublishedAt": "2026-11-11",
-      "period": "Inscripción a reuniones B2B: 06–16/11/2026 (cerrada). Inscripción para asistir a otras actividades: hasta el 30/11/2026 inclusive.",
-      "status": "confirmed",
+      "period": "Evento programado para el 02/12/2026. La inscripción a reuniones B2B cerró el 16/11/2026 y la asistencia a otras actividades se anunció hasta el 30/11/2026. La fecha programada ya transcurrió; este estado no acredita asistencia, realización efectiva, reuniones ni resultados comerciales.",
+      "status": "completed",
       "verification": {
         "status": "verified",
         "checkedAt": "2026-11-24",
-        "scope": "La fuente oficial confirma fecha 02/12/2026, alcance sectorial, lugar aún a designar y plazos diferenciados. No se confirma disponibilidad de cupos B2B después del 16/11."
+        "scope": "La fuente oficial confirma fecha 02/12/2026, alcance sectorial, lugar aún a designar y plazos diferenciados. No se confirma disponibilidad de cupos B2B después del 16/11. La fecha programada del 02/12/2026 ya transcurrió al 03/12/2026; el estado completed indica únicamente el cierre del período previsto y no acredita la realización efectiva ni resultados."
       }
     },
     {
