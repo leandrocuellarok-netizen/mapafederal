@@ -1,4 +1,4 @@
-# SEO y GEO — Mapa Federal
+# SEO y GEO — Argentina Potencia
 
 Fecha de implementación: 2026-11-22.
 
