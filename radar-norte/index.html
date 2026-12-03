@@ -64,7 +64,7 @@ function render(){
   const place=(item.geographyEvidence||[]).join(" · ")||item.jurisdiction;
   const source=item.url&&/^https:\/\//i.test(item.url)?'<a class="source" href="'+escapeHtml(item.url)+'" target="_blank" rel="noopener noreferrer">Consultar fuente original ↗</a>':"";
   const verification=item.verification?.status==="verified"?"Fuente verificada":item.verification?.status==="editorial_reviewed"?"Revisión editorial":"Verificación pendiente";
-  return '<article class="news-card"><div class="news-meta"><span class="region-tag">'+escapeHtml(item.category)+'</span><time datetime="'+escapeHtml(item.date)+'">'+escapeHtml(date)+'</time></div><h3>'+escapeHtml(item.title)+'</h3><p>'+escapeHtml(item.summary)+'</p><p class="place">'+escapeHtml(item.jurisdiction)+" · "+escapeHtml(place)+'</p><div class="provenance">'+escapeHtml(item.source)+" · "+escapeHtml(verification)+'</div>'+source+'</article>';
+  return '<article class="news-card"><div class="news-meta"><span class="region-tag">'+escapeHtml((item.region?item.region+' · ':'')+item.category)+'</span><time datetime="'+escapeHtml(item.date)+'">'+escapeHtml(date)+'</time></div><h3>'+escapeHtml(item.title)+'</h3><p>'+escapeHtml(item.summary)+'</p><p class="place">'+escapeHtml(item.jurisdiction)+" · "+escapeHtml(place)+'</p><div class="provenance">'+escapeHtml(item.source)+" · "+escapeHtml(verification)+'</div>'+source+'</article>';
  }).join(""):'<div class="empty">No hay registros para esta categoría o búsqueda. Probá con otra localidad o clasificación.</div>';
 }
 async function load(){
