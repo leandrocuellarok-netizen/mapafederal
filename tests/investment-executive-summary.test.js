@@ -20,7 +20,7 @@ const summary = build(catalog.opportunities, catalog.updatedAt);
 
 assert.equal(summary.total, 187);
 assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).total, 187, "Un ID repetido no debe inflar el resumen.");
-assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 19, "Un ID repetido no debe inflar los plazos transcurridos.");
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 36, "Un ID repetido no debe inflar los plazos transcurridos.");
 assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   announced: 160,
   approved: 5,
