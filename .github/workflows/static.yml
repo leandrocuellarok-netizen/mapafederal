@@ -1991,7 +1991,7 @@ jobs:
           assert urls == expected_urls
           assert '<svg' in logo and '</svg>' in logo, "El recurso SVG existente debe conservar una estructura válida"
           radar = Path("radar-norte/index.html").read_text(encoding="utf-8")
-          assert '<title>Radar Norte/Oeste | Argentina Potencia</title>' in radar
+          assert '<title>Radar Norte/Oeste | POTENCIA · María Eugenia Talerico</title>' in radar
           assert 'rel="canonical" href="https://leandrocuellarok-netizen.github.io/mapafederal/radar-norte/"' in radar
           assert 'data/radar-norte.json' in radar
           legacy = Path("radar-ia/index.html").read_text(encoding="utf-8")
