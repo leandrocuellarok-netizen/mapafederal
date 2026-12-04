@@ -1998,9 +1998,9 @@ jobs:
           assert "../radar-norte/" in legacy
           foco = Path("foco-escobar/index.html").read_text(encoding="utf-8")
           assert '<title>Foco Escobar | POTENCIA · María Eugenia Talerico</title>' in foco
-assert '<meta property="og:title" content="Foco Escobar | POTENCIA · María Eugenia Talerico">' in foco
-assert "POTENCIA · Espacio político impulsado por María Eugenia Talerico" in foco
-assert "herramienta de información territorial independiente" in foco
+          assert '<meta property="og:title" content="Foco Escobar | POTENCIA · María Eugenia Talerico">' in foco
+          assert "POTENCIA · Espacio político impulsado por María Eugenia Talerico" in foco
+          assert "herramienta de información territorial independiente" in foco
           assert 'rel="canonical" href="https://leandrocuellarok-netizen.github.io/mapafederal/foco-escobar/"' in foco
           assert 'property="og:title"' in foco
           print("SEO/GEO: metadatos, Schema.org, robots y sitemap de cinco páginas, incluido Foco Escobar, validados.")
