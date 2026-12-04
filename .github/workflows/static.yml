@@ -259,7 +259,7 @@ jobs:
           nav = html.split('<header', 1)[1].split('</header>', 1)[0]
           assert '<a class="brand"' in nav and '<span>POTENCIA' in nav, "La navegación debe identificar POTENCIA mediante texto"
           assert 'class="brandmark"' not in nav and 'MAPA-FEDERAL-PNG.png' not in nav, "La identidad de navegación debe ser tipográfica, sin logo"
-          assert nodes_html.count("../assets/mapa-federal.svg") >= 2, "La sección Invertí en Argentina debe conservar el recurso cartográfico existente"
+          assert nodes_html.count("../assets/mapa-federal.svg") >= 1, "La sección Invertí en Argentina debe conservar el recurso cartográfico existente"; assert '<img class="hero-symbol" src="../assets/mapa-federal.svg"' in nodes_html, "La ilustración cartográfica principal debe conservarse"; footer = nodes_html.split("<footer", 1)[1].split("</footer>", 1)[0]; assert "brandmark" not in footer, "El pie debe identificar POTENCIA mediante texto, sin marca gráfica"
           for page in (html, nodes_html):
               assert "Silueta de Argentina en carmesí y ocre" in page
               assert "aspect-ratio:auto" in page, "La ilustración vertical no debe forzarse a formato cuadrado"
