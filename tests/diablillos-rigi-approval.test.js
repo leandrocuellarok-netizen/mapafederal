@@ -36,7 +36,7 @@ assert.equal(record.sourcePublishedAt, "2026-05-11");
 assert.equal(record.validFrom, "2026-05-11");
 assert.equal(record.validUntil, null);
 assert.equal(record.verification.status, "verified");
-assert.equal(record.verification.checkedAt, "2026-12-03");
+assert.equal(record.verification.checkedAt, "2026-12-01");
 assert.match(record.period, /26\/02\/2026/);
 assert.match(record.period, /07\/05\/2026/);
 assert.match(record.period, /481\.700\.000/);
