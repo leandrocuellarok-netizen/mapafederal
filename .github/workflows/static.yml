@@ -247,20 +247,23 @@ jobs:
           assert "poiPage=1;renderPOI()" in html, "Los filtros deben reiniciar la paginación"
           print("Directorio de nodos: paginación, límite de 20 registros, navegación y reinicio por filtros comprobados.")
           PY
-      - name: Validate Mapa Federal Argentina logo
+      - name: Validate POTENCIA typographic identity and existing map artwork
         run: |
           python - <<'PY'
           from pathlib import Path
           png = Path("assets/MAPA-FEDERAL-PNG.png")
-          assert png.is_file() and png.stat().st_size > 1000, "Falta el PNG del logo"
+          assert png.is_file() and png.stat().st_size > 1000, "Falta el recurso cartográfico existente"
           html = Path("index.html").read_text(encoding="utf-8")
           nodes_html = Path("nodos-estrategicos/index.html").read_text(encoding="utf-8")
-          assert html.count("./assets/MAPA-FEDERAL-PNG.png") >= 2, "El logo PNG debe aparecer en navegación y portada"
-          assert nodes_html.count("../assets/mapa-federal.svg") >= 2, "La sección Invertí en Argentina debe conservar su logo SVG"
+          assert html.count("./assets/MAPA-FEDERAL-PNG.png") == 1, "La portada debe reservar el recurso cartográfico para la ilustración y no repetirlo en la navegación"
+          nav = html.split('<header', 1)[1].split('</header>', 1)[0]
+          assert '<div class="brand"><span>POTENCIA' in nav, "La navegación debe identificar POTENCIA mediante texto"
+          assert 'class="brandmark"' not in nav and 'MAPA-FEDERAL-PNG.png' not in nav, "La identidad de navegación debe ser tipográfica, sin logo"
+          assert nodes_html.count("../assets/mapa-federal.svg") >= 2, "La sección Invertí en Argentina debe conservar el recurso cartográfico existente"
           for page in (html, nodes_html):
               assert "Silueta de Argentina en carmesí y ocre" in page
-              assert "aspect-ratio:auto" in page, "El logo vertical no debe forzarse a formato cuadrado"
-          print("Logo PNG de portada validado; logo SVG de Invertí en Argentina conservado.")
+              assert "aspect-ratio:auto" in page, "La ilustración vertical no debe forzarse a formato cuadrado"
+          print("Identidad tipográfica POTENCIA en navegación y recursos cartográficos existentes validados.")
           PY
       - name: Validate Escobar local profile and provenance
         run: |
