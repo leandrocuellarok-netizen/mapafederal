@@ -435,7 +435,7 @@
       "sector": "Salud / laboratorio clínico / diagnóstico / servicios sanitarios",
       "jurisdiction": "Partido de Hurlingham, Provincia de Buenos Aires",
       "location": "Hurlingham, Partido de Hurlingham, Provincia de Buenos Aires — Dirección de Compras, Palacio Municipal.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": {
         "value": 490862167.92,
         "currency": "ARS",
@@ -445,7 +445,7 @@
       "description": "Segundo llamado a Licitación Pública 23/2026 para contratar el servicio de laboratorio. Presupuesto oficial total ARS 490.862.167,92.",
       "territorialRelevance": "Oportunidad para prestadores de laboratorio, diagnóstico, reactivos y servicios de salud. La publicación no acredita requisitos técnicos ni elegibilidad de un proveedor concreto.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "BOPBA edición 30368, sección oficial, página 52. Se verificaron segundo llamado, presupuesto, fecha y hora de apertura, límite de recepción de sobres, período de retiro de pliegos y consultas. No se revisó el pliego técnico."
       }
@@ -1445,13 +1445,13 @@
       "sector": "Alimentos / producción avícola / distribución",
       "jurisdiction": null,
       "location": "Comando Brigada Mecanizada X; puntos de entrega no individualizados en el aviso.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego desde el 25/11; consultas hasta el 27/11/2026 a las 09:00; ofertas y apertura el 03/12/2026 a las 08:00 por COMPR.AR.",
       "description": "Adquisición de productos avícolas para los meses de febrero, marzo, abril y mayo de 2027, Licitación Pública 0809/2026, UOC 84/40, expediente EX-2026-104807249-APN-CBMX#EA. Sin presupuesto publicado.",
       "territorialRelevance": "Puede interesar a productores, frigoríficos avícolas y distribuidores con capacidad de abastecimiento institucional. Confirmar cantidades, logística y requisitos sanitarios en el pliego.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Aviso oficial consultado en Boletín Oficial de la República Argentina — Tercera Sección, edición 36.039, publicado el 25/11/2026. Se verificaron organismo, objeto, fechas de consultas, presentación y apertura indicadas. No se revisó el pliego técnico completo; no se infieren presupuesto, elegibilidad de un proveedor, adjudicación ni ejecución cuando el aviso no los publica."
       },
@@ -1497,13 +1497,13 @@
       "sector": "Alimentos / frutas y hortalizas / distribución",
       "jurisdiction": null,
       "location": "Comando Brigada Mecanizada X; puntos de entrega no individualizados en el aviso.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego desde el 25/11; consultas hasta el 27/11/2026 a las 09:00; ofertas y apertura el 03/12/2026 a las 08:30 por COMPR.AR.",
       "description": "Adquisición de frutas y verduras para febrero, marzo, abril y mayo de 2027, Licitación Pública 0814/2026, UOC 84/40, expediente EX-2026-104861069-APN-CBMX#EA. Sin presupuesto publicado.",
       "territorialRelevance": "Oportunidad para productores, mercados concentradores y distribuidores de frutas y hortalizas; verificar volúmenes, estacionalidad y entregas en el pliego.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Aviso oficial consultado en Boletín Oficial de la República Argentina — Tercera Sección, edición 36.039, publicado el 25/11/2026. Se verificaron organismo, objeto, fechas de consultas, presentación y apertura indicadas. No se revisó el pliego técnico completo; no se infieren presupuesto, elegibilidad de un proveedor, adjudicación ni ejecución cuando el aviso no los publica."
       },
@@ -1523,13 +1523,13 @@
       "sector": "Alimentos / industria porcina / distribución",
       "jurisdiction": null,
       "location": "Comando Brigada Mecanizada X; puntos de entrega no individualizados en el aviso.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego desde el 25/11; consultas hasta el 27/11/2026 a las 09:00; ofertas y apertura el 03/12/2026 a las 07:30 por COMPR.AR.",
       "description": "Adquisición de productos de carne porcina para febrero, marzo, abril y mayo de 2027, Licitación Pública 0815/2026, UOC 84/40, expediente EX-2026-104873249-APN-CBMX#EA. Sin presupuesto publicado.",
       "territorialRelevance": "Puede interesar a productores porcinos, frigoríficos y distribuidores; confirmar especificaciones sanitarias y logísticas en el pliego.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Aviso oficial consultado en Boletín Oficial de la República Argentina — Tercera Sección, edición 36.039, publicado el 25/11/2026. Se verificaron organismo, objeto, fechas de consultas, presentación y apertura indicadas. No se revisó el pliego técnico completo; no se infieren presupuesto, elegibilidad de un proveedor, adjudicación ni ejecución cuando el aviso no los publica."
       },
@@ -2524,13 +2524,13 @@
       "sector": "Defensa / electrónica / sistemas de comando y control / integración tecnológica",
       "jurisdiction": null,
       "location": "Unidades de la Armada Argentina; el aviso no detalla las unidades ni el sitio de ejecución.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego hasta el 03/12/2026 a las 08:00; consultas hasta el 02/12/2026 a las 12:00; presentación de ofertas y apertura el 03/12/2026 a las 08:00 por COMPR.AR.",
       "description": "Licitación Pública 0611/2026, modalidad llave en mano, para adquirir material destinado a modernizar el sistema de comando y control de unidades de la Armada Argentina. El aviso no publica presupuesto ni describe el detalle de los componentes.",
       "territorialRelevance": "Contratación nacional de defensa con posible participación de proveedores de electrónica, comunicaciones e integración de sistemas. No se infieren especificaciones técnicas, adjudicación ni capacidades de proveedores.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Se revisó el aviso oficial del Boletín Oficial publicado el 24/11/2026. Se verificaron organismo, unidad requirente, modalidad, objeto, expediente y plazos de retiro, consultas, presentación y apertura. No se publica presupuesto y no se inspeccionó el pliego completo."
       }
@@ -2549,13 +2549,13 @@
       "sector": "Defensa / navegación / sensores / instrumentación giroscópica",
       "jurisdiction": null,
       "location": "Unidades dependientes del Comando de la Flota de Mar; el aviso no especifica la unidad ni el lugar de instalación.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego y presentación de ofertas hasta el 03/12/2026 a las 09:00; consultas hasta el 30/11/2026 a las 09:00; apertura el 03/12/2026 a las 09:00 por COMPR.AR.",
       "description": "Licitación Pública 0573/2026 para adquirir una esfera giroscópica (gyrosphere) destinada a unidades dependientes del Comando de la Flota de Mar. El aviso no publica presupuesto ni especificaciones adicionales.",
       "territorialRelevance": "Contratación nacional para instrumentación de navegación naval. Puede interesar a proveedores de sensores y sistemas giroscópicos; no se verifican presupuesto, adjudicación ni instalación.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Se revisó el aviso oficial del Boletín Oficial publicado el 24/11/2026. Se verificaron organismo, objeto, expediente y fechas de retiro, consultas, presentación y apertura. No se publica presupuesto ni se inspeccionó el pliego técnico completo."
       }
@@ -2574,13 +2574,13 @@
       "sector": "Tecnología / comunicaciones móviles / equipos rugerizados / trabajo de campo",
       "jurisdiction": null,
       "location": "Áreas protegidas y dependencias de la Administración de Parques Nacionales; destinos exactos no detallados en el aviso.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego hasta el 03/12/2026 a las 09:00; consultas hasta el 26/11/2026 a las 15:00; presentación de ofertas y apertura el 03/12/2026 a las 09:00 por COMPR.AR.",
       "description": "Licitación Pública 0038/2026 para adquirir 200 equipos de telefonía celular rugerizados destinados al uso profesional en trabajo de campo y ambientes exigentes. El aviso no publica presupuesto ni detalla marcas o modelos.",
       "territorialRelevance": "Contratación nacional para equipos de comunicación móvil robustos destinados a operaciones de campo. Puede interesar a distribuidores e integradores de dispositivos rugerizados; no se presume adjudicación ni volumen por encima de las 200 unidades indicadas.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Se revisó el aviso oficial del Boletín Oficial publicado el 24/11/2026. Se verificaron objeto, cantidad de 200 equipos, expediente y plazos de retiro, consultas, presentación y apertura. No se publica presupuesto ni se inspeccionó el pliego técnico completo."
       }
@@ -2599,13 +2599,13 @@
       "sector": "Salud / equipamiento médico / sanidad naval",
       "jurisdiction": null,
       "location": "Destacamento Naval Río Grande, Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur, Argentina.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego hasta el 03/12/2026 a las 09:00; consultas hasta el 30/11/2026 a las 23:50; presentación de ofertas y apertura el 03/12/2026 a las 09:00 por COMPR.AR.",
       "description": "Licitación Pública 0599/2026 para adquirir equipamiento destinado al Departamento de Sanidad del Destacamento Naval Río Grande. El aviso no publica presupuesto ni detalla los equipos en el extracto; revisar el pliego para especificaciones y cantidades.",
       "territorialRelevance": "Contratación localizada en Tierra del Fuego para equipamiento sanitario. Puede interesar a distribuidores de tecnología médica y proveedores del sector salud; no se verifican presupuesto, adjudicación ni entrega.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Se revisó el aviso oficial del Boletín Oficial publicado el 25/11/2026. Se verificaron organismo, unidad requirente, objeto, expediente y plazos de retiro, consultas, presentación y apertura. No se publica presupuesto y no se inspeccionó el pliego técnico completo."
       }
@@ -2707,13 +2707,13 @@
       "sector": "Salud / prótesis / ortesis / dispositivos médicos",
       "jurisdiction": null,
       "location": "Dirección General de Salud del Ejército Argentino; el aviso no detalla los puntos de prestación.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego y presentación de ofertas hasta el 03/12/2026 a las 09:30 por COMPR.AR; consultas hasta el 30/11/2026 a las 12:00; apertura el 03/12/2026 a las 09:30.",
       "description": "Licitación Pública 0898/2026, UOC 84/06, expediente EX-2026-109906511-APN-DGS#EA. Servicio de asistencia para la provisión de prótesis, ortesis y equipamiento a pacientes beneficiarios del Programa 18 Salud. Sin presupuesto publicado.",
       "territorialRelevance": "Puede interesar a fabricantes, importadores y distribuidores de prótesis y ortesis; la elegibilidad y el alcance de cobertura deben verificarse en el pliego.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Aviso oficial consultado en Boletín Oficial de la República Argentina — Tercera Sección, edición 36.039, publicado el 25/11/2026. Se verificaron organismo, objeto, fechas de consultas, presentación y apertura indicadas. No se revisó el pliego técnico completo; no se infieren presupuesto, elegibilidad de un proveedor, adjudicación ni ejecución cuando el aviso no los publica."
       },
@@ -2740,13 +2740,13 @@
       "sector": "Salud / medicamentos / distribución farmacéutica",
       "jurisdiction": null,
       "location": "Dirección General de Salud del Ejército Argentino; el aviso no individualiza los puntos de entrega.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego y ofertas hasta el 03/12/2026 a las 09:00 por COMPR.AR; consultas hasta el 30/11/2026 a las 11:00; apertura el 03/12/2026 a las 09:00.",
       "description": "Licitación Pública 0912/2026, UOC 84/06, expediente EX-2026-111185564-APN-DGS#EA. Servicio de asistencia para provisión de medicamentos a pacientes beneficiarios del Programa 18 Salud. Sin presupuesto publicado.",
       "territorialRelevance": "Contratación para operadores farmacéuticos, distribuidores y prestadores logísticos habilitados. El aviso no detalla medicamentos, cantidades ni cobertura; revisar el pliego.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Aviso oficial consultado en Boletín Oficial de la República Argentina — Tercera Sección, edición 36.039, publicado el 25/11/2026. Se verificaron organismo, objeto, fechas de consultas, presentación y apertura indicadas. No se revisó el pliego técnico completo; no se infieren presupuesto, elegibilidad de un proveedor, adjudicación ni ejecución cuando el aviso no los publica."
       },
@@ -3025,7 +3025,7 @@
       "jurisdiction": "Buenos Aires",
       "location": "Fiscalía de Estado, Provincia de Buenos Aires",
       "stage": "announced",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": {
         "value": 259100400,
         "currency": "ARS",
@@ -3045,7 +3045,7 @@
       "period": "Apertura de ofertas 03/12/2026 a las 10:00 por PBAC; pliego gratuito; consultas hasta tres días hábiles previos a la apertura.",
       "description": "Licitación Pública N.º 3/2026 para el alquiler y mantenimiento de máquinas multifunción destinadas a la Fiscalía de Estado durante 2027. Presupuesto oficial ARS 259.100.400 y pliego gratuito. La apertura está prevista para el 3 de diciembre de 2026 a las 10:00 por PBAC; las consultas pueden formularse hasta tres días hábiles previos, sin computar el día de apertura. Verificar especificaciones, volúmenes, niveles de servicio y condiciones contractuales en el pliego.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-24",
         "scope": "Verificado en el Boletín Oficial bonaerense, edición del 20/11/2026, sección 14523. Se contrastaron objeto, ejercicio, presupuesto, gratuidad del pliego, plazo de consultas y apertura por PBAC. No se revisó el pliego completo ni se verificaron ofertas, adjudicación o ejecución."
       }
@@ -3270,7 +3270,7 @@
       "jurisdiction": "Partido de General Alvarado, Provincia de Buenos Aires",
       "location": "Miramar, Partido de General Alvarado, Provincia de Buenos Aires",
       "stage": "announced",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": {
         "value": 386017911.12,
         "currency": "ARS",
@@ -3285,7 +3285,7 @@
       "description": "Obra de puesta en valor del frente marítimo y construcción de baños públicos en el frente costero de Miramar. Presupuesto oficial ARS 386.017.911,12. Las firmas no inscriptas deben completar el registro de proveedores antes de la apertura. No se infiere adjudicación ni ejecución.",
       "territorialRelevance": "Oportunidad de obra pública para constructoras y proveedores de infraestructura costera de la región bonaerense. La participación depende del pliego y del registro municipal; no se presume elegibilidad.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Verificado en el Boletín Oficial bonaerense, edición 30366, sección oficial, página 79. Se comprobaron objeto, segundo llamado, presupuesto, valor del pliego, período de venta e inspección, recepción y apertura de ofertas, sede y requisito de registro de proveedores. No se revisó el pliego completo ni se verificaron oferentes, adjudicación, contrato o ejecución."
       }
@@ -3892,7 +3892,7 @@
       "location": "San Francisco Solano, Partido de Quilmes, Provincia de Buenos Aires",
       "stage": "announced",
       "stageLabel": "Llamado publicado",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": {
         "value": 4111141944.71,
         "currency": "ARS",
@@ -3907,7 +3907,7 @@
       "description": "Obra de consolidación de conectividad en distintos barrios de Solano, etapa III. Presupuesto oficial ARS 4.111.141.944,71 y pliego ARS 20.555.710. El aviso fija retiro hasta el 02/12, ofertas hasta el 03/12 y apertura el 04/12 a las 10:00. No se revisó el pliego completo ni se verificó elegibilidad técnica, garantías, ofertas o adjudicación.",
       "territorialRelevance": "Alta para contratistas y proveedores de infraestructura de conectividad con capacidad de operar en Quilmes; no se extrapola como obra de Escobar.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-24",
         "scope": "Verificado en el Boletín Oficial bonaerense, edición 18/11/2026, sección oficial, página 80: objeto, presupuesto, valor del pliego, disponibilidad desde 17/11, retiro, recepción de ofertas y apertura. No se revisó el pliego completo ni se verificaron elegibilidad técnica, garantías, ofertas o adjudicación."
       }
@@ -3922,7 +3922,7 @@
       "location": "Peatonal Rivadavia, Quilmes, Provincia de Buenos Aires",
       "stage": "announced",
       "stageLabel": "Llamado publicado",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": {
         "value": 316335413.44,
         "currency": "ARS",
@@ -3937,7 +3937,7 @@
       "description": "Obra de puesta en valor de Peatonal Rivadavia. Presupuesto oficial ARS 316.335.413,44 y pliego ARS 2.000.000. El aviso fija retiro hasta el 02/12, recepción de ofertas hasta el 03/12 y apertura el 04/12 a las 11:00. No se revisó el pliego completo ni se verificó elegibilidad técnica, garantías, ofertas o adjudicación.",
       "territorialRelevance": "Alta para empresas de obra urbana, construcción y equipamiento del espacio público con capacidad de contratación municipal en Quilmes.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-24",
         "scope": "Verificado en el Boletín Oficial bonaerense, edición 18/11/2026, sección oficial, página 80: objeto, presupuesto, valor del pliego, disponibilidad desde 17/11, retiro, recepción de ofertas y apertura. No se revisó el pliego completo ni se verificaron elegibilidad técnica, garantías, ofertas o adjudicación."
       }
@@ -4426,7 +4426,7 @@
       "sector": "Construcción / educación superior / infraestructura universitaria / obra civil",
       "jurisdiction": null,
       "location": "Facultad Regional San Francisco de la UTN, Av. de la Universidad 501, San Francisco, Provincia de Córdoba, Argentina.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": {
         "value": 1192455468.91,
         "currency": "ARS",
@@ -4436,7 +4436,7 @@
       "description": "Licitación Pública 1/2026 de la Facultad Regional San Francisco de la UTN para ampliar aulas y el salón de usos múltiples. El presupuesto oficial es ARS 1.192.455.468,91, a valores de octubre de 2026. Revisar pliego, documentación técnica, cómputo, garantías y requisitos de contratación antes de evaluar una oferta.",
       "territorialRelevance": "Obra universitaria en San Francisco, Córdoba, que puede interesar a constructoras, estudios de arquitectura, contratistas de instalaciones y proveedores de materiales. El presupuesto es oficial, no adjudicado; no es una obra de Escobar.",
       "verification": {
-        "status": "verified",
+        "status": "outdated",
         "checkedAt": "2026-11-25",
         "scope": "Se abrió el aviso oficial del Boletín Oficial, edición 25/11/2026, y se comprobó el texto del aviso (e. 11/11 y v. 25/11). Se verificaron objeto, presupuesto oficial ARS 1.192.455.468,91 a valores de octubre de 2026, plazo de ejecución 210 días, pliego sin costo, recepción hasta 03/12/2026 a las 16:00 y apertura a las 17:00. No se inspeccionó el pliego completo ni se verificaron ofertas, adjudicación o ejecución."
       }
