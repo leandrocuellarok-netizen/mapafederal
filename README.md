@@ -1,8 +1,8 @@
-# Argentina Potencia
+# POTENCIA · Argentina Potencia
 
-**Inteligencia territorial para empresarios y ejecutivos.**
+**Espacio político impulsado por María Eugenia Talerico.**
 
-Plataforma web estática en evolución para explorar infraestructura, nodos territoriales argentinos y actualidad empresarial con trazabilidad de fuentes.
+Argentina Potencia es una plataforma independiente de inteligencia territorial para explorar infraestructura, nodos productivos, oportunidades de inversión y desarrollo económico nacional, con trazabilidad de fuentes. La identificación política de POTENCIA y la función técnica de la plataforma se presentan de manera diferenciada; el sitio no atribuye avales, cargos ni certificaciones institucionales que no estén documentados.
 
 ## Funcionalidades disponibles
 
