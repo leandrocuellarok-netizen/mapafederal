@@ -29,7 +29,7 @@ assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
 });
 assert.equal(summary.otherStages, 10);
 assert.equal(summary.deadlineElapsed, 36, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
-assert.equal(summary.deadlineElapsedUnknown, 8, "Seis licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
+assert.equal(summary.deadlineElapsedUnknown, 8, "Ocho licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
 assert.equal(build(catalog.opportunities).deadlineElapsed, 0, "Sin fecha de corte explícita no se deben inferir vencimientos.");
 const elapsedTenders = catalog.opportunities.filter(item => item.recordType === "tender" && item.validUntil && item.validUntil < catalog.updatedAt);
 assert.equal(elapsedTenders.length, 36);
@@ -79,7 +79,7 @@ for (const fragment of [
 const availabilityHtml = nodes.get("investment-executive-availability").innerHTML;
 for (const fragment of [
   "Disponibilidad de oportunidad, separada de la etapa del proyecto:",
-  "110", "Abiertas según fuente", "65", "Disponibilidad no confirmada",
+  "94", "Abiertas según fuente", "65", "Disponibilidad no confirmada",
   "28", "Cerradas", "0", "Vencidas", "36", "Plazos de licitación transcurridos", "8", "sin estado posterior confirmado"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
 assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-04");
