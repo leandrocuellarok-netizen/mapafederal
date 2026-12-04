@@ -257,7 +257,7 @@ jobs:
           nodes_html = Path("nodos-estrategicos/index.html").read_text(encoding="utf-8")
           assert html.count("./assets/MAPA-FEDERAL-PNG.png") == 1, "La portada debe reservar el recurso cartográfico para la ilustración y no repetirlo en la navegación"
           nav = html.split('<header', 1)[1].split('</header>', 1)[0]
-          assert '<div class="brand"><span>POTENCIA' in nav, "La navegación debe identificar POTENCIA mediante texto"
+          assert '<a class="brand"' in nav and '<span>POTENCIA' in nav, "La navegación debe identificar POTENCIA mediante texto"
           assert 'class="brandmark"' not in nav and 'MAPA-FEDERAL-PNG.png' not in nav, "La identidad de navegación debe ser tipográfica, sin logo"
           assert nodes_html.count("../assets/mapa-federal.svg") >= 2, "La sección Invertí en Argentina debe conservar el recurso cartográfico existente"
           for page in (html, nodes_html):
