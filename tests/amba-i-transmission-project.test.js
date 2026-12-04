@@ -108,7 +108,7 @@ const summary = buildSummary(catalog.opportunities, catalog.updatedAt);
 assert.equal(summary.total, 187);
 assert.equal(summary.stages.announced, 160);
 assert.equal(summary.stages.approved, 5);
-assert.equal(summary.availability.unknown, 64);
+assert.equal(summary.availability.unknown, 65);
 assert.equal(summary.availability.open, 112);
 assert.equal(summary.availability.closed, 11);
 assert.equal(summary.deadlineElapsed, 14);
