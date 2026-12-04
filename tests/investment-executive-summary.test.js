@@ -8,7 +8,7 @@ const page = fs.readFileSync("nodos-estrategicos/index.html", "utf8");
 const translations = fs.readFileSync("assets/i18n.js", "utf8");
 
 assert.equal(catalog.schemaVersion, 2);
-assert.equal(catalog.updatedAt, "2026-12-03");
+assert.equal(catalog.updatedAt, "2026-12-04");
 assert.equal(catalog.opportunities.length, 187);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 187, "El resumen debe partir de IDs únicos.");
 
@@ -82,8 +82,8 @@ for (const fragment of [
   "110", "Abiertas según fuente", "65", "Disponibilidad no confirmada",
   "11", "Cerradas", "0", "Vencidas", "19", "Plazos de licitación transcurridos", "7", "sin estado posterior confirmado"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
-assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-03");
-assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-03");
+assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-04");
+assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-04");
 assert.equal(nodes.get("investment-executive-grid").attributes["aria-busy"], "false");
 assert.ok(page.includes("IDs únicos del catálogo; no representan montos invertidos ni contratos disponibles."));
 
