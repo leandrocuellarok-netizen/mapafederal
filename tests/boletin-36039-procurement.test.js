@@ -56,7 +56,7 @@ const laguna=catalog.opportunities.find(x=>x.id==="laguna-paiva-licitacion-2-202
 assert.ok(laguna);
 assert.equal(laguna.scope,"municipal");
 assert.equal(laguna.jurisdiction,"Municipalidad de Laguna Paiva, Provincia de Santa Fe");
-assert.equal(laguna.opportunityStatus,"open");
+assert.equal(laguna.opportunityStatus,"unknown","El plazo venció; sin acta ni resultado, la disponibilidad debe quedar no confirmada.");
 assert.equal(laguna.validFrom,"2026-11-20");
 assert.equal(laguna.validUntil,"2026-12-01");
 assert.equal(laguna.amount,null);
