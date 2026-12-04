@@ -13,7 +13,7 @@ const record = catalog.opportunities.find(item => item.id === id);
 
 assert.ok(record, "Debe incorporarse Diablillos como proyecto RIGI interprovincial.");
 assert.equal(catalog.schemaVersion, 2);
-assert.equal(catalog.updatedAt, "2026-12-01");
+assert.equal(catalog.updatedAt, "2026-12-03");
 assert.equal(catalog.opportunities.length, 187);
 assert.equal(catalog.opportunities.filter(item => item.id === id).length, 1);
 assert.equal(catalog.opportunities.filter(item => item.sourceUrl === sourceUrl).length, 1);
@@ -36,7 +36,7 @@ assert.equal(record.sourcePublishedAt, "2026-05-11");
 assert.equal(record.validFrom, "2026-05-11");
 assert.equal(record.validUntil, null);
 assert.equal(record.verification.status, "verified");
-assert.equal(record.verification.checkedAt, "2026-12-01");
+assert.equal(record.verification.checkedAt, "2026-12-03");
 assert.match(record.period, /26\/02\/2026/);
 assert.match(record.period, /07\/05\/2026/);
 assert.match(record.period, /481\.700\.000/);
