@@ -1967,7 +1967,7 @@ jobs:
           robots = Path("robots.txt").read_text(encoding="utf-8")
           sitemap = ET.parse("sitemap.xml").getroot()
           logo = Path("assets/mapa-federal.svg").read_text(encoding="utf-8")
-          assert '<title>Argentina Potencia | Inteligencia territorial y económica de Argentina</title>' in html
+          assert '<title>POTENCIA | María Eugenia Talerico · Argentina Potencia</title>' in html
           assert 'rel="canonical" href="https://leandrocuellarok-netizen.github.io/mapafederal/"' in html
           assert 'application/ld+json' in html
           block = html.split('<script type="application/ld+json">', 1)[1].split('</script>', 1)[0]
