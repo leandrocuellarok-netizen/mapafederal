@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "note": "Catálogo documental. Los estados de disponibilidad se mantienen desconocidos cuando la fuente no confirma apertura o ejecución. No constituye una recomendación de inversión. El estado open se reserva para llamados cuyo cronograma oficial de consulta/venta y apertura todavía no venció; unknown indica dudas de elegibilidad o vigencia; closed indica que pasó la fecha de apertura. Los presupuestos oficiales no equivalen a adjudicaciones ni a gasto ejecutado. Los proyectos adheridos al RIGI se describen con su etapa material y estado normativo; la aprobación no implica desembolso, capital abierto a terceros ni contratación garantizada.",
   "opportunities": [
     {
@@ -178,15 +178,15 @@
       "sector": "Servicios industriales / refrigeración / mantenimiento electromecánico",
       "jurisdiction": null,
       "location": "Argentina — contratación nacional por COMPR.AR; sedes de prestación no detalladas en el aviso.",
-      "opportunityStatus": "open",
+      "opportunityStatus": "closed",
       "amount": null,
       "period": "Retiro del pliego y presentación de ofertas hasta el 03/12/2026 a las 09:00; consultas hasta el 30/11/2026 a las 09:00; apertura electrónica el 03/12/2026 a las 09:00, por COMPR.AR. El retiro del pliego se habilita desde el 25/11/2026 a las 00:00.",
       "description": "Licitación Pública 0173/2026 de la UOC LADE para el servicio de instalación y mantenimiento integral de equipos de refrigeración. El aviso no publica presupuesto ni detalla las sedes de prestación. Revisar el pliego en COMPR.AR para confirmar alcance técnico, garantías, requisitos, visita y condiciones de contratación.",
       "territorialRelevance": "Alcance nacional; posible interés para empresas de refrigeración industrial, mantenimiento electromecánico e instalaciones que puedan contratar con la Fuerza Aérea. No se informa presupuesto, sede de prestación ni adjudicación.",
       "verification": {
-        "status": "verified",
-        "checkedAt": "2026-11-25",
-        "scope": "Verificado el aviso oficial del Boletín Oficial de la República Argentina, publicado el 25/11/2026. Se comprobaron organismo, UOC, objeto, expediente, plataforma COMPR.AR y fechas de retiro, consultas, presentación y apertura. No se revisó el pliego completo ni se verificaron presupuesto, requisitos, sedes, ofertas, adjudicación o ejecución."
+        "status": "outdated",
+        "checkedAt": "2026-12-04",
+        "scope": "Verificado el aviso oficial del Boletín Oficial de la República Argentina, publicado el 25/11/2026. Se comprobaron organismo, UOC, objeto, expediente, plataforma COMPR.AR y fechas de retiro, consultas, presentación y apertura. No se revisó el pliego completo ni se verificaron presupuesto, requisitos, sedes, ofertas, adjudicación o ejecución. El plazo de presentación y apertura publicado para el 03/12/2026 a las 09:00 ya transcurrió. Se marca cerrada por vencimiento del cronograma; no se verificaron acta de apertura, ofertas recibidas, adjudicación ni resultado del procedimiento."
       }
     },
     {
