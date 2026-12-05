@@ -265,7 +265,7 @@ jobs:
               assert "aspect-ratio:auto" in page, "La ilustración vertical no debe forzarse a formato cuadrado"
           investment = Path("investment-finder/index.html").read_text(encoding="utf-8")
           investment_footer = investment.split("<footer", 1)[1].split("</footer>", 1)[0]
-          assert "class=\\"brandmark\\"" not in investment_footer and "✦" not in investment_footer, "IA Finder debe usar identidad tipográfica, sin símbolo de marca"
+          assert 'class="brandmark"' not in investment_footer and "✦" not in investment_footer, "IA Finder debe usar identidad tipográfica, sin símbolo de marca"
           assert "POTENCIA · Espacio político impulsado por María Eugenia Talerico" in investment, "IA Finder debe separar la atribución política de su función técnica"
           assert "#9A001A" in investment and "#700014" in investment and "#C7A35B" in investment, "IA Finder debe conservar la paleta POTENCIA"
           nodes = Path("nodos-estrategicos/index.html").read_text(encoding="utf-8")
@@ -274,7 +274,7 @@ jobs:
           hotels = Path("hotels/index.html").read_text(encoding="utf-8")
           assert "<title>Hotels | POTENCIA · María Eugenia Talerico</title>" in hotels, "Hotels debe identificar POTENCIA en su título"
           assert "POTENCIA · Espacio político impulsado por María Eugenia Talerico" in hotels, "Hotels debe identificar la atribución en su presentación"
-          assert "#9A001A" not in hotels or "#700014" in hotels, "Hotels debe conservar el sistema carmesí"
+          assert "#9A001A" in hotels and "#700014" in hotels and "#C7A35B" in hotels, "Hotels debe conservar el sistema carmesí y dorado"
           print("Identidad tipográfica POTENCIA, metadatos sociales y sistema cromático validados en módulos secundarios.")
           PY
       - name: Validate Escobar local profile and provenance
