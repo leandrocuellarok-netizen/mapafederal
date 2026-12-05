@@ -13,7 +13,7 @@ const record = catalog.opportunities.find(item => item.id === id);
 
 assert.ok(record, "Debe incorporarse el gasoducto San Matías Pipeline como proyecto interprovincial.");
 assert.equal(catalog.schemaVersion, 2);
-assert.equal(catalog.updatedAt, "2026-12-04");
+assert.equal(catalog.updatedAt, "2026-12-05");
 assert.equal(catalog.opportunities.length, 187);
 assert.equal(catalog.opportunities.filter(item => item.id === id).length, 1);
 assert.equal(catalog.opportunities.filter(item => item.sourceUrl === sourceUrl).length, 1);
