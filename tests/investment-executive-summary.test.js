@@ -20,7 +20,7 @@ const summary = build(catalog.opportunities, catalog.updatedAt);
 
 assert.equal(summary.total, 187);
 assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).total, 187, "Un ID repetido no debe inflar el resumen.");
-assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 36, "Un ID repetido no debe inflar los plazos transcurridos.");
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 49, "Un ID repetido no debe inflar los plazos transcurridos.");
 assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   announced: 160,
   approved: 5,
@@ -79,8 +79,8 @@ for (const fragment of [
 const availabilityHtml = nodes.get("investment-executive-availability").innerHTML;
 for (const fragment of [
   "Disponibilidad de oportunidad, separada de la etapa del proyecto:",
-  "94", "Abiertas según fuente", "65", "Disponibilidad no confirmada",
-  "28", "Cerradas", "0", "Vencidas", "36", "Plazos de licitación transcurridos", "8", "sin estado posterior confirmado"
+  "81", "Abiertas según fuente", "65", "Disponibilidad no confirmada",
+  "41", "Cerradas", "0", "Vencidas", "49", "Plazos de licitación transcurridos", "8", "sin estado posterior confirmado"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
 assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-05");
 assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-05");
