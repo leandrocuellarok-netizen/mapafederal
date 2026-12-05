@@ -8,7 +8,7 @@ const page = fs.readFileSync("nodos-estrategicos/index.html", "utf8");
 const translations = fs.readFileSync("assets/i18n.js", "utf8");
 
 assert.equal(catalog.schemaVersion, 2);
-assert.equal(catalog.updatedAt, "2026-12-04");
+assert.equal(catalog.updatedAt, "2026-12-05");
 assert.equal(catalog.opportunities.length, 187);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 187, "El resumen debe partir de IDs únicos.");
 
@@ -28,16 +28,16 @@ assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   operational: 2
 });
 assert.equal(summary.otherStages, 10);
-assert.equal(summary.deadlineElapsed, 36, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
+assert.equal(summary.deadlineElapsed, 49, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
 assert.equal(summary.deadlineElapsedUnknown, 8, "Ocho licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
 assert.equal(build(catalog.opportunities).deadlineElapsed, 0, "Sin fecha de corte explícita no se deben inferir vencimientos.");
 const elapsedTenders = catalog.opportunities.filter(item => item.recordType === "tender" && item.validUntil && item.validUntil < catalog.updatedAt);
-assert.equal(elapsedTenders.length, 36);
+assert.equal(elapsedTenders.length, 49);
 assert.equal(elapsedTenders.filter(item => item.opportunityStatus === "unknown").length, 8);
 assert.deepEqual(JSON.parse(JSON.stringify(summary.availability)), {
-  open: 94,
+  open: 81,
   unknown: 65,
-  closed: 28,
+  closed: 41,
   expired: 0
 });
 assert.equal(Object.values(summary.stages).reduce((sum, value) => sum + value, 0) + summary.otherStages, summary.total);
@@ -82,8 +82,8 @@ for (const fragment of [
   "94", "Abiertas según fuente", "65", "Disponibilidad no confirmada",
   "28", "Cerradas", "0", "Vencidas", "36", "Plazos de licitación transcurridos", "8", "sin estado posterior confirmado"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
-assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-04");
-assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-04");
+assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-05");
+assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-05");
 assert.equal(nodes.get("investment-executive-grid").attributes["aria-busy"], "false");
 assert.ok(page.includes("IDs únicos del catálogo; no representan montos invertidos ni contratos disponibles."));
 
