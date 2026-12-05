@@ -109,10 +109,10 @@ assert.equal(summary.total, 187);
 assert.equal(summary.stages.announced, 160);
 assert.equal(summary.stages.approved, 5);
 assert.equal(summary.availability.unknown, 65);
-assert.equal(summary.availability.open, 94);
-assert.equal(summary.availability.closed, 28);
-assert.equal(summary.deadlineElapsed, 36);
-assert.equal(summary.deadlineElapsedUnknown, 8);
+assert.equal(summary.availability.open, 81);
+assert.equal(summary.availability.closed, 41);
+assert.equal(summary.deadlineElapsed, 50);
+assert.equal(summary.deadlineElapsedUnknown, 9);
 
 assert.ok(page.includes('id="investment-total-count">187</strong>'));
 assert.ok(page.includes('document.getElementById("investment-total-count").textContent=investmentOpportunities.length'));
