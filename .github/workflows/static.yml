@@ -275,7 +275,14 @@ jobs:
           assert "<title>Hotels | POTENCIA · María Eugenia Talerico</title>" in hotels, "Hotels debe identificar POTENCIA en su título"
           assert "POTENCIA · Espacio político impulsado por María Eugenia Talerico" in hotels, "Hotels debe identificar la atribución en su presentación"
           assert "#9A001A" in hotels and "#700014" in hotels and "#C7A35B" in hotels, "Hotels debe conservar el sistema carmesí y dorado"
-          print("Identidad tipográfica POTENCIA, metadatos sociales y sistema cromático validados en módulos secundarios.")
+          escobar = Path("foco-escobar/index.html").read_text(encoding="utf-8")
+          radar = Path("radar-norte/index.html").read_text(encoding="utf-8")
+          escobar_footer = escobar.split("<footer", 1)[1].split("</footer>", 1)[0]
+          radar_footer = radar.split("<footer", 1)[1].split("</footer>", 1)[0]
+          assert "Observatorio territorial independiente de POTENCIA" in escobar_footer, "Foco Escobar debe utilizar la denominación POTENCIA en su pie"
+          assert "POTENCIA · Plataforma territorial" in escobar_footer, "Foco Escobar debe enlazar a la plataforma con la denominación unificada"
+          assert "POTENCIA · ARGENTINA" in radar_footer and "ARGENTINA POTENCIA" not in radar_footer, "Radar Norte/Oeste debe utilizar la denominación tipográfica unificada en su pie"
+          print("Identidad tipográfica POTENCIA, metadatos sociales, sistema cromático y pies editoriales validados.")
           PY
       - name: Validate Escobar local profile and provenance
         run: |
