@@ -295,7 +295,7 @@ jobs:
               assert "<img" not in header and 'class="brandmark"' not in header, "Los encabezados territoriales deben ser tipográficos, sin logos"
           legacy_radar = Path("radar-ia/index.html").read_text(encoding="utf-8")
           assert "<title>Radar Norte/Oeste | POTENCIA · María Eugenia Talerico</title>" in legacy_radar
-          assert 'name="noindex,follow"' in legacy_radar
+          assert 'name="robots" content="noindex,follow"' in legacy_radar
           print("Identidad POTENCIA, atribución, paleta carmesí y encabezados tipográficos validados en páginas principales, territoriales y redirecciones.")
           PY
       - name: Validate Escobar local profile and provenance
