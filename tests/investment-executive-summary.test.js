@@ -20,7 +20,7 @@ const summary = build(catalog.opportunities, catalog.updatedAt);
 
 assert.equal(summary.total, 187);
 assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).total, 187, "Un ID repetido no debe inflar el resumen.");
-assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 49, "Un ID repetido no debe inflar los plazos transcurridos.");
+assert.equal(build([...catalog.opportunities, catalog.opportunities[0]], catalog.updatedAt).deadlineElapsed, 50, "Un ID repetido no debe inflar los plazos transcurridos.");
 assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   announced: 160,
   approved: 5,
@@ -28,12 +28,12 @@ assert.deepEqual(JSON.parse(JSON.stringify(summary.stages)), {
   operational: 2
 });
 assert.equal(summary.otherStages, 10);
-assert.equal(summary.deadlineElapsed, 49, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
-assert.equal(summary.deadlineElapsedUnknown, 8, "Ocho licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
+assert.equal(summary.deadlineElapsed, 50, "Las fechas límite de licitaciones anteriores al corte deben mostrarse por separado del estado.");
+assert.equal(summary.deadlineElapsedUnknown, 9, "Ocho licitaciones tienen plazo transcurrido y resultado posterior no confirmado.");
 assert.equal(build(catalog.opportunities).deadlineElapsed, 0, "Sin fecha de corte explícita no se deben inferir vencimientos.");
 const elapsedTenders = catalog.opportunities.filter(item => item.recordType === "tender" && item.validUntil && item.validUntil < catalog.updatedAt);
-assert.equal(elapsedTenders.length, 49);
-assert.equal(elapsedTenders.filter(item => item.opportunityStatus === "unknown").length, 8);
+assert.equal(elapsedTenders.length, 50);
+assert.equal(elapsedTenders.filter(item => item.opportunityStatus === "unknown").length, 9);
 assert.deepEqual(JSON.parse(JSON.stringify(summary.availability)), {
   open: 81,
   unknown: 65,
@@ -80,7 +80,7 @@ const availabilityHtml = nodes.get("investment-executive-availability").innerHTM
 for (const fragment of [
   "Disponibilidad de oportunidad, separada de la etapa del proyecto:",
   "81", "Abiertas según fuente", "65", "Disponibilidad no confirmada",
-  "41", "Cerradas", "0", "Vencidas", "49", "Plazos de licitación transcurridos", "8", "sin estado posterior confirmado"
+  "41", "Cerradas", "0", "Vencidas", "50", "Plazos de licitación transcurridos", "9", "sin estado posterior confirmado"
 ]) assert.ok(availabilityHtml.includes(fragment), "Falta la separación de disponibilidad y plazos: " + fragment);
 assert.equal(nodes.get("investment-executive-cut").textContent, "2026-12-05");
 assert.equal(nodes.get("investment-executive-cut").attributes.datetime, "2026-12-05");
