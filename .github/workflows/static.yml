@@ -282,7 +282,21 @@ jobs:
           assert "Observatorio territorial independiente de POTENCIA" in escobar_footer, "Foco Escobar debe utilizar la denominación POTENCIA en su pie"
           assert "POTENCIA · Plataforma territorial" in escobar_footer, "Foco Escobar debe enlazar a la plataforma con la denominación unificada"
           assert "POTENCIA · ARGENTINA" in radar_footer and "ARGENTINA POTENCIA" not in radar_footer, "Radar Norte/Oeste debe utilizar la denominación tipográfica unificada en su pie"
-          print("Identidad tipográfica POTENCIA, metadatos sociales, sistema cromático y pies editoriales validados.")
+          moreno = Path("foco-moreno/index.html").read_text(encoding="utf-8")
+          assert "POTENCIA · Espacio político impulsado por María Eugenia Talerico" in moreno
+          assert "POTENCIA · Argentina" in moreno and ".brand img" not in moreno
+          assert "#9A001A" in moreno and "#700014" in moreno and "#C7A35B" in moreno
+          assert "observatorio territorial independiente de POTENCIA · Argentina" in moreno
+          assert "POTENCIA · Espacio político impulsado por María Eugenia Talerico" in escobar
+          assert "#9A001A" in escobar and "#700014" in escobar and "#C7A35B" in escobar
+          assert "observatorio territorial independiente de POTENCIA · Argentina" in escobar
+          for page in (moreno, escobar):
+              header = page.split("<header", 1)[1].split("</header>", 1)[0]
+              assert "<img" not in header and 'class="brandmark"' not in header, "Los encabezados territoriales deben ser tipográficos, sin logos"
+          legacy_radar = Path("radar-ia/index.html").read_text(encoding="utf-8")
+          assert "<title>Radar Norte/Oeste | POTENCIA · María Eugenia Talerico</title>" in legacy_radar
+          assert 'name="noindex,follow"' in legacy_radar
+          print("Identidad POTENCIA, atribución, paleta carmesí y encabezados tipográficos validados en páginas principales, territoriales y redirecciones.")
           PY
       - name: Validate Escobar local profile and provenance
         run: |
