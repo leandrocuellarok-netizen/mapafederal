@@ -14,7 +14,7 @@ const record = catalog.opportunities.find(item => item.id === id);
 
 assert.ok(record, "Debe incorporarse el PSFV Villa María de EPEC con su relocalización y estado de acceso.");
 assert.equal(catalog.schemaVersion, 2);
-assert.equal(catalog.updatedAt, "2026-12-04");
+assert.equal(catalog.updatedAt, "2026-12-05");
 assert.equal(catalog.opportunities.length, 187);
 assert.equal(new Set(catalog.opportunities.map(item => item.id)).size, 187);
 assert.equal(catalog.opportunities.filter(item => item.id === id).length, 1);
